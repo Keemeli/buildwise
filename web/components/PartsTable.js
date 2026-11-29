@@ -1,6 +1,8 @@
 "use client";
 
 import { formatEuros } from "@/lib/api";
+import { exactName, partLabel } from "@/lib/labels";
+import ShopBadge from "@/components/ShopBadge";
 import { useT } from "@/lib/locale";
 import ProductImage from "./ProductImage";
 
@@ -35,16 +37,21 @@ export default function PartsTable({ parts }) {
                   <ProductImage src={part.image} alt="" category={part.category} size={44} />
                 </span>
                 <span>
-                  <a href={part.url} target="_blank" rel="noopener noreferrer">
-                    {part.name}
+                  <a href={part.url} target="_blank" rel="noopener noreferrer" title={exactName(part)}>
+                    {partLabel(part)}
                   </a>
                   {part.kept && <span className="kept-badge">{t.result.keptBadge}</span>}
                   {part.owned && <span className="kept-badge">{t.result.ownedBadge}</span>}
+                  {/* The shop's own wording stays one line below: the label above is derived
+                      from parsed specs and must never be the only name a part is known by. */}
+                  {exactName(part) && exactName(part) !== partLabel(part) && (
+                    <div className="muted small">{exactName(part)}</div>
+                  )}
                 </span>
               </div>
             </td>
             {/* An owned part is not bought, so no shop */}
-            <td className={part.owned ? "muted" : undefined}>{part.owned ? "–" : part.shop}</td>
+            <td className={part.owned ? "muted" : undefined}>{part.owned ? "–" : <ShopBadge shop={part.shop} />}</td>
             <td className="right">{formatEuros(part.priceCents, t.locale)}</td>
           </tr>
         ))}

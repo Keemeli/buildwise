@@ -7,6 +7,9 @@ import PartsTable from "@/components/PartsTable";
 import FpsChart from "@/components/FpsChart";
 import { partNames } from "@/lib/part-names";
 import { encodeResultBuild } from "@/lib/build-link";
+import benchmarks from "@/data/benchmarks.json";
+import { DEFAULT_RAM_GB, estimateFps } from "@/lib/fps-model";
+import { benchmarkSource, gpuIndexFor, optionsFor, tableForGame } from "@/lib/benchmarks";
 
 // Texts of the budget-search result page. The data is fetched on the server
 // (app/suggestion/page.js); this part only renders it in the chosen language.
@@ -30,8 +33,32 @@ export function LoadingCard() {
 export default function BuildResultView({ build, game, gameName, exclude, kept = [] }) {
   const t = useT();
   const leftover = build.budgetCents - build.totalCents;
-  // The headline FPS figure is the first row (1080p); the chart below shows every resolution.
-  const fps = build.fps[0];
+
+  // FPS from the build's GPU, with the builder's benchmark model (app/builder/page.js): no
+  // invented numbers. A GPU without catalogue specs (mock rows) or outside the index gets
+  // no estimate. The builder's default preset, or the highest one the game has.
+  const gpu = build.parts.find((p) => p.category === "gpu");
+  const gpuIndex = gpu?.specs ? gpuIndexFor(gpu, benchmarks) : null;
+  const gameOptions = optionsFor(benchmarks, game);
+  const preset = gameOptions.presets.includes("ultra") ? "ultra" : gameOptions.presets.at(-1);
+  const source = benchmarkSource(benchmarks);
+  const estimates = gpuIndex
+    ? gameOptions.resolutions.map((res) => ({
+        res,
+        ...estimateFps({
+          table: tableForGame(benchmarks, game),
+          game,
+          resolution: res,
+          preset,
+          ramGb: DEFAULT_RAM_GB,
+          gpuIndex: gpuIndex[res] ?? null,
+        }),
+      }))
+    : [];
+  const headline = estimates.find((e) => e.avg);
+  const fpsRows = headline
+    ? estimates.map((e) => ({ label: `${e.res} · ${t.fps.settings[preset] ?? preset}`, avg: e.avg, low: e.low1 }))
+    : null;
 
   return (
     <>
@@ -53,10 +80,8 @@ export default function BuildResultView({ build, game, gameName, exclude, kept =
           <span className="stat-value">{formatEuros(leftover, t.locale)}</span>
         </div>
         <div className="card stat">
-          <span className="stat-label">{t.result.fpsAt(resolutionLabel(fps.resolution))}</span>
-          <span className="stat-value">
-            {fps.min}–{fps.max}
-          </span>
+          <span className="stat-label">{t.result.fpsAt(resolutionLabel(headline?.res ?? "1080p"))}</span>
+          <span className="stat-value">{headline?.avg ?? "—"}</span>
         </div>
       </div>
 
@@ -73,7 +98,25 @@ export default function BuildResultView({ build, game, gameName, exclude, kept =
 
       <section className="card">
         <h2>{t.result.fpsEstimate}</h2>
-        <FpsChart fps={build.fps} />
+        {fpsRows ? (
+          <>
+            <p className="fps-headline">
+              <span>
+                {t.fps.average}: <strong>{headline.avg}</strong>
+              </span>
+              <span>
+                {t.fps.low1}: <strong>{headline.low1 ?? "—"}</strong>
+              </span>
+            </p>
+            {headline.low1 === null && <p className="muted small">{t.fps.noLow}</p>}
+            <FpsChart rows={fpsRows} />
+            {headline.cpuBound && <p className="muted small">{t.fps.cpuBound}</p>}
+            <p className="muted small">{t.fps.reference({ gpu: source.gpuReference, cpu: source.cpuReference })}</p>
+            <p className="muted small">{t.fps.source({ name: source.name, date: source.retrieved })}</p>
+          </>
+        ) : (
+          <p className="muted small">{t.fps.noEstimate}</p>
+        )}
         <ul className="notes">
           {build.notes.map((note) => (
             <li key={note}>{note}</li>

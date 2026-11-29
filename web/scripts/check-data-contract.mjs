@@ -193,6 +193,116 @@ check("product images come from the shop's own page", () => {
   return `${withImage.length}/${components.length} rows carry a shop image URL`;
 });
 
+// The picker's part labels (lib/labels.js) are derived from parsed specs: a field rename
+// in the pipeline would silently empty them or fall back to the shop's full title.
+const labelsSource = readFileSync(join(webRoot, "lib", "labels.js"), "utf8");
+const { partLabel } = await import(
+  `data:text/javascript;charset=utf-8,${encodeURIComponent(labelsSource)}`
+);
+const labelOf = (component) => partLabel({
+  category: component.category,
+  brand: component.brand,
+  model: component.model,
+  name: component.raw_name,
+  specs: component.specs,
+});
+
+check("part labels come from parsed specs and are never empty", () => {
+  const nameless = components.filter((c) => !labelOf(c));
+  assert(nameless.length === 0, `${nameless.length} rows would show no name at all`);
+  // A label of just the brand ("MSI") is as useless as an empty one: it must name a part.
+  const brandOnly = components.filter((c) => c.brand && labelOf(c) === c.brand);
+  assert(brandOnly.length === 0,
+    `${brandOnly.length} rows label as nothing but the brand (e.g. "${labelOf(brandOnly[0] ?? {})}")`);
+  const gpu = components.find((c) => c.category === "gpu" && filled(c.specs?.vram_gb)
+    && (filled(c.specs?.chipset) || filled(c.specs?.graphics_chipset)));
+  assert(gpu, "no GPU with both a chipset and a memory size to check the label shape");
+  const gpuLabel = labelOf(gpu);
+  assert(gpuLabel.includes(String(gpu.specs.vram_gb)),
+    `GPU label "${gpuLabel}" lost the memory size`);
+  const fallback = components.filter((c) => labelOf(c) === c.raw_name);
+  assert(fallback.length < components.length * 0.25,
+    `${fallback.length} of ${components.length} rows still fall back to the shop's full title`);
+  return `${components.length} rows label from specs, ${fallback.length} fall back to the shop title`;
+});
+
+// The performance model: the rules that keep an FPS claim honest. Synthetic rows, so this
+// checks the model's logic rather than today's placeholder data.
+const fpsSource = readFileSync(join(webRoot, "lib", "fps-model.js"), "utf8");
+const { estimateFps } = await import(
+  `data:text/javascript;charset=utf-8,${encodeURIComponent(fpsSource)}`
+);
+
+check("FPS model: a 1% low is never invented and the CPU ceiling is respected", () => {
+  const table = {
+    game1: [
+      { resolution: "1080p", preset: "low", avg: 500, lowRatio: 0.72, cpuCeiling: 400, ramNeedGb: 16, measured: true, source: "review", retrieved: "2026-11-27" },
+      { resolution: "4K", preset: "ultra", avg: 90, lowRatio: 0.8, cpuCeiling: 400, ramNeedGb: 16, measured: true, source: "review", retrieved: "2026-11-27" },
+    ],
+    game2: [
+      { resolution: "1080p", preset: "low", avg: 200, cpuCeiling: null, ramNeedGb: 16, measured: false, source: "index", retrieved: "2026-11-27" },
+    ],
+  };
+  const fastGpu = 3;
+  const cpuBoundCase = estimateFps({ table, game: "game1", resolution: "1080p", preset: "low", gpuIndex: fastGpu, cpuIndex: 1 });
+  assert(cpuBoundCase.avg === 400, `expected the CPU ceiling 400 to cap a 1500 fps GPU estimate, got ${cpuBoundCase.avg}`);
+  assert(cpuBoundCase.cpuBound === true, "the estimate must say it is CPU-bound");
+  const gpuCase = estimateFps({ table, game: "game1", resolution: "4K", preset: "ultra", gpuIndex: fastGpu, cpuIndex: 1 });
+  assert(gpuCase.avg === 270 && gpuCase.cpuBound === false, `4K Ultra should be GPU-bound at 270, got ${gpuCase.avg}`);
+  assert(gpuCase.low1 === Math.round(270 * 0.8), `the 1% low must follow the measured ratio, got ${gpuCase.low1}`);
+  const noLow = estimateFps({ table, game: "game2", resolution: "1080p", preset: "low", gpuIndex: 1, cpuIndex: 1 });
+  assert(noLow.low1 === null, "a source without a 1% low must report null, never a made-up floor");
+  assert(noLow.reasons.some((r) => r.includes("1% low")), "and must say why");
+  const moreRam = estimateFps({ table, game: "game1", resolution: "4K", preset: "ultra", gpuIndex: fastGpu, cpuIndex: 1, ramGb: 64 });
+  assert(moreRam.avg === gpuCase.avg, "more RAM than the game needs must not raise the estimate");
+  const lessRam = estimateFps({ table, game: "game1", resolution: "4K", preset: "ultra", gpuIndex: fastGpu, cpuIndex: 1, ramGb: 8 });
+  assert(lessRam.ramBelowNeed === true, "less RAM than the game states must be flagged");
+  const unknown = estimateFps({ table, game: "game1", resolution: "1440p", preset: "low", gpuIndex: 1, cpuIndex: 1 });
+  assert(unknown.avg === null && unknown.reasons.length > 0, "an unknown combination is reported, not guessed");
+  return "cpu ceiling, measured low ratio, RAM rule and unknown combinations all behave";
+});
+
+// The benchmark table the builder's estimate reads, written by
+// scraper/benchmarks/checkfps.py. CheckFPS calls its own figures estimates, so every row has
+// to say so and name where it came from — that is the whole point of ingesting it this way.
+const benchmarks = JSON.parse(readFileSync(join(webRoot, "data", "benchmarks.json"), "utf8"));
+const benchSource = readFileSync(join(webRoot, "lib", "benchmarks.js"), "utf8");
+const { gpuIndexFor } = await import(
+  `data:text/javascript;charset=utf-8,${encodeURIComponent(benchSource)}`
+);
+
+check("benchmark rows carry their source and a 1% low that cannot exceed the average", () => {
+  const games = Object.entries(benchmarks.games || {});
+  assert(games.length >= 5, `expected the five builder games, found ${games.length}`);
+  let rows = 0;
+  for (const [game, entry] of games) {
+    assert(entry.rows.length === 12,
+      `${game} should carry 12 rows (3 resolutions x 4 presets), has ${entry.rows.length}`);
+    assert(entry.ramNeedGb > 0, `${game} has no stated RAM need`);
+    assert(entry.cpuReference, `${game} does not name the processor its figures assume`);
+    for (const row of entry.rows) {
+      rows += 1;
+      assert(row.source && row.retrieved, `${game} ${row.resolution} ${row.preset}: no source`);
+      assert(row.measured === false, "their figures are estimates; a row must not claim more");
+      assert(row.low <= row.avg, `${game} ${row.resolution} ${row.preset}: 1% low above the average`);
+      assert(row.lowRatio > 0 && row.lowRatio <= 1, `${game}: implausible low ratio ${row.lowRatio}`);
+    }
+  }
+  return `${games.length} games, ${rows} rows, each labelled an estimate with its source and date`;
+});
+
+check("the GPU index resolves most of the catalogue and never guesses between variants", () => {
+  const index = benchmarks.gpuIndex?.index || {};
+  assert(Object.keys(index).length >= 100, `the index has only ${Object.keys(index).length} cards`);
+  const gpus = components.filter((c) => c.category === "gpu");
+  const resolved = gpus.filter((g) => gpuIndexFor(g, benchmarks));
+  assert(resolved.length > gpus.length * 0.5,
+    `only ${resolved.length} of ${gpus.length} catalogue GPUs resolve to an index entry`);
+  // A card whose chipset we do not know must get no number rather than a neighbour's.
+  assert(gpuIndexFor({ specs: {} }, benchmarks) === null, "a part without a chipset must not resolve");
+  return `${resolved.length}/${gpus.length} GPUs resolve to an index; the rest are cards CheckFPS does not list`;
+});
+
 // ---------------------------------------------------------------------------
 // 3. Engine — the rules that were wrong, called directly with real catalogue rows.
 //    Positive case, inverse case, a legacy raw value, and a dual-capability board.

@@ -590,6 +590,61 @@ summary:focus:not(:focus-visible) {
   text-align: right;
   white-space: nowrap;
 }
+/* Shop badge (see components/ShopBadge.js): the shop's own logo where we have it — used to
+   name where a price comes from, the way a price comparison names its sources, with no
+   implied endorsement — and a generated monogram for a shop we have no logo for, or if a
+   logo file fails to load. */
+.shop-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+.picker-shop {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+}
+.shop-logo {
+  display: block;
+  width: auto;
+  object-fit: contain;
+}
+.shop-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  font-weight: 600;
+  line-height: 1;
+  color: #fff;
+  flex: none;
+}
+.shop-other { background: var(--muted); }
+/* The FPS estimate: three controls on one row, then the average and the 1% low as numbers
+   before the chart draws them (see components/FpsChart.js). */
+.fps-controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.fps-controls select {
+  flex: 1;
+  min-width: 0;
+}
+.fps-headline {
+  display: flex;
+  gap: 18px;
+  align-items: baseline;
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.fps-headline strong {
+  color: var(--foreground);
+  font-size: 1.1rem;
+}
 .issue-inline {
   font-size: 0.8rem;
   margin-top: 4px;

@@ -1,6 +1,5 @@
 import { mockBuild } from "@/mock/build";
-import { FPS_BASELINE, PERF_BY_CHIPSET } from "@/mock/fps";
-import { SLOTS, cheapestOffer, chipsetKey } from "@/lib/catalog-shared";
+import { SLOTS, cheapestOffer } from "@/lib/catalog-shared";
 import { t } from "@/strings";
 
 // When the Express API is ready, set this in .env.local, e.g.
@@ -27,6 +26,10 @@ function keptRow(component) {
     id: component.id, // catalogue id: lets "Edit in builder" carry the part over
     category: component.category,
     name: component.name,
+    // For the readable label (lib/labels.js) and the FPS estimate (the GPU's chipset)
+    brand: component.brand,
+    model: component.model,
+    specs: component.specs,
     priceCents: offer.priceCents,
     shop: offer.shop,
     url: offer.url,
@@ -67,14 +70,9 @@ export async function getBuild({ budget, game, exclude = [], keep = [], own = []
     });
     const parts = withOwned(bought, own);
     const totalCents = parts.reduce((sum, p) => sum + p.priceCents, 0);
-    // With a chosen graphics card, the FPS estimate follows that card (same mock model as the builder).
-    const gpu = keptBy.gpu?.[0];
-    const perf = gpu ? PERF_BY_CHIPSET[chipsetKey(gpu.specs?.chipset)] : undefined;
-    const fps =
-      perf && FPS_BASELINE[game]
-        ? FPS_BASELINE[game].map((row) => ({ ...row, min: Math.round(row.min * perf), max: Math.round(row.max * perf) }))
-        : mockBuild.fps;
-    return { ...mockBuild, parts, fps, totalCents, budgetCents: budget * 100, game, exclude };
+    // FPS is not part of the build: the result page estimates it from the build's GPU with
+    // the same benchmark model as the builder (components/BuildResultView.js).
+    return { ...mockBuild, parts, totalCents, budgetCents: budget * 100, game, exclude };
   }
 
   const params = new URLSearchParams({ budget: String(budget), game });
