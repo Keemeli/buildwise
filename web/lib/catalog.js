@@ -68,7 +68,16 @@ function uniqueIds(components) {
   return components;
 }
 
-export const COMPONENTS = uniqueIds(raw.components.map(toComponent).filter((c) => c.offers.length > 0));
+// Parts that can never go into a desktop PC, so BuildWise does not list them at all: laptop
+// (SO-DIMM) memory. The shops file them under memory, so the scraped data has them.
+// TODO: drop them in the normaliser (scraper/pipeline/category_guard.py) and remove this.
+function fitsDesktop(c) {
+  return !(c.category === "memory" && c.specs.form_factor === "SO-DIMM");
+}
+
+export const COMPONENTS = uniqueIds(
+  raw.components.map(toComponent).filter((c) => c.offers.length > 0 && fitsDesktop(c)),
+);
 
 // Shops the prices come from, for display: "Datatronic · Jimms".
 export const SHOPS = [...new Set(COMPONENTS.flatMap((c) => c.offers.map((o) => o.shop)))].sort().join(" · ");

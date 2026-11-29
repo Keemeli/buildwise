@@ -1,16 +1,30 @@
+/* "Teräs" theme: dark steel, cards shaded like a brushed aluminium case panel, light blue accent.
+   Every colour lives here; to try another accent, change --accent (and --accent-ink if it is dark). */
 :root {
-  --bg: #0d1017;
-  --card: #151922;
-  --border: #2a2f3a;
-  --text: #e6e9ef;
-  --muted: #8b93a7;
-  --accent: #4f8cff;
+  --bg: #111215;
+  --card: #1b1c20;
+  --card-top: #24262b; /* lighter top edge of the metal gradient */
+  --well: #121316; /* sunken surfaces: inputs, bars */
+  --border: #2f3137;
+  --border-strong: #383a41;
+  --text: #eeeef1;
+  --muted: #9b9da7;
+  --accent: #5b9dff;
+  --accent-ink: #08192c; /* text on an accent background */
+  --err: #ff6f7d;
+  --warn: #f5c26b;
+  --ok: #73d9a6;
+  --metal: linear-gradient(180deg, var(--card-top) 0%, var(--card) 100%);
+  --sheen: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --font-body: var(--font-inter), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-head: var(--font-unbounded), var(--font-body);
   /* Width of the page content; the header lines up with it. */
-  --page-width: 1200px;
+  --page-width: 1280px;
+  color-scheme: dark;
 }
 @media (min-width: 1600px) {
   :root {
-    --page-width: 1440px;
+    --page-width: 1720px;
   }
 }
 
@@ -22,7 +36,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--font-body);
   line-height: 1.5;
   /* Footer stays at the bottom of the window even on short pages. */
   min-height: 100vh;
@@ -52,7 +66,7 @@ a:hover {
   font-weight: 700;
   color: var(--text);
 }
-.logo span {
+.logo-text span {
   color: var(--accent);
 }
 
@@ -70,11 +84,12 @@ a:hover {
 }
 
 .card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 12px;
+  background: var(--metal);
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
   padding: 20px;
   margin-bottom: 20px;
+  box-shadow: var(--sheen), 0 22px 40px -26px rgba(0, 0, 0, 0.9);
 }
 
 /* Etusivu */
@@ -99,22 +114,16 @@ a:hover {
   gap: 8px;
   font-weight: 600;
 }
-/* A form field that is not a <label> (the resolution choice), laid out like one */
-.form .form-field {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  font-weight: 600;
-}
-.resolution-options {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  font-weight: 400;
-}
-.resolution-options .chip {
-  padding: 6px 14px;
-  font-size: 0.95rem;
+/* "The budget goes to the other parts": changes what the search does, so it is not small print */
+.budget-owned-note {
+  margin: 0;
+  padding: 12px 16px;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 500;
 }
 .budget-row {
   display: flex;
@@ -128,10 +137,11 @@ a:hover {
   height: 8px;
   padding: 0;
   margin: 15px 0;
-  border: 1px solid #767676;
+  border: 1px solid var(--border);
   border-radius: 4px;
   cursor: pointer;
-  background: linear-gradient(to right, var(--accent) var(--fill, 0%), #3b3b3b var(--fill, 0%));
+  background: linear-gradient(to right, var(--accent) var(--fill, 0%), var(--well) var(--fill, 0%));
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.6);
 }
 
 /* Slider thumb: Chrome, Edge */
@@ -140,7 +150,9 @@ a:hover {
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: var(--accent);
+  /* Brushed-metal knob */
+  background: linear-gradient(180deg, #f4f4f6, #b9bac1);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
 }
 
 /* Slider thumb: Firefox */
@@ -149,29 +161,49 @@ a:hover {
   height: 24px;
   border: none;
   border-radius: 50%;
-  background: var(--accent);
+  background: linear-gradient(180deg, #f4f4f6, #b9bac1);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
 }
 input,
 select {
-  background: var(--bg);
+  background: var(--well);
   color: var(--text);
   border: 1px solid var(--border);
   border-radius: 8px;
   padding: 10px;
+  font: inherit;
   font-size: 1rem;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+input:focus-visible,
+select:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+/* A mouse click on a <summary> should not leave the browser's white focus box */
+summary:focus:not(:focus-visible) {
+  outline: none;
 }
 .budget-number {
   width: 100px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
 }
 .button {
-  background: var(--accent);
-  color: white;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 75%, white), var(--accent));
+  color: var(--accent-ink);
   border: none;
   border-radius: 8px;
   padding: 12px;
   font-size: 1rem;
   font-weight: 600;
   cursor: pointer;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    0 6px 18px -8px color-mix(in srgb, var(--accent) 60%, transparent);
 }
 .button:hover {
   filter: brightness(1.1);
@@ -218,6 +250,31 @@ select {
   border-bottom: 1px solid var(--border);
   text-align: left;
 }
+.card-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+.card-header h2 {
+  margin: 0;
+}
+.parts-product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+/* Fixed box so rows with an icon line up with rows that have a photo */
+.parts-thumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  color: var(--muted);
+}
 .parts th {
   color: var(--muted);
   font-weight: 500;
@@ -257,17 +314,19 @@ select {
 /* ---------- Builder ---------- */
 .builder {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 360px;
-  gap: 24px;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: 0 24px;
   align-items: start;
 }
+/* The title spans both columns, so the part list and the sidebar start on the same line. */
 .builder-title {
+  grid-column: 1 / -1;
   display: flex;
   align-items: baseline;
   justify-content: space-between;
 }
 .builder-title h1 {
-  margin: 0 0 16px;
+  margin: 0 0 18px;
 }
 .builder-main .budget-card {
   margin-top: 20px;
@@ -286,14 +345,15 @@ select {
   grid-template-columns: 190px minmax(0, 1fr) auto auto;
   align-items: center;
   gap: 16px;
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 12px;
+  background: var(--metal);
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
   padding: 14px 18px;
   min-height: 72px;
+  box-shadow: var(--sheen), 0 18px 32px -24px rgba(0, 0, 0, 0.9);
 }
 .slot.has-error {
-  border-color: #e5484d;
+  border-color: var(--err);
 }
 .slot-label {
   color: var(--muted);
@@ -352,7 +412,7 @@ select {
 }
 .add-part:hover {
   border-color: var(--accent);
-  background: rgba(79, 140, 255, 0.06);
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
 }
 
 .link-button {
@@ -405,19 +465,19 @@ select {
   margin: 0;
 }
 .issue.error {
-  background: rgba(229, 72, 77, 0.12);
-  color: #ff8b8f;
+  background: color-mix(in srgb, var(--err) 12%, transparent);
+  color: var(--err);
 }
 .issue.warning {
-  background: rgba(245, 166, 35, 0.12);
-  color: #f5c26b;
+  background: color-mix(in srgb, var(--warn) 12%, transparent);
+  color: var(--warn);
 }
 .issue.ok {
-  background: rgba(48, 164, 108, 0.12);
-  color: #6fd3a0;
+  background: color-mix(in srgb, var(--ok) 12%, transparent);
+  color: var(--ok);
 }
 .issue.neutral {
-  background: rgba(139, 147, 167, 0.1);
+  background: color-mix(in srgb, var(--muted) 10%, transparent);
   color: var(--muted);
 }
 .budget-card summary {
@@ -499,7 +559,7 @@ select {
 .price-warning {
   margin: -4px 0 12px;
   font-size: 0.85rem;
-  color: #ff8b8f;
+  color: var(--err);
 }
 .picker-list {
   list-style: none;
@@ -590,7 +650,7 @@ select {
   margin-top: 4px;
 }
 .issue-inline.error {
-  color: #ff8b8f;
+  color: var(--err);
 }
 .small-button {
   padding: 8px 16px;
@@ -655,16 +715,16 @@ select {
 .slot.filled .slot-icon,
 .filled-icon {
   color: var(--accent);
-  border-color: rgba(79, 140, 255, 0.4);
-  background: rgba(79, 140, 255, 0.08);
+  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
 }
 .slot.filled .slot-label {
   color: var(--text);
 }
 .slot.has-error .slot-icon {
-  color: #ff8b8f;
-  border-color: rgba(229, 72, 77, 0.5);
-  background: rgba(229, 72, 77, 0.08);
+  color: var(--err);
+  border-color: color-mix(in srgb, var(--err) 50%, transparent);
+  background: color-mix(in srgb, var(--err) 8%, transparent);
 }
 .modal-title {
   display: flex;
@@ -713,7 +773,7 @@ select {
   font-size: 12px;
 }
 .pv-part {
-  fill: rgba(79, 140, 255, 0.25);
+  fill: color-mix(in srgb, var(--accent) 25%, transparent);
   stroke: var(--accent);
   stroke-width: 1.5;
   transition: opacity 0.35s ease, transform 0.35s ease;
@@ -729,15 +789,15 @@ select {
   transform: translateY(-14px);
 }
 .pv-board {
-  fill: rgba(48, 164, 108, 0.18);
-  stroke: #30a46c;
+  fill: color-mix(in srgb, var(--ok) 18%, transparent);
+  stroke: var(--ok);
 }
 .pv-io {
-  fill: rgba(48, 164, 108, 0.5);
+  fill: color-mix(in srgb, var(--ok) 50%, transparent);
   stroke: none;
 }
 .pv-cooler {
-  fill: rgba(79, 140, 255, 0.1);
+  fill: color-mix(in srgb, var(--accent) 10%, transparent);
 }
 .pv-fins {
   stroke-opacity: 0.45;
@@ -752,18 +812,18 @@ select {
   stroke: none;
 }
 .pv-error {
-  fill: rgba(229, 72, 77, 0.22);
-  stroke: #e5484d;
+  fill: color-mix(in srgb, var(--err) 22%, transparent);
+  stroke: var(--err);
 }
 .pv-error .pv-text {
-  fill: #ff8b8f;
+  fill: var(--err);
 }
 .pv-case-error {
-  stroke: #e5484d;
+  stroke: var(--err);
 }
 
 .issue.unknown {
-  background: rgba(139, 147, 167, 0.1);
+  background: color-mix(in srgb, var(--muted) 10%, transparent);
   color: var(--muted);
 }
 
@@ -786,7 +846,7 @@ select {
   white-space: nowrap;
 }
 .pv-owned {
-  fill: rgba(139, 147, 167, 0.08);
+  fill: color-mix(in srgb, var(--muted) 8%, transparent);
   stroke: var(--muted);
   stroke-dasharray: 5 4;
 }
@@ -841,7 +901,7 @@ select {
   cursor: pointer;
 }
 .filter-option:hover {
-  background: rgba(79, 140, 255, 0.1);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
 }
 .filter-option input {
   margin: 0;
@@ -874,7 +934,7 @@ select {
   border-color: var(--accent);
 }
 .chip.on {
-  background: rgba(79, 140, 255, 0.15);
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
   border-color: var(--accent);
   color: var(--accent);
 }
@@ -894,7 +954,7 @@ select {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  background: rgba(79, 140, 255, 0.08);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
   border-radius: 8px;
   padding: 8px 12px;
   margin-bottom: 8px;
@@ -941,7 +1001,7 @@ select {
 }
 .have-it-toggle.on {
   border-color: var(--muted);
-  background: rgba(139, 147, 167, 0.08);
+  background: color-mix(in srgb, var(--muted) 8%, transparent);
 }
 .have-it-help {
   display: flex;
@@ -1000,7 +1060,7 @@ button.owned-badge:hover {
   cursor: pointer;
 }
 .language-switch button.on {
-  background: rgba(79, 140, 255, 0.15);
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
   color: var(--accent);
 }
 
@@ -1019,30 +1079,50 @@ button.owned-badge:hover {
   text-decoration: none;
 }
 
-/* Front page. Layout: text + one main card on the left, the example result on the right,
-   then a plain (unboxed) row of selling points. Few boxes, so the eye goes to the form. */
+/* Front page. Layout: the title and lead span the width; under them the budget form and the two
+   example builds sit side by side and start on the same line (wide: form | example | example;
+   medium: form, then the examples in a row). Then a plain row of selling points. */
 .landing {
   display: flex;
   flex-direction: column;
   gap: 56px;
-  padding: clamp(16px, 6vh, 96px) 0 24px;
+  padding: clamp(16px, 5vh, 80px) 0 24px;
 }
 .landing-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(320px, 460px);
-  gap: 64px;
-  align-items: center;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
+  gap: 28px 24px;
+  align-items: start;
+}
+.landing-hero > * {
+  min-width: 0;
+}
+.landing-intro {
+  grid-column: 1 / -1;
+}
+.landing-eyebrow {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 .landing-hero h1 {
-  font-size: 2.6rem;
-  line-height: 1.15;
-  margin: 0 0 12px;
+  font-size: clamp(1.7rem, 3.6vw, 2.8rem);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  margin: 0 0 14px;
+  text-wrap: balance;
+}
+.landing-hero h1 em {
+  font-style: normal;
+  color: var(--accent);
 }
 .landing-hero .lead {
-  margin-bottom: 28px;
+  margin-bottom: 0;
 }
 .start-card {
-  max-width: 520px;
   margin-bottom: 0;
 }
 .start-card h2 {
@@ -1063,7 +1143,6 @@ button.owned-badge:hover {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 12px 16px;
-  max-width: 520px;
   margin-top: 20px;
   padding: 16px 20px;
   border: 1px solid var(--border);
@@ -1079,21 +1158,58 @@ button.owned-badge:hover {
   color: var(--accent);
   border: 1px solid var(--accent);
   white-space: nowrap;
+  box-shadow: none;
 }
 .button-secondary:hover {
-  background: rgba(79, 140, 255, 0.12);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
   text-decoration: none;
   filter: none;
 }
 .landing-upgrade {
-  margin: 12px 0 0;
-  max-width: 520px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 16px 0 0;
+  padding: 14px 18px;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 500;
 }
-.landing-art {
-  width: 100%;
+.budget-owned-note {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 6px;
+}
+.budget-owned-note p {
+  margin: 0;
+}
+.budget-over {
+  color: var(--err);
+}
+/* "Your pick" next to a part the user chose in the builder, in the result table */
+.kept-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent);
+  color: var(--accent);
+  font-size: 0.75rem;
+  white-space: nowrap;
+  vertical-align: 1px;
+}
+.landing-upgrade svg {
+  flex-shrink: 0;
+  color: var(--accent);
+  margin-top: 1px;
+}
+.landing-art {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
 }
 .landing-art .example-card {
   padding: 24px;
@@ -1116,40 +1232,42 @@ button.owned-badge:hover {
 }
 .feature h3 {
   margin: 0 0 4px;
-  font-size: 1.05rem;
+  font-size: 0.95rem;
 }
 .feature p {
   margin: 0;
 }
-@media (max-width: 900px) {
+@media (max-width: 1200px) {
   .landing-hero {
     grid-template-columns: 1fr;
-    gap: 40px;
   }
+  .landing-hero .start-card,
+  .landing-alt,
+  .landing-upgrade {
+    max-width: 640px;
+  }
+}
+@media (max-width: 640px) {
   .landing-art {
-    max-width: 460px;
+    grid-template-columns: 1fr;
   }
 }
 @media (max-width: 600px) {
-  .landing-hero h1 {
-    font-size: 1.8rem;
-  }
   .landing-features {
     grid-template-columns: 1fr;
     gap: 24px;
   }
 }
-/* Wide screens: bigger type, so the page fills the width. */
+/* Wide screens: a little more room, so the page fills the width. */
 @media (min-width: 1600px) {
   .landing-hero {
-    grid-template-columns: minmax(0, 1fr) 500px;
-    gap: 96px;
+    gap: 32px;
   }
-  .landing-hero h1 {
-    font-size: 3.2rem;
+  .landing-art {
+    gap: 32px;
   }
   .landing-hero .lead {
-    font-size: 1.15rem;
+    font-size: 1.1rem;
   }
   .landing-art .example-card {
     padding: 28px;
@@ -1241,6 +1359,220 @@ button.owned-badge:hover {
 }
 .example-ok {
   margin: 16px 0 0;
-  color: #6fd3a0;
+  color: var(--ok);
   font-size: 0.9rem;
+}
+
+/* ---------- Teräs theme details ----------
+   Headings in the wide display face, metal header, and the parts of the UI that need more than
+   the tokens above (icons, menus, the PC preview). */
+h1,
+h2,
+h3,
+.logo,
+.stat-value {
+  font-family: var(--font-head);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+h1 {
+  letter-spacing: -0.025em;
+}
+.card h2,
+.start-card h2,
+.modal-header h2 {
+  font-size: 1rem;
+  font-weight: 500;
+}
+.stat-value {
+  font-size: 1.4rem;
+  font-variant-numeric: tabular-nums;
+}
+.price,
+.picker-price,
+.slot-price,
+.example-parts,
+.example-total {
+  font-variant-numeric: tabular-nums;
+}
+
+.site-header {
+  background: linear-gradient(180deg, #1b1c20, #141518);
+  border-bottom-color: #2a2c31;
+}
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+}
+.logo:hover {
+  text-decoration: none;
+}
+.logo-mark {
+  flex-shrink: 0;
+}
+
+/* Slot icons: small metal blocks */
+.slot-icon {
+  background: linear-gradient(180deg, #2b2d33, #1d1e22);
+  border-color: var(--border-strong);
+  box-shadow: var(--sheen);
+}
+.slot.has-error {
+  border-color: var(--err);
+}
+.slot.owned {
+  background: transparent;
+  box-shadow: none;
+}
+.slot.slot-more {
+  box-shadow: none;
+}
+.add-part {
+  background: transparent;
+}
+
+/* Menus and dialogs sit on the plain card colour, with a deeper shadow */
+.modal,
+.filter-menu {
+  background: var(--card);
+  border-color: var(--border-strong);
+  box-shadow: var(--sheen), 0 24px 60px rgba(0, 0, 0, 0.6);
+}
+.modal-backdrop {
+  backdrop-filter: blur(2px);
+}
+
+.chip {
+  background: var(--metal);
+}
+.chip.on {
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+.language-switch button.on {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.button.secondary {
+  background: transparent;
+  box-shadow: none;
+}
+
+.fps-range-bar {
+  background: var(--well);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+.example-tag {
+  border-color: var(--border-strong);
+}
+
+.feature::before {
+  width: 36px;
+  height: 2px;
+}
+.site-footer {
+  border-top: 1px solid var(--border);
+}
+
+/* "I already have this": the label is the click target; the info button sits beside it */
+.have-it-toggle {
+  cursor: default;
+}
+.have-it-label {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+/* Small "i" button with an explanation (components/InfoTip.js) */
+.info-tip {
+  position: relative;
+  display: inline-flex;
+  vertical-align: middle;
+  margin-left: 8px;
+}
+.info-tip-button {
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  background: var(--metal);
+  color: var(--muted);
+  font: italic 600 0.75rem/1 Georgia, "Times New Roman", serif;
+  cursor: help;
+}
+.info-tip-button:hover,
+.info-tip.open .info-tip-button {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.info-tip-text {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: -8px;
+  z-index: 30;
+  width: max-content;
+  max-width: min(320px, 80vw);
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: var(--card);
+  box-shadow: var(--sheen), 0 14px 36px rgba(0, 0, 0, 0.6);
+  color: var(--text);
+  font-size: 0.85rem;
+  font-weight: 400;
+  line-height: 1.45;
+  text-align: left;
+  white-space: normal;
+  /* Hidden until hover, keyboard focus or a tap */
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.12s ease, visibility 0.12s ease;
+  pointer-events: none;
+}
+.info-tip:hover .info-tip-text,
+.info-tip:focus-within .info-tip-text,
+.info-tip.open .info-tip-text {
+  opacity: 1;
+  visibility: visible;
+}
+@media (prefers-reduced-motion: reduce) {
+  .info-tip-text {
+    transition: none;
+  }
+}
+
+/* Builder title row: share + clear */
+.builder-title-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+/* Messages from opening a share link, and the copy-by-hand field; full width above the columns */
+.builder-link-notes,
+.share-fallback {
+  grid-column: 1 / -1;
+  margin-bottom: 16px;
+}
+.builder-link-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.share-fallback {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.share-fallback input {
+  flex: 1 1 320px;
+  min-width: 0;
+  font-size: 0.85rem;
 }

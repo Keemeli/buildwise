@@ -19,17 +19,18 @@ export default function FpsChart({ rows }) {
     <div style={{ width: "100%", height: 260 }}>
       <ResponsiveContainer>
         <BarChart data={data} layout="vertical" margin={{ left: 8, right: 24, top: 4, bottom: 4 }}>
-          <CartesianGrid strokeDasharray="3 3" horizontal={false} stroke="#2a2f3a" />
-          <XAxis type="number" stroke="#8b93a7" />
-          <YAxis type="category" dataKey="label" width={130} stroke="#8b93a7" />
+          {/* Colours come from the theme tokens in globals.css */}
+          <CartesianGrid strokeDasharray="3 3" horizontal={false} stroke="var(--border)" />
+          <XAxis type="number" stroke="var(--muted)" />
+          <YAxis type="category" dataKey="label" width={130} stroke="var(--muted)" />
           <Tooltip
             cursor={{ fill: "rgba(255,255,255,0.04)" }}
-            contentStyle={{ background: "#151922", border: "1px solid #2a2f3a" }}
+            contentStyle={{ background: "var(--card)", border: "1px solid var(--border-strong)", color: "var(--text)" }}
             formatter={(value, name) => [value === null || value === undefined ? "—" : `${value} FPS`, name]}
           />
           <Legend wrapperStyle={{ fontSize: 12 }} />
-          <Bar dataKey="avg" name={t.fps.average} fill="#4f8cff" radius={[0, 4, 4, 0]} isAnimationActive={false} />
-          <Bar dataKey="low" name={t.fps.low1} fill="#8b93a7" radius={[0, 4, 4, 0]} isAnimationActive={false} />
+          <Bar dataKey="avg" name={t.fps.average} fill="var(--accent)" radius={[0, 4, 4, 0]} isAnimationActive={false} />
+          <Bar dataKey="low" name={t.fps.low1} fill="var(--muted)" radius={[0, 4, 4, 0]} isAnimationActive={false} />
         </BarChart>
       </ResponsiveContainer>
     </div>

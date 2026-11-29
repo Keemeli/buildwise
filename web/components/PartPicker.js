@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { cheapestOffer } from "@/lib/catalog-shared";
 import { useCategory } from "@/lib/useCategory";
 import { issuesForCandidate, issueKey } from "@/lib/compat";
+import InfoTip from "@/components/InfoTip";
 import { UNKNOWN, OTHER, optionKeys, facetsFor, facetOptions, applyFacets } from "@/lib/facets";
 import { formatEuros } from "@/lib/api";
 import { matchesQuery, queryTokens, searchKey } from "@/lib/search";
@@ -311,13 +312,16 @@ export default function PartPicker({ slot, build, owned = false, onSelect, onOwn
           </button>
         </div>
 
-        <label className={`have-it-toggle${haveIt ? " on" : ""}`}>
-          <input type="checkbox" checked={haveIt} onChange={(e) => setHaveIt(e.target.checked)} />
-          <span>
-            <strong>{t.picker.haveIt(t.categories[slot.category])}</strong>
-            <span className="muted small"> · {t.picker.haveItHint}</span>
-          </span>
-        </label>
+        <div className={`have-it-toggle${haveIt ? " on" : ""}`}>
+          <label className="have-it-label">
+            <input type="checkbox" checked={haveIt} onChange={(e) => setHaveIt(e.target.checked)} />
+            <span>
+              <strong>{t.picker.haveIt(t.categories[slot.category])}</strong>
+              <span className="muted small"> · {t.picker.haveItHint}</span>
+            </span>
+          </label>
+          <InfoTip label={t.info.label} text={t.info.haveIt} />
+        </div>
         {haveIt && (
           <div className="have-it-help">
             <span>{t.picker.haveItHelp}</span>
