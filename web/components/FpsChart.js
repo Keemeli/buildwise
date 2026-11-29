@@ -19,16 +19,17 @@ export default function FpsChart({ fps }) {
     <div style={{ width: "100%", height: 260 }}>
       <ResponsiveContainer>
         <BarChart data={data} layout="vertical" margin={{ left: 20, right: 20 }}>
-          <CartesianGrid strokeDasharray="3 3" horizontal={false} stroke="#2a2f3a" />
-          <XAxis type="number" stroke="#8b93a7" />
-          <YAxis type="category" dataKey="label" width={110} stroke="#8b93a7" />
+          {/* Colours come from the theme tokens in globals.css */}
+          <CartesianGrid strokeDasharray="3 3" horizontal={false} stroke="var(--border)" />
+          <XAxis type="number" stroke="var(--muted)" />
+          <YAxis type="category" dataKey="label" width={110} stroke="var(--muted)" />
           <Tooltip
             cursor={{ fill: "rgba(255,255,255,0.04)" }}
-            contentStyle={{ background: "#151922", border: "1px solid #2a2f3a" }}
+            contentStyle={{ background: "var(--card)", border: "1px solid var(--border-strong)", color: "var(--text)" }}
             formatter={(_, __, item) => [`${item.payload.min}–${item.payload.max} FPS`, t.fps.estimate]}
           />
           <Bar dataKey="base" stackId="fps" fill="transparent" tooltipType="none" isAnimationActive={false} />
-          <Bar dataKey="range" stackId="fps" fill="#4f8cff" radius={[0, 6, 6, 0]} isAnimationActive={false} />
+          <Bar dataKey="range" stackId="fps" fill="var(--accent)" radius={[0, 6, 6, 0]} isAnimationActive={false} />
         </BarChart>
       </ResponsiveContainer>
     </div>

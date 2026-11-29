@@ -9,7 +9,9 @@ import { useEffect, useState } from "react";
 const loaded = new Map(); // category -> parts[]
 const pending = new Map(); // category -> Promise<parts[]>
 
-function load(category) {
+// Fetches (once) and caches one category. Also used to open share links (lib/build-link.js).
+export function loadCategory(category) {
+  if (loaded.has(category)) return Promise.resolve(loaded.get(category));
   if (!pending.has(category)) {
     const request = fetch(`/catalog/${encodeURIComponent(category)}`)
       .then((res) => {
@@ -34,7 +36,7 @@ export function useCategory(category) {
   useEffect(() => {
     if (loaded.has(category)) return;
     let live = true;
-    load(category).then(
+    loadCategory(category).then(
       () => live && setDone((n) => n + 1),
       (error) => live && setFailed({ category, error }),
     );

@@ -63,6 +63,8 @@ export const strings = {
     nav: { builder: "Kokoaja" },
     landing: {
       title: "Pelikone budjettiisi suomalaisilla hinnoilla",
+      // The part of the title shown in the accent colour; must appear in `title` as written.
+      titleAccent: "suomalaisilla hinnoilla",
       lead: "Kerro budjetti ja peli. Saat yhteensopivan kokoonpanon kauppojen ajantasaisilla hinnoilla ja rehellisen FPS-arvion.",
       budgetTitle: "Hae budjetilla",
       builderPrompt: "Haluatko valita osat itse?",
@@ -113,13 +115,16 @@ export const strings = {
       chooseModel: "Valitse malli",
       notOwned: "ostan uuden",
       ownedParts: "Omat osat (ei hintaan)",
-      budgetOwnedNote: (parts: string[]) => `Budjetti käytetään muihin osiin. Omat osat: ${parts.map(lowerFirst).join(", ")}.`,
+      budgetOwnedNote: (parts: string[]) =>
+        `Budjettia ei käytetä omistamiisi osiin. Omia osia valittu: ${parts.length}${parts.length > 0 ? ` (${parts.map(lowerFirst).join(", ")})` : ""}.`,
+      budgetKeptNote: (parts: string[]) =>
+        `Valitsemasi osat pidetään kokoonpanossa ja lasketaan budjettiin: ${parts.map(lowerFirst).join(", ")}.`,
+      budgetKeptOver: (price: string) => `Valitsemasi osat (${price}) maksavat enemmän kuin budjetti.`,
       compatibility: "Yhteensopivuus",
       addPartsToCheck: "Lisää osia, niin tarkistamme yhteensopivuuden.",
       checksSummary: (p: Params) => `✓ ${p.done}/${p.total} tarkistusta tehtiin, ei ongelmia.`,
       checksNone: "Yhtään tarkistusta ei voitu vielä tehdä.",
       checksWaiting: (p: Params) => `Odottaa osia: ${p.parts}.`,
-      powerFromParts: "Laskettu valittujen osien tehonkulutuksesta.",
       powerFromMinimum: "Näytönohjaimen valmistajan vähimmäissuositus koko kokoonpanolle.",
       fpsTitle: "FPS-arvio",
       fpsMockNote: "Valedataan perustuva arvio, joka huomioi vain näytönohjaimen.",
@@ -238,8 +243,7 @@ export const strings = {
       loading: "Ladataan osia…",
       loadError: "Osien lataus epäonnistui. Sulje ikkuna ja yritä uudelleen.",
       compatibleOnly: (hidden: number) =>
-        `Näytetään vain kokoonpanoon sopivat osat. ${hidden} ${hidden === 1 ? "osa" : "osaa"} piilotettu.`,
-      showAll: "Näytä kaikki",
+        `Näytetään vain kokoonpanoon sopivat osat. ${hidden} ${hidden === 1 ? "osa" : "osaa"} piilotettu.`,      showAll: "Näytä kaikki",
       showingAll: "Näytetään myös osat, jotka eivät sovi kokoonpanoon.",
       showCompatibleOnly: "Näytä vain yhteensopivat",
       noFilterMatches: "Valituilla suodattimilla ei löytynyt osia.",
@@ -249,6 +253,29 @@ export const strings = {
       haveItHelp: "Valitse oma mallisi listasta, niin tarkistamme yhteensopivuuden.",
       noModel: "En tiedä mallia",
       addOwned: "Minun",
+    },
+
+    // Explanations behind the small "i" buttons
+    info: {
+      label: "Lisätietoa",
+      haveIt:
+        "Merkitse tästä osa, jonka omistat jo, esimerkiksi vanhasta koneestasi. Omaa osaa ei lasketa hintaan eikä budjettiin. Jos valitset myös mallin, tarkistamme, että se sopii muihin osiin.",
+      budgetSearch:
+        "suosittelee sinulle osat budjettisi perusteella. Jos haluat kokoonpanoon jonkin tietyn osan, esimerkiksi tietyn näytönohjaimen, valitse se ensin yllä. Valitsemasi osat pidetään mukana ja lasketaan budjettiin. Omiksi merkittyjä osia ei lasketa.",
+    },
+
+    // Share link for a build in the builder
+    share: {
+      button: "Jaa kokoonpano",
+      copied: "Linkki kopioitu ✓",
+      copyByHand: "Kopioi linkki:",
+      opening: "Avataan jaettua kokoonpanoa…",
+      opened: "Avattu jaettu kokoonpano. Hinnat ovat tämän päivän hintoja.",
+      missing: (n: number) =>
+        n === 1
+          ? "1 osa ei enää löytynyt valikoimasta, joten sen paikka on tyhjä."
+          : `${n} osaa ei enää löytynyt valikoimasta, joten niiden paikat ovat tyhjiä.`,
+      broken: "Linkki on rikki tai vanhentunut, joten kokoonpanoa ei voitu avata.",
     },
 
     specs: {
@@ -282,7 +309,6 @@ export const strings = {
     budget: {
       budget: "Budjetti",
       game: "Peli",
-      resolution: "Pelinäyttösi resoluutio",
       submit: "Hae kokoonpano",
       searchPlaceholder: "Esim. 1200 € pelikone CS2:lle",
     },
@@ -293,6 +319,11 @@ export const strings = {
       totalPrice: "Kokonaishinta",
       leftInBudget: "Budjettia jää",
       ownedParts: (parts: string[]) => `Omat osat, ei budjetissa: ${parts.map(lowerFirst).join(", ")}.`,
+      keptParts: (parts: string[]) => `Kokoonpano on rakennettu valitsemiesi osien ympärille: ${parts.map(lowerFirst).join(", ")}.`,
+      keptBadge: "Valintasi",
+      ownedBadge: "Oma osa",
+      editInBuilder: "Muokkaa kokoajassa",
+      editInBuilderHint: "Etkö pidä jostain osasta? Avaa kokoonpano kokoajassa ja vaihda se.",
       fpsAt: (resolution: string) => `FPS, ${resolution}`,
       components: "Komponentit",
       fpsEstimate: "FPS-arvio",
@@ -343,6 +374,7 @@ export const strings = {
     nav: { builder: "Builder" },
     landing: {
       title: "A gaming PC for your budget, at Finnish prices",
+      titleAccent: "at Finnish prices",
       lead: "Tell us your budget and the game you play. You get a compatible build with up-to-date prices from Finnish shops and an honest FPS estimate.",
       budgetTitle: "Search by budget",
       builderPrompt: "Rather pick the parts yourself?",
@@ -393,13 +425,16 @@ export const strings = {
       chooseModel: "Choose model",
       notOwned: "buy new",
       ownedParts: "Your own parts (not in price)",
-      budgetOwnedNote: (parts: string[]) => `The budget goes to the other parts. Your own parts: ${parts.map(lowerFirst).join(", ")}.`,
+      budgetOwnedNote: (parts: string[]) =>
+        `The budget is not spent on parts you already own. Your own parts chosen: ${parts.length}${parts.length > 0 ? ` (${parts.map(lowerFirst).join(", ")})` : ""}.`,
+      budgetKeptNote: (parts: string[]) =>
+        `The parts you chose stay in the build and come out of the budget: ${parts.map(lowerFirst).join(", ")}.`,
+      budgetKeptOver: (price: string) => `The parts you chose (${price}) cost more than the budget.`,
       compatibility: "Compatibility",
       addPartsToCheck: "Add parts to check compatibility.",
       checksSummary: (p: Params) => `✓ ${p.done}/${p.total} checks ran, no problems found.`,
       checksNone: "No check could run yet.",
       checksWaiting: (p: Params) => `Waiting for parts: ${p.parts}.`,
-      powerFromParts: "Summed from the chosen parts' power figures.",
       powerFromMinimum: "The graphics card manufacturer's minimum for the whole build.",
       fpsTitle: "FPS estimate",
       fpsMockNote: "Mock estimate based on the graphics card only.",
@@ -518,8 +553,7 @@ export const strings = {
       loading: "Loading parts…",
       loadError: "Couldn't load the parts. Close this window and try again.",
       compatibleOnly: (hidden: number) =>
-        `Showing only parts that fit this build. ${hidden} ${hidden === 1 ? "part" : "parts"} hidden.`,
-      showAll: "Show all",
+        `Showing only parts that fit this build. ${hidden} ${hidden === 1 ? "part" : "parts"} hidden.`,      showAll: "Show all",
       showingAll: "Also showing parts that don't fit this build.",
       showCompatibleOnly: "Show compatible only",
       noFilterMatches: "No parts match the selected filters.",
@@ -529,6 +563,27 @@ export const strings = {
       haveItHelp: "Pick your model from the list so we can check compatibility.",
       noModel: "I don't know the model",
       addOwned: "Mine",
+    },
+
+    info: {
+      label: "More info",
+      haveIt:
+        "Mark a part you already own here, for example from your old PC. Your own part is not counted in the price or the budget. If you also pick the model, we check that it fits the other parts.",
+      budgetSearch:
+        "suggests parts for you based on your budget. If you want a specific part in the build, such as a certain graphics card, choose it above first. The parts you choose stay in and count toward the budget. Parts marked as your own are not counted.",
+    },
+
+    share: {
+      button: "Share build",
+      copied: "Link copied ✓",
+      copyByHand: "Copy the link:",
+      opening: "Opening the shared build…",
+      opened: "Opened a shared build. Prices are today's prices.",
+      missing: (n: number) =>
+        n === 1
+          ? "1 part is no longer sold, so its slot is empty."
+          : `${n} parts are no longer sold, so their slots are empty.`,
+      broken: "The link is broken or out of date, so the build could not be opened.",
     },
 
     specs: {
@@ -562,7 +617,6 @@ export const strings = {
     budget: {
       budget: "Budget",
       game: "Game",
-      resolution: "Your gaming monitor's resolution",
       submit: "Find my build",
       searchPlaceholder: "e.g. €1200 gaming PC for CS2",
     },
@@ -573,6 +627,11 @@ export const strings = {
       totalPrice: "Total price",
       leftInBudget: "Left in budget",
       ownedParts: (parts: string[]) => `Your own parts, not in the budget: ${parts.map(lowerFirst).join(", ")}.`,
+      keptParts: (parts: string[]) => `Built around the parts you chose: ${parts.map(lowerFirst).join(", ")}.`,
+      keptBadge: "Your pick",
+      ownedBadge: "Your part",
+      editInBuilder: "Edit in builder",
+      editInBuilderHint: "Not happy with a part? Open the build in the builder and swap it.",
       fpsAt: (resolution: string) => `FPS, ${resolution}`,
       components: "Components",
       fpsEstimate: "FPS estimate",

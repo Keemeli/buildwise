@@ -5,6 +5,8 @@ import { formatEuros, resolutionLabel } from "@/lib/api";
 import { useT } from "@/lib/locale";
 import PartsTable from "@/components/PartsTable";
 import FpsChart from "@/components/FpsChart";
+import { partNames } from "@/lib/part-names";
+import { encodeResultBuild } from "@/lib/build-link";
 
 // Texts of the budget-search result page. The data is fetched on the server
 // (app/suggestion/page.js); this part only renders it in the chosen language.
@@ -23,17 +25,20 @@ export function LoadingCard() {
   return <div className="card loading">{t.result.loading}</div>;
 }
 
-export default function BuildResultView({ build, gameName, resolution, exclude }) {
+// `kept`: categories of the parts the user chose to keep (from the builder); in the budget.
+// `game`: the game's id, carried to the builder by "Edit in builder".
+export default function BuildResultView({ build, game, gameName, exclude, kept = [] }) {
   const t = useT();
   const leftover = build.budgetCents - build.totalCents;
-  // The FPS estimate at the user's target resolution; the first row if the build has none for it.
-  const fps = build.fps.find((row) => row.resolution === resolution) ?? build.fps[0];
+  // The headline FPS figure is the first row (1080p); the chart below shows every resolution.
+  const fps = build.fps[0];
 
   return (
     <>
       <h1>
-        {gameName} · {resolutionLabel(resolution)} · {formatEuros(build.budgetCents, t.locale)}
+        {gameName} · {formatEuros(build.budgetCents, t.locale)}
       </h1>
+      {kept.length > 0 && <p className="muted">{t.result.keptParts(partNames(kept, t))}</p>}
       {exclude.length > 0 && (
         <p className="muted">{t.result.ownedParts(exclude.map((c) => t.categories[c]))}</p>
       )}
@@ -56,7 +61,13 @@ export default function BuildResultView({ build, gameName, resolution, exclude }
       </div>
 
       <section className="card">
-        <h2>{t.result.components}</h2>
+        <div className="card-header">
+          <h2>{t.result.components}</h2>
+          <Link href={`/builder?b=${encodeResultBuild({ parts: build.parts, exclude, game })}`} className="button button-secondary small-button">
+            {t.result.editInBuilder}
+          </Link>
+        </div>
+        <p className="muted small">{t.result.editInBuilderHint}</p>
         <PartsTable parts={build.parts} />
       </section>
 

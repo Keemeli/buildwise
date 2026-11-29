@@ -1,6 +1,7 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { decodeBuild, encodeBuild, restoreBuild } from "@/lib/build-link";
 import { SLOTS, cheapestOffer, chipsetKey } from "@/lib/catalog-shared";
 import { FPS_BASELINE, PERF_BY_CHIPSET } from "@/mock/fps";
 import { GAMES } from "@/mock/build";
@@ -9,6 +10,7 @@ import { formatEuros } from "@/lib/api";
 import PartPicker, { specSummary } from "@/components/PartPicker";
 import FpsChart from "@/components/FpsChart";
 import BudgetForm from "@/components/BudgetForm";
+import InfoTip from "@/components/InfoTip";
 import PartIcon from "@/components/PartIcon";
 import ProductImage from "@/components/ProductImage";
 import PcPreview from "@/components/PcPreview";
@@ -32,6 +34,56 @@ export default function BuilderPage() {
   // { case: true, ... } — slots the user already owns. Not counted in the price or the budget.
   // An owned slot may still have a model chosen (e.g. their own RTX 3060), so checks can run.
   const [owned, setOwned] = useState({});
+  // Opening a share link (?b=...): null | { kind: "opening" | "opened" | "broken", missing }
+  const [linkState, setLinkState] = useState(null);
+  // Share button: "copied" for a moment after copying; a URL when copying failed and it is shown instead.
+  const [shareState, setShareState] = useState(null);
+  const copiedTimer = useRef(null);
+
+  // A share link opens its build. Read in an effect (not during render) so the server
+  // render and the first browser render are the same.
+  useEffect(() => {
+    const code = new URLSearchParams(window.location.search).get("b");
+    if (!code) return;
+    const decoded = decodeBuild(code);
+    let live = true;
+    // Deferred, so the state updates happen after this effect, not inside it
+    Promise.resolve()
+      .then(() => {
+        if (!decoded) throw new Error("broken link");
+        if (live) setLinkState({ kind: "opening" });
+        return restoreBuild(decoded);
+      })
+      .then((restored) => {
+        if (!live) return;
+        setSelected(restored.selected);
+        setOwned(restored.owned);
+        setStorageRows(restored.storageRows);
+        if (GAMES.some((g) => g.id === restored.game)) setGame(restored.game);
+        setLinkState({ kind: "opened", missing: restored.missing });
+      })
+      .catch(() => live && setLinkState({ kind: "broken" }));
+    return () => {
+      live = false;
+    };
+  }, []);
+
+  useEffect(() => () => clearTimeout(copiedTimer.current), []);
+
+  // Copies a link that opens this build. Some browsers refuse clipboard access: then the
+  // link is shown in a field to copy by hand.
+  async function shareBuild() {
+    const url = `${window.location.origin}/builder?b=${encodeBuild({ selected, owned, storageRows, game })}`;
+    try {
+      await navigator.clipboard.writeText(url);
+      setShareState("copied");
+      clearTimeout(copiedTimer.current);
+      copiedTimer.current = setTimeout(() => setShareState(null), 2000);
+    } catch {
+      setShareState(url);
+    }
+  }
+
   // { cpu: componentObject | null, ... }
   const build = useMemo(
     () => Object.fromEntries(SLOTS.map((s) => [s.category, selected[s.category] ?? null])),
@@ -225,17 +277,42 @@ export default function BuilderPage() {
 
   return (
     <div className="builder">
-      {/* ---------- Main: part slots ---------- */}
-      <section className="builder-main">
-        <div className="builder-title">
-          <h1>{t.builder.title}</h1>
-          {filledSlots > 0 && (
+      {/* Title spans both columns, so the slots and the sidebar start on the same line */}
+      <div className="builder-title">
+        <h1>{t.builder.title}</h1>
+        {filledSlots > 0 && (
+          <div className="builder-title-actions">
+            <button type="button" className="button secondary small-button" onClick={shareBuild}>
+              {shareState === "copied" ? t.share.copied : t.share.button}
+            </button>
             <button className="link-button" onClick={clearAll}>
               {t.builder.clearAll}
             </button>
+          </div>
+        )}
+      </div>
+
+      {/* Clipboard refused: the link to copy by hand */}
+      {shareState && shareState !== "copied" && (
+        <label className="share-fallback">
+          {t.share.copyByHand}
+          <input type="text" readOnly value={shareState} onFocus={(e) => e.target.select()} autoFocus />
+        </label>
+      )}
+
+      {linkState && (
+        <div className="builder-link-notes">
+          {linkState.kind === "opening" && <p className="issue neutral">{t.share.opening}</p>}
+          {linkState.kind === "broken" && <p className="issue error">{t.share.broken}</p>}
+          {linkState.kind === "opened" && <p className="issue neutral">{t.share.opened}</p>}
+          {linkState.kind === "opened" && linkState.missing > 0 && (
+            <p className="issue warning">{t.share.missing(linkState.missing)}</p>
           )}
         </div>
+      )}
 
+      {/* ---------- Main: part slots ---------- */}
+      <section className="builder-main">
         <ul className="slots">
           {SLOTS.flatMap((s) => {
             if (s.category !== "storage") return [renderSlot({ category: s.category, key: s.category })];
@@ -262,8 +339,32 @@ export default function BuilderPage() {
         </ul>
 
         <details className="card budget-card">
-          <summary>{t.builder.budgetCard}</summary>
-          <BudgetForm owned={ownedCategories} />
+          <summary>
+            {t.builder.budgetCard}
+            {/* The button's name in italics, so it reads as the button below */}
+            <InfoTip
+              label={t.info.label}
+              text={
+                <>
+                  <em>{t.budget.submit}</em> {t.info.budgetSearch}
+                </>
+              }
+            />
+          </summary>
+          {/* Chosen (not owned) parts are kept: the search builds around them and they count in the budget */}
+          <BudgetForm
+            owned={ownedCategories}
+            kept={[
+              ...SLOTS.map((s) => build[s.category]).filter((part) => part && !owned[part.category]),
+              // Extra drives (storage:2–4) are kept too, each as its own part
+              ...extraDrives.filter((d) => d.part && !owned[d.key]).map((d) => d.part),
+            ]}
+            // Owned parts whose model is known: shown in the result at 0 €
+            ownedParts={[
+              ...SLOTS.map((s) => build[s.category]).filter((part) => part && owned[part.category]),
+              ...extraDrives.filter((d) => d.part && owned[d.key]).map((d) => d.part),
+            ]}
+          />
         </details>
       </section>
 
@@ -309,11 +410,8 @@ export default function BuilderPage() {
             <span className="muted">{t.builder.powerDraw}</span>
             <span>{watts == null ? "–" : `${powerBasisKind === "manufacturerMin" ? "≥" : "~"}${watts} W`}</span>
           </div>
-          {(powerBasisKind === "parts" || powerBasisKind === "manufacturerMin") && (
-            <p className="muted small">
-              {powerBasisKind === "parts" ? t.builder.powerFromParts : t.builder.powerFromMinimum}
-            </p>
-          )}
+          {/* Only the less obvious basis needs explaining: the GPU maker's minimum for the whole build */}
+          {powerBasisKind === "manufacturerMin" && <p className="muted small">{t.builder.powerFromMinimum}</p>}
           <div className="summary-row">
             <span className="muted">{t.builder.partsChosen}</span>
             <span>
