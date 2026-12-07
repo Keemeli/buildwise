@@ -26,7 +26,18 @@ async function BuildResult({ searchParams }) {
   const own = componentsFromIds(params.own);
   const gameName = GAMES.find((g) => g.id === game)?.name ?? game;
 
-  const build = await getBuild({ budget, game, exclude, keep, own });
+  const build = await getBuild({ components: COMPONENTS, budget, game, exclude, keep, own });
+
+  // Budget too small: the same search at the price of the cheapest build that works (whole
+  // euros, rounded up, so it fits), keeping the chosen and owned parts.
+  let minimumHref = null;
+  if (build.status === "noBuild" && build.cheapestCents !== null) {
+    const next = new URLSearchParams();
+    for (const key of ["game", "exclude", "keep", "own"]) if (params[key]) next.set(key, params[key]);
+    next.set("budget", String(Math.ceil(build.cheapestCents / 100)));
+    minimumHref = `/suggestion?${next}`;
+  }
+
   return (
     <BuildResultView
       build={build}
@@ -34,6 +45,7 @@ async function BuildResult({ searchParams }) {
       gameName={gameName}
       exclude={exclude}
       kept={keep.map((c) => c.category)}
+      minimumHref={minimumHref}
     />
   );
 }

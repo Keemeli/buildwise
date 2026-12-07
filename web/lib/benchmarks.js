@@ -17,6 +17,16 @@ export function chipsetKey(chipset) {
 }
 
 /**
+ * Cards CheckFPS does not list, given the index of a card with near-identical performance.
+ * Used only when the card has no index of its own, and the result says so (`standIn`), so
+ * the UI can show that the estimate is borrowed. Delete an entry once the data has the card.
+ */
+export const STAND_INS = {
+  // RTX 5060 (8 GB) and RX 9060 XT 8GB perform within a few percent of each other.
+  RTX5060: { key: "RADEONRX9060XT8GB", name: "RX 9060 XT 8GB" },
+};
+
+/**
  * The card's relative index at each resolution, or null when we have no data for it.
  *
  * CheckFPS lists some cards per memory size ("RX 9060 XT 16GB"), so the exact key wins, then
@@ -38,6 +48,12 @@ export function gpuIndexFor(part, benchmarks) {
     if (index[key]) candidates.push(index[key]);
   }
   if (candidates.length) return candidates[0];
+
+  // Before the prefix match: "RTX5060" would otherwise be ambiguous (5060 Ti, laptop 5060).
+  for (const key of keys) {
+    const standIn = STAND_INS[key];
+    if (standIn && index[standIn.key]) return { ...index[standIn.key], standIn: standIn.name };
+  }
 
   const prefixed = [...keys].flatMap((key) => Object.entries(index)
     .filter(([name]) => name.startsWith(key))

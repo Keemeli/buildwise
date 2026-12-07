@@ -17,6 +17,7 @@ import PartIcon from "@/components/PartIcon";
 import ProductImage from "@/components/ProductImage";
 import PcPreview from "@/components/PcPreview";
 import { useT } from "@/lib/locale";
+import { useCatalogDate } from "@/components/CatalogMeta";
 
 // A build can hold up to four drives. The first one is the regular "storage" slot (the
 // one compatibility checks and the preview read); the others are keyed "storage:2"...
@@ -25,6 +26,8 @@ const storageKey = (n) => (n === 1 ? "storage" : `storage:${n}`);
 
 export default function BuilderPage() {
   const t = useT();
+  // When the prices were fetched: a share link shows the catalogue's prices, not today's.
+  const catalogDate = useCatalogDate(t.locale);
   // { cpu: component, gpu: component, "storage:2": component, ... } — the chosen parts, by slot key.
   // Whole objects, not ids: the catalogue is not in the page, only the categories the
   // pickers have fetched.
@@ -327,7 +330,7 @@ export default function BuilderPage() {
         <div className="builder-link-notes">
           {linkState.kind === "opening" && <p className="issue neutral">{t.share.opening}</p>}
           {linkState.kind === "broken" && <p className="issue error">{t.share.broken}</p>}
-          {linkState.kind === "opened" && <p className="issue neutral">{t.share.opened}</p>}
+          {linkState.kind === "opened" && <p className="issue neutral">{t.share.opened(catalogDate)}</p>}
           {linkState.kind === "opened" && linkState.missing > 0 && (
             <p className="issue warning">{t.share.missing(linkState.missing)}</p>
           )}
@@ -487,6 +490,7 @@ export default function BuilderPage() {
               {estimate.low1 === null && <p className="muted small">{t.fps.noLow}</p>}
               <FpsChart rows={fpsRows} />
               {estimate.cpuBound && <p className="muted small">{t.fps.cpuBound}</p>}
+              {gpuIndex.standIn && <p className="muted small">{t.fps.standIn(gpuIndex.standIn)}</p>}
               {estimate.ramBelowNeed && (
                 <p className="issue-inline warning">{t.fps.ramNeed({ gb: benchmarks.games[game]?.ramNeedGb })}</p>
               )}

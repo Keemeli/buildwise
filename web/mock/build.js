@@ -14,10 +14,9 @@ export const GAMES = [
 export const mockBuild = {
   budgetCents: 120000,
   game: "cs2",
-  totalCents: 122460,
+  totalCents: 118470,
   parts: [
     { category: "cpu", name: "AMD Ryzen 5 7600", priceCents: 19990, shop: "Jimms", url: "#" },
-    { category: "cooler", name: "Thermalright Peerless Assassin 120 SE", priceCents: 3990, shop: "Proshop", url: "#" },
     { category: "motherboard", name: "MSI B650 Gaming Plus WiFi", priceCents: 16990, shop: "Datatronic", url: "#" },
     { category: "memory", name: "Kingston Fury Beast 32GB DDR5-6000", priceCents: 10990, shop: "Proshop", url: "#" },
     { category: "gpu", name: "NVIDIA GeForce RTX 5060 Ti 16GB", priceCents: 45990, shop: "Datatronic", url: "#" },
@@ -40,10 +39,9 @@ export const mockBuild = {
 export const mockBuildHighEnd = {
   budgetCents: 210000,
   game: "cyberpunk2077",
-  totalCents: 202920,
+  totalCents: 193930,
   parts: [
     { category: "cpu", name: "AMD Ryzen 7 7800X3D", priceCents: 37990, shop: "Jimms", url: "#" },
-    { category: "cooler", name: "Arctic Liquid Freezer III 280", priceCents: 8990, shop: "Proshop", url: "#" },
     { category: "motherboard", name: "ASUS TUF Gaming B650-Plus WiFi", priceCents: 19990, shop: "Datatronic", url: "#" },
     { category: "memory", name: "G.Skill Flare X5 32GB DDR5-6000", priceCents: 11990, shop: "Proshop", url: "#" },
     { category: "gpu", name: "NVIDIA GeForce RTX 5070 Ti 16GB", priceCents: 84990, shop: "Datatronic", url: "#" },

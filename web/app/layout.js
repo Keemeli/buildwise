@@ -5,6 +5,7 @@ import { t, DEFAULT_LOCALE } from "@/strings";
 import LanguageSwitch from "@/components/LanguageSwitch";
 import SiteFooter from "@/components/SiteFooter";
 import BuilderLink from "@/components/BuilderLink";
+import { CatalogMetaProvider } from "@/components/CatalogMeta";
 import { CATALOG_META, SHOPS } from "@/lib/catalog";
 
 // Fonts are self-hosted by next/font; globals.css reads them through these CSS variables.
@@ -42,7 +43,9 @@ export default function RootLayout({ children }) {
             <LanguageSwitch />
           </nav>
         </header>
-        <main className="container">{children}</main>
+        <main className="container">
+          <CatalogMetaProvider updatedIso={CATALOG_META.generatedAt}>{children}</CatalogMetaProvider>
+        </main>
         <SiteFooter shops={SHOPS} updatedIso={CATALOG_META.generatedAt} />
       </body>
     </html>

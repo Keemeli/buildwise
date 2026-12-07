@@ -8,7 +8,7 @@ import { EXAMPLE_BUILDS } from "@/mock/build";
 
 // Front page. `partCount`, `shops` and `updatedIso` come from the catalogue on the server,
 // so the numbers shown are always the real ones.
-export default function Landing({ partCount, shops, updatedIso }) {
+export default function Landing({ partCount, shops, updatedIso, minimums }) {
   const t = useT();
   const updated = new Date(updatedIso).toLocaleDateString(t.locale, { timeZone: "UTC" });
   // Title with one part in the accent colour. If the accent text is not found, the whole title is plain.
@@ -38,7 +38,7 @@ export default function Landing({ partCount, shops, updatedIso }) {
           {/* One main action; the builder is the secondary route, so it is a link, not a second card. */}
           <div className="card start-card start-primary">
             <h2>{t.landing.budgetTitle}</h2>
-            <BudgetForm />
+            <BudgetForm minimums={minimums} />
           </div>
 
           <div className="landing-alt">

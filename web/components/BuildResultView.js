@@ -9,6 +9,7 @@ import { partNames } from "@/lib/part-names";
 import { encodeResultBuild } from "@/lib/build-link";
 import benchmarks from "@/data/benchmarks.json";
 import { DEFAULT_RAM_GB, estimateFps } from "@/lib/fps-model";
+import { MIN_FPS, PRESET } from "@/lib/recommend";
 import { benchmarkSource, gpuIndexFor, optionsFor, tableForGame } from "@/lib/benchmarks";
 
 // Texts of the budget-search result page. The data is fetched on the server
@@ -30,17 +31,55 @@ export function LoadingCard() {
 
 // `kept`: categories of the parts the user chose to keep (from the builder); in the budget.
 // `game`: the game's id, carried to the builder by "Edit in builder".
-export default function BuildResultView({ build, game, gameName, exclude, kept = [] }) {
+// `minimumHref`: when the budget is too small, the same search at the cheapest working budget.
+export default function BuildResultView({ build, game, gameName, exclude, kept = [], minimumHref = null }) {
   const t = useT();
+
+  // The engine returns reasons and notes as { code, params }; params ending in "Cents" are
+  // amounts, shown in the chosen language's currency format.
+  const text = (group, { code, params }) => {
+    const shown = Object.fromEntries(
+      Object.entries(params).map(([key, value]) =>
+        key.endsWith("Cents") ? [key.slice(0, -5), formatEuros(value, t.locale)] : [key, value],
+      ),
+    );
+    if (code === "upgrades") shown.upgrades = params.upgrades.map((u) => t.result.upgradeNames[u]).join(", ");
+    return t.result[group][code]?.(shown) ?? code;
+  };
+
+  if (build.status === "noBuild") {
+    return (
+      <>
+        <h1>
+          {gameName} · {formatEuros(build.budgetCents, t.locale)}
+        </h1>
+        <div className="card">
+          <p>
+            {build.cheapestCents === null
+              ? t.result.noBuildAtAll({ fps: MIN_FPS })
+              : kept.length > 0
+                ? t.result.noBuildWithKept({ amount: formatEuros(build.cheapestCents, t.locale) })
+                : t.result.noBuild({ fps: MIN_FPS, amount: formatEuros(build.cheapestCents, t.locale) })}
+          </p>
+          {minimumHref && (
+            <Link href={minimumHref} className="button">
+              {t.result.showMinimum(formatEuros(Math.ceil(build.cheapestCents / 100) * 100, t.locale))}
+            </Link>
+          )}
+        </div>
+      </>
+    );
+  }
+
   const leftover = build.budgetCents - build.totalCents;
 
-  // FPS from the build's GPU, with the builder's benchmark model (app/builder/page.js): no
-  // invented numbers. A GPU without catalogue specs (mock rows) or outside the index gets
-  // no estimate. The builder's default preset, or the highest one the game has.
+  // FPS from the build's GPU, with the builder's benchmark model and the preset the engine
+  // chose the build by (lib/recommend.js PRESET): no invented numbers. A GPU outside the
+  // index gets no estimate.
   const gpu = build.parts.find((p) => p.category === "gpu");
   const gpuIndex = gpu?.specs ? gpuIndexFor(gpu, benchmarks) : null;
   const gameOptions = optionsFor(benchmarks, game);
-  const preset = gameOptions.presets.includes("ultra") ? "ultra" : gameOptions.presets.at(-1);
+  const preset = PRESET;
   const source = benchmarkSource(benchmarks);
   const estimates = gpuIndex
     ? gameOptions.resolutions.map((res) => ({
@@ -85,6 +124,20 @@ export default function BuildResultView({ build, game, gameName, exclude, kept =
         </div>
       </div>
 
+      {(build.reasons?.length > 0 || build.notes?.length > 0) && (
+        <section className="card">
+          <h2>{t.result.why}</h2>
+          <ul className="notes">
+            {build.reasons.map((r) => (
+              <li key={r.code}>{text("reasons", r)}</li>
+            ))}
+            {build.notes.map((n) => (
+              <li key={n.code}>{text("notes", n)}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section className="card">
         <div className="card-header">
           <h2>{t.result.components}</h2>
@@ -111,17 +164,13 @@ export default function BuildResultView({ build, game, gameName, exclude, kept =
             {headline.low1 === null && <p className="muted small">{t.fps.noLow}</p>}
             <FpsChart rows={fpsRows} />
             {headline.cpuBound && <p className="muted small">{t.fps.cpuBound}</p>}
+            {gpuIndex.standIn && <p className="muted small">{t.fps.standIn(gpuIndex.standIn)}</p>}
             <p className="muted small">{t.fps.reference({ gpu: source.gpuReference, cpu: source.cpuReference })}</p>
             <p className="muted small">{t.fps.source({ name: source.name, date: source.retrieved })}</p>
           </>
         ) : (
           <p className="muted small">{t.fps.noEstimate}</p>
         )}
-        <ul className="notes">
-          {build.notes.map((note) => (
-            <li key={note}>{note}</li>
-          ))}
-        </ul>
       </section>
     </>
   );

@@ -11,6 +11,7 @@
 import "server-only";
 import raw from "@/data/components.json";
 import { SLOTS, chipsetKey, cheapestOffer } from "./catalog-shared";
+import { boardSize } from "./facets";
 
 export { SLOTS, chipsetKey, cheapestOffer };
 
@@ -19,8 +20,23 @@ export const CATALOG_META = {
   source: raw.source,
 };
 
-// The normaliser writes "Micro-ATX" / "Mini-ITX"; the compatibility rules use short names.
-const FORM_FACTOR = { "Micro-ATX": "mATX", "Mini-ITX": "ITX", ATX: "ATX", "E-ATX": "E-ATX" };
+// Board sizes, smallest first. The shops write them in many ways ("mikro ATX", "Mini ITX",
+// "Laajennettu ATX"); boardSize() (lib/facets.js) turns each into one of these.
+const BOARD_ORDER = ["Mini-ITX", "Micro-ATX", "ATX", "E-ATX"];
+const canonicalBoard = (value) => {
+  const size = boardSize(value);
+  return BOARD_ORDER.includes(size) ? size : null;
+};
+
+// The board sizes a case takes, for compat.js (case.specs.form_factors). A case lists the
+// largest size it takes, and every smaller standard board uses the same mounting holes, so
+// an ATX case takes Micro-ATX and Mini-ITX too.
+function caseBoardSizes(supported) {
+  const sizes = (Array.isArray(supported) ? supported : [supported]).map(canonicalBoard).filter(Boolean);
+  if (sizes.length === 0) return null;
+  const largest = Math.max(...sizes.map((s) => BOARD_ORDER.indexOf(s)));
+  return BOARD_ORDER.slice(0, largest + 1);
+}
 
 // Shop + shop's own product id. Jimms listings carry no external_id, so the product
 // URL stands in; without it every Jimms part shared the id "jimms-none", and the
@@ -35,7 +51,10 @@ function toComponent(c) {
   const first = c.listings[0];
   const specs = { ...c.specs };
   if (c.category === "motherboard" && specs.form_factor) {
-    specs.form_factor = FORM_FACTOR[specs.form_factor] ?? specs.form_factor;
+    specs.form_factor = canonicalBoard(specs.form_factor) ?? specs.form_factor;
+  }
+  if (c.category === "case") {
+    specs.form_factors = caseBoardSizes(specs.supported_motherboards);
   }
 
   return {
@@ -71,8 +90,12 @@ function uniqueIds(components) {
 // Parts that can never go into a desktop PC, so BuildWise does not list them at all: laptop
 // (SO-DIMM) memory. The shops file them under memory, so the scraped data has them.
 // TODO: drop them in the normaliser (scraper/pipeline/category_guard.py) and remove this.
+// Laptop memory is spotted by its form factor ("SO-DIMM" / "SODIMM") or, when the data sheet
+// has none, by the name: "SO-DIMM", Kingston's "SO-DDR5", ADATA's AD4S/AD5S part numbers.
+const LAPTOP_MEMORY_NAME = /\bSO-?DIMM\b|\bSO-DDR\d|\bAD[45]S\d{3,}/i;
 function fitsDesktop(c) {
-  return !(c.category === "memory" && c.specs.form_factor === "SO-DIMM");
+  if (c.category !== "memory") return true;
+  return !(/^SO-?DIMM$/i.test(c.specs.form_factor ?? "") || LAPTOP_MEMORY_NAME.test(c.raw_name ?? ""));
 }
 
 export const COMPONENTS = uniqueIds(
