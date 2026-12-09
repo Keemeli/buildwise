@@ -14,10 +14,25 @@ from scraper.retailers.contracts import (
 
 class ProshopAdapter:
     """Keep displayed VAT-inclusive prices; exclude explicitly marked DEMO items."""
+
     config = RetailerConfig(
         key='proshop', name='Proshop', base_url='https://www.proshop.fi',
         allowed_hosts=frozenset({'www.proshop.fi'}),
-        category_paths={'gpu': '/Naeytoenohjaimet'},
+        # Paths read from Proshop's own component navigation on 2026-12-09. Storage is the
+        # SSD listing; hard drives live under /Kovalevy and are collected as a second run of
+        # the same category (see the note in the README: one URL per category is a config
+        # limit, not a claim that SSDs are all there is).
+        category_paths={
+            'gpu': '/Naeytoenohjaimet',
+            'cpu': '/CPU',
+            'motherboard': '/Emolevy',
+            # '/Muisti' is a department page that mixes memory with memory cards, notebooks
+            # and bags, so the listing is the products' own path, '/RAM' (verified 2026-12-09).
+            'memory': '/RAM',
+            'storage': '/SSD',
+            'psu': '/Virtalaehde',
+            'case': '/Kotelot',
+        },
         capabilities=RetailerCapabilities(category_prices=True, product_prices=False,
                                           specifications=True))
 
@@ -70,7 +85,10 @@ class ProshopAdapter:
                 url = urljoin(source_url, link['href'])
                 self.config.validate_url(url)
                 parsed = urlsplit(url)
-                if not parsed.path.startswith('/Naeytoenohjaimet/') or parsed.path.rstrip('/').rsplit('/', 1)[-1] != external_id:
+                # The product link must sit under this category's own path, so a card cannot
+                # smuggle in a product from another department.
+                base_path = self.config.category_paths[category].rstrip('/')
+                if not parsed.path.startswith(base_path + '/') or parsed.path.rstrip('/').rsplit('/', 1)[-1] != external_id:
                     raise ValueError('Proshop URL conflicts with its category or retailer listing ID')
                 url = urlunsplit((parsed.scheme, parsed.netloc, parsed.path, '', ''))
             except ValueError as exc:
