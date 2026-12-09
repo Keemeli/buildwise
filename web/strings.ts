@@ -63,6 +63,8 @@ export const strings = {
     nav: { builder: "Kokoaja" },
     landing: {
       title: "Pelikone budjettiisi suomalaisilla hinnoilla",
+      // The part of the title shown in the accent colour; must appear in `title` as written.
+      titleAccent: "suomalaisilla hinnoilla",
       lead: "Kerro budjetti ja peli. Saat yhteensopivan kokoonpanon kauppojen ajantasaisilla hinnoilla ja rehellisen FPS-arvion.",
       budgetTitle: "Hae budjetilla",
       builderPrompt: "Haluatko valita osat itse?",
@@ -113,13 +115,16 @@ export const strings = {
       chooseModel: "Valitse malli",
       notOwned: "ostan uuden",
       ownedParts: "Omat osat (ei hintaan)",
-      budgetOwnedNote: (parts: string[]) => `Budjetti käytetään muihin osiin. Omat osat: ${parts.map(lowerFirst).join(", ")}.`,
+      budgetOwnedNote: (parts: string[]) =>
+        `Budjettia ei käytetä omistamiisi osiin. Omia osia valittu: ${parts.length}${parts.length > 0 ? ` (${parts.map(lowerFirst).join(", ")})` : ""}.`,
+      budgetKeptNote: (parts: string[]) =>
+        `Valitsemasi osat pidetään kokoonpanossa ja lasketaan budjettiin: ${parts.map(lowerFirst).join(", ")}.`,
+      budgetKeptOver: (price: string) => `Valitsemasi osat (${price}) maksavat enemmän kuin budjetti.`,
       compatibility: "Yhteensopivuus",
       addPartsToCheck: "Lisää osia, niin tarkistamme yhteensopivuuden.",
       checksSummary: (p: Params) => `✓ ${p.done}/${p.total} tarkistusta tehtiin, ei ongelmia.`,
       checksNone: "Yhtään tarkistusta ei voitu vielä tehdä.",
       checksWaiting: (p: Params) => `Odottaa osia: ${p.parts}.`,
-      powerFromParts: "Laskettu valittujen osien tehonkulutuksesta.",
       powerFromMinimum: "Näytönohjaimen valmistajan vähimmäissuositus koko kokoonpanolle.",
       fpsTitle: "FPS-arvio",
       fpsMockNote: "Valedataan perustuva arvio, joka huomioi vain näytönohjaimen.",
@@ -238,8 +243,7 @@ export const strings = {
       loading: "Ladataan osia…",
       loadError: "Osien lataus epäonnistui. Sulje ikkuna ja yritä uudelleen.",
       compatibleOnly: (hidden: number) =>
-        `Näytetään vain kokoonpanoon sopivat osat. ${hidden} ${hidden === 1 ? "osa" : "osaa"} piilotettu.`,
-      showAll: "Näytä kaikki",
+        `Näytetään vain kokoonpanoon sopivat osat. ${hidden} ${hidden === 1 ? "osa" : "osaa"} piilotettu.`,      showAll: "Näytä kaikki",
       showingAll: "Näytetään myös osat, jotka eivät sovi kokoonpanoon.",
       showCompatibleOnly: "Näytä vain yhteensopivat",
       noFilterMatches: "Valituilla suodattimilla ei löytynyt osia.",
@@ -249,6 +253,30 @@ export const strings = {
       haveItHelp: "Valitse oma mallisi listasta, niin tarkistamme yhteensopivuuden.",
       noModel: "En tiedä mallia",
       addOwned: "Minun",
+    },
+
+    // Explanations behind the small "i" buttons
+    info: {
+      label: "Lisätietoa",
+      haveIt:
+        "Merkitse tästä osa, jonka omistat jo, esimerkiksi vanhasta koneestasi. Omaa osaa ei lasketa hintaan eikä budjettiin. Jos valitset myös mallin, tarkistamme, että se sopii muihin osiin.",
+      budgetSearch:
+        "suosittelee sinulle osat budjettisi perusteella. Jos haluat kokoonpanoon jonkin tietyn osan, esimerkiksi tietyn näytönohjaimen, valitse se ensin yllä. Valitsemasi osat pidetään mukana ja lasketaan budjettiin. Omiksi merkittyjä osia ei lasketa.",
+    },
+
+    // Share link for a build in the builder
+    share: {
+      button: "Jaa kokoonpano",
+      copied: "Linkki kopioitu ✓",
+      copyByHand: "Kopioi linkki:",
+      opening: "Avataan jaettua kokoonpanoa…",
+      opened: (date: string | null) =>
+        date ? `Avattu jaettu kokoonpano. Hinnat on haettu ${date}.` : "Avattu jaettu kokoonpano.",
+      missing: (n: number) =>
+        n === 1
+          ? "1 osa ei enää löytynyt valikoimasta, joten sen paikka on tyhjä."
+          : `${n} osaa ei enää löytynyt valikoimasta, joten niiden paikat ovat tyhjiä.`,
+      broken: "Linkki on rikki tai vanhentunut, joten kokoonpanoa ei voitu avata.",
     },
 
     specs: {
@@ -282,9 +310,12 @@ export const strings = {
     budget: {
       budget: "Budjetti",
       game: "Peli",
-      resolution: "Pelinäyttösi resoluutio",
       submit: "Hae kokoonpano",
       searchPlaceholder: "Esim. 1200 € pelikone CS2:lle",
+      minimum: (p: Params) => `Pienin budjetti, jolla ${p.game} yltää 60 fps:ään 1080p:llä: ${p.amount}.`,
+      belowMinimum: (p: Params) =>
+        `Budjetti on liian pieni: halvin kokoonpano, jolla ${p.game} yltää 60 fps:ään 1080p:llä, maksaa ${p.amount}.`,
+      useMinimum: (amount: string) => `Käytä minimibudjettia (${amount})`,
     },
 
     result: {
@@ -293,10 +324,44 @@ export const strings = {
       totalPrice: "Kokonaishinta",
       leftInBudget: "Budjettia jää",
       ownedParts: (parts: string[]) => `Omat osat, ei budjetissa: ${parts.map(lowerFirst).join(", ")}.`,
+      keptParts: (parts: string[]) => `Kokoonpano on rakennettu valitsemiesi osien ympärille: ${parts.map(lowerFirst).join(", ")}.`,
+      keptBadge: "Valintasi",
+      ownedBadge: "Oma osa",
+      editInBuilder: "Muokkaa kokoajassa",
+      editInBuilderHint: "Etkö pidä jostain osasta? Avaa kokoonpano kokoajassa ja vaihda se.",
       fpsAt: (resolution: string) => `FPS, ${resolution}`,
       components: "Komponentit",
       fpsEstimate: "FPS-arvio",
       table: { part: "Osa", product: "Tuote", shop: "Kauppa", price: "Hinta" },
+      why: "Miksi tämä kokoonpano",
+      noBuild: (p: Params) =>
+        `Tällä budjetilla ei saa kokoonpanoa, joka yltää ${p.fps} fps:ään 1080p:llä. Halvin sellainen maksaa ${p.amount}.`,
+      noBuildAtAll: (p: Params) =>
+        `Valikoimasta ei löytynyt kokoonpanoa, joka yltäisi ${p.fps} fps:ään 1080p:llä valituilla osilla.`,
+      noBuildWithKept: (p: Params) =>
+        `Valitsemasi osat eivät mahdu tähän budjettiin: halvin kokonainen kokoonpano niiden kanssa maksaa ${p.amount}.`,
+      showMinimum: (amount: string) => `Näytä halvin kokoonpano (${amount})`,
+      reasons: {
+        cpuFirst: (p: Params) =>
+          `${p.game} on prosessoripainotteinen peli, joten prosessori (${p.cpu}) valittiin ennen näytönohjainta. Näytönohjaimen arvio on ${p.fps} fps 1440p:llä (tavoite ${p.target}).`,
+        fasterOverBudgetSameCpu: (p: Params) =>
+          `Samantasoisella prosessorilla ${p.card} olisi ollut ${p.pct} % nopeampi 1440p:llä, mutta se olisi ylittänyt budjetin ${p.over}:lla.`,
+        fasterOverBudget: (p: Params) =>
+          `${p.card} olisi ollut ${p.pct} % nopeampi 1440p:llä, mutta se olisi ylittänyt budjetin ${p.over}:lla.`,
+        closeButCheaper: (p: Params) =>
+          `${p.card} olisi ollut vain ${p.pct} % nopeampi mutta ${p.more} kalliimpi, joten valittiin edullisempi.`,
+        fastestAvailable: (p: Params) => `${p.card} on nopein näytönohjain, jonka valikoimasta saa tähän kokoonpanoon.`,
+      },
+      notes: {
+        noCooler: (p: Params) =>
+          `Jäähdytin ei sisälly hintaan: prosessorin ${p.cpu} mukana ei tule jäähdytintä, joten hanki se erikseen.`,
+        coolerUnknown: (p: Params) =>
+          `Jäähdytin ei välttämättä sisälly hintaan: tarkista kaupasta, tuleeko prosessorin ${p.cpu} mukana jäähdytin.`,
+        upgrades: (p: Params) => `Ylijäämä käytettiin: ${p.upgrades}.`,
+        leftover: (p: Params) =>
+          `Budjetista jää käyttämättä ${p.leftover}: sillä ei saa nopeampaa näytönohjainta eikä muita parannuksia.`,
+      },
+      upgradeNames: { cpu: "nopeampi prosessori", memory: "32 Gt muistia", psu: "Gold-tason virtalähde", latency: "pienemmän latenssin muisti", storage: "lisää tallennustilaa" },
     },
 
     fps: {
@@ -307,8 +372,11 @@ export const strings = {
       low1: "1 % low",
       noLow: "Tälle yhdistelmälle ei ole 1 % lowta lähteessä, joten sitä ei näytetä.",
       cpuBound: "Prosessori rajoittaa tässä: nopeampi näytönohjain ei nosta lukua.",
+      standIn: (card: string) =>
+        `Tälle näytönohjaimelle ei ole omaa lähdettä, joten arvio perustuu ${card}:n tuloksiin (lähes sama suorituskyky).`,
       ramNeed: (p: Params) => `Peli ilmoittaa tarvitsevansa ${p.gb} GB muistia.`,
-      reference: (p: Params) => `Luvut olettavat näytönohjaimen ${p.gpu} ja prosessorin ${p.cpu}.`,
+      reference: (p: Params) =>
+        `Arvio on laskettu valitulle näytönohjaimelle. Prosessorin oletetaan olevan vähintään ${p.cpu} -tasoa; hitaammalla fps voi jäädä pienemmäksi.`,
       source: (p: Params) => `Lähde: ${p.name}, haettu ${p.date}. Kyse on arviosta, ei laboratoriomittauksesta.`,
     },
 
@@ -350,6 +418,7 @@ export const strings = {
     nav: { builder: "Builder" },
     landing: {
       title: "A gaming PC for your budget, at Finnish prices",
+      titleAccent: "at Finnish prices",
       lead: "Tell us your budget and the game you play. You get a compatible build with up-to-date prices from Finnish shops and an honest FPS estimate.",
       budgetTitle: "Search by budget",
       builderPrompt: "Rather pick the parts yourself?",
@@ -400,13 +469,16 @@ export const strings = {
       chooseModel: "Choose model",
       notOwned: "buy new",
       ownedParts: "Your own parts (not in price)",
-      budgetOwnedNote: (parts: string[]) => `The budget goes to the other parts. Your own parts: ${parts.map(lowerFirst).join(", ")}.`,
+      budgetOwnedNote: (parts: string[]) =>
+        `The budget is not spent on parts you already own. Your own parts chosen: ${parts.length}${parts.length > 0 ? ` (${parts.map(lowerFirst).join(", ")})` : ""}.`,
+      budgetKeptNote: (parts: string[]) =>
+        `The parts you chose stay in the build and come out of the budget: ${parts.map(lowerFirst).join(", ")}.`,
+      budgetKeptOver: (price: string) => `The parts you chose (${price}) cost more than the budget.`,
       compatibility: "Compatibility",
       addPartsToCheck: "Add parts to check compatibility.",
       checksSummary: (p: Params) => `✓ ${p.done}/${p.total} checks ran, no problems found.`,
       checksNone: "No check could run yet.",
       checksWaiting: (p: Params) => `Waiting for parts: ${p.parts}.`,
-      powerFromParts: "Summed from the chosen parts' power figures.",
       powerFromMinimum: "The graphics card manufacturer's minimum for the whole build.",
       fpsTitle: "FPS estimate",
       fpsMockNote: "Mock estimate based on the graphics card only.",
@@ -525,8 +597,7 @@ export const strings = {
       loading: "Loading parts…",
       loadError: "Couldn't load the parts. Close this window and try again.",
       compatibleOnly: (hidden: number) =>
-        `Showing only parts that fit this build. ${hidden} ${hidden === 1 ? "part" : "parts"} hidden.`,
-      showAll: "Show all",
+        `Showing only parts that fit this build. ${hidden} ${hidden === 1 ? "part" : "parts"} hidden.`,      showAll: "Show all",
       showingAll: "Also showing parts that don't fit this build.",
       showCompatibleOnly: "Show compatible only",
       noFilterMatches: "No parts match the selected filters.",
@@ -536,6 +607,28 @@ export const strings = {
       haveItHelp: "Pick your model from the list so we can check compatibility.",
       noModel: "I don't know the model",
       addOwned: "Mine",
+    },
+
+    info: {
+      label: "More info",
+      haveIt:
+        "Mark a part you already own here, for example from your old PC. Your own part is not counted in the price or the budget. If you also pick the model, we check that it fits the other parts.",
+      budgetSearch:
+        "suggests parts for you based on your budget. If you want a specific part in the build, such as a certain graphics card, choose it above first. The parts you choose stay in and count toward the budget. Parts marked as your own are not counted.",
+    },
+
+    share: {
+      button: "Share build",
+      copied: "Link copied ✓",
+      copyByHand: "Copy the link:",
+      opening: "Opening the shared build…",
+      opened: (date: string | null) =>
+        date ? `Opened a shared build. Prices as of ${date}.` : "Opened a shared build.",
+      missing: (n: number) =>
+        n === 1
+          ? "1 part is no longer sold, so its slot is empty."
+          : `${n} parts are no longer sold, so their slots are empty.`,
+      broken: "The link is broken or out of date, so the build could not be opened.",
     },
 
     specs: {
@@ -569,9 +662,12 @@ export const strings = {
     budget: {
       budget: "Budget",
       game: "Game",
-      resolution: "Your gaming monitor's resolution",
       submit: "Find my build",
       searchPlaceholder: "e.g. €1200 gaming PC for CS2",
+      minimum: (p: Params) => `The smallest budget that runs ${p.game} at 60 fps in 1080p: ${p.amount}.`,
+      belowMinimum: (p: Params) =>
+        `This budget is too small: the cheapest build that runs ${p.game} at 60 fps in 1080p costs ${p.amount}.`,
+      useMinimum: (amount: string) => `Use the minimum budget (${amount})`,
     },
 
     result: {
@@ -580,10 +676,44 @@ export const strings = {
       totalPrice: "Total price",
       leftInBudget: "Left in budget",
       ownedParts: (parts: string[]) => `Your own parts, not in the budget: ${parts.map(lowerFirst).join(", ")}.`,
+      keptParts: (parts: string[]) => `Built around the parts you chose: ${parts.map(lowerFirst).join(", ")}.`,
+      keptBadge: "Your pick",
+      ownedBadge: "Your part",
+      editInBuilder: "Edit in builder",
+      editInBuilderHint: "Not happy with a part? Open the build in the builder and swap it.",
       fpsAt: (resolution: string) => `FPS, ${resolution}`,
       components: "Components",
       fpsEstimate: "FPS estimate",
       table: { part: "Part", product: "Product", shop: "Shop", price: "Price" },
+      why: "Why this build",
+      noBuild: (p: Params) =>
+        `No build reaches ${p.fps} fps at 1080p on this budget. The cheapest one that does costs ${p.amount}.`,
+      noBuildAtAll: (p: Params) =>
+        `No build in the catalogue reaches ${p.fps} fps at 1080p with the parts you chose.`,
+      noBuildWithKept: (p: Params) =>
+        `The parts you chose do not fit this budget: the cheapest complete build with them costs ${p.amount}.`,
+      showMinimum: (amount: string) => `Show the cheapest build (${amount})`,
+      reasons: {
+        cpuFirst: (p: Params) =>
+          `${p.game} is a processor-heavy game, so the processor (${p.cpu}) was chosen before the graphics card. The card's estimate is ${p.fps} fps at 1440p (target ${p.target}).`,
+        fasterOverBudgetSameCpu: (p: Params) =>
+          `With a processor of the same level, the ${p.card} would have been ${p.pct}% faster at 1440p, but it would have gone ${p.over} over budget.`,
+        fasterOverBudget: (p: Params) =>
+          `The ${p.card} would have been ${p.pct}% faster at 1440p, but it would have gone ${p.over} over budget.`,
+        closeButCheaper: (p: Params) =>
+          `The ${p.card} would have been only ${p.pct}% faster but ${p.more} more expensive, so the cheaper card was picked.`,
+        fastestAvailable: (p: Params) => `The ${p.card} is the fastest graphics card in the catalogue for this build.`,
+      },
+      notes: {
+        noCooler: (p: Params) =>
+          `A cooler is not in the price: the ${p.cpu} comes without one, so buy one separately.`,
+        coolerUnknown: (p: Params) =>
+          `A cooler may not be in the price: check with the shop whether the ${p.cpu} comes with one.`,
+        upgrades: (p: Params) => `The leftover budget went to: ${p.upgrades}.`,
+        leftover: (p: Params) =>
+          `${p.leftover} of the budget is left unspent: it does not buy a faster graphics card or any other upgrade.`,
+      },
+      upgradeNames: { cpu: "a faster processor", memory: "32 GB of memory", psu: "a Gold power supply", latency: "lower-latency memory", storage: "more storage" },
     },
 
     fps: {
@@ -594,8 +724,11 @@ export const strings = {
       low1: "1% low",
       noLow: "The source has no 1% low for this combination, so none is shown.",
       cpuBound: "The processor is the limit here: a faster graphics card would not raise this.",
+      standIn: (card: string) =>
+        `The source does not list this card, so the estimate uses the ${card}'s figures (near-identical performance).`,
       ramNeed: (p: Params) => `The game states it needs ${p.gb} GB of memory.`,
-      reference: (p: Params) => `The figures assume an ${p.gpu} and a ${p.cpu} processor.`,
+      reference: (p: Params) =>
+        `The estimate is for the chosen graphics card. It assumes a processor at least as fast as an ${p.cpu}; with a slower one, fps may be lower.`,
       source: (p: Params) => `Source: ${p.name}, retrieved ${p.date}. This is an estimate, not a lab measurement.`,
     },
 

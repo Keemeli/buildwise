@@ -1,44 +1,58 @@
-import { mockBuild } from "@/mock/build";
+import benchmarks from "@/data/benchmarks.json";
+import { cheapestOffer } from "@/lib/catalog-shared";
+import { recommendBuild } from "@/lib/recommend";
 import { t } from "@/strings";
 
-// When the Express API is ready, set this in .env.local, e.g.
-//   API_URL=http://localhost:4000
-// Until then, mock data is returned.
-const API_URL = process.env.API_URL;
-
-// Target resolutions of the budget search. `id` is the value in the URL and the API, and
-// matches the `resolution` of a build's FPS rows; `label` is shown (language-neutral).
+// Resolutions of a build's FPS rows. `id` matches the row's `resolution`; `label` is shown
+// (language-neutral). The search does not ask for a resolution: every build shows FPS at all three.
 export const RESOLUTIONS = [
   { id: "1080p", label: "1080p" },
   { id: "1440p", label: "2K (1440p)" },
   { id: "4K", label: "4K" },
 ];
-export const DEFAULT_RESOLUTION = "1080p";
 
 export function resolutionLabel(id) {
   return RESOLUTIONS.find((r) => r.id === id)?.label ?? id;
 }
 
-// exclude: categories the user already owns. The budget goes to the other parts only.
-// resolution: the user's target resolution; the engine sizes the GPU for it.
-export async function getBuild({ budget, game, resolution = DEFAULT_RESOLUTION, exclude = [] }) {
-  if (!API_URL) {
-    // Mock data, using the budget and game the user entered. Owned parts are left out,
-    // so the page shows what a build without them looks like; the real engine will
-    // spend the freed budget on the remaining parts. The mock parts do not change
-    // with the resolution; only the FPS row shown does.
-    const parts = mockBuild.parts.filter((p) => !exclude.includes(p.category));
-    const totalCents = parts.reduce((sum, p) => sum + p.priceCents, 0);
-    return { ...mockBuild, parts, totalCents, budgetCents: budget * 100, game, resolution, exclude };
-  }
+// A catalogue component (lib/catalog.js) as a row of a build: its cheapest offer.
+function partRow(component) {
+  const offer = cheapestOffer(component);
+  return {
+    id: component.id, // catalogue id: lets "Edit in builder" carry the part over
+    category: component.category,
+    name: component.name,
+    // For the readable label (lib/labels.js) and the FPS estimate (the GPU's chipset)
+    brand: component.brand,
+    model: component.model,
+    specs: component.specs,
+    priceCents: offer.priceCents,
+    shop: offer.shop,
+    url: offer.url,
+    image: component.image ?? null,
+  };
+}
 
-  const params = new URLSearchParams({ budget: String(budget), game, resolution });
-  if (exclude.length > 0) params.set("exclude", exclude.join(","));
-  const res = await fetch(`${API_URL}/api/build?${params}`, { cache: "no-store" });
-  if (!res.ok) {
-    throw new Error(`API error: ${res.status}`);
-  }
-  return res.json();
+// A part the user already has: shown in the build at 0 €, not bought from a shop.
+function ownedRow(component) {
+  return { ...partRow(component), kept: false, owned: true, priceCents: 0 };
+}
+
+// The recommended build for a budget and a game (lib/recommend.js), as result-page rows.
+// Server only: `components` is the catalogue (lib/catalog.js COMPONENTS).
+// exclude: categories the user already owns. Not bought, so not in the budget.
+// keep: catalogue components the user has chosen to buy (e.g. the graphics card they want).
+//   They stay in the build and are paid from the budget; the engine fills the other slots.
+// own: owned parts whose model is known. In the build at 0 €.
+export async function getBuild({ components, budget, game, exclude = [], keep = [], own = [] }) {
+  const budgetCents = budget * 100;
+  const result = recommendBuild({ components, benchmarks, budgetCents, game, exclude, keep, own });
+  if (result.status !== "ok") return { ...result, parts: [], budgetCents, game, exclude };
+
+  const parts = result.picks.map(({ component, role }) =>
+    role === "owned" ? ownedRow(component) : { ...partRow(component), kept: role === "kept" },
+  );
+  return { ...result, parts, budgetCents, game, exclude };
 }
 
 // `locale` decides the number format (1 234,50 € vs €1,234.50); pass `t.locale` from useT().
