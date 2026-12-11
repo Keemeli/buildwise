@@ -11,6 +11,7 @@ import { checkCompatibility, checkCoverage, powerBasis, issueKey } from "@/lib/c
 import { formatEuros } from "@/lib/api";
 import PartPicker, { specSummary } from "@/components/PartPicker";
 import FpsChart from "@/components/FpsChart";
+import FpsTable from "@/components/FpsTable";
 import BudgetForm from "@/components/BudgetForm";
 import InfoTip from "@/components/InfoTip";
 import PartIcon from "@/components/PartIcon";
@@ -133,11 +134,11 @@ export default function BuilderPage() {
   const gpuIndex = build.gpu ? gpuIndexFor(build.gpu, benchmarks) : null;
   const gameOptions = optionsFor(benchmarks, game);
   const source = benchmarkSource(benchmarks);
-  const estimateFor = (res) => estimateFps({
+  const estimateFor = (res, presetId = preset) => estimateFps({
     table: tableForGame(benchmarks, game),
     game,
     resolution: res,
-    preset,
+    preset: presetId,
     ramGb: DEFAULT_RAM_GB,
     gpuIndex: gpuIndex?.[res] ?? null,
   });
@@ -153,6 +154,23 @@ export default function BuilderPage() {
         };
       })
     : null;
+
+  // The benchmark-site table: every resolution and preset the source has for this game, with
+  // the frame rate and the frame time it corresponds to. Rows come from the source, not from
+  // interpolation — a combination with no row is left out rather than filled in.
+  const fpsMatrix = gpuIndex
+    ? gameOptions.resolutions.flatMap((res) => gameOptions.presets.map((presetId) => {
+        const row = estimateFor(res, presetId);
+        return {
+          label: `${res} · ${t.fps.settings[presetId] ?? presetId}`,
+          avg: row.avg,
+          low1: row.low1,
+          frameMs: row.frameMs,
+          lowFrameMs: row.lowFrameMs,
+          current: res === resolution && presetId === preset,
+        };
+      })).filter((row) => row.avg !== null)
+    : [];
 
   // Picked from the picker into the open slot. `asOwned`: a part the user already has.
   function pickPart(component, { asOwned = false } = {}) {
@@ -486,9 +504,16 @@ export default function BuilderPage() {
                 <span>
                   {t.fps.low1}: <strong>{estimate.low1 ?? "—"}</strong>
                 </span>
+                <span>
+                  {t.fps.frameTime}: <strong>{estimate.frameMs === null ? "—" : `${estimate.frameMs.toFixed(1)} ms`}</strong>
+                </span>
+                <span>
+                  {t.fps.lowFrameTime}: <strong>{estimate.lowFrameMs === null ? "—" : `${estimate.lowFrameMs.toFixed(1)} ms`}</strong>
+                </span>
               </p>
               {estimate.low1 === null && <p className="muted small">{t.fps.noLow}</p>}
               <FpsChart rows={fpsRows} />
+              <FpsTable rows={fpsMatrix} />
               {estimate.cpuBound && <p className="muted small">{t.fps.cpuBound}</p>}
               {gpuIndex.standIn && <p className="muted small">{t.fps.standIn(gpuIndex.standIn)}</p>}
               {estimate.ramBelowNeed && (
