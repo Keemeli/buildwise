@@ -25,10 +25,17 @@ HOSTS = {"jimms.fi", "www.jimms.fi"}
 
 
 # Category URLs observed in Jimms public navigation. Other categories can use
-# an explicit --url until their paths have been verified.
+# an explicit --url until their paths have been verified. The five below were read from
+# the shop's own component menu on 2026-12-09 (each path is the top-level component list,
+# not a chipset sub-filter, so one category still means one listing).
 CATEGORY_URLS = {
     "gpu": "https://www.jimms.fi/fi/Product/List/000-00P/komponentit--naytonohjaimet",
     "cpu": "https://www.jimms.fi/fi/Product/List/000-00R/komponentit--prosessorit",
+    "motherboard": "https://www.jimms.fi/fi/Product/List/000-00H/komponentit--emolevyt",
+    "memory": "https://www.jimms.fi/fi/Product/List/000-00N/komponentit--muistit",
+    "storage": "https://www.jimms.fi/fi/Product/List/000-00K/komponentit--ssd-levyt-kiintolevyt",
+    "psu": "https://www.jimms.fi/fi/Product/List/000-00U/komponentit--virtalahteet",
+    "case": "https://www.jimms.fi/fi/Product/List/000-00J/komponentit--kotelot",
 }
 
 

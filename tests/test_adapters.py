@@ -277,7 +277,11 @@ class ProshopAdapterTests(unittest.TestCase):
         self.assertEqual(self.adapter.page_url('gpu', 2), self.url + '?pn=2')
         self.assertEqual(self.adapter.page_url('gpu', 3, category_url=self.url + '?pn=8'), self.url + '?pn=3')
         with self.assertRaises(UnsupportedCategoryError):
-            self.adapter.category_url('cpu')
+            self.adapter.category_url('cooler')
+        # All seven builder categories are configured (paths verified 2026-12-09); memory uses
+        # '/RAM', because '/Muisti' is a department page mixing in cards, bags and notebooks.
+        self.assertEqual(self.adapter.category_url('cpu'), 'https://www.proshop.fi/CPU')
+        self.assertEqual(self.adapter.category_url('memory'), 'https://www.proshop.fi/RAM')
         with self.assertRaises(ValueError):
             self.adapter.page_url('gpu', 0)
         with self.assertRaises(UnsupportedOperationError):
