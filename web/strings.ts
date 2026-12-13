@@ -370,6 +370,11 @@ export const strings = {
       settings: { low: "Matala", medium: "Keskitaso", high: "Korkea", ultra: "Ultra" },
       average: "Keskiarvo",
       low1: "1 % low",
+      frameTime: "Kuvan aika",
+      lowFrameTime: "Kuvan aika (1 % low)",
+      tableSettings: "Asetus",
+      frameTimeNote:
+        "Kuvan ajat on laskettu kuvataajuudesta (1000 ÷ fps), ei mitattu erikseen. Lähteet eivät julkista 0,1 % lowta, joten sitä ei näytetä.",
       noLow: "Tälle yhdistelmälle ei ole 1 % lowta lähteessä, joten sitä ei näytetä.",
       cpuBound: "Prosessori rajoittaa tässä: nopeampi näytönohjain ei nosta lukua.",
       standIn: (card: string) =>
@@ -722,6 +727,11 @@ export const strings = {
       settings: { low: "Low", medium: "Medium", high: "High", ultra: "Ultra" },
       average: "Average",
       low1: "1% low",
+      frameTime: "Frame time",
+      lowFrameTime: "Frame time (1% low)",
+      tableSettings: "Setting",
+      frameTimeNote:
+        "Frame times are computed from the frame rate (1000 ÷ fps), not measured separately. The sources publish no 0.1% low, so none is shown.",
       noLow: "The source has no 1% low for this combination, so none is shown.",
       cpuBound: "The processor is the limit here: a faster graphics card would not raise this.",
       standIn: (card: string) =>

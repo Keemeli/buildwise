@@ -15,6 +15,9 @@ export default function FpsChart({ rows }) {
     low: row.low ?? null,
   }));
 
+  // Frame time in the tooltip, next to the frame rate it belongs to: 1000 / fps.
+  const ms = (fps) => (typeof fps === "number" && fps > 0 ? `${(1000 / fps).toFixed(1)} ms` : "—");
+
   return (
     <div style={{ width: "100%", height: 260 }}>
       <ResponsiveContainer>
@@ -26,7 +29,7 @@ export default function FpsChart({ rows }) {
           <Tooltip
             cursor={{ fill: "rgba(255,255,255,0.04)" }}
             contentStyle={{ background: "var(--card)", border: "1px solid var(--border-strong)", color: "var(--text)" }}
-            formatter={(value, name) => [value === null || value === undefined ? "—" : `${value} FPS`, name]}
+            formatter={(value, name) => [value === null || value === undefined ? "—" : `${value} FPS · ${ms(value)}`, name]}
           />
           <Legend wrapperStyle={{ fontSize: 12 }} />
           <Bar dataKey="avg" name={t.fps.average} fill="var(--accent)" radius={[0, 4, 4, 0]} isAnimationActive={false} />

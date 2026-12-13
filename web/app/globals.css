@@ -1586,3 +1586,27 @@ h1 {
   min-width: 0;
   font-size: 0.85rem;
 }
+
+/* The benchmark table under the FPS chart: same shell as .parts, tighter for numbers.
+   The highlighted row is the resolution and preset the chart above is drawn for. */
+.fps-table-wrap {
+  margin-top: 0.75rem;
+  overflow-x: auto;
+}
+
+.fps-table {
+  font-size: 0.82rem;
+}
+
+.fps-table th,
+.fps-table td {
+  padding: 0.35rem 0.6rem;
+}
+
+.fps-table tr.current {
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+.fps-table tr.current td:first-child {
+  font-weight: 600;
+}

@@ -1,5 +1,14 @@
 // The performance model: what the chosen CPU and GPU can be expected to do in a game at a
-// resolution and a quality preset — as an **average frame rate and a 1% low**.
+// resolution and a quality preset — as an **average frame rate, a 1% low and frame time**.
+//
+// Frame time is what benchmark sites quote next to the frame rate, and for good reason: fps
+// is an average over a second, while a stutter is a single frame that took too long. A game
+// running at 120 fps averages 8.3 ms per frame; its 1% low of 60 fps means one frame in a
+// hundred took 16.7 ms. The pair says "smooth" or "hitching" in a way fps alone does not.
+//
+// Frame time here is **computed from the frame rate** (1000 / fps), never measured on its
+// own, and every place it is shown says so. The source publishes no 0.1% low, so none is
+// invented either.
 //
 // Four rules, all of them about not overclaiming:
 //
@@ -26,6 +35,16 @@ export const DEFAULT_RAM_GB = 32;
 export const PRESETS = ["low", "medium", "high", "ultra"];
 
 const num = (value) => (typeof value === "number" && Number.isFinite(value) ? value : null);
+
+/**
+ * Frame time in milliseconds for a frame rate: 1000 / fps, to one decimal.
+ * Derived, not measured — the UI labels it as such. A null frame rate gives a null time.
+ */
+export function frameTimeMs(fps) {
+  const value = num(fps);
+  if (value === null || value <= 0) return null;
+  return Math.round((1000 / value) * 10) / 10;
+}
 
 /** Preset ordering for "at least this preset" lookups; unknown presets are ignored. */
 function presetRank(preset) {
@@ -61,13 +80,13 @@ export function estimateFps({ table, game, resolution, preset, ramGb = DEFAULT_R
   const reasons = [];
   const row = findRow(table, game, resolution, preset);
   if (!row) {
-    return { avg: null, low1: null, measured: false, cpuBound: null, ramBelowNeed: null,
+    return { avg: null, low1: null, frameMs: null, lowFrameMs: null, measured: false, cpuBound: null, ramBelowNeed: null,
              source: null, retrieved: null, reasons: ["no benchmark row for this game, resolution and preset"] };
   }
 
   const baseAvg = num(row.avg);
   if (baseAvg === null) {
-    return { avg: null, low1: null, measured: false, cpuBound: null, ramBelowNeed: null,
+    return { avg: null, low1: null, frameMs: null, lowFrameMs: null, measured: false, cpuBound: null, ramBelowNeed: null,
              source: row.source ?? null, retrieved: row.retrieved ?? null,
              reasons: ["the row has no usable average frame rate"] };
   }
@@ -107,6 +126,8 @@ export function estimateFps({ table, game, resolution, preset, ramGb = DEFAULT_R
   return {
     avg: Math.round(avg),
     low1,
+    frameMs: frameTimeMs(Math.round(avg)),
+    lowFrameMs: frameTimeMs(low1),
     measured: Boolean(row.measured),
     cpuBound,
     ramBelowNeed,

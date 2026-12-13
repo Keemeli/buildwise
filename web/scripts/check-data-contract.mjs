@@ -259,7 +259,13 @@ check("FPS model: a 1% low is never invented and the CPU ceiling is respected", 
   assert(lessRam.ramBelowNeed === true, "less RAM than the game states must be flagged");
   const unknown = estimateFps({ table, game: "game1", resolution: "1440p", preset: "low", gpuIndex: 1, cpuIndex: 1 });
   assert(unknown.avg === null && unknown.reasons.length > 0, "an unknown combination is reported, not guessed");
-  return "cpu ceiling, measured low ratio, RAM rule and unknown combinations all behave";
+  // Frame time is derived, so it must follow the frame rate exactly and never appear alone.
+  assert(gpuCase.frameMs === Math.round((1000 / 270) * 10) / 10, `frame time must be 1000/fps, got ${gpuCase.frameMs}`);
+  assert(gpuCase.lowFrameMs === Math.round((1000 / gpuCase.low1) * 10) / 10, "the 1% low's frame time must follow its own frame rate");
+  assert(noLow.frameMs === Math.round((1000 / 200) * 10) / 10 && noLow.lowFrameMs === null,
+    "no 1% low means no frame time for it either — a null stays null");
+  assert(unknown.frameMs === null, "no estimate means no frame time");
+  return "cpu ceiling, measured low ratio, frame time, RAM rule and unknown combinations all behave";
 });
 
 // The benchmark table the builder's estimate reads, written by
