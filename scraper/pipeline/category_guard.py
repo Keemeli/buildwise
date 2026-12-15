@@ -52,10 +52,23 @@ ACCESSORY_TERMS = (
     r"^Display \d",                       # Display 14.0 FHD IPS AG (a laptop panel)
     r"\bkailh\b",                         # Gamiac TKL90G ... Kailh Blue (a keyboard)
 )
+# Coolers are accessories on every page except the cooler category: there they are the
+# component the page exists to sell. Kept separate so a cooler category can keep them.
+COOLER_TERMS = (r"nesteenjäähdytin", r"ilmanjäähdytin", r"vesijäähdytin", r"vesiblokki",
+                r"\bcpu-blokki\b", r"\bwater block\b", r"\bgpu block\b")
+COOLER_PATTERN = re.compile("|".join(COOLER_TERMS), re.I)
+# Every accessory term except the cooler ones, for deciding whether a cooler-page row is
+# excluded for some other reason (a fan, a mount kit, thermal paste).
+NON_COOLER_ACCESSORY_PATTERN = re.compile(
+    "|".join(term for term in ACCESSORY_TERMS if term not in COOLER_TERMS), re.I)
+
 ACCESSORY_PATTERN = re.compile("|".join(ACCESSORY_TERMS), re.I)
 
 # The product type naming one of our categories. Checked in this order.
 CATEGORY_TYPE_PATTERNS = {
+    "cooler": re.compile(r"prosessorij.{1,2}hdytin|\bcpu[- ]cooler\b|\bj.{1,2}hdytyssiili\b|"
+                         r"\bNH-[ULDP]\d|\bPeerless Assassin\b|\bPhantom Spirit\b|"
+                         r"\bDark Rock\b|\bPure Rock\b|\bHyper 212\b|\bFreezer \d", re.I),
     "psu": re.compile(r"virtal.{1,2}hde|\bnetzteil\b|\bPSU\b|\bpower supply\b|"
                       r"\b\d{3,4} ?W\b.*\b(80\+|Bronze|Gold|Platinum|Titanium)\b", re.I),
     "motherboard": re.compile(r"emolevy|\b(pistoke|socket) (AM\d|LGA ?\d+|sTR\d|SP\d)\b", re.I),
@@ -83,6 +96,8 @@ OWN_CATEGORY_SIGNAL = {
                           r"\d+ ?TB\b|\d{3,} ?GB\b|\bSN\d{3,4}\b|\bSATA\b|\bSAS\b", re.I),
     "case": re.compile(r"kotelo|tower|\bcase\b|chassis|\bITX\b|\bATX\b|small form factor|\bSFF\b|"
                        r"tempered glass|\bTG\b", re.I),
+    "cooler": re.compile(r"jäähdytin|jäähdytys|cooler|\bNH-[ULDP]\d|Noctua|Thermalright|Scythe|"
+                         r"DeepCool|be quiet|Arctic|Peerless|Phantom Spirit|\bAIO\b", re.I),
 }
 
 # Values that only a real component of the category has. Dimensions, colour and voltage
@@ -94,13 +109,19 @@ DEFINING_FIELDS = {
     "motherboard": ("socket", "chipset", "memory_type", "memory_slots"),
     "psu": ("wattage_w", "efficiency"),
     "storage": ("kind", "interface", "nvme", "form_factor"),
+    "cooler": ("sockets", "height_mm", "fan_size_mm"),
 }
 
 
 def classify(category: str, raw_name: str) -> Tuple[str, Optional[str]]:
     """("keep", None), ("move", new_category) or ("exclude", "accessory")."""
     if ACCESSORY_PATTERN.search(raw_name):
-        return "exclude", "accessory"
+        # A cooler is an accessory everywhere except on the cooler listing, where it is the
+        # component itself. It is still excluded there if it is some other kind of accessory
+        # (a fan, a mount kit, thermal paste).
+        if not (category == "cooler" and COOLER_PATTERN.search(raw_name)
+                and not NON_COOLER_ACCESSORY_PATTERN.search(raw_name)):
+            return "exclude", "accessory"
     own = OWN_CATEGORY_SIGNAL.get(category)
     if own is None or own.search(raw_name):
         return "keep", None

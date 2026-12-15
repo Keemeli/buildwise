@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00J/komponentit--kotelot?page=1",
+  "fetched_at": "2026-12-09T07:16:32+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/32172b256735614de8724e111b1062e0a876e837654d4f0adf2accdd0824ec32.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Kolink Observatory HF Mesh ARGB + 650w Regulator Bronze -virtalähde, musta",
+      "price_cents": 9590,
+      "url": "https://www.jimms.fi/fi/Product/Show/214356/pgw-ch-kol-140/kolink-observatory-hf-mesh-argb-650w-regulator-bronze-virtalahde-musta",
+      "external_id": "214356",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PGW-CH-KOL-140",
+      "identity": null
+    },
+    {
+      "name": "APNX C1-R Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 12490,
+      "url": "https://www.jimms.fi/fi/Product/Show/207189/c1-r-bk-v1/apnx-c1-r-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "207189",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "C1-R-BK-V1",
+      "identity": null
+    },
+    {
+      "name": "Phanteks XT Pro Ultra - Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 7990,
+      "url": "https://www.jimms.fi/fi/Product/Show/198350/ph-xt523p1_dbk01/phanteks-xt-pro-ultra-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "198350",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-XT523P1_DBK01",
+      "identity": null
+    },
+    {
+      "name": "Kolink Observatory HF Mesh ARGB, ikkunallinen miditornikotelo, musta",
+      "price_cents": 5290,
+      "url": "https://www.jimms.fi/fi/Product/Show/194027/observatory-hf-mesh-black/kolink-observatory-hf-mesh-argb-ikkunallinen-miditornikotelo-musta",
+      "external_id": "194027",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "OBSERVATORY-HF-MESH-BLACK",
+      "identity": null
+    },
+    {
+      "name": "Lian Li Vector V100, ikkunallinen miditornikotelo, musta",
+      "price_cents": 5990,
+      "url": "https://www.jimms.fi/fi/Product/Show/211904/g99-v100rx-00/lian-li-vector-v100-ikkunallinen-miditornikotelo-musta",
+      "external_id": "211904",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G99.V100RX.00",
+      "identity": null
+    },
+    {
+      "name": "Lian Li LANCOOL 217, ikkunallinen miditornikotelo, musta",
+      "price_cents": 11990,
+      "url": "https://www.jimms.fi/fi/Product/Show/210434/lan217x/lian-li-lancool-217-ikkunallinen-miditornikotelo-musta",
+      "external_id": "210434",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "LAN217X",
+      "identity": null
+    },
+    {
+      "name": "Phanteks Eclipse G370A, ikkunallinen miditornikotelo, musta",
+      "price_cents": 5190,
+      "url": "https://www.jimms.fi/fi/Product/Show/212149/ph-ec370a_dbk01/phanteks-eclipse-g370a-ikkunallinen-miditornikotelo-musta",
+      "external_id": "212149",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-EC370A_DBK01",
+      "identity": null
+    },
+    {
+      "name": "Lian Li Vector V100R Mini, ikkunallinen mATX-kotelo, musta",
+      "price_cents": 6790,
+      "url": "https://www.jimms.fi/fi/Product/Show/214804/g99-v100rmix-00/lian-li-vector-v100r-mini-ikkunallinen-matx-kotelo-musta",
+      "external_id": "214804",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G99.V100RMIX.00",
+      "identity": null
+    },
+    {
+      "name": "Lian Li Vector V100, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 8790,
+      "url": "https://www.jimms.fi/fi/Product/Show/211905/g99-v100rw-00/lian-li-vector-v100-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "211905",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G99.V100RW.00",
+      "identity": null
+    },
+    {
+      "name": "Lian Li LANCOOL III RGB, ikkunallinen miditornikotelo, musta",
+      "price_cents": 12990,
+      "url": "https://www.jimms.fi/fi/Product/Show/183505/lancool-iii-rgb-black/lian-li-lancool-iii-rgb-ikkunallinen-miditornikotelo-musta",
+      "external_id": "183505",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "LANCOOL-III-RGB-BLACK",
+      "identity": null
+    },
+    {
+      "name": "HAVN BF 360 Flow, ikkunallinen miditornikotelo, musta",
+      "price_cents": 18990,
+      "url": "https://www.jimms.fi/fi/Product/Show/213558/hvn-ca-bf360-04/havn-bf-360-flow-ikkunallinen-miditornikotelo-musta",
+      "external_id": "213558",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "HVN-CA-BF360-04",
+      "identity": null
+    },
+    {
+      "name": "Chieftec Night Hunter, ikkunallinen tornikotelo, musta",
+      "price_cents": 6990,
+      "url": "https://www.jimms.fi/fi/Product/Show/214679/gs-03b-blk-op/chieftec-night-hunter-ikkunallinen-tornikotelo-musta",
+      "external_id": "214679",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GS-03B-BLK-OP",
+      "identity": null
+    },
+    {
+      "name": "Lian Li LANCOOL 216 RGB, ikkunallinen miditornikotelo, musta",
+      "price_cents": 8390,
+      "url": "https://www.jimms.fi/fi/Product/Show/186944/lancool216rx/lian-li-lancool-216-rgb-ikkunallinen-miditornikotelo-musta",
+      "external_id": "186944",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "LANCOOL216RX",
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11 Dynamic Mini V2, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 7590,
+      "url": "https://www.jimms.fi/fi/Product/Show/212573/o11dmiv2w/lian-li-o11-dynamic-mini-v2-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "212573",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "O11DMIV2W",
+      "identity": null
+    },
+    {
+      "name": "Lian Li LANCOOL 217 INF, ikkunallinen miditornikotelo, musta",
+      "price_cents": 12490,
+      "url": "https://www.jimms.fi/fi/Product/Show/214229/g99-lan217infx-00/lian-li-lancool-217-inf-ikkunallinen-miditornikotelo-musta",
+      "external_id": "214229",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G99.LAN217INFX.00",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design North XL - Charcoal Black TG Dark, ikkunallinen miditornikotelo, musta",
+      "price_cents": 19190,
+      "url": "https://www.jimms.fi/fi/Product/Show/201058/fd-c-nor1x-02/fractal-design-north-xl-charcoal-black-tg-dark-ikkunallinen-miditornikotelo-musta",
+      "external_id": "201058",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-NOR1X-02",
+      "identity": null
+    },
+    {
+      "name": "Lian Li LANCOOL 207, ikkunallinen miditornikotelo, musta",
+      "price_cents": 9490,
+      "url": "https://www.jimms.fi/fi/Product/Show/206505/lancool-207rx/lian-li-lancool-207-ikkunallinen-miditornikotelo-musta",
+      "external_id": "206505",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "LANCOOL-207RX",
+      "identity": null
+    },
+    {
+      "name": "Phanteks Eclipse G400A, ikkunallinen miditornikotelo, musta",
+      "price_cents": 8990,
+      "url": "https://www.jimms.fi/fi/Product/Show/207398/ph-ec400ga_dbk01/phanteks-eclipse-g400a-ikkunallinen-miditornikotelo-musta",
+      "external_id": "207398",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-EC400GA_DBK01",
+      "identity": null
+    },
+    {
+      "name": "SilverStone FLP02W, retro miditornikotelo, valkoinen",
+      "price_cents": 22990,
+      "url": "https://www.jimms.fi/fi/Product/Show/212813/sst-flp02w/silverstone-flp02w-retro-miditornikotelo-valkoinen",
+      "external_id": "212813",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-FLP02W",
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11 Vision Compact, ikkunallinen miditornikotelo, musta",
+      "price_cents": 10490,
+      "url": "https://www.jimms.fi/fi/Product/Show/206643/o11vpx/lian-li-o11-vision-compact-ikkunallinen-miditornikotelo-musta",
+      "external_id": "206643",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "O11VPX",
+      "identity": null
+    },
+    {
+      "name": "Phanteks XT Pro - Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 5490,
+      "url": "https://www.jimms.fi/fi/Product/Show/198349/ph-xt523p1_bk01/phanteks-xt-pro-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "198349",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-XT523P1_BK01",
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11 Vision Compact, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 10990,
+      "url": "https://www.jimms.fi/fi/Product/Show/206644/o11vpw/lian-li-o11-vision-compact-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "206644",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "O11VPW",
+      "identity": null
+    },
+    {
+      "name": "Chieftec Elox AS-01B-OP, tornikotelo, musta",
+      "price_cents": 3990,
+      "url": "https://www.jimms.fi/fi/Product/Show/209921/as-01b-op/chieftec-elox-as-01b-op-tornikotelo-musta",
+      "external_id": "209921",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AS-01B-OP",
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11 Dynamic Mini V2 Flow, ikkunallinen miditornikotelo, musta",
+      "price_cents": 11890,
+      "url": "https://www.jimms.fi/fi/Product/Show/212574/o11dmiv2fx/lian-li-o11-dynamic-mini-v2-flow-ikkunallinen-miditornikotelo-musta",
+      "external_id": "212574",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "O11DMIV2FX",
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": null,
+  "run_id": "3e2d8ec4660b4ecbb6e8ce0011f91a90",
+  "item_count": 24
+}

@@ -1,0 +1,223 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Virtalaehde?pn=18",
+  "fetched_at": "2026-12-09T07:29:08+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/2f4786ee654b617d8fae0fee29e60681818bb2fd0af3063e69620a1001284008.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "LC Power Integrator Series LC400SIV2.31 - power supply - 400 Watt Virtalähde - 400 Watt - 140 mm - ATX 2.31 - 80 Plus Valkoinen sertifioitu",
+      "price_cents": 5049,
+      "url": "https://www.proshop.fi/Virtalaehde/LC-Power-Integrator-Series-LC400SIV231-power-supply-400-Watt-Virtalaehde-400-Watt-140-mm-ATX-231-80-Plus-Valkoinen-sertifioitu/3416260",
+      "external_id": "3416260",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "LevelOne GE PoE-Injektor Adapter POI-2012 15.4W Virtalähde - 80 Plus",
+      "price_cents": 2378,
+      "url": "https://www.proshop.fi/Virtalaehde/LevelOne-GE-PoE-Injektor-Adapter-POI-2012-154W-Virtalaehde-80-Plus/2831354",
+      "external_id": "2831354",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI MEG Ai1300P PCIE5 Virtalähde - 1300 Watt - 120 mm - ATX 3.1 - 80 Plus Platina sertifioitu",
+      "price_cents": 43532,
+      "url": "https://www.proshop.fi/Virtalaehde/MSI-MEG-Ai1300P-PCIE5-Virtalaehde-1300-Watt-120-mm-ATX-31-80-Plus-Platina-sertifioitu/3122999",
+      "external_id": "3122999",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake ToughPower GF2 ARGB TTP-650AH3FSG-A Virtalähde - 650 Watt - 140 mm - 80 Plus Kulta sertifioitu",
+      "price_cents": 11331,
+      "url": "https://www.proshop.fi/Virtalaehde/Thermaltake-ToughPower-GF2-ARGB-TTP-650AH3FSG-A-Virtalaehde-650-Watt-140-mm-80-Plus-Kulta-sertifioitu/2973792",
+      "external_id": "2973792",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Shelly Pro 4CB Virtalähde - 80 Plus",
+      "price_cents": 17289,
+      "url": "https://www.proshop.fi/Virtalaehde/Shelly-Pro-4CB-Virtalaehde-80-Plus/3504866",
+      "external_id": "3504866",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Shelly Pro 3CB Virtalähde - 80 Plus",
+      "price_cents": 13153,
+      "url": "https://www.proshop.fi/Virtalaehde/Shelly-Pro-3CB-Virtalaehde-80-Plus/3504863",
+      "external_id": "3504863",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright TB S - Virtalähde - 550 Watt - 140 mm - ATX 3.0 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 4681,
+      "url": "https://www.proshop.fi/Virtalaehde/Thermalright-TB-S-Virtalaehde-550-Watt-140-mm-ATX-30-80-Plus-Pronssi-sertifioitu/3218495",
+      "external_id": "3218495",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake ÄLYKÄS Virtalähde - 650 Watt - 80 Plus Pronssi sertifioitu",
+      "price_cents": 6519,
+      "url": "https://www.proshop.fi/Virtalaehde/Thermaltake-AeLYKAeS-Virtalaehde-650-Watt-80-Plus-Pronssi-sertifioitu/2874587",
+      "external_id": "2874587",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS TUF Gaming 850W Gold EVO White Virtalähde - 850 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 13754,
+      "url": "https://www.proshop.fi/Virtalaehde/ASUS-TUF-Gaming-850W-Gold-EVO-White-Virtalaehde-850-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3523421",
+      "external_id": "3523421",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI MAG A650BNL Virtalähde - 650 Watt - 120 mm - 80 Plus Pronssi sertifioitu",
+      "price_cents": 8764,
+      "url": "https://www.proshop.fi/Virtalaehde/MSI-MAG-A650BNL-Virtalaehde-650-Watt-120-mm-80-Plus-Pronssi-sertifioitu/3394801",
+      "external_id": "3394801",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec VALUE Series APB-600B8 600W power supply unit Virtalähde - 600 Watt - 120 mm - 80 Plus Valkoinen sertifioitu",
+      "price_cents": 4946,
+      "url": "https://www.proshop.fi/Virtalaehde/Chieftec-VALUE-Series-APB-600B8-600W-power-supply-unit-Virtalaehde-600-Watt-120-mm-80-Plus-Valkoinen-sertifioitu/3190883",
+      "external_id": "3190883",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI MPG A850GF Virtalähde - 850 Watt - 140 mm - 80 Plus Kulta sertifioitu",
+      "price_cents": 15939,
+      "url": "https://www.proshop.fi/Virtalaehde/MSI-MPG-A850GF-Virtalaehde-850-Watt-140-mm-80-Plus-Kulta-sertifioitu/2876564",
+      "external_id": "2876564",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI MAG A750GL PCIE5 Virtalähde - 750 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 13099,
+      "url": "https://www.proshop.fi/Virtalaehde/MSI-MAG-A750GL-PCIE5-Virtalaehde-750-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3191305",
+      "external_id": "3191305",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASRock CL-850G Virtalähde - 850 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 9105,
+      "url": "https://www.proshop.fi/Virtalaehde/ASRock-CL-850G-Virtalaehde-850-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3332125",
+      "external_id": "3332125",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair CX750 White (2026) Virtalähde - 750 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 8529,
+      "url": "https://www.proshop.fi/Virtalaehde/Corsair-CX750-White-2026-Virtalaehde-750-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3519663",
+      "external_id": "3519663",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li RB 750W Virtalähde - 750 Watt - 135 mm - ATX 3.1 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 7900,
+      "url": "https://www.proshop.fi/Virtalaehde/Lian-Li-RB-750W-Virtalaehde-750-Watt-135-mm-ATX-31-80-Plus-Pronssi-sertifioitu/3413770",
+      "external_id": "3413770",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Datalogic - charging dock Virtalähde - 80 Plus",
+      "price_cents": 3586,
+      "url": "https://www.proshop.fi/Virtalaehde/Datalogic-charging-dock-Virtalaehde-80-Plus/3349783",
+      "external_id": "3349783",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "FSP Hexa 85+ Pro 450 Virtalähde - 450 Watt - ATX 2.5 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 7328,
+      "url": "https://www.proshop.fi/Virtalaehde/FSP-Hexa-85-Pro-450-Virtalaehde-450-Watt-ATX-25-80-Plus-Pronssi-sertifioitu/2918045",
+      "external_id": "2918045",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li RS1000G With Hub Virtalähde - 1000 Watt - 135 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 15049,
+      "url": "https://www.proshop.fi/Virtalaehde/Lian-Li-RS1000G-With-Hub-Virtalaehde-1000-Watt-135-mm-ATX-31-80-Plus-Kulta-sertifioitu/3438331",
+      "external_id": "3438331",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DIGITUS Professional Virtalähde - 95 Watt - 80 Plus",
+      "price_cents": 15299,
+      "url": "https://www.proshop.fi/Virtalaehde/DIGITUS-Professional-Virtalaehde-95-Watt-80-Plus/2678902",
+      "external_id": "2678902",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Logitech Camera PWR ADAPTER EMEA Virtalähde - 80 Plus",
+      "price_cents": 3055,
+      "url": "https://www.proshop.fi/Virtalaehde/Logitech-Camera-PWR-ADAPTER-EMEA-Virtalaehde-80-Plus/2857797",
+      "external_id": "2857797",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Seasonic CORE GX-850 Virtalähde - 850 Watt - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 13208,
+      "url": "https://www.proshop.fi/Virtalaehde/Seasonic-CORE-GX-850-Virtalaehde-850-Watt-ATX-31-80-Plus-Kulta-sertifioitu/3510884",
+      "external_id": "3510884",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Brother PA-BT-500 - tulostimen akku Virtalähde - 80 Plus",
+      "price_cents": 5124,
+      "url": "https://www.proshop.fi/Virtalaehde/Brother-PA-BT-500-tulostimen-akku-Virtalaehde-80-Plus/2321764",
+      "external_id": "2321764",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 18,
+  "site_total_products": 1272,
+  "run_id": "0f04914d4b164b7ebb85a48a0b7048c4",
+  "item_count": 23
+}

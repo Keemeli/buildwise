@@ -1,0 +1,223 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Virtalaehde?pn=8",
+  "fetched_at": "2026-12-09T07:19:03+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/a0aae7ff7a5958ae54bb03096212e6f37a2d4465044af5538617bdc0c642df77.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "ASUS Prime 650W Bronze Virtalähde - 650 Watt - 120 mm - ATX 2.53 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 6538,
+      "url": "https://www.proshop.fi/Virtalaehde/ASUS-Prime-650W-Bronze-Virtalaehde-650-Watt-120-mm-ATX-253-80-Plus-Pronssi-sertifioitu/3404679",
+      "external_id": "3404679",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE UD850GM PG5W Virtalähde - 850 Watt - 120 mm - ATX 3.0 - 80 Plus Kulta sertifioitu",
+      "price_cents": 16203,
+      "url": "https://www.proshop.fi/Virtalaehde/GIGABYTE-UD850GM-PG5W-Virtalaehde-850-Watt-120-mm-ATX-30-80-Plus-Kulta-sertifioitu/3246811",
+      "external_id": "3246811",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS TUF GAMING 1200G Virtalähde - 1200 Watt - 135 mm - ATX 3.0 - 80 Plus Kulta sertifioitu",
+      "price_cents": 18454,
+      "url": "https://www.proshop.fi/Virtalaehde/ASUS-TUF-GAMING-1200G-Virtalaehde-1200-Watt-135-mm-ATX-30-80-Plus-Kulta-sertifioitu/3222509",
+      "external_id": "3222509",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Gembird CCC-PSUBRONZE-650W - power supply - 650 Watt Virtalähde - 650 Watt - 120 mm - 80 Plus Pronssi sertifioitu",
+      "price_cents": 4775,
+      "url": "https://www.proshop.fi/Virtalaehde/Gembird-CCC-PSUBRONZE-650W-power-supply-650-Watt-Virtalaehde-650-Watt-120-mm-80-Plus-Pronssi-sertifioitu/3395880",
+      "external_id": "3395880",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASRock PG-1600G Virtalähde - 1600 Watt - 135 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 33399,
+      "url": "https://www.proshop.fi/Virtalaehde/ASRock-PG-1600G-Virtalaehde-1600-Watt-135-mm-ATX-31-80-Plus-Kulta-sertifioitu/3332131",
+      "external_id": "3332131",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SilverStone SST-GM1000-2UG V2 - U2 Virtalähde - 80 Plus",
+      "price_cents": 97821,
+      "url": "https://www.proshop.fi/Virtalaehde/SilverStone-SST-GM1000-2UG-V2-U2-Virtalaehde-80-Plus/3509305",
+      "external_id": "3509305",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li SP750 V2 (White) Virtalähde - 750 Watt - 92 mm - 80 Plus Kulta sertifioitu",
+      "price_cents": 14149,
+      "url": "https://www.proshop.fi/Virtalaehde/Lian-Li-SP750-V2-White-Virtalaehde-750-Watt-92-mm-80-Plus-Kulta-sertifioitu/3413776",
+      "external_id": "3413776",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE P550SS Virtalähde - 550 Watt - 120 mm - ATX 3.0 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 5986,
+      "url": "https://www.proshop.fi/Virtalaehde/GIGABYTE-P550SS-Virtalaehde-550-Watt-120-mm-ATX-30-80-Plus-Pronssi-sertifioitu/3312327",
+      "external_id": "3312327",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS TUF GAMING Bronze 650 EVO 2026 Virtalähde - 650 Watt - 120 mm - ATX 3.1 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 7300,
+      "url": "https://www.proshop.fi/Virtalaehde/ASUS-TUF-GAMING-Bronze-650-EVO-2026-Virtalaehde-650-Watt-120-mm-ATX-31-80-Plus-Pronssi-sertifioitu/3436885",
+      "external_id": "3436885",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li SX1000P (White) Virtalähde - 1000 Watt - 120 mm - ATX 3.1 - 80 Plus Platina sertifioitu",
+      "price_cents": 15890,
+      "url": "https://www.proshop.fi/Virtalaehde/Lian-Li-SX1000P-White-Virtalaehde-1000-Watt-120-mm-ATX-31-80-Plus-Platina-sertifioitu/3425021",
+      "external_id": "3425021",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP ADPTR 120W S-3P PFC Slim 4.5mm Virtalähde - 80 Plus",
+      "price_cents": 5898,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-ADPTR-120W-S-3P-PFC-Slim-45mm-Virtalaehde-80-Plus/2545851",
+      "external_id": "2545851",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Sharkoon Rebel P20 Virtalähde - 1000 Watt - 120 mm - 80 Plus Not certified",
+      "price_cents": 15516,
+      "url": "https://www.proshop.fi/Virtalaehde/Sharkoon-Rebel-P20-Virtalaehde-1000-Watt-120-mm-80-Plus-Not-certified/3484665",
+      "external_id": "3484665",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Shelly Pro 1CB Virtalähde - 80 Plus",
+      "price_cents": 9942,
+      "url": "https://www.proshop.fi/Virtalaehde/Shelly-Pro-1CB-Virtalaehde-80-Plus/3501826",
+      "external_id": "3501826",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Phanteks AMP PH-P1200GH Virtalähde - 1200 Watt - 120 mm - ATX 3.1 - 80 Plus Platina sertifioitu",
+      "price_cents": 21469,
+      "url": "https://www.proshop.fi/Virtalaehde/Phanteks-AMP-PH-P1200GH-Virtalaehde-1200-Watt-120-mm-ATX-31-80-Plus-Platina-sertifioitu/3413706",
+      "external_id": "3413706",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Enermax MAXPRO IV Power supply - 550 Watt - 120 mm - ATX - 80 Plus Yes Virtalähde - 550 Watt - 120 mm - 80 Plus Kyllä",
+      "price_cents": 5113,
+      "url": "https://www.proshop.fi/Virtalaehde/Enermax-MAXPRO-IV-Power-supply-550-Watt-120-mm-ATX-80-Plus-Yes-Virtalaehde-550-Watt-120-mm-80-Plus-Kyllae/3359887",
+      "external_id": "3359887",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Nordic Quality Power 5-way socket grounded (D) 5m Virtalähde - 80 Plus",
+      "price_cents": 1642,
+      "url": "https://www.proshop.fi/Virtalaehde/Nordic-Quality-Power-5-way-socket-grounded-D-5m-Virtalaehde-80-Plus/2878821",
+      "external_id": "2878821",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo ThinkPad Slim 135W AC -sovitin (DK) Virtalähde - 80 Plus",
+      "price_cents": 6732,
+      "url": "https://www.proshop.fi/Virtalaehde/Lenovo-ThinkPad-Slim-135W-AC-sovitin-DK-Virtalaehde-80-Plus/2823250",
+      "external_id": "2823250",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair CX550 Virtalähde - 550 Watt - 120 mm - ATX 2.4 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 6290,
+      "url": "https://www.proshop.fi/Virtalaehde/Corsair-CX550-Virtalaehde-550-Watt-120-mm-ATX-24-80-Plus-Pronssi-sertifioitu/3199879",
+      "external_id": "3199879",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec VEGA Series PPG-850-S Virtalähde - 850 Watt - 135 mm - 80 Plus Kulta sertifioitu",
+      "price_cents": 8718,
+      "url": "https://www.proshop.fi/Virtalaehde/Chieftec-VEGA-Series-PPG-850-S-Virtalaehde-850-Watt-135-mm-80-Plus-Kulta-sertifioitu/3349205",
+      "external_id": "3349205",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DIGITUS - power supply - 24 V step-shape ultra-slim class II - 15 watt Virtalähde - 15 Watt - 80 Plus",
+      "price_cents": 1595,
+      "url": "https://www.proshop.fi/Virtalaehde/DIGITUS-power-supply-24-V-step-shape-ultra-slim-class-II-15-watt-Virtalaehde-15-Watt-80-Plus/3525023",
+      "external_id": "3525023",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! PURE POWER 13 M Virtalähde - 1200 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 18523,
+      "url": "https://www.proshop.fi/Virtalaehde/be-quiet-PURE-POWER-13-M-Virtalaehde-1200-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3440325",
+      "external_id": "3440325",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS TUF GAMING Platinum 1000P Virtalähde - 1000 Watt - 135 mm - ATX 3.1 - 80 Plus Platina sertifioitu",
+      "price_cents": 26559,
+      "url": "https://www.proshop.fi/Virtalaehde/ASUS-TUF-GAMING-Platinum-1000P-Virtalaehde-1000-Watt-135-mm-ATX-31-80-Plus-Platina-sertifioitu/3483695",
+      "external_id": "3483695",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG Strix 850W Platinum Virtalähde - 850 Watt - 135 mm - ATX 3.1 - 80 Plus Platina sertifioitu",
+      "price_cents": 19157,
+      "url": "https://www.proshop.fi/Virtalaehde/ASUS-ROG-Strix-850W-Platinum-Virtalaehde-850-Watt-135-mm-ATX-31-80-Plus-Platina-sertifioitu/3317023",
+      "external_id": "3317023",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 8,
+  "site_total_products": 1272,
+  "run_id": "0f04914d4b164b7ebb85a48a0b7048c4",
+  "item_count": 23
+}

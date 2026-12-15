@@ -25,6 +25,7 @@ class ProshopAdapter:
         category_paths={
             'gpu': '/Naeytoenohjaimet',
             'cpu': '/CPU',
+            'cooler': '/CPU-jaeaehdytys',
             'motherboard': '/Emolevy',
             # '/Muisti' is a department page that mixes memory with memory cards, notebooks
             # and bags, so the listing is the products' own path, '/RAM' (verified 2026-12-09).

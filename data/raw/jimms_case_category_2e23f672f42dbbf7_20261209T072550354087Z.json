@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00J/komponentit--kotelot?page=14",
+  "fetched_at": "2026-12-09T07:25:50+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/2e23f672f42dbbf7ee3b3a72ab161c620813e125fd121b917de1241eddda8d2e.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Jonsbo N4 White, NAS-kotelo, valkoinen",
+      "price_cents": 10490,
+      "url": "https://www.jimms.fi/fi/Product/Show/203987/n4-white/jonsbo-n4-white-nas-kotelo-valkoinen",
+      "external_id": "203987",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "N4-WHITE",
+      "identity": null
+    },
+    {
+      "name": "SAMA Z60 Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 9490,
+      "url": "https://www.jimms.fi/fi/Product/Show/214469/z60-bkawa4x1-gl/sama-z60-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "214469",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "Z60-BKAWA4X1-GL",
+      "identity": null
+    },
+    {
+      "name": "Hyte Y40 Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 16890,
+      "url": "https://www.jimms.fi/fi/Product/Show/189140/cs-hyte-y40-b/hyte-y40-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "189140",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CS-HYTE-Y40-B",
+      "identity": null
+    },
+    {
+      "name": "Asus Prime AP202 ARGB, ikkunallinen mATX-kotelo, valkoinen",
+      "price_cents": 13190,
+      "url": "https://www.jimms.fi/fi/Product/Show/213235/90dc00p3-b19000/asus-prime-ap202-argb-ikkunallinen-matx-kotelo-valkoinen",
+      "external_id": "213235",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00P3-B19000",
+      "identity": null
+    },
+    {
+      "name": "Aerocool D520A White, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 9290,
+      "url": "https://www.jimms.fi/fi/Product/Show/212114/accm-ds05143-21/aerocool-d520a-white-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "212114",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ACCM-DS05143.21",
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11 Dynamic Mini - Snow Edition, ikkunallinen Mini-ITX/ATX -kotelo, valkoinen",
+      "price_cents": 13690,
+      "url": "https://www.jimms.fi/fi/Product/Show/171120/o11d-mini-s/lian-li-o11-dynamic-mini-snow-edition-ikkunallinen-mini-itx-atx-kotelo-valkoinen",
+      "external_id": "171120",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "O11D-MINI-S",
+      "identity": null
+    },
+    {
+      "name": "SAMA V50 Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 8490,
+      "url": "https://www.jimms.fi/fi/Product/Show/214478/v50-bkada4x1-gl/sama-v50-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "214478",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "V50-BKADA4X1-GL",
+      "identity": null
+    },
+    {
+      "name": "Kolink (Outlet) Observatory HF Mesh ARGB + 650w Regulator Bronze -virtalähde, musta",
+      "price_cents": 7670,
+      "url": "https://www.jimms.fi/fi/Product/Show/220528/pgw-ch-kol-140-bst2/kolink-outlet-observatory-hf-mesh-argb-650w-regulator-bronze-virtalahde-musta",
+      "external_id": "220528",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PGW-CH-KOL-140-BST2",
+      "identity": null
+    },
+    {
+      "name": "Chieftec Atlas BA-30B-OP, tornikotelo, musta",
+      "price_cents": 15490,
+      "url": "https://www.jimms.fi/fi/Product/Show/220203/ba-30b-op/chieftec-atlas-ba-30b-op-tornikotelo-musta",
+      "external_id": "220203",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BA-30B-OP",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Define One Dark TG Light Tint, ikkunallinen miditornikotelo, musta",
+      "price_cents": 18590,
+      "url": "https://www.jimms.fi/fi/Product/Show/218699/fd-c-defoa-02/fractal-design-define-one-dark-tg-light-tint-ikkunallinen-miditornikotelo-musta",
+      "external_id": "218699",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-DEFOA-02",
+      "identity": null
+    },
+    {
+      "name": "TRYX Flova F50 Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 12690,
+      "url": "https://www.jimms.fi/fi/Product/Show/215435/c-f500f-fm1e-g0k/tryx-flova-f50-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "215435",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "C-F500F-FM1E-G0K",
+      "identity": null
+    },
+    {
+      "name": "SilverStone RM23-502-MINI, räkkiasennettava mATX-kotelo, 2U, musta/harmaa",
+      "price_cents": 17990,
+      "url": "https://www.jimms.fi/fi/Product/Show/190103/sst-rm23-502-mini/silverstone-rm23-502-mini-rakkiasennettava-matx-kotelo-2u-musta-harmaa",
+      "external_id": "190103",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-RM23-502-MINI",
+      "identity": null
+    },
+    {
+      "name": "Corsair 3500X, ikkunallinen miditornikotelo, musta",
+      "price_cents": 11190,
+      "url": "https://www.jimms.fi/fi/Product/Show/203998/cc-9011276-ww/corsair-3500x-ikkunallinen-miditornikotelo-musta",
+      "external_id": "203998",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CC-9011276-WW",
+      "identity": null
+    },
+    {
+      "name": "HAVN HS 360, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 19990,
+      "url": "https://www.jimms.fi/fi/Product/Show/219638/hvn-ca-hs360-01/havn-hs-360-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "219638",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "HVN-CA-HS360-01",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Meshify 3 - White TG Light Tint, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 13990,
+      "url": "https://www.jimms.fi/fi/Product/Show/211324/fd-c-mes3a-04/fractal-design-meshify-3-white-tg-light-tint-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "211324",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-MES3A-04",
+      "identity": null
+    },
+    {
+      "name": "Asus ProArt PA602 Wood Edition Retro Brown - Tempered Glass Panel, ikkunallinen miditornikotelo, ruskea",
+      "price_cents": 29990,
+      "url": "https://www.jimms.fi/fi/Product/Show/215830/90dc00j8-b09000/asus-proart-pa602-wood-edition-retro-brown-tempered-glass-panel-ikkunallinen-miditornikotelo-ruskea",
+      "external_id": "215830",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00J8-B09000",
+      "identity": null
+    },
+    {
+      "name": "Corsair iCUE LINK 3500X RGB, ikkunallinen miditornikotelo, musta",
+      "price_cents": 19490,
+      "url": "https://www.jimms.fi/fi/Product/Show/204002/cc-9011280-ww/corsair-icue-link-3500x-rgb-ikkunallinen-miditornikotelo-musta",
+      "external_id": "204002",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CC-9011280-WW",
+      "identity": null
+    },
+    {
+      "name": "SAMA S30 Black, ikkunallinen mATX-kotelo, musta",
+      "price_cents": 5990,
+      "url": "https://www.jimms.fi/fi/Product/Show/214471/s30-bkmpa3x1-gl/sama-s30-black-ikkunallinen-matx-kotelo-musta",
+      "external_id": "214471",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "S30-BKMPA3X1-GL",
+      "identity": null
+    },
+    {
+      "name": "Asus ROG Hyperion GR701, ikkunallinen tornikotelo, musta",
+      "price_cents": 48790,
+      "url": "https://www.jimms.fi/fi/Product/Show/191155/90dc00f0-b39000/asus-rog-hyperion-gr701-ikkunallinen-tornikotelo-musta",
+      "external_id": "191155",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00F0-B39000",
+      "identity": null
+    },
+    {
+      "name": "APNX (Outlet) C1-R Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 9990,
+      "url": "https://www.jimms.fi/fi/Product/Show/213227/c1-r-bk-v1-bst2/apnx-outlet-c1-r-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "213227",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "C1-R-BK-V1-BST2",
+      "identity": null
+    },
+    {
+      "name": "Corsair iCUE LINK 3500X RGB, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 17490,
+      "url": "https://www.jimms.fi/fi/Product/Show/204003/cc-9011281-ww/corsair-icue-link-3500x-rgb-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "204003",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CC-9011281-WW",
+      "identity": null
+    },
+    {
+      "name": "HAVN HS 360 VGPU, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 27990,
+      "url": "https://www.jimms.fi/fi/Product/Show/219640/hvn-ca-hs360-03/havn-hs-360-vgpu-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "219640",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "HVN-CA-HS360-03",
+      "identity": null
+    },
+    {
+      "name": "Phanteks Enthoo Elite Server -täystornikotelo, musta",
+      "price_cents": 39990,
+      "url": "https://www.jimms.fi/fi/Product/Show/218023/ph-es916e_bk02/phanteks-enthoo-elite-server-taystornikotelo-musta",
+      "external_id": "218023",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-ES916E_BK02",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design MOOD - Black, Mini-ITX -kotelo, musta",
+      "price_cents": 14990,
+      "url": "https://www.jimms.fi/fi/Product/Show/203624/fd-c-mod1n-02/fractal-design-mood-black-mini-itx-kotelo-musta",
+      "external_id": "203624",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-MOD1N-02",
+      "identity": null
+    }
+  ],
+  "page": 14,
+  "site_total_products": null,
+  "run_id": "3e2d8ec4660b4ecbb6e8ce0011f91a90",
+  "item_count": 24
+}

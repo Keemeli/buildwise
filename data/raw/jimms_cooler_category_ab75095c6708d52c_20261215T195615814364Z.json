@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "cooler",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-059/jaahdytys-ja-erikoistuotteet--jaahdytyssiilit--prosessori?page=8",
+  "fetched_at": "2026-12-15T19:56:15+00:00",
+  "raw_html": "raw/html/jimms/2026-12-15/ab75095c6708d52cfcdb7cd5d60ff51210a5174988f20007407e4a2b21605898.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Jonsbo CR-1400 EVO ARGB Black -prosessorijäähdytin",
+      "price_cents": 2390,
+      "url": "https://www.jimms.fi/fi/Product/Show/197024/cr-1400-evo-argb/jonsbo-cr-1400-evo-argb-black-prosessorijaahdytin",
+      "external_id": "197024",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CR-1400-EVO-ARGB",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo CR-1000 EVO Standard -prosessorijäähdytin",
+      "price_cents": 2290,
+      "url": "https://www.jimms.fi/fi/Product/Show/197047/cr-1000-evo/jonsbo-cr-1000-evo-standard-prosessorijaahdytin",
+      "external_id": "197047",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CR-1000-EVO",
+      "identity": null
+    },
+    {
+      "name": "Akasa Matalaprofiilinen prosessorijäähdytin, 29,9mm, Intel, push-pin, musta/hopea",
+      "price_cents": 2290,
+      "url": "https://www.jimms.fi/fi/Product/Show/187318/ak-cc6602hp01/akasa-matalaprofiilinen-prosessorijaahdytin-29-9mm-intel-push-pin-musta-hopea",
+      "external_id": "187318",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CC6602HP01",
+      "identity": null
+    },
+    {
+      "name": "Akasa Vegas Chroma iLG, matalaprofiilinen prosessorijäähdytin, 29,9mm, ARGB, Intel, musta",
+      "price_cents": 2690,
+      "url": "https://www.jimms.fi/fi/Product/Show/195297/ak-cc6615bp01/akasa-vegas-chroma-ilg-matalaprofiilinen-prosessorijaahdytin-29-9mm-argb-intel-musta",
+      "external_id": "195297",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CC6615BP01",
+      "identity": null
+    },
+    {
+      "name": "SilverStone AR10-1700 -prosessorijäähdytin",
+      "price_cents": 4990,
+      "url": "https://www.jimms.fi/fi/Product/Show/203792/sst-ar10-1700/silverstone-ar10-1700-prosessorijaahdytin",
+      "external_id": "203792",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-AR10-1700",
+      "identity": null
+    },
+    {
+      "name": "SilverStone AR12-TUF, ARGB -prosessorijäähdytin",
+      "price_cents": 3690,
+      "url": "https://www.jimms.fi/fi/Product/Show/183418/sst-ar12-tuf/silverstone-ar12-tuf-argb-prosessorijaahdytin",
+      "external_id": "183418",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-AR12-TUF",
+      "identity": null
+    },
+    {
+      "name": "SilverStone AR09-AM4 -prosessorijäähdytin, 2U",
+      "price_cents": 4190,
+      "url": "https://www.jimms.fi/fi/Product/Show/186547/sst-ar09-am4/silverstone-ar09-am4-prosessorijaahdytin-2u",
+      "external_id": "186547",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-AR09-AM4",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo CR-1400 EVO ARGB White -prosessorijäähdytin",
+      "price_cents": 2390,
+      "url": "https://www.jimms.fi/fi/Product/Show/197051/cr-1400-evo-argb-white/jonsbo-cr-1400-evo-argb-white-prosessorijaahdytin",
+      "external_id": "197051",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CR-1400-EVO-ARGB-WHITE",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo CR-1000 V2 PRO Color White -prosessorijäähdytin",
+      "price_cents": 2490,
+      "url": "https://www.jimms.fi/fi/Product/Show/200847/cr-1000-v2-pro-color-white/jonsbo-cr-1000-v2-pro-color-white-prosessorijaahdytin",
+      "external_id": "200847",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CR-1000-V2-PRO-COLOR-WHITE",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo CR-1000 V2 PRO ARGB -prosessorijäähdytin",
+      "price_cents": 2690,
+      "url": "https://www.jimms.fi/fi/Product/Show/200848/cr-1000-v2-pro-argb/jonsbo-cr-1000-v2-pro-argb-prosessorijaahdytin",
+      "external_id": "200848",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CR-1000-V2-PRO-ARGB",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo CR-1400 EVO Color Black -prosessorijäähdytin",
+      "price_cents": 2290,
+      "url": "https://www.jimms.fi/fi/Product/Show/196988/cr-1400-evo-color/jonsbo-cr-1400-evo-color-black-prosessorijaahdytin",
+      "external_id": "196988",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CR-1400-EVO-COLOR",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo CR-1000 V2 PRO Color -prosessorijäähdytin",
+      "price_cents": 2490,
+      "url": "https://www.jimms.fi/fi/Product/Show/200846/cr-1000-v2-pro-color-black/jonsbo-cr-1000-v2-pro-color-prosessorijaahdytin",
+      "external_id": "200846",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CR-1000-V2-PRO-COLOR-BLACK",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE02-1700S -prosessorijäähdytin, 2U",
+      "price_cents": 7990,
+      "url": "https://www.jimms.fi/fi/Product/Show/205602/sst-xe02-1700s/silverstone-xe02-1700s-prosessorijaahdytin-2u",
+      "external_id": "205602",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE02-1700S",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE02-SP5B -prosessorijäähdytin, 2U",
+      "price_cents": 9990,
+      "url": "https://www.jimms.fi/fi/Product/Show/205606/sst-xe02-sp5b/silverstone-xe02-sp5b-prosessorijaahdytin-2u",
+      "external_id": "205606",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE02-SP5B",
+      "identity": null
+    },
+    {
+      "name": "SilverStone Argon V140 ARGB -prosessorijäähdytin",
+      "price_cents": 5490,
+      "url": "https://www.jimms.fi/fi/Product/Show/197317/sst-arv140-argb/silverstone-argon-v140-argb-prosessorijaahdytin",
+      "external_id": "197317",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-ARV140-ARGB",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE02-4677B -prosessorijäähdytin, 2U",
+      "price_cents": 9990,
+      "url": "https://www.jimms.fi/fi/Product/Show/205605/sst-xe02-4677b/silverstone-xe02-4677b-prosessorijaahdytin-2u",
+      "external_id": "205605",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE02-4677B",
+      "identity": null
+    },
+    {
+      "name": "Akasa Matalaprofiilinen prosessorijäähdytin, 26,9mm, Intel, hopea/musta",
+      "price_cents": 2290,
+      "url": "https://www.jimms.fi/fi/Product/Show/195296/ak-cc6610ep01/akasa-matalaprofiilinen-prosessorijaahdytin-26-9mm-intel-hopea-musta",
+      "external_id": "195296",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CC6610EP01",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE04-2066 -prosessorijäähdytin, 4U",
+      "price_cents": 8990,
+      "url": "https://www.jimms.fi/fi/Product/Show/183442/sst-xe04-2066/silverstone-xe04-2066-prosessorijaahdytin-4u",
+      "external_id": "183442",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE04-2066",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE04-SP3B -prosessorijäähdytin, 4U, musta",
+      "price_cents": 10190,
+      "url": "https://www.jimms.fi/fi/Product/Show/202386/sst-xe04-sp3b/silverstone-xe04-sp3b-prosessorijaahdytin-4u-musta",
+      "external_id": "202386",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE04-SP3B",
+      "identity": null
+    },
+    {
+      "name": "SilverStone AR01-V2 Argon 120mm PWM jäähdytyssiili",
+      "price_cents": 3700,
+      "url": "https://www.jimms.fi/fi/Product/Show/130694/sst-ar01-v2/silverstone-ar01-v2-argon-120mm-pwm-jaahdytyssiili",
+      "external_id": "130694",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-AR01-V2",
+      "identity": null
+    },
+    {
+      "name": "SilverStone AR09-1700 -prosessorijäähdytin, 2U",
+      "price_cents": 4990,
+      "url": "https://www.jimms.fi/fi/Product/Show/190327/sst-ar09-1700/silverstone-ar09-1700-prosessorijaahdytin-2u",
+      "external_id": "190327",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-AR09-1700",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE04-SP5 -prosessorijäähdytin",
+      "price_cents": 14990,
+      "url": "https://www.jimms.fi/fi/Product/Show/195515/sst-xe04-sp5/silverstone-xe04-sp5-prosessorijaahdytin",
+      "external_id": "195515",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE04-SP5",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE02-3647NB -prosessorijäähdytin, 2U",
+      "price_cents": 6990,
+      "url": "https://www.jimms.fi/fi/Product/Show/205603/sst-xe02-3647nb/silverstone-xe02-3647nb-prosessorijaahdytin-2u",
+      "external_id": "205603",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE02-3647NB",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE04-SP3 -prosessorijäähdytin, 4U, hopea/musta",
+      "price_cents": 9300,
+      "url": "https://www.jimms.fi/fi/Product/Show/183446/sst-xe04-sp3/silverstone-xe04-sp3-prosessorijaahdytin-4u-hopea-musta",
+      "external_id": "183446",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE04-SP3",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE04-4677V -prosessorijäähdytin",
+      "price_cents": 14990,
+      "url": "https://www.jimms.fi/fi/Product/Show/195514/sst-xe04-4677v/silverstone-xe04-4677v-prosessorijaahdytin",
+      "external_id": "195514",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE04-4677V",
+      "identity": null
+    }
+  ],
+  "page": 8,
+  "site_total_products": null,
+  "run_id": "6dc06e69fb384504b58a8e0430d9dcb6",
+  "item_count": 25
+}

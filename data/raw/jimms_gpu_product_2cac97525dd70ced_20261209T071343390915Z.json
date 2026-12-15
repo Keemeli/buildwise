@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "gpu",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/210470/dual-rtx5060ti-o16g/asus-geforce-rtx-5060-ti-dual-oc-edition-naytonohjain-16gb-gddr7",
+  "fetched_at": "2026-12-09T07:13:43+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/2cac97525dd70ced56bdba9f7ebaf9156e92c0888ace0ffbb7ff771d9c3e2276.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Asus GeForce RTX 5060 Ti DUAL - OC Edition -näytönohjain, 16GB GDDR7",
+      "price_cents": 78990,
+      "url": "https://www.jimms.fi/fi/Product/Show/210470/dual-rtx5060ti-o16g/asus-geforce-rtx-5060-ti-dual-oc-edition-naytonohjain-16gb-gddr7",
+      "external_id": "210470",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "DUAL-RTX5060TI-O16G",
+      "identity": {
+        "gtin": "04711387994306",
+        "manufacturer_part_number": "DUAL-RTX5060TI-O16G",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4711387994306",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04711387994306",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "DUAL-RTX5060TI-O16G",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "DUAL-RTX5060TI-O16G",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "f633c26f51ee4541a7081de2722b48b3",
+  "item_count": 1
+}

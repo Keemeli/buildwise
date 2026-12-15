@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/RAM?pn=62",
+  "fetched_at": "2026-12-09T07:28:17+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/de2a046e4942588c55d6b735d21220c44eb932c331724373340e19c8fc912f5f.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Lexar ARES RGB DDR5-6800 - 32GB - CL34 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Musta RGB",
+      "price_cents": 68700,
+      "url": "https://www.proshop.fi/RAM/Lexar-ARES-RGB-DDR5-6800-32GB-CL34-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Musta-RGB/3313903",
+      "external_id": "3313903",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade RGB DDR5-8400 - 24GB - CUDIMM Intelille - CL40 - Single Channel (1 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 75162,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-RGB-DDR5-8400-24GB-CUDIMM-Intelille-CL40-Single-Channel-1-pcs-Intel-XMP-Musta-RGB/3319624",
+      "external_id": "3319624",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade RGB DDR5-6400 - 32GB - CL32 - Single Channel (1 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 102520,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-RGB-DDR5-6400-32GB-CL32-Single-Channel-1-pcs-Intel-XMP-Musta-RGB/3218140",
+      "external_id": "3218140",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade RGB DDR5-8000 - 32GB - CL38 - Dual Channel (2 pcs) - Intel XMP - Valkoinen RGB",
+      "price_cents": 109400,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-RGB-DDR5-8000-32GB-CL38-Dual-Channel-2-pcs-Intel-XMP-Valkoinen-RGB/3206134",
+      "external_id": "3206134",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP - DDR4 - module - 8 GB - DIMM 288-pin - 3200 MHz / PC4-25600 - registered",
+      "price_cents": 36579,
+      "url": "https://www.proshop.fi/RAM/QNAP-DDR4-module-8-GB-DIMM-288-pin-3200-MHz-PC4-25600-registered/3407229",
+      "external_id": "3407229",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP - DDR4 - module - 16 GB - DIMM 288-pin - 3200 MHz / PC4-25600 - registered",
+      "price_cents": 54880,
+      "url": "https://www.proshop.fi/RAM/QNAP-DDR4-module-16-GB-DIMM-288-pin-3200-MHz-PC4-25600-registered/3407231",
+      "external_id": "3407231",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade DDR5-8000 - 48GB - CL38 - Dual Channel (2 pcs) - Intel XMP - Hopea",
+      "price_cents": 157490,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-DDR5-8000-48GB-CL38-Dual-Channel-2-pcs-Intel-XMP-Hopea/3384346",
+      "external_id": "3384346",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston Server Premier DDR4-3200 Puskuroimaton/ECC - 32GB - CL22 - Single Channel (1 pcs) - Vihreä",
+      "price_cents": 77460,
+      "url": "https://www.proshop.fi/RAM/Kingston-Server-Premier-DDR4-3200-PuskuroimatonECC-32GB-CL22-Single-Channel-1-pcs-Vihreae/3356187",
+      "external_id": "3356187",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast RGB DDR5-5200 - 32GB - CL40 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Musta RGB",
+      "price_cents": 76600,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-RGB-DDR5-5200-32GB-CL40-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Musta-RGB/3379459",
+      "external_id": "3379459",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB DDR5-600 - 16GB - CL38 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Valkoinen RGB",
+      "price_cents": 35157,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-DDR5-600-16GB-CL38-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Valkoinen-RGB/3522300",
+      "external_id": "3522300",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB DDR5-5600 - 128GB - CL40 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Valkoinen RGB",
+      "price_cents": 375345,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-DDR5-5600-128GB-CL40-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Valkoinen-RGB/3548716",
+      "external_id": "3548716",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance LPX DDR4-2666 - 16GB - CL16 - Single Channel (1 pcs) - Intel XMP - Musta",
+      "price_cents": 27428,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-LPX-DDR4-2666-16GB-CL16-Single-Channel-1-pcs-Intel-XMP-Musta/2531421",
+      "external_id": "2531421",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast RGB DDR5-5600 - 32GB - CL40 - Single Channel (1 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 80400,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-RGB-DDR5-5600-32GB-CL40-Single-Channel-1-pcs-Intel-XMP-Musta-RGB/3074404",
+      "external_id": "3074404",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston ValueRAM Clocked (CUDIMM) DDR5-6400 - 32GB - CUDIMM - CL52 - Single Channel (1 pcs) - Vihreä",
+      "price_cents": 98493,
+      "url": "https://www.proshop.fi/RAM/Kingston-ValueRAM-Clocked-CUDIMM-DDR5-6400-32GB-CUDIMM-CL52-Single-Channel-1-pcs-Vihreae/3336392",
+      "external_id": "3336392",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Crucial Micron - DDR5 - module - 64 GB - DIMM 288-pin / PC5-25600 - registered",
+      "price_cents": 369665,
+      "url": "https://www.proshop.fi/RAM/Crucial-Micron-DDR5-module-64-GB-DIMM-288-pin-PC5-25600-registered/3481573",
+      "external_id": "3481573",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance LPX DDR4-2400 - 32GB - CL16 - Dual Channel (2 pcs) - Intel XMP - Musta",
+      "price_cents": 38567,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-LPX-DDR4-2400-32GB-CL16-Dual-Channel-2-pcs-Intel-XMP-Musta/2543199",
+      "external_id": "2543199",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 4 gigatavua DDR3 1600 megahertsin JetRAMia",
+      "price_cents": 14670,
+      "url": "https://www.proshop.fi/RAM/Transcend-4-gigatavua-DDR3-1600-megahertsin-JetRAMia/2289905",
+      "external_id": "2289905",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 4GB DDR3 1333MHz",
+      "price_cents": 14640,
+      "url": "https://www.proshop.fi/RAM/Transcend-4GB-DDR3-1333MHz/2238261",
+      "external_id": "2238261",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend JetRAM - DDR5 - module - 8 GB - DIMM 288-pin - 4800 MHz / PC5-38400 - Puskuroimaton",
+      "price_cents": 19183,
+      "url": "https://www.proshop.fi/RAM/Transcend-JetRAM-DDR5-module-8-GB-DIMM-288-pin-4800-MHz-PC5-38400-Puskuroimaton/3150328",
+      "external_id": "3150328",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend JetRAM - DDR3 - module - 2 GB - DIMM 240-pin - 1333 MHz / PC3-10600 - unbuffered",
+      "price_cents": 12020,
+      "url": "https://www.proshop.fi/RAM/Transcend-JetRAM-DDR3-module-2-GB-DIMM-240-pin-1333-MHz-PC3-10600-unbuffered/3193868",
+      "external_id": "3193868",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend JetRAM",
+      "price_cents": 14895,
+      "url": "https://www.proshop.fi/RAM/Transcend-JetRAM/2870723",
+      "external_id": "2870723",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend JetRAM",
+      "price_cents": 14670,
+      "url": "https://www.proshop.fi/RAM/Transcend-JetRAM/2860019",
+      "external_id": "2860019",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend JetRAM",
+      "price_cents": 14970,
+      "url": "https://www.proshop.fi/RAM/Transcend-JetRAM/2684897",
+      "external_id": "2684897",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "A-Data XPG GAMMIX D35 - DDR4 - kit - 32 GB: 2 x 16 GB - DIMM 288-pin / PC4-25600 - unbuffered",
+      "price_cents": 38200,
+      "url": "https://www.proshop.fi/RAM/A-Data-XPG-GAMMIX-D35-DDR4-kit-32-GB-2-x-16-GB-DIMM-288-pin-PC4-25600-unbuffered/3431888",
+      "external_id": "3431888",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend JetRAM - DDR5 - module - 16 GB - DIMM 288-pin - 5600 MHz / PC5-44800 - unbuffered",
+      "price_cents": 48040,
+      "url": "https://www.proshop.fi/RAM/Transcend-JetRAM-DDR5-module-16-GB-DIMM-288-pin-5600-MHz-PC5-44800-unbuffered/3231737",
+      "external_id": "3231737",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 62,
+  "site_total_products": 1728,
+  "run_id": "04361316d01649c3817657d1692e3369",
+  "item_count": 25
+}

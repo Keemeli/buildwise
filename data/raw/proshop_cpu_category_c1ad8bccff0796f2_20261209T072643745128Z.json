@@ -1,0 +1,169 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "cpu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/CPU?pn=24",
+  "fetched_at": "2026-12-09T07:26:43+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/c1ad8bccff0796f2e0edb114129aad3385b9fd96a4f44886126a9e901ce68bda.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Intel Xeon Platinum 8352S / 2.2 GHz processor - OEM CPU - 32 ydintä - 2.2 GHz - Intel LGA4189 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 655020,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Platinum-8352S-22-GHz-processor-OEM-CPU-32-ydintae-22-GHz-Intel-LGA4189-Bulk-Ilman-jaeaehdytintae/3168195",
+      "external_id": "3168195",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon Platinum 8368Q / 2.6 GHz processor - OEM CPU - 38 ydintä - 2.6 GHz - Intel LGA4189 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 1091150,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Platinum-8368Q-26-GHz-processor-OEM-CPU-38-ydintae-26-GHz-Intel-LGA4189-Bulk-Ilman-jaeaehdytintae/3168197",
+      "external_id": "3168197",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon Hopea 4216 - Tray CPU - 16 ydintä - 2.1 GHz - Intel LGA3647 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 146520,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Hopea-4216-Tray-CPU-16-ydintae-21-GHz-Intel-LGA3647-Bulk-Ilman-jaeaehdytintae/2775215",
+      "external_id": "2775215",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP Intel Xeon Kulta 6242 / 2.8 GHz processor CPU - 16 ydintä - 2.8 GHz - Intel LGA3647",
+      "price_cents": 653725,
+      "url": "https://www.proshop.fi/CPU/HP-Intel-Xeon-Kulta-6242-28-GHz-processor-CPU-16-ydintae-28-GHz-Intel-LGA3647/2774940",
+      "external_id": "2774940",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP Intel Xeon Kulta 6246 / 3.3 GHz processor CPU - 12 ydintä - 3.3 GHz - Intel LGA3647",
+      "price_cents": 782255,
+      "url": "https://www.proshop.fi/CPU/HP-Intel-Xeon-Kulta-6246-33-GHz-processor-CPU-12-ydintae-33-GHz-Intel-LGA3647/2778681",
+      "external_id": "2778681",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP Intel Xeon Kulta 6226 / 2.7 GHz processor CPU - 12 ydintä - 2.7 GHz - Intel LGA3647",
+      "price_cents": 495347,
+      "url": "https://www.proshop.fi/CPU/HP-Intel-Xeon-Kulta-6226-27-GHz-processor-CPU-12-ydintae-27-GHz-Intel-LGA3647/2778679",
+      "external_id": "2778679",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP Intel Xeon Kulta 6226 / 2.7 GHz processor CPU - 12 ydintä - 2.7 GHz - Intel LGA3647",
+      "price_cents": 425014,
+      "url": "https://www.proshop.fi/CPU/HP-Intel-Xeon-Kulta-6226-27-GHz-processor-CPU-12-ydintae-27-GHz-Intel-LGA3647/2778696",
+      "external_id": "2778696",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo Intel Xeon E5-2637V4 / 3,5 GHz -prosessori CPU - 4 ydintä - 3.5 GHz",
+      "price_cents": 231770,
+      "url": "https://www.proshop.fi/CPU/Lenovo-Intel-Xeon-E5-2637V4-35-GHz-prosessori-CPU-4-ydintae-35-GHz/2597255",
+      "external_id": "2597255",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo Intel Xeon Hopea 4109T / 2 GHz Processor CPU - 10 ydintä - 2 GHz",
+      "price_cents": 185565,
+      "url": "https://www.proshop.fi/CPU/Lenovo-Intel-Xeon-Hopea-4109T-2-GHz-Processor-CPU-10-ydintae-2-GHz/2640292",
+      "external_id": "2640292",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo Intel Xeon Hopea 4109T / 2 GHz Processor CPU - 10 ydintä - 2 GHz",
+      "price_cents": 183975,
+      "url": "https://www.proshop.fi/CPU/Lenovo-Intel-Xeon-Hopea-4109T-2-GHz-Processor-CPU-10-ydintae-2-GHz/2640269",
+      "external_id": "2640269",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP Intel Xeon Platinum 8450H / 2 GHz processor CPU - 28 ydintä - 2 GHz",
+      "price_cents": 1595259,
+      "url": "https://www.proshop.fi/CPU/HP-Intel-Xeon-Platinum-8450H-2-GHz-processor-CPU-28-ydintae-2-GHz/3211564",
+      "external_id": "3211564",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 7543P / 2.8 GHz processor - PIB/WOF CPU - 32 ydintä - 2.8 GHz - AMD SP3 - AMD Boxed (ilman jäähdytintä)",
+      "price_cents": 295460,
+      "url": "https://www.proshop.fi/CPU/AMD-EPYC-7543P-28-GHz-processor-PIBWOF-CPU-32-ydintae-28-GHz-AMD-SP3-AMD-Boxed-ilman-jaeaehdytintae/3384655",
+      "external_id": "3384655",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Hewlett Packard Enterprise Intel Xeon Silver 4509Y / 2.6 GHz processor CPU - 8 ydintä - 2.6 GHz",
+      "price_cents": 204425,
+      "url": "https://www.proshop.fi/CPU/Hewlett-Packard-Enterprise-Intel-Xeon-Silver-4509Y-26-GHz-processor-CPU-8-ydintae-26-GHz/3449869",
+      "external_id": "3449869",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon Gold 6538Y+ / 2.2 GHz processor - OEM CPU - 32 ydintä - 2.2 GHz - Intel FCLGA4677 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 382960,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Gold-6538Y-22-GHz-processor-OEM-CPU-32-ydintae-22-GHz-Intel-FCLGA4677-Bulk-Ilman-jaeaehdytintae/3229852",
+      "external_id": "3229852",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon Gold 6433NE / 2 GHz processor - OEM CPU - 32 ydintä - 2 GHz - Intel FCLGA4677 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 484520,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Gold-6433NE-2-GHz-processor-OEM-CPU-32-ydintae-2-GHz-Intel-FCLGA4677-Bulk-Ilman-jaeaehdytintae/3195201",
+      "external_id": "3195201",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon Platinum 8568Y+ / 2.3 GHz processor - OEM CPU - 48 ydintä - 2.3 GHz - Intel FCLGA4677 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 700660,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Platinum-8568Y-23-GHz-processor-OEM-CPU-48-ydintae-23-GHz-Intel-FCLGA4677-Bulk-Ilman-jaeaehdytintae/3229837",
+      "external_id": "3229837",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9754S / 2.25 GHz processor - OEM CPU - 128 ydintä - 2.2 GHz - AMD SP5 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 911990,
+      "url": "https://www.proshop.fi/CPU/AMD-EPYC-9754S-225-GHz-processor-OEM-CPU-128-ydintae-22-GHz-AMD-SP5-Bulk-Ilman-jaeaehdytintae/3269232",
+      "external_id": "3269232",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 24,
+  "site_total_products": 784,
+  "run_id": "9aba40fb163047c69666f9416da7cb08",
+  "item_count": 17
+}

@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "cooler",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/CPU-jaeaehdytys?pn=6",
+  "fetched_at": "2026-12-15T19:56:34+00:00",
+  "raw_html": "raw/html/proshop/2026-12-15/1cb058d39180e26353caf28f068158ce7917ecb824b7b6c7cf3bcd2c03c96366.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "DeepCool AK620 DIGITAL SE - CPU-ilmajäähdytin - Max 28 dBA",
+      "price_cents": 6094,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/DeepCool-AK620-DIGITAL-SE-CPU-ilmajaeaehdytin-Max-28-dBA/3409380",
+      "external_id": "3409380",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT Kraken Elite V2 360 (2024) - Musta - CPU Vesijäähdytys - Max 30 dBA",
+      "price_cents": 31099,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/NZXT-Kraken-Elite-V2-360-2024-Musta-CPU-Vesijaeaehdytys-Max-30-dBA/3301175",
+      "external_id": "3301175",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! PURE ROCK 3 Black - CPU-ilmajäähdytin - Max 31 dBA",
+      "price_cents": 2986,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/be-quiet-PURE-ROCK-3-Black-CPU-ilmajaeaehdytin-Max-31-dBA/3348131",
+      "external_id": "3348131",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NL-LC1-24 - CPU Vesijäähdytys - Max 23 dBA",
+      "price_cents": 24990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NL-LC1-24-CPU-Vesijaeaehdytys-Max-23-dBA/3480973",
+      "external_id": "3480973",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic P12 Pro A-RGB LN",
+      "price_cents": 1296,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-P12-Pro-A-RGB-LN/3498225",
+      "external_id": "3498225",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic P9 PWM PST",
+      "price_cents": 999,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-P9-PWM-PST/3498223",
+      "external_id": "3498223",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ID-Cooling A8-SP3 - CPU-ilmajäähdytin",
+      "price_cents": 4990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ID-Cooling-A8-SP3-CPU-ilmajaeaehdytin/3464770",
+      "external_id": "3464770",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li HydroShift II OLED Curved 360 FANLESS - CPU Vesijäähdytys",
+      "price_cents": 28657,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Lian-Li-HydroShift-II-OLED-Curved-360-FANLESS-CPU-Vesijaeaehdytys/3476458",
+      "external_id": "3476458",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright Phantom Spirit 120 SE ARGB - CPU-ilmajäähdytin - Max 26 dBA",
+      "price_cents": 4991,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermalright-Phantom-Spirit-120-SE-ARGB-CPU-ilmajaeaehdytin-Max-26-dBA/3204293",
+      "external_id": "3204293",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Sudokoo SK700",
+      "price_cents": 8790,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Sudokoo-SK700/3447198",
+      "external_id": "3447198",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ID-Cooling FX240 PRO - CPU Vesijäähdytys - Korkeintaan 35 dBA",
+      "price_cents": 5290,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ID-Cooling-FX240-PRO-CPU-Vesijaeaehdytys-Korkeintaan-35-dBA/3293291",
+      "external_id": "3293291",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-U12A musta kromi - CPU-ilmajäähdytin - Max 23 dBA",
+      "price_cents": 13992,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NH-U12A-musta-kromi-CPU-ilmajaeaehdytin-Max-23-dBA/3009820",
+      "external_id": "3009820",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ID-Cooling IS-47-XT V2 - CPU-ilmajäähdytin - Max 33 dBA",
+      "price_cents": 3790,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ID-Cooling-IS-47-XT-V2-CPU-ilmajaeaehdytin-Max-33-dBA/3464767",
+      "external_id": "3464767",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-D9L chromax.black - CPU-ilmajäähdytin - Max 23 dBA",
+      "price_cents": 7991,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NH-D9L-chromaxblack-CPU-ilmajaeaehdytin-Max-23-dBA/3210140",
+      "external_id": "3210140",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li Galahad II Trinity SL INF 360mm White - ARGB - CPU Vesijäähdytys - Max 29 dBA",
+      "price_cents": 21157,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Lian-Li-Galahad-II-Trinity-SL-INF-360mm-White-ARGB-CPU-Vesijaeaehdytys-Max-29-dBA/3190109",
+      "external_id": "3190109",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright Aqua Elite 240 V3 Black ARGB - CPU Vesijäähdytys - Max 26 dBA",
+      "price_cents": 5669,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermalright-Aqua-Elite-240-V3-Black-ARGB-CPU-Vesijaeaehdytys-Max-26-dBA/3204310",
+      "external_id": "3204310",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright CPU Contact Frame AM5 - Modaus",
+      "price_cents": 1832,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermalright-CPU-Contact-Frame-AM5-Modaus/3180386",
+      "external_id": "3180386",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Montech Hyper Flow Digital 360 - CPU Vesijäähdytys",
+      "price_cents": 14444,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Montech-Hyper-Flow-Digital-360-CPU-Vesijaeaehdytys/3410685",
+      "external_id": "3410685",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool LM240 - CPU Vesijäähdytys - Max 36 dBA",
+      "price_cents": 7300,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/DeepCool-LM240-CPU-Vesijaeaehdytys-Max-36-dBA/3409395",
+      "external_id": "3409395",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright Phantom Spirit 120 - CPU-ilmajäähdytin - Max 26 dBA",
+      "price_cents": 4991,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermalright-Phantom-Spirit-120-CPU-ilmajaeaehdytin-Max-26-dBA/3204291",
+      "external_id": "3204291",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright Aqua Elite 360 V3 Black ARGB - CPU Vesijäähdytys - Max 26 dBA",
+      "price_cents": 7291,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermalright-Aqua-Elite-360-V3-Black-ARGB-CPU-Vesijaeaehdytys-Max-26-dBA/3204312",
+      "external_id": "3204312",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly Kryonaut Extreme 2 grammaa - Lämpötahna",
+      "price_cents": 2499,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-Kryonaut-Extreme-2-grammaa-Laempoetahna/3036405",
+      "external_id": "3036405",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE EAGLE 360 - CPU Vesijäähdytys",
+      "price_cents": 7372,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/GIGABYTE-EAGLE-360-CPU-Vesijaeaehdytys/3478196",
+      "external_id": "3478196",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly CPU Contact Frame for Intel 13th gen Raptor Lake & 14th gen Raptor Lake-S - Modaus",
+      "price_cents": 3491,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-CPU-Contact-Frame-for-Intel-13th-gen-Raptor-Lake-14th-gen-Raptor-Lake-S-Modaus/3213738",
+      "external_id": "3213738",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair iCUE LINK TITAN 360 RX RGB - CPU Vesijäähdytys - Max 36 dBA",
+      "price_cents": 19990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Corsair-iCUE-LINK-TITAN-360-RX-RGB-CPU-Vesijaeaehdytys-Max-36-dBA/3268037",
+      "external_id": "3268037",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 6,
+  "site_total_products": 1005,
+  "run_id": "0caf047edbff4c41b2a3ea57b520bb94",
+  "item_count": 25
+}

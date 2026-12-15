@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "psu",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/218711/90ye0100-b0na00/asus-1200w-tuf-gaming-platinum-atx-virtalahde-80-plus-platinum-musta",
+  "fetched_at": "2026-12-09T07:25:33+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/0830651e0a61ba22984a68fd8a98e0938bb81ae46d8fa30d7c0f2c2af9d45d87.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Asus 1200W TUF Gaming Platinum, ATX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 15490,
+      "url": "https://www.jimms.fi/fi/Product/Show/218711/90ye0100-b0na00/asus-1200w-tuf-gaming-platinum-atx-virtalahde-80-plus-platinum-musta",
+      "external_id": "218711",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "90YE0100-B0NA00",
+      "identity": {
+        "gtin": "04711636489607",
+        "manufacturer_part_number": "90YE0100-B0NA00",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4711636489607",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04711636489607",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "90YE0100-B0NA00",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "90YE0100-B0NA00",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "a9a25ae6494b4482b447a1e6d89ab299",
+  "item_count": 1
+}

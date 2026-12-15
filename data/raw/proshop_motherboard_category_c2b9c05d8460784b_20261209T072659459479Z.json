@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "motherboard",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Emolevy?pn=9",
+  "fetched_at": "2026-12-09T07:26:59+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/c2b9c05d8460784b6b39656d081808b37a8a6e049d05d45e867ffe53105bd118.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "MSI B840 GAMING PLUS WIFI Emolevy - AMD B840 - AMD AM5 - DDR5 RAM - ATX",
+      "price_cents": 18471,
+      "url": "https://www.proshop.fi/Emolevy/MSI-B840-GAMING-PLUS-WIFI-Motherboard-AMD-B840-AMD-AM5-DDR5-RAM-ATX/3331282",
+      "external_id": "3331282",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE Z890 AORUS ELITE WIFI7 Emolevy - Intel Z890 - Intel LGA1851 - DDR5 RAM - ATX",
+      "price_cents": 27947,
+      "url": "https://www.proshop.fi/Emolevy/GIGABYTE-Z890-AORUS-ELITE-WIFI7-Emolevy-Intel-Z890-Intel-LGA1851-DDR5-RAM-ATX/3295169",
+      "external_id": "3295169",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG STRIX Z890-H GAMING WIFI Emolevy - Intel Z890 - Intel LGA1851 - DDR5 RAM - ATX",
+      "price_cents": 43959,
+      "url": "https://www.proshop.fi/Emolevy/ASUS-ROG-STRIX-Z890-H-GAMING-WIFI-Emolevy-Intel-Z890-Intel-LGA1851-DDR5-RAM-ATX/3349966",
+      "external_id": "3349966",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS PRIME H610M-K D4 ARGB Emolevy - Intel H610 - Intel LGA1700 - DDR4 RAM - Micro-ATX",
+      "price_cents": 10853,
+      "url": "https://www.proshop.fi/Emolevy/ASUS-PRIME-H610M-K-D4-ARGB-Emolevy-Intel-H610-Intel-LGA1700-DDR4-RAM-Micro-ATX/3244088",
+      "external_id": "3244088",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG STRIX X870E-H GAMING WIFI7 Emolevy - AMD X870E - AMD AM5 - DDR5 RAM - ATX",
+      "price_cents": 42579,
+      "url": "https://www.proshop.fi/Emolevy/ASUS-ROG-STRIX-X870E-H-GAMING-WIFI7-Emolevy-AMD-X870E-AMD-AM5-DDR5-RAM-ATX/3418560",
+      "external_id": "3418560",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE X870M AORUS ELITE WIFI7 ICE Emolevy - AMD X870 - AMD AM5 - DDR5 RAM - Micro-ATX",
+      "price_cents": 30592,
+      "url": "https://www.proshop.fi/Emolevy/GIGABYTE-X870M-AORUS-ELITE-WIFI7-ICE-Emolevy-AMD-X870-AMD-AM5-DDR5-RAM-Micro-ATX/3429447",
+      "external_id": "3429447",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE Z890 D PLUS Emolevy - Intel Z890 - Intel LGA1851 - DDR5 RAM - ATX",
+      "price_cents": 22990,
+      "url": "https://www.proshop.fi/Emolevy/GIGABYTE-Z890-D-PLUS-Emolevy-Intel-Z890-Intel-LGA1851-DDR5-RAM-ATX/3456432",
+      "external_id": "3456432",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS PRIME B650-PLUS-CSM Emolevy - AMD B650 - AMD AM5 - DDR5 RAM - ATX",
+      "price_cents": 26199,
+      "url": "https://www.proshop.fi/Emolevy/ASUS-PRIME-B650-PLUS-CSM-Emolevy-AMD-B650-AMD-AM5-DDR5-RAM-ATX/3109176",
+      "external_id": "3109176",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE B760M GAMING X DDR4 GEN5 Emolevy - Intel B760 - Intel LGA1700 - DDR4 RAM - Micro-ATX",
+      "price_cents": 16096,
+      "url": "https://www.proshop.fi/Emolevy/GIGABYTE-B760M-Gaming-X-DDR4-GEN5-Motherboard-Intel-B760-Intel-LGA1700-DDR4-RAM-Micro-ATX/3410706",
+      "external_id": "3410706",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASRock B860I WiFi Emolevy - Intel B860 - Intel LGA1851 - DDR5 RAM - Mini-ITX",
+      "price_cents": 18131,
+      "url": "https://www.proshop.fi/Emolevy/ASRock-B860I-WiFi-Emolevy-Intel-B860-Intel-LGA1851-DDR5-RAM-Mini-ITX/3325889",
+      "external_id": "3325889",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASRock A620AM PRO-A WiFi Emolevy - AMD A620A - AMD AM5 - DDR5 RAM - Micro-ATX",
+      "price_cents": 12437,
+      "url": "https://www.proshop.fi/Emolevy/ASRock-A620AM-PRO-A-WiFi-Emolevy-AMD-A620A-AMD-AM5-DDR5-RAM-Micro-ATX/3416374",
+      "external_id": "3416374",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE Z890 AERO G Emolevy - Intel Z890 - Intel LGA1851 - DDR5 RAM - ATX",
+      "price_cents": 35911,
+      "url": "https://www.proshop.fi/Emolevy/GIGABYTE-Z890-AERO-G-Emolevy-Intel-Z890-Intel-LGA1851-DDR5-RAM-ATX/3295173",
+      "external_id": "3295173",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS PRIME N100I-D D4 Emolevy - DDR4 RAM - Mini-ITX",
+      "price_cents": 33216,
+      "url": "https://www.proshop.fi/Emolevy/ASUS-PRIME-N100I-D-D4-Emolevy-DDR4-RAM-Mini-ITX/3209146",
+      "external_id": "3209146",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI B850 GAMING PLUS WIFI PZ Emolevy - AMD B850 - AMD AM5 - DDR5 RAM - ATX (Project Zero)",
+      "price_cents": 26900,
+      "url": "https://www.proshop.fi/Emolevy/MSI-B850-GAMING-PLUS-WIFI-PZ-Motherboard-AMD-B850-AMD-AM5-DDR5-RAM-ATX/3401481",
+      "external_id": "3401481",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS PRIME B660-PLUS D4 Emolevy - Intel B660 - Intel LGA1700 - DDR4 RAM - ATX",
+      "price_cents": 16690,
+      "url": "https://www.proshop.fi/Emolevy/ASUS-PRIME-B660-PLUS-D4-Emolevy-Intel-B660-Intel-LGA1700-DDR4-RAM-ATX/3024279",
+      "external_id": "3024279",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS PRIME B760M-A D4-CSM Emolevy - Intel B760 - Intel LGA1700 - DDR4 RAM - Micro-ATX",
+      "price_cents": 16602,
+      "url": "https://www.proshop.fi/Emolevy/ASUS-PRIME-B760M-A-D4-CSM-Emolevy-Intel-B760-Intel-LGA1700-DDR4-RAM-Micro-ATX/3217916",
+      "external_id": "3217916",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI MAG B550 TOMAHAWK WIFI Emolevy - AMD B550 - AMD AM4 - DDR4 RAM - ATX",
+      "price_cents": 19720,
+      "url": "https://www.proshop.fi/Emolevy/MSI-MAG-B550-TOMAHAWK-WIFI-Emolevy-AMD-B550-AMD-AM4-DDR4-RAM-ATX/3542618",
+      "external_id": "3542618",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE AORUS B550M X ELITE Emolevy - AMD B550 - AMD AM4 - DDR4 RAM - Micro-ATX",
+      "price_cents": 12847,
+      "url": "https://www.proshop.fi/Emolevy/GIGABYTE-AORUS-B550M-X-ELITE-Emolevy-AMD-B550-AMD-AM4-DDR4-RAM-Micro-ATX/3546115",
+      "external_id": "3546115",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS TUF GAMING B850M-E WIFI Emolevy - AMD B850 - AMD AM5 - DDR5 RAM - Micro-ATX",
+      "price_cents": 19348,
+      "url": "https://www.proshop.fi/Emolevy/ASUS-TUF-GAMING-B850M-E-WIFI-Emolevy-AMD-B850-AMD-AM5-DDR5-RAM-Micro-ATX/3371877",
+      "external_id": "3371877",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASRock B850M Pro-A WiFi Emolevy - AMD B850 - AMD AM5 - DDR5 RAM - Micro-ATX",
+      "price_cents": 16357,
+      "url": "https://www.proshop.fi/Emolevy/ASRock-B850M-Pro-A-WiFi-Motherboard-AMD-B850-AMD-AM5-DDR5-RAM-Micro-ATX/3325876",
+      "external_id": "3325876",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS PRO WS WRX90E-SAGE SE Emolevy - AMD WRX90 - AMD sTR5 - DDR5 RAM - SSI (Server)",
+      "price_cents": 164684,
+      "url": "https://www.proshop.fi/Emolevy/ASUS-PRO-WS-WRX90E-SAGE-SE-Emolevy-AMD-WRX90-AMD-sTR5-DDR5-RAM-SSI-Server/3232004",
+      "external_id": "3232004",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS X870 MAX GAMING WIFI7 Emolevy - AMD X870 - AMD AM5 - DDR5 RAM - ATX",
+      "price_cents": 32990,
+      "url": "https://www.proshop.fi/Emolevy/ASUS-X870-MAX-GAMING-WIFI7-Emolevy-AMD-X870-AMD-AM5-DDR5-RAM-ATX/3366019",
+      "external_id": "3366019",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASRock WRX90 WS EVO Emolevy - AMD WRX90 - AMD sTR5 - DDR5 RAM - Extended ATX",
+      "price_cents": 105499,
+      "url": "https://www.proshop.fi/Emolevy/ASRock-WRX90-WS-EVO-Emolevy-AMD-WRX90-AMD-sTR5-DDR5-RAM-Extended-ATX/3270282",
+      "external_id": "3270282",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI B550-A PRO Emolevy - AMD B550 - AMD AM4 - DDR4 RAM - ATX",
+      "price_cents": 14996,
+      "url": "https://www.proshop.fi/Emolevy/MSI-B550-A-PRO-Emolevy-AMD-B550-AMD-AM4-DDR4-RAM-ATX/2861281",
+      "external_id": "2861281",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 9,
+  "site_total_products": 650,
+  "run_id": "d263f0d3b4ec468f9b07eb19d2d00f1b",
+  "item_count": 24
+}

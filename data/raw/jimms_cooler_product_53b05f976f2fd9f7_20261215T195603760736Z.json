@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "cooler",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/203818/assassin-spirit-120-evo/thermalright-assassin-spirit-120-evo-prosessorijaahdytin",
+  "fetched_at": "2026-12-15T19:56:03+00:00",
+  "raw_html": "raw/html/jimms/2026-12-15/53b05f976f2fd9f77cc38ab23f2095588b52933554225effd493a432b75b0b34.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Thermalright Assassin Spirit 120 EVO -prosessorijäähdytin",
+      "price_cents": 2590,
+      "url": "https://www.jimms.fi/fi/Product/Show/203818/assassin-spirit-120-evo/thermalright-assassin-spirit-120-evo-prosessorijaahdytin",
+      "external_id": "203818",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "ASSASSIN-SPIRIT-120-EVO",
+      "identity": {
+        "gtin": "00814256016377",
+        "manufacturer_part_number": "ASSASSIN-SPIRIT-120-EVO",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "0814256016377",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "00814256016377",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "ASSASSIN-SPIRIT-120-EVO",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "ASSASSIN-SPIRIT-120-EVO",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "7165b39b2913426e949c5e74cd0d8c7c",
+  "item_count": 1
+}

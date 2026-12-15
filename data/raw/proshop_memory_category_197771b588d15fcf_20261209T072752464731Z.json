@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/RAM?pn=42",
+  "fetched_at": "2026-12-09T07:27:52+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/197771b588d15fcf4e3c40832f954c9570a739f9be76d12ccb7709301f94da2c.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Corsair Dominator Titanium DDR5-6000 - 64GB - CL30 - Dual Channel (2 pcs) - Intel XMP - Valkoinen RGB",
+      "price_cents": 189097,
+      "url": "https://www.proshop.fi/RAM/Corsair-Dominator-Titanium-DDR5-6000-64GB-CL30-Dual-Channel-2-pcs-Intel-XMP-Valkoinen-RGB/3198587",
+      "external_id": "3198587",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston System Specific Memory DDR5-5600 Puskuroimaton/Ei ECC (non-ECC) - 32GB - CL46 - Single Channel (1 pcs)",
+      "price_cents": 74043,
+      "url": "https://www.proshop.fi/RAM/Kingston-System-Specific-Memory-DDR5-5600-PuskuroimatonEi-ECC-non-ECC-32GB-CL46-Single-Channel-1-pcs/3154932",
+      "external_id": "3154932",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB DDR5-6800 - 32GB - CL40 - Dual Channel (2 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 83097,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-DDR5-6800-32GB-CL40-Dual-Channel-2-pcs-Intel-XMP-Musta-RGB/3146512",
+      "external_id": "3146512",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB DDR5-6600 - 32GB - CL30 - Dual Channel (2 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 81517,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-DDR5-6600-32GB-CL30-Dual-Channel-2-pcs-Intel-XMP-Musta-RGB/3165321",
+      "external_id": "3165321",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB DDR5-6400 - 32GB - CL32 - Dual Channel (2 pcs) - Intel XMP - Valkoinen RGB",
+      "price_cents": 91797,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-DDR5-6400-32GB-CL32-Dual-Channel-2-pcs-Intel-XMP-Valkoinen-RGB/3189061",
+      "external_id": "3189061",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP Ei muuta kuin E.",
+      "price_cents": 17758,
+      "url": "https://www.proshop.fi/RAM/HP-Ei-muuta-kuin-E/3038820",
+      "external_id": "3038820",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws S5 DDR5-5600 - 32GB - CL36 - Dual Channel (2 pcs) - Intel XMP - Valkoinen",
+      "price_cents": 79800,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-S5-DDR5-5600-32GB-CL36-Dual-Channel-2-pcs-Intel-XMP-Valkoinen/3066719",
+      "external_id": "3066719",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E",
+      "price_cents": 34058,
+      "url": "https://www.proshop.fi/RAM/HP-E/3022503",
+      "external_id": "3022503",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance DDR5-5200 - 64GB - CL40 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Harmaa",
+      "price_cents": 160806,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-DDR5-5200-64GB-CL40-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Harmaa/3103607",
+      "external_id": "3103607",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB PRO DDR4-2666 - 16GB - CL16 - Dual Channel (2 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 26247,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-PRO-DDR4-2666-16GB-CL16-Dual-Channel-2-pcs-Intel-XMP-Musta-RGB/2664439",
+      "external_id": "2664439",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance LPX DDR4-2666 - 16GB - CL16 - Dual Channel (2 pcs) - Intel XMP - Musta",
+      "price_cents": 24787,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-LPX-DDR4-2666-16GB-CL16-Dual-Channel-2-pcs-Intel-XMP-Musta/2650944",
+      "external_id": "2650944",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Value Select DDR4-2666 - 16GB - CL18 - Single Channel (1 pcs) - Musta",
+      "price_cents": 18325,
+      "url": "https://www.proshop.fi/RAM/Corsair-Value-Select-DDR4-2666-16GB-CL18-Single-Channel-1-pcs-Musta/2620614",
+      "external_id": "2620614",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Dominator Titanium DDR5-7000 - 32GB - CL34 - Dual Channel (2 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 100747,
+      "url": "https://www.proshop.fi/RAM/Corsair-Dominator-Titanium-DDR5-7000-32GB-CL34-Dual-Channel-2-pcs-Intel-XMP-Musta-RGB/3198610",
+      "external_id": "3198610",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Hewlett Packard Enterprise HPE SmartMemory - DDR4 - module - 32 GB - DIMM 288-pin - 3200 MHz / PC4-25600 - registered",
+      "price_cents": 120224,
+      "url": "https://www.proshop.fi/RAM/Hewlett-Packard-Enterprise-HPE-SmartMemory-DDR4-module-32-GB-DIMM-288-pin-3200-MHz-PC4-25600-registered/3200445",
+      "external_id": "3200445",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Standard SO DDR2-667 SC - 1GB",
+      "price_cents": 2424,
+      "url": "https://www.proshop.fi/RAM/GSkill-Standard-SO-DDR2-667-SC-1GB/2496027",
+      "external_id": "2496027",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Standard SO DDR2-667 DC - 2GB",
+      "price_cents": 4003,
+      "url": "https://www.proshop.fi/RAM/GSkill-Standard-SO-DDR2-667-DC-2GB/2509946",
+      "external_id": "2509946",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws V DDR4-3200 - 32GB - CL16 - Quad Channel (4 pcs) - Intel XMP - Musta",
+      "price_cents": 32098,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-V-DDR4-3200-32GB-CL16-Quad-Channel-4-pcs-Intel-XMP-Musta/2523815",
+      "external_id": "2523815",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "CoreParts - DDR4 - module - 16 GB - DIMM 288-pin - 2666 MHz / PC4-21300",
+      "price_cents": 31859,
+      "url": "https://www.proshop.fi/RAM/CoreParts-DDR4-module-16-GB-DIMM-288-pin-2666-MHz-PC4-21300/3456047",
+      "external_id": "3456047",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB DDR5-5200 - 16GB - CL44 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Harmaa RGB:lla",
+      "price_cents": 41187,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-DDR5-5200-16GB-CL44-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Harmaa-RGBlla/3536708",
+      "external_id": "3536708",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Crucial Micron - DDR5 - module - 32 GB - DIMM 288-pin / PC5-25600 - registered",
+      "price_cents": 240780,
+      "url": "https://www.proshop.fi/RAM/Crucial-Micron-DDR5-module-32-GB-DIMM-288-pin-PC5-25600-registered/3482632",
+      "external_id": "3482632",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws S5 DDR5-6000 - 16GB - CL36 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 39662,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-S5-DDR5-6000-16GB-CL36-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Musta/3431832",
+      "external_id": "3431832",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 RGB DDR5-6000 - 64GB - CL34 - Single Channel (1 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 272720,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-RGB-DDR5-6000-64GB-CL34-Single-Channel-1-pcs-Intel-XMP-Musta-RGB/3431883",
+      "external_id": "3431883",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill G5 Neo DDR5-6000 - 256GB - CL30 - Octa Channel (8 pcs) - AMD EXPO - Musta",
+      "price_cents": 1373380,
+      "url": "https://www.proshop.fi/RAM/GSkill-G5-Neo-DDR5-6000-256GB-CL30-Octa-Channel-8-pcs-AMD-EXPO-Musta/3363090",
+      "external_id": "3363090",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB DDR5-5200 - 32GB - CL40 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Harmaa RGB:lla",
+      "price_cents": 72637,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-DDR5-5200-32GB-CL40-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Harmaa-RGBlla/3317692",
+      "external_id": "3317692",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws M5 RGB DDR5-6000 - 32GB - CL30 - Dual Channel (2 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 98550,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-M5-RGB-DDR5-6000-32GB-CL30-Dual-Channel-2-pcs-Intel-XMP-Musta-RGB/3274069",
+      "external_id": "3274069",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 42,
+  "site_total_products": 1728,
+  "run_id": "04361316d01649c3817657d1692e3369",
+  "item_count": 25
+}

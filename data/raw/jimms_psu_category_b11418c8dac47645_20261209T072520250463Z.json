@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00U/komponentit--virtalahteet?page=8",
+  "fetched_at": "2026-12-09T07:18:18+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/b11418c8dac4764579fb78bf5a7c2ed953b92f7f5f6faca04a584efd95931274.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Asus 750W Prime Gold, ATX-virtalähde, 80 Plus Gold, valkoinen/musta",
+      "price_cents": 12690,
+      "url": "https://www.jimms.fi/fi/Product/Show/206152/ap-750g/asus-750w-prime-gold-atx-virtalahde-80-plus-gold-valkoinen-musta",
+      "external_id": "206152",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AP-750G",
+      "identity": null
+    },
+    {
+      "name": "Lian Li 650W RB 650, 80 PLUS Bronze-virtalähde, PCIe 5.1, ATX 3.1, musta",
+      "price_cents": 5990,
+      "url": "https://www.jimms.fi/fi/Product/Show/213820/rb0650b/lian-li-650w-rb-650-80-plus-bronze-virtalahde-pcie-5-1-atx-3-1-musta",
+      "external_id": "213820",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "RB0650B",
+      "identity": null
+    },
+    {
+      "name": "Corsair 650W RM650e (2025), ATX 3.1 virtalähde, PCIe 5.1, 80 Plus Gold, musta",
+      "price_cents": 9390,
+      "url": "https://www.jimms.fi/fi/Product/Show/208883/cp-9020302-eu/corsair-650w-rm650e-2025-atx-3-1-virtalahde-pcie-5-1-80-plus-gold-musta",
+      "external_id": "208883",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CP-9020302-EU",
+      "identity": null
+    },
+    {
+      "name": "be quiet! 750W Power Zone 2, ATX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 14990,
+      "url": "https://www.jimms.fi/fi/Product/Show/209442/bp006eu/be-quiet-750w-power-zone-2-atx-virtalahde-80-plus-platinum-musta",
+      "external_id": "209442",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BP006EU",
+      "identity": null
+    },
+    {
+      "name": "SAMA 1200W P1200 White, ATX 3.1 virtalähde, PCIe 5.1, 80 Plus Platinum, valkoinen",
+      "price_cents": 16490,
+      "url": "https://www.jimms.fi/fi/Product/Show/214512/p1200-whpff001-eu/sama-1200w-p1200-white-atx-3-1-virtalahde-pcie-5-1-80-plus-platinum-valkoinen",
+      "external_id": "214512",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "P1200-WHPFF001-EU",
+      "identity": null
+    },
+    {
+      "name": "Lian Li 550W RB 550, 80 PLUS Bronze-virtalähde, ATX 3.1, musta",
+      "price_cents": 4990,
+      "url": "https://www.jimms.fi/fi/Product/Show/213821/rb0550b/lian-li-550w-rb-550-80-plus-bronze-virtalahde-atx-3-1-musta",
+      "external_id": "213821",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "RB0550B",
+      "identity": null
+    },
+    {
+      "name": "Asus 1000W ROG THOR Platinum II, ATX-virtalähde, PCIe 5.0, 80 Plus Platinum",
+      "price_cents": 36090,
+      "url": "https://www.jimms.fi/fi/Product/Show/190598/90ye00l4-b0na00/asus-1000w-rog-thor-platinum-ii-atx-virtalahde-pcie-5-0-80-plus-platinum",
+      "external_id": "190598",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90YE00L4-B0NA00",
+      "identity": null
+    },
+    {
+      "name": "SilverStone 750W SX750, modulaarinen SFX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 27990,
+      "url": "https://www.jimms.fi/fi/Product/Show/166960/sst-sx750-pt/silverstone-750w-sx750-modulaarinen-sfx-virtalahde-80-plus-platinum-musta",
+      "external_id": "166960",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-SX750-PT",
+      "identity": null
+    },
+    {
+      "name": "SilverStone 350W FX350-G, Flex ATX -virtalähde, 80 Plus Gold, musta",
+      "price_cents": 9190,
+      "url": "https://www.jimms.fi/fi/Product/Show/141250/sst-fx350-g/silverstone-350w-fx350-g-flex-atx-virtalahde-80-plus-gold-musta",
+      "external_id": "141250",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-FX350-G",
+      "identity": null
+    },
+    {
+      "name": "Asus 850W ROG STRIX Platinum (ROG Equalizer), ATX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 19990,
+      "url": "https://www.jimms.fi/fi/Product/Show/218713/90ye00w8-b0na00/asus-850w-rog-strix-platinum-rog-equalizer-atx-virtalahde-80-plus-platinum-musta",
+      "external_id": "218713",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90YE00W8-B0NA00",
+      "identity": null
+    },
+    {
+      "name": "MSI 850W MAG A850GL PCIE5 WHITE, ATX-virtalähde, 80 plus Gold, valkoinen",
+      "price_cents": 15990,
+      "url": "https://www.jimms.fi/fi/Product/Show/200777/mag-a850gl-pcie5-white/msi-850w-mag-a850gl-pcie5-white-atx-virtalahde-80-plus-gold-valkoinen",
+      "external_id": "200777",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MAG-A850GL-PCIE5-WHITE",
+      "identity": null
+    },
+    {
+      "name": "Lian Li 1000W RS1000G, 80 PLUS Gold virtalähde + RS HUB, PCIe 5.1, ATX 3.1, valkoinen",
+      "price_cents": 16490,
+      "url": "https://www.jimms.fi/fi/Product/Show/214631/g9p-rs1000g-wh00-eu/lian-li-1000w-rs1000g-80-plus-gold-virtalahde-rs-hub-pcie-5-1-atx-3-1-valkoinen",
+      "external_id": "214631",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G9P.RS1000G.WH00.EU",
+      "identity": null
+    },
+    {
+      "name": "Lian Li 1000W RS1000G, 80 PLUS Gold virtalähde, PCIe 5.1, ATX 3.1, valkoinen",
+      "price_cents": 15990,
+      "url": "https://www.jimms.fi/fi/Product/Show/214633/g9p-rs1000g-w000-eu/lian-li-1000w-rs1000g-80-plus-gold-virtalahde-pcie-5-1-atx-3-1-valkoinen",
+      "external_id": "214633",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G9P.RS1000G.W000.EU",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design 1000W Ion 3 Gold, modulaarinen ATX-virtalähde, 80 Plus Gold, musta",
+      "price_cents": 19790,
+      "url": "https://www.jimms.fi/fi/Product/Show/215170/fd-p-ia3g-100/fractal-design-1000w-ion-3-gold-modulaarinen-atx-virtalahde-80-plus-gold-musta",
+      "external_id": "215170",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-P-IA3G-100",
+      "identity": null
+    },
+    {
+      "name": "NZXT 1200W C1200 Gold ATX 3.1 -virtalähde, 80 Plus Gold, valkoinen",
+      "price_cents": 21690,
+      "url": "https://www.jimms.fi/fi/Product/Show/205685/pa-2g2bw-eu/nzxt-1200w-c1200-gold-atx-3-1-virtalahde-80-plus-gold-valkoinen",
+      "external_id": "205685",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PA-2G2BW-EU",
+      "identity": null
+    },
+    {
+      "name": "be quiet! 850W Pure Power 12, ATX-virtalähde, 80 Plus Gold, musta",
+      "price_cents": 12490,
+      "url": "https://www.jimms.fi/fi/Product/Show/207549/bp004eu/be-quiet-850w-pure-power-12-atx-virtalahde-80-plus-gold-musta",
+      "external_id": "207549",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BP004EU",
+      "identity": null
+    },
+    {
+      "name": "MSI MAG A750GL PCIE5 II, ATX-virtalähde, 80 plus Gold, musta",
+      "price_cents": 15190,
+      "url": "https://www.jimms.fi/fi/Product/Show/212880/mag-a750gl-pcie5-ii/msi-mag-a750gl-pcie5-ii-atx-virtalahde-80-plus-gold-musta",
+      "external_id": "212880",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MAG-A750GL-PCIE5-II",
+      "identity": null
+    },
+    {
+      "name": "ASRock 650W Challenger ATX-virtalähde, 80 Plus Bronze, musta",
+      "price_cents": 8490,
+      "url": "https://www.jimms.fi/fi/Product/Show/220216/cl-650b/asrock-650w-challenger-atx-virtalahde-80-plus-bronze-musta",
+      "external_id": "220216",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CL-650B",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte P750BS ATX-virtalähde, 750W, 80 Plus Bronze",
+      "price_cents": 6690,
+      "url": "https://www.jimms.fi/fi/Product/Show/210651/gp-p750bs/gigabyte-p750bs-atx-virtalahde-750w-80-plus-bronze",
+      "external_id": "210651",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GP-P750BS",
+      "identity": null
+    },
+    {
+      "name": "Chieftec 850W Vega M White, ATX-virtalähde, 80 Plus Gold, valkoinen",
+      "price_cents": 11590,
+      "url": "https://www.jimms.fi/fi/Product/Show/214682/ppg-850-cw/chieftec-850w-vega-m-white-atx-virtalahde-80-plus-gold-valkoinen",
+      "external_id": "214682",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PPG-850-CW",
+      "identity": null
+    },
+    {
+      "name": "SAMA 1000W P1000 White, ATX 3.1 virtalähde, PCIe 5.1, 80 Plus Platinum, valkoinen",
+      "price_cents": 15490,
+      "url": "https://www.jimms.fi/fi/Product/Show/214510/p1000-whpff001-eu/sama-1000w-p1000-white-atx-3-1-virtalahde-pcie-5-1-80-plus-platinum-valkoinen",
+      "external_id": "214510",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "P1000-WHPFF001-EU",
+      "identity": null
+    },
+    {
+      "name": "Chieftec 1000W Stealth, ATX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 15690,
+      "url": "https://www.jimms.fi/fi/Product/Show/214684/spx-1000-fc/chieftec-1000w-stealth-atx-virtalahde-80-plus-platinum-musta",
+      "external_id": "214684",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SPX-1000-FC",
+      "identity": null
+    },
+    {
+      "name": "be quiet! 750W Straight Power 12, ATX 3.0 -virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 17990,
+      "url": "https://www.jimms.fi/fi/Product/Show/193776/bn336/be-quiet-750w-straight-power-12-atx-3-0-virtalahde-80-plus-platinum-musta",
+      "external_id": "193776",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BN336",
+      "identity": null
+    },
+    {
+      "name": "be quiet! 1600W Dark Power Pro 13, ATX-virtalähde, 80 Plus Titanium, musta",
+      "price_cents": 47190,
+      "url": "https://www.jimms.fi/fi/Product/Show/193180/bn332/be-quiet-1600w-dark-power-pro-13-atx-virtalahde-80-plus-titanium-musta",
+      "external_id": "193180",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BN332",
+      "identity": null
+    },
+    {
+      "name": "Asus 850W ROG Loki SFX-L Platinum White Edition -virtalähde, 80 Plus Platinum",
+      "price_cents": 24990,
+      "url": "https://www.jimms.fi/fi/Product/Show/192082/90ye00n2-b0na00/asus-850w-rog-loki-sfx-l-platinum-white-edition-virtalahde-80-plus-platinum",
+      "external_id": "192082",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90YE00N2-B0NA00",
+      "identity": null
+    }
+  ],
+  "page": 8,
+  "site_total_products": null,
+  "run_id": "a9a25ae6494b4482b447a1e6d89ab299",
+  "item_count": 25
+}

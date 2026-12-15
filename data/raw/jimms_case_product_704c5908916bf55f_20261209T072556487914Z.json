@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "case",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/214472/s30-whmpa3x1-gl/sama-s30-white-ikkunallinen-matx-kotelo-valkoinen",
+  "fetched_at": "2026-12-09T07:25:56+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/704c5908916bf55f84cecf96b9d24dae2e041ce0cceef22f41da96064d47eb2a.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "SAMA S30 White, ikkunallinen mATX-kotelo, valkoinen",
+      "price_cents": 4290,
+      "url": "https://www.jimms.fi/fi/Product/Show/214472/s30-whmpa3x1-gl/sama-s30-white-ikkunallinen-matx-kotelo-valkoinen",
+      "external_id": "214472",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "S30-WHMPA3X1-GL",
+      "identity": {
+        "gtin": "06930788451319",
+        "manufacturer_part_number": "S30-WHMPA3X1-GL",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "6930788451319",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "06930788451319",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "S30-WHMPA3X1-GL",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "S30-WHMPA3X1-GL",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "3e2d8ec4660b4ecbb6e8ce0011f91a90",
+  "item_count": 1
+}

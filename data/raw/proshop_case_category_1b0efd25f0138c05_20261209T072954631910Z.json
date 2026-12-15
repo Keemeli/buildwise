@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Kotelot?pn=28",
+  "fetched_at": "2026-12-09T07:29:54+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/1b0efd25f0138c05ecd50288ff31294e3100aac01aa5113f7346515c5a34e14e.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Thermaltake TR200 WS - Kotelot - Minitower - Musta",
+      "price_cents": 9490,
+      "url": "https://www.proshop.fi/Kotelot/Thermaltake-TR200-WS-Kotelot-Minitower-Musta/3499658",
+      "external_id": "3499658",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Cooler Master MasterFrame 360 Stage Mirror - Kotelot - Tower - Musta",
+      "price_cents": 30943,
+      "url": "https://www.proshop.fi/Kotelot/Cooler-Master-MasterFrame-360-Stage-Mirror-Kotelot-Tower-Musta/3484785",
+      "external_id": "3484785",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SilverStone Lucid LD03-AF - Kotelot - Tower - Musta",
+      "price_cents": 19289,
+      "url": "https://www.proshop.fi/Kotelot/SilverStone-Lucid-LD03-AF-Kotelot-Tower-Musta/2890209",
+      "external_id": "2890209",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! LIGHT BASE 900 DX Black - Kotelot - Miditower - Musta",
+      "price_cents": 15866,
+      "url": "https://www.proshop.fi/Kotelot/be-quiet-LIGHT-BASE-900-DX-Black-Kotelot-Miditower-Musta/3304781",
+      "external_id": "3304781",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HYTE Y70 Taro Milk (Purple) - Kotelot - Miditower - Violetti",
+      "price_cents": 21788,
+      "url": "https://www.proshop.fi/Kotelot/HYTE-Y70-Taro-Milk-Purple-Kotelot-Miditower-Violetti/3353046",
+      "external_id": "3353046",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI MAG FORGE 120A AIRFLOW - Kotelot - Tower - Musta",
+      "price_cents": 9368,
+      "url": "https://www.proshop.fi/Kotelot/MSI-MAG-FORGE-120A-AIRFLOW-Kotelot-Tower-Musta/3224577",
+      "external_id": "3224577",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li Lancool III Musta - Kotelot - Miditower - Musta",
+      "price_cents": 16293,
+      "url": "https://www.proshop.fi/Kotelot/Lian-Li-Lancool-III-Musta-Kotelot-Miditower-Musta/3098824",
+      "external_id": "3098824",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake View 290 TG ARGB - Kotelot - Tower - Valkoinen",
+      "price_cents": 13890,
+      "url": "https://www.proshop.fi/Kotelot/Thermaltake-View-290-TG-ARGB-Kotelot-Tower-Valkoinen/3434296",
+      "external_id": "3434296",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HYTE Y60 - Musta - Kotelot - Miditower - Musta",
+      "price_cents": 19316,
+      "url": "https://www.proshop.fi/Kotelot/HYTE-Y60-Musta-Kotelot-Miditower-Musta/3064407",
+      "external_id": "3064407",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair iCUE LINK 9000D RGB AIRFLOW - Kotelot - Fulltower - Valkoinen",
+      "price_cents": 85599,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-iCUE-LINK-9000D-RGB-AIRFLOW-Kotelot-Fulltower-Valkoinen/3289360",
+      "external_id": "3289360",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Antec AX-1000 ARGB - Kotelot - Tower - Musta",
+      "price_cents": 8890,
+      "url": "https://www.proshop.fi/Kotelot/Antec-AX-1000-ARGB-Kotelot-Tower-Musta/3480817",
+      "external_id": "3480817",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech 4W2 Mining Rack - Kotelot - Server (Rack) - Musta",
+      "price_cents": 15836,
+      "url": "https://www.proshop.fi/Kotelot/Inter-Tech-4W2-Mining-Rack-Kotelot-Server-Rack-Musta/2733760",
+      "external_id": "2733760",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI MAG FORGE 120A AIRFLOW - Kotelot - Tower - Musta",
+      "price_cents": 8163,
+      "url": "https://www.proshop.fi/Kotelot/MSI-MAG-FORGE-120A-AIRFLOW-Kotelot-Tower-Musta/3229098",
+      "external_id": "3229098",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec UNC-410S-B-U3-OP 19\" 4U chassi Ei PSU B - Kotelot - Server (Rack) - Musta",
+      "price_cents": 23380,
+      "url": "https://www.proshop.fi/Kotelot/Chieftec-UNC-410S-B-U3-OP-19-4U-chassi-Ei-PSU-B-Kotelot-Server-Rack-Musta/2666898",
+      "external_id": "2666898",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool CG380U 3F - Kotelot - Tower - Musta",
+      "price_cents": 8770,
+      "url": "https://www.proshop.fi/Kotelot/DeepCool-CG380U-3F-Kotelot-Tower-Musta/3486340",
+      "external_id": "3486340",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Natec Fury SHOBO SH8F ARGB - Kotelot - Tower - Musta",
+      "price_cents": 5496,
+      "url": "https://www.proshop.fi/Kotelot/Natec-Fury-SHOBO-SH8F-ARGB-Kotelot-Tower-Musta/3499932",
+      "external_id": "3499932",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Antec Constellation Series C5 Curve ARGB - Kotelot - Tower - Valkoinen",
+      "price_cents": 16459,
+      "url": "https://www.proshop.fi/Kotelot/Antec-Constellation-Series-C5-Curve-ARGB-Kotelot-Tower-Valkoinen/3435359",
+      "external_id": "3435359",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Darkflash Computer case LEO (black) - Kotelot - Miditower - Musta",
+      "price_cents": 5533,
+      "url": "https://www.proshop.fi/Kotelot/Darkflash-Computer-case-LEO-black-Kotelot-Miditower-Musta/3297953",
+      "external_id": "3297953",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AeroCool Uhka Saturnus RGB - Kotelot - Tower - Musta",
+      "price_cents": 5436,
+      "url": "https://www.proshop.fi/Kotelot/AeroCool-Uhka-Saturnus-RGB-Kotelot-Tower-Musta/2844620",
+      "external_id": "2844620",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec UNC-209S-B-OP - rack-mountable - 2U - ATX - Kotelot - Server (Rack) - Musta",
+      "price_cents": 17080,
+      "url": "https://www.proshop.fi/Kotelot/Chieftec-UNC-209S-B-OP-rack-mountable-2U-ATX-Kotelot-Server-Rack-Musta/3278327",
+      "external_id": "3278327",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS PROART PA401 Wood TG - Kotelot - Miditower - Musta",
+      "price_cents": 11754,
+      "url": "https://www.proshop.fi/Kotelot/ASUS-PROART-PA401-Wood-TG-Kotelot-Miditower-Musta/3317354",
+      "external_id": "3317354",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake View 290 TG ARGB - Kotelot - Tower - Musta",
+      "price_cents": 13100,
+      "url": "https://www.proshop.fi/Kotelot/Thermaltake-View-290-TG-ARGB-Kotelot-Tower-Musta/3434295",
+      "external_id": "3434295",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake View 270 TG ARGB Snow - Kotelot - Tower - Valkoinen",
+      "price_cents": 9438,
+      "url": "https://www.proshop.fi/Kotelot/Thermaltake-View-270-TG-ARGB-Snow-Kotelot-Tower-Valkoinen/3266018",
+      "external_id": "3266018",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake AX500 Full Tower Case - Black - Kotelot - Fulltower - Musta",
+      "price_cents": 21370,
+      "url": "https://www.proshop.fi/Kotelot/Thermaltake-AX500-Full-Tower-Case-Black-Kotelot-Fulltower-Musta/3459854",
+      "external_id": "3459854",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 28,
+  "site_total_products": 1214,
+  "run_id": "af648a98efe5434a9df7189176c2407b",
+  "item_count": 24
+}

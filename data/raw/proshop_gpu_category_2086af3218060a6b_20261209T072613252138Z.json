@@ -1,0 +1,196 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "gpu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Naeytoenohjaimet?pn=10",
+  "fetched_at": "2026-12-09T07:26:13+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/2086af3218060a6bbde6838fb18b46692ec6b602ef493e2f60b7425eba19ee52.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "GIGABYTE GeForce RTX 5060 Ti WindForce 2 - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 71447,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-GeForce-RTX-5060-Ti-WindForce-2-8GB-GDDR7-RAM-Naeytoenohjaimet/3362020",
+      "external_id": "3362020",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY RTX PRO 6000 Blackwell Server Edition (Small Box) - 96GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 2099000,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-RTX-PRO-6000-Blackwell-Server-Edition-Small-Box-96GB-GDDR7-RAM-Naeytoenohjaimet/3519258",
+      "external_id": "3519258",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5090 TUF OC - 32GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 909990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5090-TUF-OC-32GB-GDDR7-RAM-Naeytoenohjaimet/3331067",
+      "external_id": "3331067",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5080 iCHILL X3 - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 234990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5080-iCHILL-X3-16GB-GDDR7-RAM-Naeytoenohjaimet/3395401",
+      "external_id": "3395401",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5070 Twin X2 OC White - 12GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 113990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5070-Twin-X2-OC-White-12GB-GDDR7-RAM-Naeytoenohjaimet/3332302",
+      "external_id": "3332302",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE GeForce RTX 5060 WindForce 2 MAX OC - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 63724,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-GeForce-RTX-5060-WindForce-2-MAX-OC-8GB-GDDR7-RAM-Naeytoenohjaimet/3406560",
+      "external_id": "3406560",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ZOTAC GeForce RTX 5060 Ti Twin Edge OC White - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 69990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ZOTAC-GeForce-RTX-5060-Ti-Twin-Edge-OC-White-8GB-GDDR7-RAM-Naeytoenohjaimet/3457653",
+      "external_id": "3457653",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5070 Ti X3 OC White - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 169990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5070-Ti-X3-OC-White-16GB-GDDR7-RAM-Naeytoenohjaimet/3332307",
+      "external_id": "3332307",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5070 iCHILL X3 - 12GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 114990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5070-iCHILL-X3-12GB-GDDR7-RAM-Naeytoenohjaimet/3461525",
+      "external_id": "3461525",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5070 Twin X3 OC - 12GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 112990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5070-Twin-X3-OC-12GB-GDDR7-RAM-Naeytoenohjaimet/3332303",
+      "external_id": "3332303",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5060 Ti Twin X2 OC White - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 106990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5060-Ti-Twin-X2-OC-White-16GB-GDDR7-RAM-Naeytoenohjaimet/3359751",
+      "external_id": "3359751",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI GeForce RTX 5070 Ti GAMING TRIO OC - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 197600,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/MSI-GeForce-RTX-5070-Ti-GAMING-TRIO-OC-16GB-GDDR7-RAM-Naeytoenohjaimet/3403673",
+      "external_id": "3403673",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo GeForce RTX 5080 - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 295000,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Lenovo-GeForce-RTX-5080-16GB-GDDR7-RAM-Naeytoenohjaimet/3416115",
+      "external_id": "3416115",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI GeForce RTX 5060 Ti GAMING TRIO OC - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 73919,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/MSI-GeForce-RTX-5060-Ti-GAMING-TRIO-OC-8GB-GDDR7-RAM-Naeytoenohjaimet/3365165",
+      "external_id": "3365165",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 3060 Twin X2 LHR - 12GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 52836,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-3060-Twin-X2-LHR-12GB-GDDR6-RAM-Naeytoenohjaimet/2960712",
+      "external_id": "2960712",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG XG Station 3 - Näytönohjaimet",
+      "price_cents": 40990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-ROG-XG-Station-3-Naeytoenohjaimet/3537196",
+      "external_id": "3537196",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Sapphire Radeon RX 9070 XT PhantomLink Polar - 16GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 175259,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Sapphire-Radeon-RX-9070-XT-PhantomLink-Polar-16GB-GDDR6-RAM-Naeytoenohjaimet/3463050",
+      "external_id": "3463050",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASRock Arc Pro B60 Creator - 24GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 121600,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASRock-Arc-Pro-B60-Creator-24GB-GDDR6-RAM-Naeytoenohjaimet/3509672",
+      "external_id": "3509672",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASRock Radeon RX 9060 XT Steel Legend - 16GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 100975,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASRock-Radeon-RX-9060-XT-Steel-Legend-16GB-GDDR6-RAM-Naeytoenohjaimet/3373070",
+      "external_id": "3373070",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "BIOSTAR GeForce RTX 3060 Ti - 8GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 59600,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/BIOSTAR-GeForce-RTX-3060-Ti-8GB-GDDR6-RAM-Naeytoenohjaimet/3512036",
+      "external_id": "3512036",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 10,
+  "site_total_products": 482,
+  "run_id": "8416a6d849d04aa8900c08b47c7b071c",
+  "item_count": 20
+}

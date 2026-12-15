@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=28",
+  "fetched_at": "2026-12-09T07:28:48+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/cfd46aee04216b5bf6a771d5da319b86108a64a5eace97e527e3107a2aa59787.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Corsair Force MP600 PRO XT Hydro X Gen4 M.2 - 2TB",
+      "price_cents": 50581,
+      "url": "https://www.proshop.fi/SSD/Corsair-Force-MP600-PRO-XT-Hydro-X-Gen4-M2-2TB/3049318",
+      "external_id": "3049318",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E Sekakäyttö",
+      "price_cents": 105118,
+      "url": "https://www.proshop.fi/SSD/HP-E-Sekakaeyttoe/2677585",
+      "external_id": "2677585",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo ThinkPad",
+      "price_cents": 108654,
+      "url": "https://www.proshop.fi/SSD/Lenovo-ThinkPad/2801392",
+      "external_id": "2801392",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend MTE245S",
+      "price_cents": 78099,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTE245S/3512726",
+      "external_id": "3512726",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Synology NAS SSD 2.5\" SATA 1.9TB",
+      "price_cents": 224087,
+      "url": "https://www.proshop.fi/SSD/Synology-NAS-SSD-25-SATA-19TB/3314284",
+      "external_id": "3314284",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY CS2140 SSD - 500GB - PCIe 4.0 - M.2 2280",
+      "price_cents": 12220,
+      "url": "https://www.proshop.fi/SSD/PNY-CS2140-SSD-500GB-PCIe-40-M2-2280/3318481",
+      "external_id": "3318481",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Force MP600 CORE XT R2 SSD - 2TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 54690,
+      "url": "https://www.proshop.fi/SSD/Corsair-Force-MP600-CORE-XT-R2-SSD-2TB-PCIe-40-M2-2280/3337089",
+      "external_id": "3337089",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia CD8 Series KCD8XVUG3T20 - SSD - 3.2 TB - PCIe 4.0 x4 (NVMe)",
+      "price_cents": 282899,
+      "url": "https://www.proshop.fi/SSD/Kioxia-CD8-Series-KCD8XVUG3T20-SSD-32-TB-PCIe-40-x4-NVMe/3210563",
+      "external_id": "3210563",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC Accelsior 4M2",
+      "price_cents": 276099,
+      "url": "https://www.proshop.fi/SSD/OWC-Accelsior-4M2/3077015",
+      "external_id": "3077015",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK 320 SSD - 1TB - 2.5\" - SATA-600",
+      "price_cents": 21489,
+      "url": "https://www.proshop.fi/SSD/SANDISK-320-SSD-1TB-25-SATA-600/3487600",
+      "external_id": "3487600",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Integral Memory Integral V Series Version 2",
+      "price_cents": 10962,
+      "url": "https://www.proshop.fi/SSD/Integral-Memory-Integral-V-Series-Version-2/3478425",
+      "external_id": "3478425",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair MP700 ELITE SSD - 4TB - Ilman jäähdytyssiiliä - M.2 2280 - PCIe 5.0",
+      "price_cents": 91153,
+      "url": "https://www.proshop.fi/SSD/Corsair-MP700-ELITE-SSD-4TB-Ilman-jaeaehdytyssiiliae-M2-2280-PCIe-50/3409197",
+      "external_id": "3409197",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair EX300U Portable SSD - 1TB - Ulkoinen SSD - Harmaa - USB 3.2 Gen 2",
+      "price_cents": 19995,
+      "url": "https://www.proshop.fi/SSD/Corsair-EX300U-Portable-SSD-1TB-Ulkoinen-SSD-Harmaa-USB-32-Gen-2/3408103",
+      "external_id": "3408103",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Creator Phone - 2TB - Sininen - Ulkoinen SSD - USB 3.2 Gen 2",
+      "price_cents": 42829,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Creator-Phone-2TB-Sininen-Ulkoinen-SSD-USB-32-Gen-2/3362848",
+      "external_id": "3362848",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Creator Phone - 1TB - Sininen - Ulkoinen SSD - USB 3.2 Gen 2",
+      "price_cents": 24715,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Creator-Phone-1TB-Sininen-Ulkoinen-SSD-USB-32-Gen-2/3362847",
+      "external_id": "3362847",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY CS2140 SSD - 1TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 29606,
+      "url": "https://www.proshop.fi/SSD/PNY-CS2140-SSD-1TB-PCIe-40-M2-2280/3318330",
+      "external_id": "3318330",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Glyph Atom Pro SSD - 1TB - Ulkoinen SSD - Musta",
+      "price_cents": 44536,
+      "url": "https://www.proshop.fi/SSD/Glyph-Atom-Pro-SSD-1TB-Ulkoinen-SSD-Musta/3300806",
+      "external_id": "3300806",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia CD8P-R Series KCD8XPUG15T3 - SSD - Data Centre Read Intensive - 15360 GB - PCI Express 5.0 x4 (NVMe)",
+      "price_cents": 982499,
+      "url": "https://www.proshop.fi/SSD/Kioxia-CD8P-R-Series-KCD8XPUG15T3-SSD-Data-Centre-Read-Intensive-15360-GB-PCI-Express-50-x4-NVMe/3258216",
+      "external_id": "3258216",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend ESD300 Portable SSD - Blue - 512GB",
+      "price_cents": 17607,
+      "url": "https://www.proshop.fi/SSD/Transcend-ESD300-Portable-SSD-Blue-512GB/3212991",
+      "external_id": "3212991",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend MTE245S SSD - 1TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 32237,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTE245S-SSD-1TB-PCIe-40-M2-2280/3210366",
+      "external_id": "3210366",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston Data Centre DC600M SSD - 7.6TB - 2.5\" - SATA-600",
+      "price_cents": 422999,
+      "url": "https://www.proshop.fi/SSD/Kingston-Data-Centre-DC600M-SSD-76TB-25-SATA-600/3164136",
+      "external_id": "3164136",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend ESD380C Portable SSD - 2TB",
+      "price_cents": 43146,
+      "url": "https://www.proshop.fi/SSD/Transcend-ESD380C-Portable-SSD-2TB/3109643",
+      "external_id": "3109643",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK PRO-BLADE SSD Mag",
+      "price_cents": 21932,
+      "url": "https://www.proshop.fi/SSD/SANDISK-PRO-BLADE-SSD-Mag/3087840",
+      "external_id": "3087840",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK PRO-BLADE KULJETUS",
+      "price_cents": 47531,
+      "url": "https://www.proshop.fi/SSD/SANDISK-PRO-BLADE-KULJETUS/3087836",
+      "external_id": "3087836",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 28,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 24
+}

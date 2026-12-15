@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=18",
+  "fetched_at": "2026-12-09T07:28:35+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/d9111bf928951459f9ec6dc14973a60b2893495344ba1265f16a37010e07a037.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Hewlett Packard Enterprise HPE - SSD - Read Intensive - 1.92 TB - SAS 24Gb/s",
+      "price_cents": 424527,
+      "url": "https://www.proshop.fi/SSD/Hewlett-Packard-Enterprise-HPE-SSD-Read-Intensive-192-TB-SAS-24Gbs/3443352",
+      "external_id": "3443352",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung PM9A3 SSD - 3.8TB - M.2 22110 PCIe 4.0",
+      "price_cents": 319511,
+      "url": "https://www.proshop.fi/SSD/Samsung-PM9A3-SSD-38TB-M2-22110-PCIe-40/2971898",
+      "external_id": "2971898",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar NM610PRO SSD - 500GB - M.2 2280 - PCIe 3.0",
+      "price_cents": 10557,
+      "url": "https://www.proshop.fi/SSD/Lexar-NM610PRO-SSD-500GB-M2-2280-PCIe-30/3198033",
+      "external_id": "3198033",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Store 'n' Go Mini Diamond SSD - 512GB - Musta - Ulkoinen - USB 3.2 Gen 1",
+      "price_cents": 15695,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Store-n-Go-Mini-Diamond-SSD-512GB-Musta-Ulkoinen-USB-32-Gen-1/3530478",
+      "external_id": "3530478",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston DC600ME Mixed-Use SSD - 960GB - 2.5\" - SATA-600",
+      "price_cents": 82052,
+      "url": "https://www.proshop.fi/SSD/Kingston-DC600ME-Mixed-Use-SSD-960GB-25-SATA-600/3322851",
+      "external_id": "3322851",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung T7 Resurrected MU-PD1T0G - SSD - 1 TB - USB 3.2 Gen 2",
+      "price_cents": 25034,
+      "url": "https://www.proshop.fi/SSD/Samsung-T7-Resurrected-MU-PD1T0G-SSD-1-TB-USB-32-Gen-2/3513159",
+      "external_id": "3513159",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "A-Data Ultimate SU650 SSD - 2TB - SATA-600 - 2.5\"",
+      "price_cents": 33037,
+      "url": "https://www.proshop.fi/SSD/A-Data-Ultimate-SU650-SSD-2TB-SATA-600-25/3288619",
+      "external_id": "3288619",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Force MP600 CORE XT R4 - 500GB - PCIe 4.0 - M.2 2280",
+      "price_cents": 18447,
+      "url": "https://www.proshop.fi/SSD/Corsair-Force-MP600-CORE-XT-R4-500GB-PCIe-40-M2-2280/3525234",
+      "external_id": "3525234",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM CX400 Gen. 2 SSD - 256GB - 2.5\" - SATA-600",
+      "price_cents": 4354,
+      "url": "https://www.proshop.fi/SSD/GOODRAM-CX400-Gen-2-SSD-256GB-25-SATA-600/2787060",
+      "external_id": "2787060",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston - SSD - Industrial - 256 GB - PCIe 4.0 x4 (NVMe)",
+      "price_cents": 44364,
+      "url": "https://www.proshop.fi/SSD/Kingston-SSD-Industrial-256-GB-PCIe-40-x4-NVMe/3542173",
+      "external_id": "3542173",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Emtec X150 Teho Plus 3D NAND",
+      "price_cents": 14322,
+      "url": "https://www.proshop.fi/SSD/Emtec-X150-Teho-Plus-3D-NAND/2734984",
+      "external_id": "2734984",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE SSD - 1TB - SATA-600 - 2.5\"",
+      "price_cents": 15717,
+      "url": "https://www.proshop.fi/SSD/GIGABYTE-SSD-1TB-SATA-600-25/2777526",
+      "external_id": "2777526",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Optimus GX PRO 8100 SSD - 1TB - M.2 2280 - PCIe 5.0 - Jäähdytyssiilillä",
+      "price_cents": 34421,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Optimus-GX-PRO-8100-SSD-1TB-M2-2280-PCIe-50-Jaeaehdytyssiilillae/3435307",
+      "external_id": "3435307",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK - FIFA World Cup 2026 Edition - SSD - 1 TB - USB 3.2 Gen 2",
+      "price_cents": 35881,
+      "url": "https://www.proshop.fi/SSD/SANDISK-FIFA-World-Cup-2026-Edition-SSD-1-TB-USB-32-Gen-2/3444400",
+      "external_id": "3444400",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Fortnite - Peely Edition - SSD - 1 TB - USB 3.2 Gen 2",
+      "price_cents": 24666,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Fortnite-Peely-Edition-SSD-1-TB-USB-32-Gen-2/3349735",
+      "external_id": "3349735",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston KC600 SSD - 512GB - SATA-600 - mSATA",
+      "price_cents": 17853,
+      "url": "https://www.proshop.fi/SSD/Kingston-KC600-SSD-512GB-SATA-600-mSATA/2937690",
+      "external_id": "2937690",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Store 'n' Go Mini Diamond SSD - 1TB - Musta - Ulkoinen - USB 3.2 Gen 1",
+      "price_cents": 19900,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Store-n-Go-Mini-Diamond-SSD-1TB-Musta-Ulkoinen-USB-32-Gen-1/3530479",
+      "external_id": "3530479",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar NS100 SSD - 256GB - 2.5\" SATA-600",
+      "price_cents": 4892,
+      "url": "https://www.proshop.fi/SSD/Lexar-NS100-SSD-256GB-25-SATA-600/2821313",
+      "external_id": "2821313",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend MTS400 M.2 2242 - 128GB",
+      "price_cents": 69446,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTS400-M2-2242-128GB/2452854",
+      "external_id": "2452854",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E MSA 400GB 12G SAS ME 2.5 tuuman EM SSD",
+      "price_cents": 99602,
+      "url": "https://www.proshop.fi/SSD/HP-E-MSA-400GB-12G-SAS-ME-25-tuuman-EM-SSD/2770853",
+      "external_id": "2770853",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "A-Data Ultimate SU630 SSD - 480GB - SATA-600 - 2.5\"",
+      "price_cents": 8336,
+      "url": "https://www.proshop.fi/SSD/A-Data-Ultimate-SU630-SSD-480GB-SATA-600-25/2695583",
+      "external_id": "2695583",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY CS2241 SSD - 1TB - M.2 2280 - PCIe 4.0",
+      "price_cents": 18567,
+      "url": "https://www.proshop.fi/SSD/PNY-CS2241-SSD-1TB-M2-2280-PCIe-40/3442575",
+      "external_id": "3442575",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Optimus GX PRO 8100 SSD - 4TB - M.2 2280 - PCIe 5.0 - Ilman jäähdytyssiiliä",
+      "price_cents": 113339,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Optimus-GX-PRO-8100-SSD-4TB-M2-2280-PCIe-50-Ilman-jaeaehdytyssiiliae/3435305",
+      "external_id": "3435305",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Optimus GX PRO 850X SSD - 2TB - M.2 2280 - PCIe 4.0 - Jäähdytyssiilillä",
+      "price_cents": 56497,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Optimus-GX-PRO-850X-SSD-2TB-M2-2280-PCIe-40-Jaeaehdytyssiilillae/3435316",
+      "external_id": "3435316",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair EX400U Survivor Portable SSD - 1TB - Ulkoinen SSD - Musta - USB4",
+      "price_cents": 32167,
+      "url": "https://www.proshop.fi/SSD/Corsair-EX400U-Survivor-Portable-SSD-1TB-Ulkoinen-SSD-Musta-USB4/3409200",
+      "external_id": "3409200",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 18,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 25
+}

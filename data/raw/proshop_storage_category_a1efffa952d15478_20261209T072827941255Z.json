@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=11",
+  "fetched_at": "2026-12-09T07:28:27+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/a1efffa952d154787ec0f7d19ce8fffa5829fa95aec94c8aeb4088a47c12bd61.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "SANDISK Kannettava SSD - 480GB",
+      "price_cents": 19416,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Kannettava-SSD-480GB/3180523",
+      "external_id": "3180523",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Team Group MP33 SSD - 512GB - M.2 2280 (80mm) PCIe 3.0",
+      "price_cents": 10499,
+      "url": "https://www.proshop.fi/SSD/Team-Group-MP33-SSD-512GB-M2-2280-80mm-PCIe-30/2875654",
+      "external_id": "2875654",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade G5 SSD - 8TB - PCIe 5.0 - M.2 2280",
+      "price_cents": 222235,
+      "url": "https://www.proshop.fi/SSD/Kingston-FURY-Renegade-G5-SSD-8TB-PCIe-50-M2-2280/3365868",
+      "external_id": "3365868",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM PX600 SSD - 1TB - M.2 2280 - PCIe 4.0",
+      "price_cents": 17899,
+      "url": "https://www.proshop.fi/SSD/GOODRAM-PX600-SSD-1TB-M2-2280-PCIe-40/3197331",
+      "external_id": "3197331",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia EXCERIA G3 - SSD - 1 TB - PCI Express 5.0 x4 (NVMe)",
+      "price_cents": 21267,
+      "url": "https://www.proshop.fi/SSD/Kioxia-EXCERIA-G3-SSD-1-TB-PCI-Express-50-x4-NVMe/3467536",
+      "external_id": "3467536",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY CS2241 SSD - 2TB - M.2 2280 - PCIe 4.0",
+      "price_cents": 31099,
+      "url": "https://www.proshop.fi/SSD/PNY-CS2241-SSD-2TB-M2-2280-PCIe-40/3529747",
+      "external_id": "3529747",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI SPATIUM M571 DLP SSD - 2TB - M.2 2280 - PCIe 5.0",
+      "price_cents": 52867,
+      "url": "https://www.proshop.fi/SSD/MSI-SPATIUM-M571-DLP-SSD-2TB-M2-2280-PCIe-50/3539181",
+      "external_id": "3539181",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung Portable SSD P9 - 1TB - Ulkoinen SSD - USB4",
+      "price_cents": 30192,
+      "url": "https://www.proshop.fi/SSD/Samsung-Portable-SSD-P9-1TB-Ulkoinen-SSD-USB4/3506634",
+      "external_id": "3506634",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Team Group NV5000 - SSD - 1 TB - PCIe 4.0 x4 (NVMe)",
+      "price_cents": 17099,
+      "url": "https://www.proshop.fi/SSD/Team-Group-NV5000-SSD-1-TB-PCIe-40-x4-NVMe/3469691",
+      "external_id": "3469691",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Optimus GX PRO 8100 SSD - 2TB - M.2 2280 - PCIe 5.0 - Jäähdytyssiilillä",
+      "price_cents": 61225,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Optimus-GX-PRO-8100-SSD-2TB-M2-2280-PCIe-50-Jaeaehdytyssiilillae/3435308",
+      "external_id": "3435308",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "A-Data Legend 900 SSD - 1TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 19898,
+      "url": "https://www.proshop.fi/SSD/A-Data-Legend-900-SSD-1TB-PCIe-40-M2-2280/3323568",
+      "external_id": "3323568",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Pocket SSD - 256GB - USB 3.2 Gen 2 - Musta / Harmaa",
+      "price_cents": 9314,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Pocket-SSD-256GB-USB-32-Gen-2-Musta-Harmaa/3444718",
+      "external_id": "3444718",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK BLACK P40 Game Drive SSD - 2TB",
+      "price_cents": 42674,
+      "url": "https://www.proshop.fi/SSD/SANDISK-BLACK-P40-Game-Drive-SSD-2TB/3107624",
+      "external_id": "3107624",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend MTS420S SSD - 240GB - SATA-600 - M.2 2242",
+      "price_cents": 7258,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTS420S-SSD-240GB-SATA-600-M2-2242/2630306",
+      "external_id": "2630306",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Team Group MP33 SSD - 256GB - M.2 2280 (80mm) PCIe 3.0",
+      "price_cents": 6501,
+      "url": "https://www.proshop.fi/SSD/Team-Group-MP33-SSD-256GB-M2-2280-80mm-PCIe-30/2922205",
+      "external_id": "2922205",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung 9100 PRO SSD - 8TB - Ilman jäähdytyssiiliä - M.2 2280 - PCIe 5.0",
+      "price_cents": 220198,
+      "url": "https://www.proshop.fi/SSD/Samsung-9100-PRO-SSD-8TB-Ilman-jaeaehdytyssiiliae-M2-2280-PCIe-50/3347705",
+      "external_id": "3347705",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston IronKey Vault Privacy 80 - 960GB - Ulkoinen SSD - USB 3.2 Gen 1",
+      "price_cents": 49704,
+      "url": "https://www.proshop.fi/SSD/Kingston-IronKey-Vault-Privacy-80-960GB-Ulkoinen-SSD-USB-32-Gen-1/3082932",
+      "external_id": "3082932",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia EXCERIA PRO G2 SSD - 1TB - PCIe 5.0 - M.2 2280 S3-M",
+      "price_cents": 27637,
+      "url": "https://www.proshop.fi/SSD/Kioxia-EXCERIA-PRO-G2-SSD-1TB-PCIe-50-M2-2280-S3-M/3431894",
+      "external_id": "3431894",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM PX500 Gen.3 SSD - 256GB - M.2 2280 - PCIe 3.0",
+      "price_cents": 7516,
+      "url": "https://www.proshop.fi/SSD/GOODRAM-PX500-Gen3-SSD-256GB-M2-2280-PCIe-30/3416232",
+      "external_id": "3416232",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Optimus GX PRO 850X SSD - 2TB - M.2 2280 - PCIe 4.0 - Ilman jäähdytyssiiliä",
+      "price_cents": 50923,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Optimus-GX-PRO-850X-SSD-2TB-M2-2280-PCIe-40-Ilman-jaeaehdytyssiiliae/3435312",
+      "external_id": "3435312",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot P320 - SSD - 256 GB - PCIe 3.0 x4 (NVMe)",
+      "price_cents": 6400,
+      "url": "https://www.proshop.fi/SSD/Patriot-P320-SSD-256-GB-PCIe-30-x4-NVMe/3360381",
+      "external_id": "3360381",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM PX500 Gen.3 SSD - 1TB - M.2 2280 - PCIe 3.0",
+      "price_cents": 17767,
+      "url": "https://www.proshop.fi/SSD/GOODRAM-PX500-Gen3-SSD-1TB-M2-2280-PCIe-30/3422224",
+      "external_id": "3422224",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar Professional SL400 1TB kannettava SSD + hubi",
+      "price_cents": 47567,
+      "url": "https://www.proshop.fi/SSD/Lexar-Professional-SL400-1TB-kannettava-SSD-hubi/3493867",
+      "external_id": "3493867",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar Professional NM1090 PRO SSD - 1TB - M.2 2280 - PCIe 5.0",
+      "price_cents": 27699,
+      "url": "https://www.proshop.fi/SSD/Lexar-Professional-NM1090-PRO-SSD-1TB-M2-2280-PCIe-50/3400127",
+      "external_id": "3400127",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 11,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 24
+}

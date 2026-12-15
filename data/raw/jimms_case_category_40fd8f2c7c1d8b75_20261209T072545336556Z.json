@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00J/komponentit--kotelot?page=10",
+  "fetched_at": "2026-12-09T07:25:45+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/40fd8f2c7c1d8b75fba2e6f0a88dc5be266865377995cc9da3e4cbe0dfd1159f.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Jonsbo N3, Mini-ITX -kotelo, musta",
+      "price_cents": 14790,
+      "url": "https://www.jimms.fi/fi/Product/Show/197174/n3/jonsbo-n3-mini-itx-kotelo-musta",
+      "external_id": "197174",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "N3",
+      "identity": null
+    },
+    {
+      "name": "SilverStone FARA H1M PRO, ikkunallinen mATX-kotelo, valkoinen",
+      "price_cents": 6690,
+      "url": "https://www.jimms.fi/fi/Product/Show/182391/sst-fah1mw-pro/silverstone-fara-h1m-pro-ikkunallinen-matx-kotelo-valkoinen",
+      "external_id": "182391",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-FAH1MW-PRO",
+      "identity": null
+    },
+    {
+      "name": "Kolink Big Chungus Shredded Edition, Showcase-kotelo, musta",
+      "price_cents": 20590,
+      "url": "https://www.jimms.fi/fi/Product/Show/176693/big-chungus-shredded/kolink-big-chungus-shredded-edition-showcase-kotelo-musta",
+      "external_id": "176693",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BIG-CHUNGUS-SHREDDED",
+      "identity": null
+    },
+    {
+      "name": "Phanteks NV9 MK II, ikkunallinen tornikotelo, valkoinen",
+      "price_cents": 21090,
+      "url": "https://www.jimms.fi/fi/Product/Show/209894/ph-nv923tg_dmw02/phanteks-nv9-mk-ii-ikkunallinen-tornikotelo-valkoinen",
+      "external_id": "209894",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-NV923TG_DMW02",
+      "identity": null
+    },
+    {
+      "name": "Asus A21 PLUS Case, ikkunallinen mATX-kotelo, musta",
+      "price_cents": 10990,
+      "url": "https://www.jimms.fi/fi/Product/Show/212323/90dc00h0-b19010/asus-a21-plus-case-ikkunallinen-matx-kotelo-musta",
+      "external_id": "212323",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00H0-B19010",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design North - Chalk White TG Clear, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 15490,
+      "url": "https://www.jimms.fi/fi/Product/Show/187901/fd-c-nor1c-04/fractal-design-north-chalk-white-tg-clear-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "187901",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-NOR1C-04",
+      "identity": null
+    },
+    {
+      "name": "SilverStone SUGO 14, Mini-ITX -kotelo, musta",
+      "price_cents": 13090,
+      "url": "https://www.jimms.fi/fi/Product/Show/164831/sst-sg14b/silverstone-sugo-14-mini-itx-kotelo-musta",
+      "external_id": "164831",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-SG14B",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte C500 Panoramic Stealth, ikkunallinen miditornikotelo, musta",
+      "price_cents": 9790,
+      "url": "https://www.jimms.fi/fi/Product/Show/215367/gb-c500p-st/gigabyte-c500-panoramic-stealth-ikkunallinen-miditornikotelo-musta",
+      "external_id": "215367",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GB-C500P-ST",
+      "identity": null
+    },
+    {
+      "name": "Corsair 4000D RGB Airflow, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 16990,
+      "url": "https://www.jimms.fi/fi/Product/Show/190821/cc-9011241-ww/corsair-4000d-rgb-airflow-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "190821",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CC-9011241-WW",
+      "identity": null
+    },
+    {
+      "name": "Corsair FRAME 4000D RS ARGB miditornikotelo, musta",
+      "price_cents": 12090,
+      "url": "https://www.jimms.fi/fi/Product/Show/208897/cc-9011296-ww/corsair-frame-4000d-rs-argb-miditornikotelo-musta",
+      "external_id": "208897",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CC-9011296-WW",
+      "identity": null
+    },
+    {
+      "name": "Antec FLUX, ikkunallinen miditornikotelo, musta",
+      "price_cents": 11890,
+      "url": "https://www.jimms.fi/fi/Product/Show/206664/0-761345-10133-2/antec-flux-ikkunallinen-miditornikotelo-musta",
+      "external_id": "206664",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "0-761345-10133-2",
+      "identity": null
+    },
+    {
+      "name": "SilverStone mATX-kotelo, SST-SG02B-F USB3.0 Sugo, musta",
+      "price_cents": 12490,
+      "url": "https://www.jimms.fi/fi/Product/Show/24236/sst-sg02b-f/silverstone-matx-kotelo-sst-sg02b-f-usb3-0-sugo-musta",
+      "external_id": "24236",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-SG02B-F",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Ridge - Black, Mini-ITX -kotelo, musta",
+      "price_cents": 16190,
+      "url": "https://www.jimms.fi/fi/Product/Show/197493/fd-c-rid1n-11/fractal-design-ridge-black-mini-itx-kotelo-musta",
+      "external_id": "197493",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-RID1N-11",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Pop 2 Vision Black RGB, ikkunallinen miditornikotelo, musta",
+      "price_cents": 12190,
+      "url": "https://www.jimms.fi/fi/Product/Show/216526/fd-c-pov2a-02/fractal-design-pop-2-vision-black-rgb-ikkunallinen-miditornikotelo-musta",
+      "external_id": "216526",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-POV2A-02",
+      "identity": null
+    },
+    {
+      "name": "SAMA V60 Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 9790,
+      "url": "https://www.jimms.fi/fi/Product/Show/214476/v60-bkada7x1-gl/sama-v60-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "214476",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "V60-BKADA7X1-GL",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Define 7 XL Black - Solid -täystornikotelo, musta",
+      "price_cents": 24990,
+      "url": "https://www.jimms.fi/fi/Product/Show/160035/fd-c-def7x-01/fractal-design-define-7-xl-black-solid-taystornikotelo-musta",
+      "external_id": "160035",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-DEF7X-01",
+      "identity": null
+    },
+    {
+      "name": "Asus ProArt PA401 Wood Edition - Mesh Panel -miditornikotelo, musta",
+      "price_cents": 12490,
+      "url": "https://www.jimms.fi/fi/Product/Show/215397/90dc00m0-b39040/asus-proart-pa401-wood-edition-mesh-panel-miditornikotelo-musta",
+      "external_id": "215397",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00M0-B39040",
+      "identity": null
+    },
+    {
+      "name": "NZXT H5 Flow RGB (2024) - Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 13090,
+      "url": "https://www.jimms.fi/fi/Product/Show/205655/cc-h52fb-r1/nzxt-h5-flow-rgb-2024-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "205655",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CC-H52FB-R1",
+      "identity": null
+    },
+    {
+      "name": "SilverStone (Outlet) ATX HTPC -kotelo ,SST-GD09BUSB 3.0 Grandia Desktop, musta",
+      "price_cents": 11890,
+      "url": "https://www.jimms.fi/fi/Product/Show/128843/sst-gd09b-bst1/silverstone-outlet-atx-htpc-kotelo-sst-gd09busb-3-0-grandia-desktop-musta",
+      "external_id": "128843",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-GD09B-BST1",
+      "identity": null
+    },
+    {
+      "name": "Kolink (Outlet) Citadel Mesh ATX ARGB, ikkunallinen miditornikotelo, musta",
+      "price_cents": 11790,
+      "url": "https://www.jimms.fi/fi/Product/Show/210915/citadel-mesh-atx-bst1/kolink-outlet-citadel-mesh-atx-argb-ikkunallinen-miditornikotelo-musta",
+      "external_id": "210915",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CITADEL-MESH-ATX-BST1",
+      "identity": null
+    },
+    {
+      "name": "Hyte Y70 Panda, ikkunallinen miditornikotelo, musta/valkoinen",
+      "price_cents": 24190,
+      "url": "https://www.jimms.fi/fi/Product/Show/201695/cs-hyte-y70-bw/hyte-y70-panda-ikkunallinen-miditornikotelo-musta-valkoinen",
+      "external_id": "201695",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CS-HYTE-Y70-BW",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Pop XL Air RGB Black - TG Clear Tint, ikkunallinen tornikotelo, musta",
+      "price_cents": 13090,
+      "url": "https://www.jimms.fi/fi/Product/Show/183327/fd-c-por1x-06/fractal-design-pop-xl-air-rgb-black-tg-clear-tint-ikkunallinen-tornikotelo-musta",
+      "external_id": "183327",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-POR1X-06",
+      "identity": null
+    },
+    {
+      "name": "NZXT H7 Flow RGB (2024), ikkunallinen miditornikotelo, musta",
+      "price_cents": 11790,
+      "url": "https://www.jimms.fi/fi/Product/Show/203276/cm-h72fb-r1/nzxt-h7-flow-rgb-2024-ikkunallinen-miditornikotelo-musta",
+      "external_id": "203276",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CM-H72FB-R1",
+      "identity": null
+    },
+    {
+      "name": "Aerocool P500B Digi Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 13090,
+      "url": "https://www.jimms.fi/fi/Product/Show/212113/accm-pn09143-11/aerocool-p500b-digi-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "212113",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ACCM-PN09143.11",
+      "identity": null
+    }
+  ],
+  "page": 10,
+  "site_total_products": null,
+  "run_id": "3e2d8ec4660b4ecbb6e8ce0011f91a90",
+  "item_count": 24
+}

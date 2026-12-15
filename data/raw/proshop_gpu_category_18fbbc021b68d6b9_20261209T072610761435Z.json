@@ -1,0 +1,196 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "gpu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Naeytoenohjaimet?pn=8",
+  "fetched_at": "2026-12-09T07:18:28+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/18fbbc021b68d6b99945e2cd90d3e17c20852f523067a4d3364c60417ee63df4.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "GIGABYTE GeForce RTX 5060 AERO OC - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 71161,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-GeForce-RTX-5060-AERO-OC-8GB-GDDR7-RAM-Naeytoenohjaimet/3365124",
+      "external_id": "3365124",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5080 ProArt OC - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 239990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5080-ProArt-OC-16GB-GDDR7-RAM-Naeytoenohjaimet/3399015",
+      "external_id": "3399015",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo RTX 2000 Ada - 16GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 82957,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Lenovo-RTX-2000-Ada-16GB-GDDR6-RAM-Naeytoenohjaimet/3277290",
+      "external_id": "3277290",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5090 ROG Astral LC OC - 32GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 909990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5090-ROG-Astral-LC-OC-32GB-GDDR7-RAM-Naeytoenohjaimet/3331071",
+      "external_id": "3331071",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NVIDIA Game Bundle - DOOM: The Dark Ages Premium Edition - Näytönohjaimet",
+      "price_cents": 4000,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/NVIDIA-Game-Bundle-DOOM-The-Dark-Ages-Premium-Edition-Naeytoenohjaimet/3368121",
+      "external_id": "3368121",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5070 Ti TUF BTF White OC - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 173990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5070-Ti-TUF-BTF-White-OC-16GB-GDDR7-RAM-Naeytoenohjaimet/3395687",
+      "external_id": "3395687",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5070 TUF OC - 12GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 120990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5070-TUF-OC-12GB-GDDR7-RAM-Naeytoenohjaimet/3331037",
+      "external_id": "3331037",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE GeForce RTX 5070 Ti EAGLE OC ICE - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 167990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-GeForce-RTX-5070-Ti-EAGLE-OC-ICE-16GB-GDDR7-RAM-Naeytoenohjaimet/3331110",
+      "external_id": "3331110",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE GeForce RTX 5080 WindForce 3 OC V2 - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 224990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-GeForce-RTX-5080-WindForce-3-OC-V2-16GB-GDDR7-RAM-Naeytoenohjaimet/3521772",
+      "external_id": "3521772",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE GeForce RTX 5070 Ti EAGLE OC - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 164990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-GeForce-RTX-5070-Ti-EAGLE-OC-16GB-GDDR7-RAM-Naeytoenohjaimet/3331108",
+      "external_id": "3331108",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5060 Ti Twin X2 OC White - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 71990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5060-Ti-Twin-X2-OC-White-8GB-GDDR7-RAM-Naeytoenohjaimet/3359745",
+      "external_id": "3359745",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "BIOSTAR GeForce GT 610 - 2GB GDDR3 RAM - Näytönohjaimet",
+      "price_cents": 5802,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/BIOSTAR-GeForce-GT-610-2GB-GDDR3-RAM-Naeytoenohjaimet/3123737",
+      "external_id": "3123737",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5070 Twin X2 - 12GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 109990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5070-Twin-X2-12GB-GDDR7-RAM-Naeytoenohjaimet/3332300",
+      "external_id": "3332300",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE GeForce RTX 5060 Ti EAGLE OC ICE - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 101990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-GeForce-RTX-5060-Ti-EAGLE-OC-ICE-16GB-GDDR7-RAM-Naeytoenohjaimet/3362032",
+      "external_id": "3362032",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5090 ROG Astral White OC - 32GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 939990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5090-ROG-Astral-White-OC-32GB-GDDR7-RAM-Naeytoenohjaimet/3377394",
+      "external_id": "3377394",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ZOTAC GeForce RTX 5070 Ti Solid SFF OC - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 159631,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ZOTAC-GeForce-RTX-5070-Ti-Solid-SFF-OC-16GB-GDDR7-RAM-Naeytoenohjaimet/3359723",
+      "external_id": "3359723",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5090 ProArt OC - 32GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 939990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5090-ProArt-OC-32GB-GDDR7-RAM-Naeytoenohjaimet/3465973",
+      "external_id": "3465973",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ZOTAC GeForce RTX 5060 Ti Twin Edge OC - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 69990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ZOTAC-GeForce-RTX-5060-Ti-Twin-Edge-OC-8GB-GDDR7-RAM-Naeytoenohjaimet/3358891",
+      "external_id": "3358891",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ZOTAC GeForce RTX 5070 Twin Edge OC - 12GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 99119,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ZOTAC-GeForce-RTX-5070-Twin-Edge-OC-12GB-GDDR7-RAM-Naeytoenohjaimet/3359721",
+      "external_id": "3359721",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NVIDIA RTX 2000 Ada - 16GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 119415,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/NVIDIA-RTX-2000-Ada-16GB-GDDR6-RAM-Naeytoenohjaimet/3304915",
+      "external_id": "3304915",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 8,
+  "site_total_products": 482,
+  "run_id": "8416a6d849d04aa8900c08b47c7b071c",
+  "item_count": 20
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "gpu",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/211246/rx9060-xt-16g-a/powercolor-radeon-rx-9060-xt-reaper-naytonohjain-16gb-gddr6",
+  "fetched_at": "2026-12-09T07:13:44+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/0b70bd54bfb6e32294eb78e1bbdb7b4ae1bde8ecc645528f8f8f1c25673ce07e.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "PowerColor Radeon RX 9060 XT Reaper -näytönohjain, 16GB GDDR6",
+      "price_cents": 73990,
+      "url": "https://www.jimms.fi/fi/Product/Show/211246/rx9060-xt-16g-a/powercolor-radeon-rx-9060-xt-reaper-naytonohjain-16gb-gddr6",
+      "external_id": "211246",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "RX9060-XT-16G-A",
+      "identity": {
+        "gtin": "04713436175964",
+        "manufacturer_part_number": "RX9060-XT-16G-A",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4713436175964",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04713436175964",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "RX9060-XT-16G-A",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "RX9060-XT-16G-A",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "f633c26f51ee4541a7081de2722b48b3",
+  "item_count": 1
+}

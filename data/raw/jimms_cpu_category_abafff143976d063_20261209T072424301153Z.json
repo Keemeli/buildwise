@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "cpu",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00R/komponentit--prosessorit?page=4",
+  "fetched_at": "2026-12-09T07:14:36+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/abafff143976d0638d651ef7d59b4542b078f2bf1810fcd676b20722d82f40f2.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Intel Core i7-12700KF, LGA1700, 3.60 GHz, 25MB, Boxed",
+      "price_cents": 24790,
+      "url": "https://www.jimms.fi/fi/Product/Show/176049/bx8071512700kf/intel-core-i7-12700kf-lga1700-3-60-ghz-25mb-boxed",
+      "external_id": "176049",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071512700KF",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i7-13700K, LGA1700, 3.40 GHz, 30MB, Boxed",
+      "price_cents": 42990,
+      "url": "https://www.jimms.fi/fi/Product/Show/184472/bx8071513700k/intel-core-i7-13700k-lga1700-3-40-ghz-30mb-boxed",
+      "external_id": "184472",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071513700K",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i9-12900KF, LGA1700, 3.20 GHz, 30MB, Boxed",
+      "price_cents": 48690,
+      "url": "https://www.jimms.fi/fi/Product/Show/176047/bx8071512900kf/intel-core-i9-12900kf-lga1700-3-20-ghz-30mb-boxed",
+      "external_id": "176047",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071512900KF",
+      "identity": null
+    },
+    {
+      "name": "Intel Core Ultra 5 235, LGA1851, 3.4 GHz, 24MB, Boxed",
+      "price_cents": 31790,
+      "url": "https://www.jimms.fi/fi/Product/Show/209031/bx80768235/intel-core-ultra-5-235-lga1851-3-4-ghz-24mb-boxed",
+      "external_id": "209031",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX80768235",
+      "identity": null
+    },
+    {
+      "name": "Intel (Outlet) Core Ultra 5 225F, LGA1851, 3.3 GHz, 20MB, Boxed",
+      "price_cents": 13110,
+      "url": "https://www.jimms.fi/fi/Product/Show/220269/bx80768225f-bst2/intel-outlet-core-ultra-5-225f-lga1851-3-3-ghz-20mb-boxed",
+      "external_id": "220269",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX80768225F-BST2",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i7-12700F, LGA1700, 2.10 GHz, 25MB, Boxed",
+      "price_cents": 32890,
+      "url": "https://www.jimms.fi/fi/Product/Show/178220/bx8071512700f/intel-core-i7-12700f-lga1700-2-10-ghz-25mb-boxed",
+      "external_id": "178220",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071512700F",
+      "identity": null
+    },
+    {
+      "name": "Intel Core Ultra 9 285, LGA1851, 2.5 GHz, 36MB, Boxed",
+      "price_cents": 75690,
+      "url": "https://www.jimms.fi/fi/Product/Show/209034/bx80768285/intel-core-ultra-9-285-lga1851-2-5-ghz-36mb-boxed",
+      "external_id": "209034",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX80768285",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper 9960X, sTR5, 4.2 GHz, 24-core, WOF",
+      "price_cents": 169900,
+      "url": "https://www.jimms.fi/fi/Product/Show/212616/100-100001595wof/amd-ryzen-threadripper-9960x-str5-4-2-ghz-24-core-wof",
+      "external_id": "212616",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001595WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 8700G, AM5, 4.2 GHz, 8-Core, Boxed",
+      "price_cents": 31900,
+      "url": "https://www.jimms.fi/fi/Product/Show/215362/100-100001236sbx/amd-ryzen-7-8700g-am5-4-2-ghz-8-core-boxed",
+      "external_id": "215362",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001236SBX",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i7-14700, LGA1700, 2.10 GHz, 33MB, Boxed",
+      "price_cents": 38390,
+      "url": "https://www.jimms.fi/fi/Product/Show/197967/bx8071514700/intel-core-i7-14700-lga1700-2-10-ghz-33mb-boxed",
+      "external_id": "197967",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071514700",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9965WX, sTR5, 4.2GHz, 154MB, 24-core, WOF",
+      "price_cents": 352900,
+      "url": "https://www.jimms.fi/fi/Product/Show/212550/100-100000724wof/amd-ryzen-threadripper-pro-9965wx-str5-4-2ghz-154mb-24-core-wof",
+      "external_id": "212550",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000724WOF",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i9-13900KF, LGA1700, 3.00 GHz, 36MB, Boxed",
+      "price_cents": 59090,
+      "url": "https://www.jimms.fi/fi/Product/Show/184471/bx8071513900kf/intel-core-i9-13900kf-lga1700-3-00-ghz-36mb-boxed",
+      "external_id": "184471",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071513900KF",
+      "identity": null
+    },
+    {
+      "name": "AMD (Outlet) Ryzen 7 7800X3D, AM5, 4.2 GHz, 8-Core, WOF",
+      "price_cents": 32990,
+      "url": "https://www.jimms.fi/fi/Product/Show/220442/100-100000910wof-bst1/amd-outlet-ryzen-7-7800x3d-am5-4-2-ghz-8-core-wof",
+      "external_id": "220442",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000910WOF-BST1",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i5-13400, LGA1700, 2.50 GHz, 20MB, Boxed",
+      "price_cents": 27890,
+      "url": "https://www.jimms.fi/fi/Product/Show/187649/bx8071513400/intel-core-i5-13400-lga1700-2-50-ghz-20mb-boxed",
+      "external_id": "187649",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071513400",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9955WX, sTR5, 4.5GHz, 81MB, 16-core, WOF",
+      "price_cents": 194900,
+      "url": "https://www.jimms.fi/fi/Product/Show/212551/100-100000725wof/amd-ryzen-threadripper-pro-9955wx-str5-4-5ghz-81mb-16-core-wof",
+      "external_id": "212551",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000725WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4345P, AM5, 3.80 GHz, 8-core, Tray",
+      "price_cents": 38790,
+      "url": "https://www.jimms.fi/fi/Product/Show/217943/100-000001556/amd-epyc-4345p-am5-3-80-ghz-8-core-tray",
+      "external_id": "217943",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001556",
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon w9-3495X, LGA4677, 1.90GHz, 105MB, Tray",
+      "price_cents": 772690,
+      "url": "https://www.jimms.fi/fi/Product/Show/192043/pk8071305081500/intel-xeon-w9-3495x-lga4677-1-90ghz-105mb-tray",
+      "external_id": "192043",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PK8071305081500",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i5-12600, LGA1700, 3.30 GHz, 18MB, Boxed",
+      "price_cents": 29490,
+      "url": "https://www.jimms.fi/fi/Product/Show/178221/bx8071512600/intel-core-i5-12600-lga1700-3-30-ghz-18mb-boxed",
+      "external_id": "178221",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071512600",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper 7970X, sTR5, 4.0GHz, 162MB, 32-core, WOF",
+      "price_cents": 302900,
+      "url": "https://www.jimms.fi/fi/Product/Show/196922/100-100001351wof/amd-ryzen-threadripper-7970x-str5-4-0ghz-162mb-32-core-wof",
+      "external_id": "196922",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001351WOF",
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon w7-2495X, LGA4677, 2.50GHz, 45MB, Tray",
+      "price_cents": 324290,
+      "url": "https://www.jimms.fi/fi/Product/Show/191499/pk8071305126600/intel-xeon-w7-2495x-lga4677-2-50ghz-45mb-tray",
+      "external_id": "191499",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PK8071305126600",
+      "identity": null
+    },
+    {
+      "name": "Intel Core Ultra 7 265, LGA1851, 2.4 GHz, 30MB, Boxed",
+      "price_cents": 45990,
+      "url": "https://www.jimms.fi/fi/Product/Show/209032/bx80768265/intel-core-ultra-7-265-lga1851-2-4-ghz-30mb-boxed",
+      "external_id": "209032",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX80768265",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9175F, SP5, 4.20 GHz, 16-core, Tray",
+      "price_cents": 521390,
+      "url": "https://www.jimms.fi/fi/Product/Show/208365/100-000001145/amd-epyc-9175f-sp5-4-20-ghz-16-core-tray",
+      "external_id": "208365",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001145",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper 9970X, sTR5, 4 GHz, 32-core, WOF",
+      "price_cents": 283900,
+      "url": "https://www.jimms.fi/fi/Product/Show/212615/100-100001594wof/amd-ryzen-threadripper-9970x-str5-4-ghz-32-core-wof",
+      "external_id": "212615",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001594WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 7500, AM5, 3.7 GHz, 6-Core, Boxed",
+      "price_cents": 22190,
+      "url": "https://www.jimms.fi/fi/Product/Show/218702/100-100002264box/amd-ryzen-5-7500-am5-3-7-ghz-6-core-boxed",
+      "external_id": "218702",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100002264BOX",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i9-14900F, LGA1700, 2.00 GHz, 36MB, Boxed",
+      "price_cents": 64890,
+      "url": "https://www.jimms.fi/fi/Product/Show/197971/bx8071514900f/intel-core-i9-14900f-lga1700-2-00-ghz-36mb-boxed",
+      "external_id": "197971",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071514900F",
+      "identity": null
+    }
+  ],
+  "page": 4,
+  "site_total_products": null,
+  "run_id": "79e94f0e37e84480aa89bfd2a1c38911",
+  "item_count": 25
+}

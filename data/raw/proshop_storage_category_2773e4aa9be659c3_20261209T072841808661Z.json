@@ -1,0 +1,196 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=23",
+  "fetched_at": "2026-12-09T07:28:41+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/2773e4aa9be659c315ca26af7b5e59f70a12d70978ebda2810ab39a39d86508c.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Transcend PSD330 SSD - 64GB - ATA-100 - 2.5\"",
+      "price_cents": 89816,
+      "url": "https://www.proshop.fi/SSD/Transcend-PSD330-SSD-64GB-ATA-100-25/2414765",
+      "external_id": "2414765",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia EXCERIA PLUS G3 SSD - 2TB - M.2 2280 - PCIe 4.0",
+      "price_cents": 41999,
+      "url": "https://www.proshop.fi/SSD/Kioxia-EXCERIA-PLUS-G3-SSD-2TB-M2-2280-PCIe-40/3286913",
+      "external_id": "3286913",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair MP700 Pro HydroX SSD - 4TB - M.2 2280 - PCIe 5.0",
+      "price_cents": 93650,
+      "url": "https://www.proshop.fi/SSD/Corsair-MP700-Pro-HydroX-SSD-4TB-M2-2280-PCIe-50/3241954",
+      "external_id": "3241954",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Crucial Micron 5400 PRO SSD - 960GB - SATA-600 - 2.5\"",
+      "price_cents": 214041,
+      "url": "https://www.proshop.fi/SSD/Crucial-Micron-5400-PRO-SSD-960GB-SATA-600-25/3115189",
+      "external_id": "3115189",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ORICO OUM2-G20 M.2 NVME USB-C 3.2 20Gb/s Disk Drive - Silver",
+      "price_cents": 5680,
+      "url": "https://www.proshop.fi/SSD/ORICO-OUM2-G20-M2-NVME-USB-C-32-20Gbs-Disk-Drive-Silver/3494276",
+      "external_id": "3494276",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Portable SSD V3 - 2TB - USB 3.2 Gen 2 - External",
+      "price_cents": 35034,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Portable-SSD-V3-2TB-USB-32-Gen-2-External/3508297",
+      "external_id": "3508297",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Crucial P510 - SSD - 2 TB - PCI Express 5.0 x4 (NVMe) (pack of 50)",
+      "price_cents": 40067,
+      "url": "https://www.proshop.fi/SSD/Crucial-P510-SSD-2-TB-PCI-Express-50-x4-NVMe-pack-of-50/3503055",
+      "external_id": "3503055",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "A-Data Legend 900 SSD - 2TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 41036,
+      "url": "https://www.proshop.fi/SSD/A-Data-Legend-900-SSD-2TB-PCIe-40-M2-2280/3323569",
+      "external_id": "3323569",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston DC600ME Mixed-Use SSD - 3.84TB - 2.5\" - SATA-600",
+      "price_cents": 279509,
+      "url": "https://www.proshop.fi/SSD/Kingston-DC600ME-Mixed-Use-SSD-384TB-25-SATA-600/3322855",
+      "external_id": "3322855",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "A-Data SD620 Portable SSD - 2TB - Musta - Ulkoinen SSD - USB 3.2 Gen 2",
+      "price_cents": 32097,
+      "url": "https://www.proshop.fi/SSD/A-Data-SD620-Portable-SSD-2TB-Musta-Ulkoinen-SSD-USB-32-Gen-2/3268699",
+      "external_id": "3268699",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM PX600 SSD - 2TB - M.2 2280 - PCIe 4.0",
+      "price_cents": 35246,
+      "url": "https://www.proshop.fi/SSD/GOODRAM-PX600-SSD-2TB-M2-2280-PCIe-40/3197330",
+      "external_id": "3197330",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia CM7-R Series - SSD - Enterprise Read Intensive - 3840 GB - PCI Express 5.0 (NVMe)",
+      "price_cents": 373063,
+      "url": "https://www.proshop.fi/SSD/Kioxia-CM7-R-Series-SSD-Enterprise-Read-Intensive-3840-GB-PCI-Express-50-NVMe/3210652",
+      "external_id": "3210652",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 825S SSD - 250GB - SATA-600 - M.2 2280",
+      "price_cents": 11384,
+      "url": "https://www.proshop.fi/SSD/Transcend-825S-SSD-250GB-SATA-600-M2-2280/3108148",
+      "external_id": "3108148",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair MP600 PRO NH SSD - 2TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 63689,
+      "url": "https://www.proshop.fi/SSD/Corsair-MP600-PRO-NH-SSD-2TB-PCIe-40-M2-2280/3112945",
+      "external_id": "3112945",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Extreme Portable v2 SSD - 500GB - Harmaa - Ulkoinen SSD - USB 3.2 Gen 2",
+      "price_cents": 31889,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Extreme-Portable-v2-SSD-500GB-Harmaa-Ulkoinen-SSD-USB-32-Gen-2/2879235",
+      "external_id": "2879235",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair MP700 Pro SE SSD - 4TB - Aktiivinen jäähdytys - M.2 2280 - PCIe 5.0",
+      "price_cents": 104899,
+      "url": "https://www.proshop.fi/SSD/Corsair-MP700-Pro-SE-SSD-4TB-Aktiivinen-jaeaehdytys-M2-2280-PCIe-50/3337112",
+      "external_id": "3337112",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Vx500 SSD - 1TB - Harmaa - Ulkoinen - USB 3.2 Gen 2",
+      "price_cents": 15857,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Vx500-SSD-1TB-Harmaa-Ulkoinen-USB-32-Gen-2/3366578",
+      "external_id": "3366578",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade G5 SSD - 4TB - PCIe 5.0 - M.2 2280",
+      "price_cents": 119300,
+      "url": "https://www.proshop.fi/SSD/Kingston-FURY-Renegade-G5-SSD-4TB-PCIe-50-M2-2280/3365867",
+      "external_id": "3365867",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia CD8P-R Series KCD8XPUG7T68 - SSD - Data Centre Read Intensive - 7680 GB - PCI Express 5.0 x4 (NVMe)",
+      "price_cents": 501822,
+      "url": "https://www.proshop.fi/SSD/Kioxia-CD8P-R-Series-KCD8XPUG7T68-SSD-Data-Centre-Read-Intensive-7680-GB-PCI-Express-50-x4-NVMe/3258215",
+      "external_id": "3258215",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair MP700 Pro SSD - 2TB - Jäähdytyssiilillä - M.2 2280 - PCIe 5.0",
+      "price_cents": 53078,
+      "url": "https://www.proshop.fi/SSD/Corsair-MP700-Pro-SSD-2TB-Jaeaehdytyssiilillae-M2-2280-PCIe-50/3208369",
+      "external_id": "3208369",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 23,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 20
+}

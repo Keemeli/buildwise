@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "gpu",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/217183/gv-r907gregaming-oc-12gd/gigabyte-radeon-rx-9070-gre-gaming-oc-naytonohjain-12gb-gddr6",
+  "fetched_at": "2026-12-09T07:13:45+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/de999d6ca29ec4f5364954d7b66a431c088ee06b6f2651fd6fe65d06ffdf72a1.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Gigabyte Radeon RX 9070 GRE GAMING OC -näytönohjain, 12GB GDDR6",
+      "price_cents": 79990,
+      "url": "https://www.jimms.fi/fi/Product/Show/217183/gv-r907gregaming-oc-12gd/gigabyte-radeon-rx-9070-gre-gaming-oc-naytonohjain-12gb-gddr6",
+      "external_id": "217183",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "GV-R907GREGAMING-OC-12GD",
+      "identity": {
+        "gtin": "04719331356262",
+        "manufacturer_part_number": "GV-R907GREGAMING-OC-12GD",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4719331356262",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04719331356262",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "GV-R907GREGAMING-OC-12GD",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "GV-R907GREGAMING-OC-12GD",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "f633c26f51ee4541a7081de2722b48b3",
+  "item_count": 1
+}

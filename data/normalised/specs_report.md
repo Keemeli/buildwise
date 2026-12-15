@@ -1,12 +1,12 @@
-# Product-page data sheet report — 2026-11-12
+# Product-page data sheet report — 2026-12-15
 
-Fetched **3869** product pages; **3607** parsed successfully, 262 failed.
+Fetched **4390** product pages; **3847** parsed successfully, 543 failed.
 
 Values here are **parsed from the shop's own data sheet**, not inferred from the product name. Unmapped labels are listed below instead of being guessed.
 
 ## Product identifier evidence
 
-Identity inspected on 3864 saved product pages; GTIN on 3844, manufacturer part number on 3850.
+Identity inspected on 4385 saved product pages; GTIN on 4345, manufacturer part number on 4371.
 Identifiers are retained as evidence; listings are not matched or merged by them yet.
 
 - https://datatronic.fi/komponentit/kotelot/lc-power-lc-1400mi-300sfx-tietokonekotelo-micro-tower-musta-lc-power — manufacturer_part_number:missing_or_placeholder
@@ -28,6 +28,7 @@ Identifiers are retained as evidence; listings are not matched or merged by them
 - https://datatronic.fi/komponentit/virtalahteet/b-stock-seasonic-core-bc-650-virtalahdeyksikko-650-w-20-4-pin-atx-atx-musta-seasonic-srp-cbc651-a5a51jf — source_product_identity_conflict
 - https://datatronic.fi/komponentit/virtalahteet/b-stock-be-quiet-pure-power-13-m-550w-virtalahdeyksikko-20-4-pin-atx-atx-musta-be-quiet-bp024eu — gtin:invalid_check_digit
 - https://datatronic.fi/komponentit/kiintolevyt-ssd-levyt/ssd/msi-meg-x870e-godlike-emolevy-amd-x870e-pistoke-am5-laajennettu-atx-msi-7e48-001r — source_product_identity_conflict
+- https://www.proshop.fi/CPU-jaeaehdytys/Thermalright-AXP-90-X47-Full-Copper-CPU-ilmajaeaehdytin-Max-22-dBA/3204460 — gtin:invalid_check_digit
 
 ## Coverage per category and field
 
@@ -60,6 +61,8 @@ Identifiers are retained as evidence; listings are not matched or merged by them
 | cpu | 170 | `cooler_included` | 96 | ⚠️ 56% |
 | cpu | 170 | `lithography_nm` | 59 | ❌ 35% |
 | cpu | 170 | `pcie_version` | 147 | ✅ 86% |
+| cooler | 496 | `height_mm` | 58 | ❌ 12% |
+| cooler | 496 | `fan_size_mm` | 118 | ❌ 24% |
 | motherboard | 645 | `socket` | 602 | ✅ 93% |
 | motherboard | 645 | `chipset` | 598 | ✅ 93% |
 | motherboard | 645 | `form_factor` | 597 | ✅ 93% |
@@ -97,20 +100,20 @@ Identifiers are retained as evidence; listings are not matched or merged by them
 | psu | 647 | `fan_size_mm` | 495 | ⚠️ 77% |
 | psu | 647 | `main_connector` | 544 | ✅ 84% |
 | psu | 647 | `pcie_connectors` | 460 | ⚠️ 71% |
-| case | 608 | `max_gpu_length_mm` | 509 | ✅ 84% |
-| case | 608 | `max_cooler_height_mm` | 526 | ✅ 87% |
-| case | 608 | `max_psu_length_mm` | 424 | ⚠️ 70% |
-| case | 608 | `supported_motherboards` | 561 | ✅ 92% |
-| case | 608 | `tower_size` | 518 | ✅ 85% |
-| case | 608 | `width_mm` | 560 | ✅ 92% |
-| case | 608 | `height_mm` | 560 | ✅ 92% |
-| case | 608 | `depth_mm` | 560 | ✅ 92% |
-| case | 608 | `expansion_slots` | 480 | ⚠️ 79% |
-| case | 608 | `color` | 575 | ✅ 95% |
-| case | 608 | `material` | 461 | ⚠️ 76% |
-| case | 608 | `psu_included` | 452 | ⚠️ 74% |
-| case | 608 | `hdd_35_bays` | 535 | ✅ 88% |
-| case | 608 | `front_usb_c` | 371 | ⚠️ 61% |
+| case | 633 | `max_gpu_length_mm` | 509 | ✅ 80% |
+| case | 633 | `max_cooler_height_mm` | 526 | ✅ 83% |
+| case | 633 | `max_psu_length_mm` | 424 | ⚠️ 67% |
+| case | 633 | `supported_motherboards` | 561 | ✅ 89% |
+| case | 633 | `tower_size` | 518 | ✅ 82% |
+| case | 633 | `width_mm` | 560 | ✅ 88% |
+| case | 633 | `height_mm` | 560 | ✅ 88% |
+| case | 633 | `depth_mm` | 560 | ✅ 88% |
+| case | 633 | `expansion_slots` | 480 | ⚠️ 76% |
+| case | 633 | `color` | 575 | ✅ 91% |
+| case | 633 | `material` | 461 | ⚠️ 73% |
+| case | 633 | `psu_included` | 452 | ⚠️ 71% |
+| case | 633 | `hdd_35_bays` | 535 | ✅ 85% |
+| case | 633 | `front_usb_c` | 371 | ⚠️ 59% |
 
 ## Labels we could not map (top 25)
 
@@ -133,8 +136,8 @@ These are preserved for review — add them to the selected retailer specificati
 -  589× motherboard: Muistipaikkojen tyyppi
 -  587× motherboard: Ethernet-liitännän tyyppi
 -  586× motherboard: Äänilähdön kanavat
+-  583× case: Malli
 -  580× memory: Muisti
--  576× case: Malli
 -  576× motherboard: SATA III-liittimiä
 -  576× motherboard: Emolevyn piirisarja
 -  575× motherboard: USB 2.0 -porttien määrä

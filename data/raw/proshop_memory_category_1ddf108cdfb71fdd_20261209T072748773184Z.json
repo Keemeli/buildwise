@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/RAM?pn=39",
+  "fetched_at": "2026-12-09T07:27:48+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/1ddf108cdfb71fddc0ceaae5d13906a350c7cb1be6a0e9a747a39b40099781a6.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Synology - DDR4 - 4 GB - SO-DIMM 260-pin - Puskuroimaton",
+      "price_cents": 34000,
+      "url": "https://www.proshop.fi/RAM/Synology-DDR4-4-GB-SO-DIMM-260-pin-Puskuroimaton/2803345",
+      "external_id": "2803345",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Value Select DDR4-2133 - 16GB - CL15 - Single Channel (1 pcs) - Musta",
+      "price_cents": 20967,
+      "url": "https://www.proshop.fi/RAM/Corsair-Value-Select-DDR4-2133-16GB-CL15-Single-Channel-1-pcs-Musta/2532076",
+      "external_id": "2532076",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Synology - DDR4 - module - 16 GB - SO-DIMM 260-pin - Puskuroimaton",
+      "price_cents": 147577,
+      "url": "https://www.proshop.fi/RAM/Synology-DDR4-module-16-GB-SO-DIMM-260-pin-Puskuroimaton/3027235",
+      "external_id": "3027235",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Silicon Power - DDR5 - kit - 32 GB: 2 x 16 GB - DIMM 288-pin - 4800 MHz / PC5-38400 - unbuffered",
+      "price_cents": 63778,
+      "url": "https://www.proshop.fi/RAM/Silicon-Power-DDR5-kit-32-GB-2-x-16-GB-DIMM-288-pin-4800-MHz-PC5-38400-unbuffered/3536509",
+      "external_id": "3536509",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Signature Line DDR5-5600 - 16GB - CL46 - Single Channel (1 pcs) - Musta",
+      "price_cents": 30740,
+      "url": "https://www.proshop.fi/RAM/Patriot-Signature-Line-DDR5-module-16-GB-DIMM-288-pin-2800-MHz-PC5-44800-unbuffered/3356946",
+      "external_id": "3356946",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Viper Venom DDR5-7000 - 32GB - CL32 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 75998,
+      "url": "https://www.proshop.fi/RAM/Patriot-Viper-Venom-DDR5-7000-32GB-CL32-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Musta/3222507",
+      "external_id": "3222507",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Signature Line DDR5-5600 - 8GB - CL46 - Single Channel (1 pcs) - Musta",
+      "price_cents": 17235,
+      "url": "https://www.proshop.fi/RAM/Patriot-Signature-Line-DDR5-5600-8GB-CL46-Single-Channel-1-pcs-Black/3484698",
+      "external_id": "3484698",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM IRDM X DDR4-3200 - 8GB - CL16 - Single Channel (1 pcs) - Musta",
+      "price_cents": 7807,
+      "url": "https://www.proshop.fi/RAM/GOODRAM-IRDM-X-DDR4-3200-8GB-CL16-Single-Channel-1-pcs-Musta/2946191",
+      "external_id": "2946191",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "KLEVV CRAS V RGB DDR5-6000 - 32GB - CL30 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Musta RGB",
+      "price_cents": 72170,
+      "url": "https://www.proshop.fi/RAM/KLEVV-CRAS-V-RGB-DDR5-6000-32GB-CL30-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Musta-RGB/3545783",
+      "external_id": "3545783",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston System Specific Memory for HP DDR5-5600 Puskuroimaton/ECC - 16GB - CL46 - Single Channel (1 pcs)",
+      "price_cents": 90280,
+      "url": "https://www.proshop.fi/RAM/Kingston-System-Specific-Memory-for-HP-DDR5-5600-PuskuroimatonECC-16GB-CL46-Single-Channel-1-pcs/3401670",
+      "external_id": "3401670",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill SK DDR3-1600 CL9 SC - 4GB",
+      "price_cents": 3538,
+      "url": "https://www.proshop.fi/RAM/GSkill-SK-DDR3-1600-CL9-SC-4GB/2823635",
+      "external_id": "2823635",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws-X DDR3-1333 CL9 DC - 4GB",
+      "price_cents": 4312,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-X-DDR3-1333-CL9-DC-4GB/2823608",
+      "external_id": "2823608",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Apple RAM SO DDR3-1333 DC - 16GBApple RAM SO DDR3-1333 DC - 16GB",
+      "price_cents": 11494,
+      "url": "https://www.proshop.fi/RAM/GSkill-Apple-RAM-SO-DDR3-1333-DC-16GBApple-RAM-SO-DDR3-1333-DC-16GB/2422587",
+      "external_id": "2422587",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Standard SO DDR3-1600 SC - 8GB",
+      "price_cents": 5550,
+      "url": "https://www.proshop.fi/RAM/GSkill-Standard-SO-DDR3-1600-SC-8GB/2496131",
+      "external_id": "2496131",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Standard SO DDR3-1333 SC - 8GB",
+      "price_cents": 5519,
+      "url": "https://www.proshop.fi/RAM/GSkill-Standard-SO-DDR3-1333-SC-8GB/2498542",
+      "external_id": "2498542",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Standard SO DDR3-1333 DC - 16GB",
+      "price_cents": 10752,
+      "url": "https://www.proshop.fi/RAM/GSkill-Standard-SO-DDR3-1333-DC-16GB/2394399",
+      "external_id": "2394399",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill ARES LP DDR3-1866 C10 QC - 32GB",
+      "price_cents": 25080,
+      "url": "https://www.proshop.fi/RAM/GSkill-ARES-LP-DDR3-1866-C10-QC-32GB/2422548",
+      "external_id": "2422548",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill ARES LP DDR3-2400 C11 QC - 32GB",
+      "price_cents": 26132,
+      "url": "https://www.proshop.fi/RAM/GSkill-ARES-LP-DDR3-2400-C11-QC-32GB/2422560",
+      "external_id": "2422560",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill ARES LP DDR3-2133 C10 DC - 8GB",
+      "price_cents": 7190,
+      "url": "https://www.proshop.fi/RAM/GSkill-ARES-LP-DDR3-2133-C10-DC-8GB/2422551",
+      "external_id": "2422551",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Apple RAM SO DDR3-1600 DC - 16GB",
+      "price_cents": 11463,
+      "url": "https://www.proshop.fi/RAM/GSkill-Apple-RAM-SO-DDR3-1600-DC-16GB/2422593",
+      "external_id": "2422593",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Standard SO DDR3-1600 SC - 2GB",
+      "price_cents": 2486,
+      "url": "https://www.proshop.fi/RAM/GSkill-Standard-SO-DDR3-1600-SC-2GB/2446752",
+      "external_id": "2446752",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Apple RAM SO DDR3-1333 QC - 32GBApple RAM-muisti SO DDR3-1333 QC - 32GB",
+      "price_cents": 21583,
+      "url": "https://www.proshop.fi/RAM/GSkill-Apple-RAM-SO-DDR3-1333-QC-32GBApple-RAM-muisti-SO-DDR3-1333-QC-32GB/2422589",
+      "external_id": "2422589",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 NeoX RGB DDR5-6000 - 32GB - CL26 - Dual Channel (2 pcs) - AMD EXPO ULL - Musta",
+      "price_cents": 202820,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-NeoX-RGB-DDR5-6000-32GB-CL26-Dual-Channel-2-pcs-AMD-EXPO-ULL-White-with-RGB/3484158",
+      "external_id": "3484158",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill G5 - DDR5 - module - 32 GB - DIMM 288-pin / PC5-44800 - registered",
+      "price_cents": 193165,
+      "url": "https://www.proshop.fi/RAM/GSkill-G5-DDR5-module-32-GB-DIMM-288-pin-PC5-44800-registered/3505613",
+      "external_id": "3505613",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Zeta R5 DDR5-6400 - 192GB - CL32 - Quad Channel (4 pcs) - Intel XMP - Musta",
+      "price_cents": 832329,
+      "url": "https://www.proshop.fi/RAM/GSkill-Zeta-R5-DDR5-6400-192GB-CL32-Quad-Channel-4-pcs-Intel-XMP-Musta/3363071",
+      "external_id": "3363071",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 39,
+  "site_total_products": 1728,
+  "run_id": "04361316d01649c3817657d1692e3369",
+  "item_count": 25
+}

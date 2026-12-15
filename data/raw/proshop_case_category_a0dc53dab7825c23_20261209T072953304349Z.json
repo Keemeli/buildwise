@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Kotelot?pn=27",
+  "fetched_at": "2026-12-09T07:29:53+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/a0dc53dab7825c2365e1a31a90944bfcffbef702899415c370e3409614fa0b72.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "ASUS AP202 ARGB White - Kotelot - Miditower - Valkoinen",
+      "price_cents": 12665,
+      "url": "https://www.proshop.fi/Kotelot/ASUS-AP202-ARGB-White-Kotelot-Miditower-Valkoinen/3362272",
+      "external_id": "3362272",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair 3500X - Kotelot - Miditower - Musta",
+      "price_cents": 11290,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-3500X-Kotelot-Miditower-Musta/3254993",
+      "external_id": "3254993",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Montech X3 Glass - Black - Kotelot - Miditower - Musta",
+      "price_cents": 6786,
+      "url": "https://www.proshop.fi/Kotelot/Montech-X3-Glass-Black-Kotelot-Miditower-Musta/3184472",
+      "external_id": "3184472",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Frame 4000D - Kotelot - Miditower - Musta",
+      "price_cents": 9228,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-Frame-4000D-Kotelot-Miditower-Musta/3318392",
+      "external_id": "3318392",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec Mesh Series - Kotelot - Tower - Musta",
+      "price_cents": 5345,
+      "url": "https://www.proshop.fi/Kotelot/Chieftec-Mesh-Series-Kotelot-Tower-Musta/2727900",
+      "external_id": "2727900",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Cooler Master MasterBox 500 - Kotelot - Tower - Musta",
+      "price_cents": 15100,
+      "url": "https://www.proshop.fi/Kotelot/Cooler-Master-MasterBox-500-Kotelot-Tower-Musta/3065354",
+      "external_id": "3065354",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake Suppressor F31 TG - Kotelot - Miditower - Musta",
+      "price_cents": 7870,
+      "url": "https://www.proshop.fi/Kotelot/Thermaltake-Suppressor-F31-TG-Kotelot-Miditower-Musta/2625371",
+      "external_id": "2625371",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair iCUE LINK 5000T LX RGB White - Kotelot - Miditower - Valkoinen",
+      "price_cents": 32655,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-iCUE-LINK-5000T-LX-RGB-White-Kotelot-Miditower-Valkoinen/3308769",
+      "external_id": "3308769",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ENDORFY Ventum 200 ARGB - Kotelot - Miditower - Musta",
+      "price_cents": 7739,
+      "url": "https://www.proshop.fi/Kotelot/ENDORFY-Ventum-200-ARGB-Kotelot-Miditower-Musta/3220773",
+      "external_id": "3220773",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Define One Light Solid - Kotelot - Miditower - Valkoinen",
+      "price_cents": 18847,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-Define-One-Light-Solid-Kotelot-Miditower-Valkoinen/3479183",
+      "external_id": "3479183",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! Pure Base 500DX TG - Musta - Kotelot - Miditower - Musta",
+      "price_cents": 16300,
+      "url": "https://www.proshop.fi/Kotelot/be-quiet-Pure-Base-500DX-TG-Musta-Kotelot-Miditower-Musta/2914445",
+      "external_id": "2914445",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Montech XR Wood - Kotelot - Miditower - Musta",
+      "price_cents": 7817,
+      "url": "https://www.proshop.fi/Kotelot/Montech-XR-Wood-Kotelot-Miditower-Musta/3366024",
+      "external_id": "3366024",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Streacom BC1 V2 - ATX case - Kotelot - Test bench - Harmaa",
+      "price_cents": 16635,
+      "url": "https://www.proshop.fi/Kotelot/Streacom-BC1-V2-ATX-case-Kotelot-Test-bench-Harmaa/3480875",
+      "external_id": "3480875",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Meshify 3 XL Black RGB - Kotelot - Miditower - Musta",
+      "price_cents": 22738,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-Meshify-3-XL-Black-RGB-Kotelot-Miditower-Musta/3335539",
+      "external_id": "3335539",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! Shadow Base 800 DX - Black - Kotelot - Miditower - Musta",
+      "price_cents": 16000,
+      "url": "https://www.proshop.fi/Kotelot/be-quiet-Shadow-Base-800-DX-Black-Kotelot-Miditower-Musta/3205315",
+      "external_id": "3205315",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Meshify 2 Nano - Black TG Dark Tint - Kotelot - Miditower - Musta",
+      "price_cents": 15099,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-Meshify-2-Nano-Black-TG-Dark-Tint-Kotelot-Miditower-Musta/3097039",
+      "external_id": "3097039",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! Silent Base 802 - Valkoinen - Kotelot - Miditower - Valkoinen",
+      "price_cents": 19310,
+      "url": "https://www.proshop.fi/Kotelot/be-quiet-Silent-Base-802-Valkoinen-Kotelot-Miditower-Valkoinen/2914295",
+      "external_id": "2914295",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair 3200D RS ARGB Smoke - Kotelot - Miditower - Harmaa",
+      "price_cents": 9456,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-3200D-RS-ARGB-Smoke-Kotelot-Miditower-Harmaa/3429609",
+      "external_id": "3429609",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! Pure Base 500 TG - Valkoinen - Kotelot - Miditower - Valkoinen",
+      "price_cents": 10829,
+      "url": "https://www.proshop.fi/Kotelot/be-quiet-Pure-Base-500-TG-Valkoinen-Kotelot-Miditower-Valkoinen/2914450",
+      "external_id": "2914450",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Cooler Master MasterBox 600 Lite - Kotelot - Tower - Musta",
+      "price_cents": 9572,
+      "url": "https://www.proshop.fi/Kotelot/Cooler-Master-MasterBox-600-Lite-Kotelot-Tower-Musta/3279247",
+      "external_id": "3279247",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Darkflash DB330M Computer Case + 3 Fans - Kotelot - Musta",
+      "price_cents": 5079,
+      "url": "https://www.proshop.fi/Kotelot/Darkflash-DB330M-Computer-Case-3-Fans-Kotelot-Musta/3457742",
+      "external_id": "3457742",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Cooler Master Elite 481 Wood - Kotelot - Tower - Valkoinen",
+      "price_cents": 8243,
+      "url": "https://www.proshop.fi/Kotelot/Cooler-Master-Elite-481-Wood-Kotelot-Tower-Valkoinen/3479653",
+      "external_id": "3479653",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SilverStone CS351 - Kotelot - Desk - Musta",
+      "price_cents": 24360,
+      "url": "https://www.proshop.fi/Kotelot/SilverStone-CS351-Kotelot-Desk-Musta/3083125",
+      "external_id": "3083125",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Darkflash C285MP computer case (white) - Kotelot - Miditower - Valkoinen",
+      "price_cents": 5238,
+      "url": "https://www.proshop.fi/Kotelot/Darkflash-C285MP-computer-case-white-Kotelot-Miditower-Valkoinen/3318149",
+      "external_id": "3318149",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Darkflash DY460 Computer Case with 4 ARGB Fans - Kotelot - Musta",
+      "price_cents": 12850,
+      "url": "https://www.proshop.fi/Kotelot/Darkflash-DY460-Computer-Case-with-4-ARGB-Fans-Kotelot-Musta/3438114",
+      "external_id": "3438114",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 27,
+  "site_total_products": 1214,
+  "run_id": "af648a98efe5434a9df7189176c2407b",
+  "item_count": 25
+}

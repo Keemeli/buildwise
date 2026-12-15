@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "psu",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/215867/b0850-bkbfwa31-eu/sama-850w-b850-black-atx-3-1-virtalahde-pcie-5-1-80-plus-bronze-musta",
+  "fetched_at": "2026-12-09T07:25:31+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/3253516378f3069e383d8d1620f563318bc0fbcd16ae7b0bcb88e6cf0aa88861.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "SAMA 850W B850 Black, ATX 3.1 virtalähde, PCIe 5.1, 80 Plus Bronze, musta",
+      "price_cents": 5290,
+      "url": "https://www.jimms.fi/fi/Product/Show/215867/b0850-bkbfwa31-eu/sama-850w-b850-black-atx-3-1-virtalahde-pcie-5-1-80-plus-bronze-musta",
+      "external_id": "215867",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "B0850-BKBFWA31-EU",
+      "identity": {
+        "gtin": "06930788404889",
+        "manufacturer_part_number": "B0850-BKBFWA31-EU",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "6930788404889",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "06930788404889",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "B0850-BKBFWA31-EU",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "B0850-BKBFWA31-EU",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "a9a25ae6494b4482b447a1e6d89ab299",
+  "item_count": 1
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "psu",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/214505/g0850-bkgff001-eu/sama-850w-g850-black-atx-3-1-virtalahde-pcie-5-1-80-plus-gold-musta",
+  "fetched_at": "2026-12-09T07:25:28+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/4a4d78db79aed195a2199b147c87e24fa14e61646832472999bc2818419543ec.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "SAMA 850W G850 Black, ATX 3.1 virtalähde, PCIe 5.1, 80 Plus Gold, musta",
+      "price_cents": 7990,
+      "url": "https://www.jimms.fi/fi/Product/Show/214505/g0850-bkgff001-eu/sama-850w-g850-black-atx-3-1-virtalahde-pcie-5-1-80-plus-gold-musta",
+      "external_id": "214505",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "G0850-BKGFF001-EU",
+      "identity": {
+        "gtin": "06930788404452",
+        "manufacturer_part_number": "G0850-BKGFF001-EU",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "6930788404452",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "06930788404452",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "G0850-BKGFF001-EU",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "G0850-BKGFF001-EU",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "a9a25ae6494b4482b447a1e6d89ab299",
+  "item_count": 1
+}

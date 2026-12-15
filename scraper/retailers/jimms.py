@@ -31,6 +31,9 @@ HOSTS = {"jimms.fi", "www.jimms.fi"}
 CATEGORY_URLS = {
     "gpu": "https://www.jimms.fi/fi/Product/List/000-00P/komponentit--naytonohjaimet",
     "cpu": "https://www.jimms.fi/fi/Product/List/000-00R/komponentit--prosessorit",
+    # Air coolers. Jimms files liquid coolers under a separate department
+    # (jaahdytys-ja-erikoistuotteet--vesijaahdytys), so this list is air only.
+    "cooler": "https://www.jimms.fi/fi/Product/List/000-059/jaahdytys-ja-erikoistuotteet--jaahdytyssiilit--prosessori",
     "motherboard": "https://www.jimms.fi/fi/Product/List/000-00H/komponentit--emolevyt",
     "memory": "https://www.jimms.fi/fi/Product/List/000-00N/komponentit--muistit",
     "storage": "https://www.jimms.fi/fi/Product/List/000-00K/komponentit--ssd-levyt-kiintolevyt",

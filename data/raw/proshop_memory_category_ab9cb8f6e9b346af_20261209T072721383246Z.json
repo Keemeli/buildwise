@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/RAM?pn=16",
+  "fetched_at": "2026-12-09T07:18:49+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/ab9cb8f6e9b346af54c14a2ee4987135f56726595b8e690c21b13dfba3cfa54c.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Corsair Vengeance LPX DDR4-3200 - 8GB - CL16 - Single Channel (1 pcs) - Intel XMP - Musta",
+      "price_cents": 9212,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-LPX-DDR4-3200-8GB-CL16-Single-Channel-1-pcs-Intel-XMP-Musta/3049324",
+      "external_id": "3049324",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws V DDR4-4000 - 32GB - CL18 - Quad Channel (4 pcs) - Intel XMP - Musta",
+      "price_cents": 40760,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-V-DDR4-4000-32GB-CL18-Quad-Channel-4-pcs-Intel-XMP-Musta/2808942",
+      "external_id": "2808942",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Team Group T-Create Expert DDR5-6000 - 32GB - CL30 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Valkoinen",
+      "price_cents": 70956,
+      "url": "https://www.proshop.fi/RAM/Team-Group-T-Create-Expert-DDR5-6000-32GB-CL30-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Valkoinen/3280797",
+      "external_id": "3280797",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Viper Venom RGB DDR5-6000 - 32GB - CL36 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Musta RGB",
+      "price_cents": 63752,
+      "url": "https://www.proshop.fi/RAM/Patriot-Viper-Venom-RGB-DDR5-6000-32GB-CL36-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Musta-RGB/3383862",
+      "external_id": "3383862",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Impact DDR5-4800 - 32GB - CL38 - Dual Channel (2 pcs) - Musta",
+      "price_cents": 75259,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Impact-DDR5-4800-32GB-CL38-Dual-Channel-2-pcs-Musta/3054767",
+      "external_id": "3054767",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance DDR5-5600 - 16GB - CL40 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Valkoinen",
+      "price_cents": 36774,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-DDR5-5600-16GB-CL40-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Valkoinen/3542272",
+      "external_id": "3542272",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance DDR5-6000 - 64GB - CL40 - Dual Channel (2 pcs) - Intel XMP - Musta",
+      "price_cents": 119098,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-DDR5-6000-64GB-CL40-Dual-Channel-2-pcs-Intel-XMP-Musta/3402030",
+      "external_id": "3402030",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance DDR5-6000 - 16GB - CL38 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Valkoinen",
+      "price_cents": 40361,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-DDR5-6000-16GB-CL38-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Valkoinen/3522299",
+      "external_id": "3522299",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston System Specific Memory SODIMM DDR5-5600 - 32GB - CL46 - Single Channel (1 pcs) - Vihreä",
+      "price_cents": 71736,
+      "url": "https://www.proshop.fi/RAM/Kingston-System-Specific-Memory-SODIMM-DDR5-5600-32GB-CL46-Single-Channel-1-pcs-Vihreae/3509659",
+      "external_id": "3509659",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z DDR4-3200 - 32GB - CL16 - Dual Channel (2 pcs) - Intel XMP - Musta",
+      "price_cents": 35080,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z-DDR4-3200-32GB-CL16-Dual-Channel-2-pcs-Intel-XMP-Musta/2591104",
+      "external_id": "2591104",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast RGB DDR5-6000 - 16GB - CL30 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Musta RGB",
+      "price_cents": 41237,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-RGB-DDR5-6000-16GB-CL30-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Musta-RGB/3252703",
+      "external_id": "3252703",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB PRO DDR4-3200 - 8GB - CL16 - Single Channel (1 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 13709,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-PRO-DDR4-3200-8GB-CL16-Single-Channel-1-pcs-Intel-XMP-Musta-RGB/2869723",
+      "external_id": "2869723",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws V DDR4-2666 - 128GB - CL19 - Quad Channel (4 pcs) - Intel XMP - Musta",
+      "price_cents": 145160,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-V-DDR4-2666-128GB-CL19-Quad-Channel-4-pcs-Intel-XMP-Musta/2924193",
+      "external_id": "2924193",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Viper Venom RGB DDR5-6000 - 16GB - CL36 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Harmaa RGB:lla",
+      "price_cents": 34486,
+      "url": "https://www.proshop.fi/RAM/Patriot-Viper-Venom-RGB-DDR5-6000-16GB-CL36-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Harmaa-RGBlla/3542467",
+      "external_id": "3542467",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Impact DDR5-5600 - 16GB - CL40 - Single Channel (1 pcs) - Musta",
+      "price_cents": 41100,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Impact-DDR5-5600-16GB-CL40-Single-Channel-1-pcs-Black/3136911",
+      "external_id": "3136911",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 Neo RGB DDR5-6000 - 64GB - CL36 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Musta RGB",
+      "price_cents": 137648,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-Neo-RGB-DDR5-6000-64GB-CL36-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Musta-RGB/3319523",
+      "external_id": "3319523",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 Neo RGB DDR5-6000 - 256GB - CL36 - Quad Channel (4 pcs) - AMD EXPO - Musta RGB",
+      "price_cents": 1070120,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-Neo-RGB-DDR5-6000-256GB-CL36-Quad-Channel-4-pcs-AMD-EXPO-Musta-RGB/3388242",
+      "external_id": "3388242",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance DDR5-5200 - 192GB - CL38 - Quad Channel (4 pcs) - Intel XMP - Musta",
+      "price_cents": 408517,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-DDR5-5200-192GB-CL38-Quad-Channel-4-pcs-Intel-XMP-Black/3146521",
+      "external_id": "3146521",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Viper Venom DDR5-6000 - 8GB - CL36 - Single Channel (1 pcs) - AMD EXPO - Musta",
+      "price_cents": 17400,
+      "url": "https://www.proshop.fi/RAM/Patriot-Viper-Venom-DDR5-6000-8GB-CL36-Single-Channel-1-pcs-AMD-EXPO-Musta/3527163",
+      "external_id": "3527163",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Team Group T-Force DELTAα RGB DDR5-6400 - 32GB - CL40 - Dual Channel (2 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 69394,
+      "url": "https://www.proshop.fi/RAM/Team-Group-T-Force-DELTA-RGB-DDR5-6400-32GB-CL40-Dual-Channel-2-pcs-Intel-XMP-Musta-RGB/3059258",
+      "external_id": "3059258",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar DDR5-5600 UDIMM - 16GB - CL46 - Single Channel (1 pcs) - Musta",
+      "price_cents": 29367,
+      "url": "https://www.proshop.fi/RAM/Lexar-DDR5-5600-UDIMM-16GB-CL46-Single-Channel-1-pcs-Musta/3417648",
+      "external_id": "3417648",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast RGB DDR4-3200 - 32GB - CL16 - Quad Channel (4 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 52670,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-RGB-DDR4-3200-32GB-CL16-Quad-Channel-4-pcs-Intel-XMP-Musta-RGB/3198642",
+      "external_id": "3198642",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Viper Venom DDR5-6000 - 16GB - CL36 - Single Channel (1 pcs) - AMD EXPO - Musta",
+      "price_cents": 30100,
+      "url": "https://www.proshop.fi/RAM/Patriot-Viper-Venom-DDR5-6000-16GB-CL36-Single-Channel-1-pcs-AMD-EXPO-Musta/3526049",
+      "external_id": "3526049",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Viper Venom DDR5-6000 - 16GB - CL30 - Dual Channel (2 pcs) - AMD EXPO - Musta",
+      "price_cents": 35293,
+      "url": "https://www.proshop.fi/RAM/Patriot-Viper-Venom-DDR5-6000-16GB-CL30-Dual-Channel-2-pcs-AMD-EXPO-Musta/3502829",
+      "external_id": "3502829",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 16,
+  "site_total_products": 1728,
+  "run_id": "04361316d01649c3817657d1692e3369",
+  "item_count": 24
+}

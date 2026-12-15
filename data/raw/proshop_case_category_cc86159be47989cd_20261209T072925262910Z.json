@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Kotelot?pn=2",
+  "fetched_at": "2026-12-09T07:19:08+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/cc86159be47989cd15aaafcc458be117136aa140bbb1b41e0fa684f23280ecdb.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Chieftec Visio - Kotelot - Tower - Musta",
+      "price_cents": 6891,
+      "url": "https://www.proshop.fi/Kotelot/Chieftec-Visio-Kotelot-Tower-Musta/3322652",
+      "external_id": "3322652",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li Lancool 217 - White - Kotelot - Miditower - Valkoinen",
+      "price_cents": 12157,
+      "url": "https://www.proshop.fi/Kotelot/Lian-Li-Lancool-217-White-Kotelot-Miditower-Valkoinen/3371770",
+      "external_id": "3371770",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DUTZO C831 Panorama ARGB - Kotelot - Miditower - Valkoinen",
+      "price_cents": 9490,
+      "url": "https://www.proshop.fi/Kotelot/DUTZO-C831-Panorama-ARGB-Kotelot-Miditower-Valkoinen/3395302",
+      "external_id": "3395302",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11 Vision-M Black - Kotelot - Miditower - Musta",
+      "price_cents": 7390,
+      "url": "https://www.proshop.fi/Kotelot/Lian-Li-O11-Vision-M-Black-Kotelot-Miditower-Musta/3475973",
+      "external_id": "3475973",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Jonsbo T9 Black - PCIe 5.0 Riser Cable included - Kotelot - Minitower - Musta",
+      "price_cents": 16990,
+      "url": "https://www.proshop.fi/Kotelot/Jonsbo-T9-Black-PCIe-50-Riser-Cable-included-Kotelot-Minitower-Musta/3492028",
+      "external_id": "3492028",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool CG530 4F - Black - Kotelot - Desktop - Musta",
+      "price_cents": 7291,
+      "url": "https://www.proshop.fi/Kotelot/DeepCool-CG530-4F-Black-Kotelot-Desktop-Musta/3338829",
+      "external_id": "3338829",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DUTZO C740 Airflow Wood - Kotelot - Miditower - Valkoinen",
+      "price_cents": 7990,
+      "url": "https://www.proshop.fi/Kotelot/DUTZO-C740-Airflow-Wood-Kotelot-Miditower-Valkoinen/3395527",
+      "external_id": "3395527",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair 3200D RS Black - Kotelot - Miditower - Musta",
+      "price_cents": 8490,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-3200D-RS-Black-Kotelot-Miditower-Musta/3429596",
+      "external_id": "3429596",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Darkflash K430 (5 x ARGB PWM Fans) - Kotelot - Miditower - Musta",
+      "price_cents": 6990,
+      "url": "https://www.proshop.fi/Kotelot/Darkflash-K430-5-x-ARGB-PWM-Fans-Kotelot-Miditower-Musta/3498631",
+      "external_id": "3498631",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Jonsbo Z20 Black - Kotelot - Minitower - Musta",
+      "price_cents": 11102,
+      "url": "https://www.proshop.fi/Kotelot/Jonsbo-Z20-Black-Kotelot-Minitower-Musta/3331015",
+      "external_id": "3331015",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HYTE Y70 Touch Infinite - Pitch Black - Kotelot - Miditower - Musta",
+      "price_cents": 44880,
+      "url": "https://www.proshop.fi/Kotelot/HYTE-Y70-Touch-Infinite-Pitch-Black-Kotelot-Miditower-Musta/3273373",
+      "external_id": "3273373",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Jonsbo D33 Wood - Kotelot - Minitower - Musta",
+      "price_cents": 9990,
+      "url": "https://www.proshop.fi/Kotelot/Jonsbo-D33-Wood-Kotelot-Minitower-Musta/3511466",
+      "external_id": "3511466",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Summit Black TG - Kotelot - Miditower - Musta",
+      "price_cents": 19247,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-Summit-Black-TG-Kotelot-Miditower-Musta/3479178",
+      "external_id": "3479178",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Bundle - Case (3500X RSR) + AIO (NAUTILUS II 360 RS ARGB) + fan (RS120 II ARGB) - Kotelot",
+      "price_cents": 25490,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-Bundle-Case-3500X-RSR-AIO-NAUTILUS-II-360-RS-ARGB-fan-RS120-II-ARGB-Kotelot/8501119",
+      "external_id": "8501119",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool CH260 WOOD - Kotelot - Minitower - Musta",
+      "price_cents": 11190,
+      "url": "https://www.proshop.fi/Kotelot/DeepCool-CH260-WOOD-Kotelot-Minitower-Musta/3474671",
+      "external_id": "3474671",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT H5 Flow (2024) - Black - Kotelot - Miditower - Musta",
+      "price_cents": 7290,
+      "url": "https://www.proshop.fi/Kotelot/NZXT-H5-Flow-2024-Black-Kotelot-Miditower-Musta/3279752",
+      "external_id": "3279752",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool MATREXX 40 3FS - Kotelot - Miditower - Musta",
+      "price_cents": 4091,
+      "url": "https://www.proshop.fi/Kotelot/DeepCool-MATREXX-40-3FS-Kotelot-Miditower-Musta/2991263",
+      "external_id": "2991263",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Ydin 1000 USB 3.0 - Kotelot - Minitower - Musta",
+      "price_cents": 4629,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-Ydin-1000-USB-30-Kotelot-Minitower-Musta/2420231",
+      "external_id": "2420231",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ProArt PA602 Walnut Wood Metal - Retro Brown - Kotelot - Miditower - Ruskea",
+      "price_cents": 20947,
+      "url": "https://www.proshop.fi/Kotelot/ASUS-ProArt-PA602-Walnut-Wood-Metal-Retro-Brown-Case-Miditower-Brown/3389000",
+      "external_id": "3389000",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DUTZO C740 Airflow ARGB - Kotelot - Miditower - Musta",
+      "price_cents": 6990,
+      "url": "https://www.proshop.fi/Kotelot/DUTZO-C740-Airflow-ARGB-Kotelot-Miditower-Musta/3395528",
+      "external_id": "3395528",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Jonsbo C6 - Black - Kotelot - Minitower - Musta",
+      "price_cents": 4490,
+      "url": "https://www.proshop.fi/Kotelot/Jonsbo-C6-Black-Kotelot-Minitower-Musta/3197377",
+      "external_id": "3197377",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Jonsbo Z20 Micro-ATX White - Kotelot - Minitower - Valkoinen",
+      "price_cents": 8489,
+      "url": "https://www.proshop.fi/Kotelot/Jonsbo-Z20-Micro-ATX-White-Kotelot-Minitower-Valkoinen/3331026",
+      "external_id": "3331026",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DUTZO C831 Panorama ARGB - Kotelot - Miditower - Musta",
+      "price_cents": 9490,
+      "url": "https://www.proshop.fi/Kotelot/DUTZO-C831-Panorama-ARGB-Kotelot-Miditower-Musta/3395300",
+      "external_id": "3395300",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Epoch Black Solid - Kotelot - Miditower - Musta",
+      "price_cents": 11632,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-Epoch-Black-Solid-Kotelot-Miditower-Musta/3366566",
+      "external_id": "3366566",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li Dan B4 Wood Black - Kotelot - Minitower - Musta",
+      "price_cents": 8529,
+      "url": "https://www.proshop.fi/Kotelot/Lian-Li-Dan-B4-Wood-Black-Case-Minitower-Black/3488062",
+      "external_id": "3488062",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 2,
+  "site_total_products": 1214,
+  "run_id": "af648a98efe5434a9df7189176c2407b",
+  "item_count": 25
+}

@@ -1,0 +1,151 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/RAM?pn=60",
+  "fetched_at": "2026-12-09T07:28:14+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/d6fb6e36c4688262b77fa9da3eee184607e83db4234257d1f02fd4e586eb1c0a.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Kingston FURY Beast RGB DDR5-5600 - 16GB - CL36 - Single Channel (1 pcs) - Intel XMP - Valkoinen RGB",
+      "price_cents": 44200,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-RGB-DDR5-5600-16GB-CL36-Single-Channel-1-pcs-Intel-XMP-Valkoinen-RGB/3154082",
+      "external_id": "3154082",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung DDR4-2666 LR C19 SC - 64GB",
+      "price_cents": 90449,
+      "url": "https://www.proshop.fi/RAM/Samsung-DDR4-2666-LR-C19-SC-64GB/2697164",
+      "external_id": "2697164",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade DDR5-6000 - 96GB - CL32 - Dual Channel (2 pcs) - Intel XMP - Musta",
+      "price_cents": 320736,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-DDR5-6000-96GB-CL32-Dual-Channel-2-pcs-Intel-XMP-Musta/3206106",
+      "external_id": "3206106",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance SODIMM DDR5-5200 - 32GB - CL44 - Single Channel (1 pcs) - Intel XMP - Musta",
+      "price_cents": 72357,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-SODIMM-DDR5-5200-32GB-CL44-Single-Channel-1-pcs-Intel-XMP-Musta/3245624",
+      "external_id": "3245624",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Dominator Titanium DDR5-6000 - 32GB - CL32 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Harmaa RGB:lla",
+      "price_cents": 89947,
+      "url": "https://www.proshop.fi/RAM/Corsair-Dominator-Titanium-DDR5-6000-32GB-CL32-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Harmaa-RGBlla/3536735",
+      "external_id": "3536735",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo TruDDR4 - DDR4 - 8 GB - DIMM 288-pin - Rekisteröity",
+      "price_cents": 42791,
+      "url": "https://www.proshop.fi/RAM/Lenovo-TruDDR4-DDR4-8-GB-DIMM-288-pin-Rekisteroeity/2780427",
+      "external_id": "2780427",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexmark DDR3",
+      "price_cents": 13987,
+      "url": "https://www.proshop.fi/RAM/Lexmark-DDR3/2538776",
+      "external_id": "2538776",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP 32 gigatavua DDR4 RAM-muistia, joka toimii nopeudella 3200 megahertsiä ja on UDIMM-muotoinen.",
+      "price_cents": 41860,
+      "url": "https://www.proshop.fi/RAM/QNAP-32-gigatavua-DDR4-RAM-muistia-joka-toimii-nopeudella-3200-megahertsiae-ja-on-UDIMM-muotoinen/3084943",
+      "external_id": "3084943",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast DDR5-5600 - 64GB - CL36 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Valkoinen",
+      "price_cents": 159890,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-DDR5-5600-64GB-CL36-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Valkoinen/3158138",
+      "external_id": "3158138",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast DDR5-5600 - 64GB - CL40 - Quad Channel (4 pcs) - Intel XMP - Valkoinen",
+      "price_cents": 174340,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-DDR5-5600-64GB-CL40-Quad-Channel-4-pcs-Intel-XMP-Valkoinen/3161139",
+      "external_id": "3161139",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade DDR4-3200 - 32GB - CL16 - Dual Channel (2 pcs) - Intel XMP - Musta",
+      "price_cents": 49390,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-DDR4-3200-32GB-CL16-Dual-Channel-2-pcs-Intel-XMP-Musta/3205963",
+      "external_id": "3205963",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade DDR5-6400 C32 SC - 16 Gt",
+      "price_cents": 50510,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-DDR5-6400-C32-SC-16-Gt/3094713",
+      "external_id": "3094713",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston Server Premier DDR5-6400 Rekisteröity/ECC - 96GB - CL52 - Single Channel (1 pcs)",
+      "price_cents": 543690,
+      "url": "https://www.proshop.fi/RAM/Kingston-Server-Premier-DDR5-6400-RekisteroeityECC-96GB-CL52-Single-Channel-1-pcs/3521489",
+      "external_id": "3521489",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast RGB DDR4-3600 - 32GB - CL18 - Single Channel (1 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 60679,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-RGB-DDR4-3600-32GB-CL18-Single-Channel-1-pcs-Intel-XMP-Musta-RGB/3198662",
+      "external_id": "3198662",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB DDR5-6400 - 64GB - CL32 - Dual Channel (2 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 168997,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-DDR5-6400-64GB-CL32-Dual-Channel-2-pcs-Intel-XMP-Musta-RGB/3156470",
+      "external_id": "3156470",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 60,
+  "site_total_products": 1728,
+  "run_id": "04361316d01649c3817657d1692e3369",
+  "item_count": 15
+}

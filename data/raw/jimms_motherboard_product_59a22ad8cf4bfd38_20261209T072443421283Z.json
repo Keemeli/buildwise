@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "motherboard",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/162758/tuf-gaming-b550-plus/asus-tuf-gaming-b550-plus-atx-emolevy",
+  "fetched_at": "2026-12-09T07:24:43+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/59a22ad8cf4bfd38db2254be088ecfd579820ca572c1faad1ff92081622f651e.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Asus TUF GAMING B550-PLUS, ATX-emolevy",
+      "price_cents": 9990,
+      "url": "https://www.jimms.fi/fi/Product/Show/162758/tuf-gaming-b550-plus/asus-tuf-gaming-b550-plus-atx-emolevy",
+      "external_id": "162758",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "TUF-GAMING-B550-PLUS",
+      "identity": {
+        "gtin": "04718017749435",
+        "manufacturer_part_number": "TUF-GAMING-B550-PLUS",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4718017749435",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04718017749435",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "TUF-GAMING-B550-PLUS",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "TUF-GAMING-B550-PLUS",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "6c5b960109e141e9bca0dd8462292c58",
+  "item_count": 1
+}

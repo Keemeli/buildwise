@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "gpu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Naeytoenohjaimet?pn=15",
+  "fetched_at": "2026-12-09T07:26:19+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/736e85feeefe72aa7f90a5ec37fd13908be70960a36997551fde1962128e0669.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "MSI GeForce RTX 5060 Ti GAMING TRIO OC WHITE - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 107614,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/MSI-GeForce-RTX-5060-Ti-GAMING-TRIO-OC-WHITE-16GB-GDDR7-RAM-Naeytoenohjaimet/3365180",
+      "external_id": "3365180",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ZOTAC GeForce RTX 5060 AMP Core - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 62900,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ZOTAC-GeForce-RTX-5060-AMP-Core-8GB-GDDR7-RAM-Naeytoenohjaimet/3520649",
+      "external_id": "3520649",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY RTX PRO 4000 Blackwell SFF Small Box - 24GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 344500,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-RTX-PRO-4000-Blackwell-SFF-Small-Box-24GB-GDDR7-RAM-Naeytoenohjaimet/3479260",
+      "external_id": "3479260",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NVIDIA RTX PRO 4000 Blackwell SFF Bulk - 24GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 344500,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/NVIDIA-RTX-PRO-4000-Blackwell-SFF-Bulk-24GB-GDDR7-RAM-Naeytoenohjaimet/3358858",
+      "external_id": "3358858",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ZOTAC GeForce RTX 5050 Low Profile - 8GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 69100,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ZOTAC-GeForce-RTX-5050-Low-Profile-8GB-GDDR6-RAM-Naeytoenohjaimet/3428210",
+      "external_id": "3428210",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY RTX 4500 Ada Retail - 24GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 329300,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-RTX-4500-Ada-Retail-24GB-GDDR6-RAM-Naeytoenohjaimet/3193976",
+      "external_id": "3193976",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Gainward GeForce RTX 5070 Python III OC - 12GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 114792,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Gainward-GeForce-RTX-5070-Python-III-OC-12GB-GDDR7-RAM-Naeytoenohjaimet/3361223",
+      "external_id": "3361223",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Dell RTX PRO 2000 Blackwell Workstation Edition - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 125320,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Dell-RTX-PRO-2000-Blackwell-Workstation-Edition-16GB-GDDR7-RAM-Naeytoenohjaimet/3468854",
+      "external_id": "3468854",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce GT 710 - 2GB GDDR3 RAM - Näytönohjaimet",
+      "price_cents": 8056,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-GT-710-2GB-GDDR3-RAM-Naeytoenohjaimet/3281022",
+      "external_id": "3281022",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Sapphire Radeon RX 7600 Pulse - 8GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 64495,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Sapphire-Radeon-RX-7600-Pulse-8GB-GDDR6-RAM-Naeytoenohjaimet/3164680",
+      "external_id": "3164680",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY RTX PRO 4500 Blackwell Server Edition (Retail) - 32GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 585778,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-RTX-PRO-4500-Blackwell-Server-Edition-Retail-32GB-GDDR7-RAM-Naeytoenohjaimet/3479273",
+      "external_id": "3479273",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Matrox M9148 Low Profile - 1GB DDR2 RAM - Näytönohjaimet",
+      "price_cents": 99134,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Matrox-M9148-Low-Profile-1GB-DDR2-RAM-Naeytoenohjaimet/2182638",
+      "external_id": "2182638",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Maxsun Arc Pro B70 Fanless - 32GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 309265,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Maxsun-Arc-Pro-B70-Fanless-32GB-GDDR6-RAM-Naeytoenohjaimet/3480263",
+      "external_id": "3480263",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo RTX PRO 5000 Blackwell Brown Box - 48GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 733110,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Lenovo-RTX-PRO-5000-Blackwell-Brown-Box-48GB-GDDR7-RAM-Naeytoenohjaimet/3532313",
+      "external_id": "3532313",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY RTX PRO 5000 Blackwell Retail - 48GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 990800,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-RTX-PRO-5000-Blackwell-Retail-48GB-GDDR7-RAM-Naeytoenohjaimet/3358566",
+      "external_id": "3358566",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY T1000 - 4GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 60500,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-T1000-4GB-GDDR6-RAM-Naeytoenohjaimet/2989699",
+      "external_id": "2989699",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI GeForce GT 1030 - 4GB DDR4 SDRAM - Näytönohjaimet",
+      "price_cents": 17930,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/MSI-GeForce-GT-1030-4GB-DDR4-SDRAM-Naeytoenohjaimet/3298455",
+      "external_id": "3298455",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY GeForce RTX 5060 Dual Fan - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 60798,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-GeForce-RTX-5060-Dual-Fan-8GB-GDDR7-RAM-Naeytoenohjaimet/3365812",
+      "external_id": "3365812",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE GeForce RTX 5060 Ti WindForce 2 MAX OC - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 98440,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-GeForce-RTX-5060-Ti-WindForce-2-MAX-OC-16GB-GDDR7-RAM-Naeytoenohjaimet/3418871",
+      "external_id": "3418871",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS Radeon RX 9070 GRE OC - 12GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 101792,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-Radeon-RX-9070-GRE-OC-12GB-GDDR6-RAM-Naeytoenohjaimet/3472577",
+      "external_id": "3472577",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY RTX 4000 SFF Ada Retail - 20GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 216390,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-RTX-4000-SFF-Ada-Retail-20GB-GDDR6-RAM-Naeytoenohjaimet/3157071",
+      "external_id": "3157071",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Dell T1000 - 4GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 50931,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Dell-T1000-4GB-GDDR6-RAM-Naeytoenohjaimet/3058382",
+      "external_id": "3058382",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce GT 730 Silent Low Profile - 2GB GDDR5 RAM - Näytönohjaimet",
+      "price_cents": 9558,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-GT-730-Silent-Low-Profile-2GB-GDDR5-RAM-Naeytoenohjaimet/2541985",
+      "external_id": "2541985",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI GeForce RTX 5070 VENTUS 2X OC - 12GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 107634,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/MSI-GeForce-RTX-5070-VENTUS-2X-OC-12GB-GDDR7-RAM-Naeytoenohjaimet/3338168",
+      "external_id": "3338168",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 15,
+  "site_total_products": 482,
+  "run_id": "8416a6d849d04aa8900c08b47c7b071c",
+  "item_count": 24
+}

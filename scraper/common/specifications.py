@@ -102,6 +102,30 @@ def parse_modular(value) -> Optional[str]:
     return None
 
 
+def parse_socket_list(text: str) -> List[str]:
+    """'LGA115X / 1200 / 1700 / 1851' -> the sockets a cooler actually mounts.
+
+    Cooler data sheets list CPU sockets in a shorthand ('1200' after 'LGA115X'), so the
+    tokens are expanded to the names the CPU side uses; otherwise a compatible pair would
+    compare 'LGA1700' against '1700' and be reported as incompatible.
+    """
+    tokens: List[str] = []
+    for part in re.split(r"[/,;]|\band\b", text or ""):
+        raw = part.strip().upper().replace(" ", "")
+        raw = raw.replace("SOCKET", "")          # Proshop: 'LGA1700 Socket', 'Socket AM5'
+        if not raw:
+            continue
+        if raw in {"AM4", "AM5", "AM3", "AM3+"}:
+            tokens.append(raw.replace("+", ""))
+        elif raw in {"LGA115X", "115X"}:
+            tokens.extend(["LGA1150", "LGA1151", "LGA1155", "LGA1156"])
+        elif raw.isdigit():
+            tokens.append(f"LGA{raw}")
+        elif re.fullmatch(r"LGA\d{3,4}", raw):
+            tokens.append(raw)
+    return sorted(set(tokens))
+
+
 def parse_channels(text: str) -> Optional[int]:
     """'Kaksikanava' / 'Dual-channel' / '2' -> 2 channels."""
     lowered = text.strip().lower()
@@ -192,7 +216,7 @@ PARSERS: Dict[str, Callable[[str], Any]] = {
     "memory_speed_mhz": parse_mhz,
     "cache_mb": parse_mb, "capacity_gb": parse_gb, "memory_max_gb": parse_gb,
     "vram_gb": parse_gb,
-    "socket": parse_socket,
+    "socket": parse_socket, "sockets": parse_socket_list,
     "nvme": parse_bool, "ecc": parse_bool, "psu_included": parse_bool,
     "cooler_included": parse_bool, "integrated_graphics": parse_bool, "wifi": parse_bool,
     "cores": parse_watts, "threads": parse_watts, "modules": parse_modules,

@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=8",
+  "fetched_at": "2026-12-09T07:18:56+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/866f2717ea747ccdc1401a262411ba352012f389b6c3826947d88912e800e8cd.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Transcend MTS420S SSD - 120GB - SATA-600 - M.2 2242",
+      "price_cents": 5471,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTS420S-SSD-120GB-SATA-600-M2-2242/2585852",
+      "external_id": "2585852",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Kannettava SSD - 480GB",
+      "price_cents": 26657,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Kannettava-SSD-480GB/3180524",
+      "external_id": "3180524",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ORICO AXM2-G2-V1 M.2 NVME USB-C/USB-A to USB-C 10Gb/s Disk Drive - Gray",
+      "price_cents": 1859,
+      "url": "https://www.proshop.fi/SSD/ORICO-AXM2-G2-V1-M2-NVME-USB-CUSB-A-to-USB-C-10Gbs-Disk-Drive-Gray/3494042",
+      "external_id": "3494042",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Extreme PRO Portable SSD V3 - 4TB - External",
+      "price_cents": 125190,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Extreme-PRO-Portable-SSD-V3-4TB-External/3508309",
+      "external_id": "3508309",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS TUF Gaming AS2000 PLUS",
+      "price_cents": 36199,
+      "url": "https://www.proshop.fi/SSD/ASUS-TUF-Gaming-AS2000-PLUS/3322005",
+      "external_id": "3322005",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Portable SSD V3 - 1TB - USB 3.2 Gen 2 - External",
+      "price_cents": 18890,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Portable-SSD-V3-1TB-USB-32-Gen-2-External/3508296",
+      "external_id": "3508296",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend SSD460K",
+      "price_cents": 6832,
+      "url": "https://www.proshop.fi/SSD/Transcend-SSD460K/3332472",
+      "external_id": "3332472",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston SSDNow KC600 SSD - 256 Gt",
+      "price_cents": 55584,
+      "url": "https://www.proshop.fi/SSD/Kingston-SSDNow-KC600-SSD-256-Gt/2805132",
+      "external_id": "2805132",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Extreme Portable V3 - 2TB - Sininen - Ulkoinen SSD - USB 3.2 Gen 2x2",
+      "price_cents": 53567,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Extreme-Portable-V3-2TB-Sininen-Ulkoinen-SSD-USB-32-Gen-2x2/3457890",
+      "external_id": "3457890",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ORICO TCM2-C3 M.2 NVME to USB-C 10Gb/s Disk Drive - Gray",
+      "price_cents": 1809,
+      "url": "https://www.proshop.fi/SSD/ORICO-TCM2-C3-M2-NVME-to-USB-C-10Gbs-Disk-Drive-Gray/3454566",
+      "external_id": "3454566",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intenso External SSD TX100 - 500GB - Ulkoinen SSD - USB 3.2 Gen 1x1 - Musta",
+      "price_cents": 11257,
+      "url": "https://www.proshop.fi/SSD/Intenso-External-SSD-TX100-500GB-Ulkoinen-SSD-USB-32-Gen-1x1-Musta/3497853",
+      "external_id": "3497853",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC Envoy Pro Elektron USB-C 10Gb/s 500GB",
+      "price_cents": 15337,
+      "url": "https://www.proshop.fi/SSD/OWC-Envoy-Pro-Elektron-USB-C-10Gbs-500GB/3058914",
+      "external_id": "3058914",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK NAS 800 SSD - 960GB - PCIe 5.0 - M.2 2280",
+      "price_cents": 38999,
+      "url": "https://www.proshop.fi/SSD/SANDISK-NAS-800-SSD-960GB-PCIe-50-M2-2280/3519901",
+      "external_id": "3519901",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Seagate LaCie PRO5 STNA4000400 - SSD - 4 TB - rugged - Thunderbolt 5",
+      "price_cents": 285567,
+      "url": "https://www.proshop.fi/SSD/Seagate-LaCie-PRO5-STNA4000400-SSD-4-TB-rugged-Thunderbolt-5/3389159",
+      "external_id": "3389159",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston Data Centre DC600M SSD - 480GB - 2.5\" - SATA-600",
+      "price_cents": 56193,
+      "url": "https://www.proshop.fi/SSD/Kingston-Data-Centre-DC600M-SSD-480GB-25-SATA-600/3164132",
+      "external_id": "3164132",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Ultra 3D SSD - 2TB - SATA-600 - 2.5\"",
+      "price_cents": 37167,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Ultra-3D-SSD-2TB-SATA-600-25/3189394",
+      "external_id": "3189394",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Pocket SSD - 128GB - USB 3.2 Gen 2 - Musta / Orange",
+      "price_cents": 6021,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Pocket-SSD-128GB-USB-32-Gen-2-Musta-Orange/3475923",
+      "external_id": "3475923",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia EXCERIA PLUS G4 SSD - 2TB - M.2 2280 - PCIe 5.0",
+      "price_cents": 43279,
+      "url": "https://www.proshop.fi/SSD/Kioxia-EXCERIA-PLUS-G4-SSD-2TB-M2-2280-PCIe-50/3334515",
+      "external_id": "3334515",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo PS8S Portable SSD (Commercial) - 2TB - Ulkoinen SSD - USB 3.2 Gen 2 - Harmaa",
+      "price_cents": 38384,
+      "url": "https://www.proshop.fi/SSD/Lenovo-PS8S-Portable-SSD-Commercial-2TB-Ulkoinen-SSD-USB-32-Gen-2-Harmaa/3424893",
+      "external_id": "3424893",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E - SSD - Read Intensive High Performance - 15.36 TB - PCI Express 5.0 (NVMe)",
+      "price_cents": 14546224,
+      "url": "https://www.proshop.fi/SSD/HP-E-SSD-Read-Intensive-High-Performance-1536-TB-PCI-Express-50-NVMe/3479207",
+      "external_id": "3479207",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia EXCERIA PLUS G4 SSD - 1TB - M.2 2280 - PCIe 5.0",
+      "price_cents": 22997,
+      "url": "https://www.proshop.fi/SSD/Kioxia-EXCERIA-PLUS-G4-SSD-1TB-M2-2280-PCIe-50/3334514",
+      "external_id": "3334514",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar NM790 SSD - 4TB - M.2 2280 - PCIe 4.0 - Ilman jäähdytyssiiliä",
+      "price_cents": 75499,
+      "url": "https://www.proshop.fi/SSD/Lexar-NM790-SSD-4TB-M2-2280-PCIe-40-Ilman-jaeaehdytyssiiliae/3191304",
+      "external_id": "3191304",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung 990 EVO Plus SSD - 4TB - M.2 2280 - PCIe 4.0",
+      "price_cents": 70130,
+      "url": "https://www.proshop.fi/SSD/Samsung-990-EVO-Plus-SSD-4TB-M2-2280-PCIe-40/3303622",
+      "external_id": "3303622",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung Portable SSD P9 - 2TB - Ulkoinen SSD - USB4",
+      "price_cents": 59156,
+      "url": "https://www.proshop.fi/SSD/Samsung-Portable-SSD-P9-2TB-Ulkoinen-SSD-USB4/3506636",
+      "external_id": "3506636",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 8,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 24
+}

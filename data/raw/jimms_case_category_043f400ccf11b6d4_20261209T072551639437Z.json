@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00J/komponentit--kotelot?page=16",
+  "fetched_at": "2026-12-09T07:18:24+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/043f400ccf11b6d4b8417c1d7fdd9d73a52b4b8646fc627dad1343d7643faf5b.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Jonsbo TK-1 2.0 Black, ikkunallinen mATX-kotelo, musta",
+      "price_cents": 14190,
+      "url": "https://www.jimms.fi/fi/Product/Show/198984/tk-1-black/jonsbo-tk-1-2-0-black-ikkunallinen-matx-kotelo-musta",
+      "external_id": "198984",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "TK-1-BLACK",
+      "identity": null
+    },
+    {
+      "name": "MSI MAG PANO M100R PZ, ikkunallinen mATX-kotelo, musta",
+      "price_cents": 13290,
+      "url": "https://www.jimms.fi/fi/Product/Show/201006/mag-pano-m100r-pz/msi-mag-pano-m100r-pz-ikkunallinen-matx-kotelo-musta",
+      "external_id": "201006",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MAG-PANO-M100R-PZ",
+      "identity": null
+    },
+    {
+      "name": "Akasa Cypher MX3, Thin Mini-ITX -kotelo, musta",
+      "price_cents": 5890,
+      "url": "https://www.jimms.fi/fi/Product/Show/155386/a-itx38u3-m1b/akasa-cypher-mx3-thin-mini-itx-kotelo-musta",
+      "external_id": "155386",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "A-ITX38U3-M1B",
+      "identity": null
+    },
+    {
+      "name": "Asus A23 Plus, ikkunallinen mATX-kotelo, musta",
+      "price_cents": 12590,
+      "url": "https://www.jimms.fi/fi/Product/Show/214691/90dc00k0-b19010/asus-a23-plus-ikkunallinen-matx-kotelo-musta",
+      "external_id": "214691",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00K0-B19010",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo C6 MAX White, mATX-kotelo, valkoinen",
+      "price_cents": 6490,
+      "url": "https://www.jimms.fi/fi/Product/Show/213728/c6maxwhite/jonsbo-c6-max-white-matx-kotelo-valkoinen",
+      "external_id": "213728",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "C6MAXWHITE",
+      "identity": null
+    },
+    {
+      "name": "Cooler Master Silencio S600 -miditornikotelo, musta",
+      "price_cents": 13990,
+      "url": "https://www.jimms.fi/fi/Product/Show/170889/mcs-s600-kn5n-s00/cooler-master-silencio-s600-miditornikotelo-musta",
+      "external_id": "170889",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MCS-S600-KN5N-S00",
+      "identity": null
+    },
+    {
+      "name": "Corsair 5000D CORE AIRFLOW, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 11490,
+      "url": "https://www.jimms.fi/fi/Product/Show/195634/cc-9011262-ww/corsair-5000d-core-airflow-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "195634",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CC-9011262-WW",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo TK-4 Wood, ikkunallinen miditornikotelo, musta",
+      "price_cents": 22990,
+      "url": "https://www.jimms.fi/fi/Product/Show/219133/tk-4-w-black/jonsbo-tk-4-wood-ikkunallinen-miditornikotelo-musta",
+      "external_id": "219133",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "TK-4-W/BLACK",
+      "identity": null
+    },
+    {
+      "name": "SilverStone FARA 313, mATX-kotelo, musta",
+      "price_cents": 6190,
+      "url": "https://www.jimms.fi/fi/Product/Show/190328/sst-fa313-b/silverstone-fara-313-matx-kotelo-musta",
+      "external_id": "190328",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-FA313-B",
+      "identity": null
+    },
+    {
+      "name": "Corsair 3000D AIRFLOW, ikkunallinen miditornikotelo, musta",
+      "price_cents": 8090,
+      "url": "https://www.jimms.fi/fi/Product/Show/192372/cc-9011251-ww/corsair-3000d-airflow-ikkunallinen-miditornikotelo-musta",
+      "external_id": "192372",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CC-9011251-WW",
+      "identity": null
+    },
+    {
+      "name": "SilverStone Grandia GD07 HTPC-kotelo, E-ATX, musta",
+      "price_cents": 23690,
+      "url": "https://www.jimms.fi/fi/Product/Show/72280/sst-gd07b/silverstone-grandia-gd07-htpc-kotelo-e-atx-musta",
+      "external_id": "72280",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-GD07B",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Define 7 XL Black - TG Dark Tint, ikkunallinen täystornikotelo, musta",
+      "price_cents": 29090,
+      "url": "https://www.jimms.fi/fi/Product/Show/160037/fd-c-def7x-03/fractal-design-define-7-xl-black-tg-dark-tint-ikkunallinen-taystornikotelo-musta",
+      "external_id": "160037",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-DEF7X-03",
+      "identity": null
+    },
+    {
+      "name": "SilverStone SUGO 16, Mini-ITX -kuutiokotelo, musta",
+      "price_cents": 9490,
+      "url": "https://www.jimms.fi/fi/Product/Show/176888/sst-sg16b/silverstone-sugo-16-mini-itx-kuutiokotelo-musta",
+      "external_id": "176888",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-SG16B",
+      "identity": null
+    },
+    {
+      "name": "be quiet! Pure Base 501 Airflow Window, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 9190,
+      "url": "https://www.jimms.fi/fi/Product/Show/207543/bgw75/be-quiet-pure-base-501-airflow-window-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "207543",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BGW75",
+      "identity": null
+    },
+    {
+      "name": "be quiet! Pure Base 501 Airflow Window, ikkunallinen miditornikotelo, musta",
+      "price_cents": 9590,
+      "url": "https://www.jimms.fi/fi/Product/Show/207542/bgw74/be-quiet-pure-base-501-airflow-window-ikkunallinen-miditornikotelo-musta",
+      "external_id": "207542",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BGW74",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Define 7 Nano - Black TG Light Tint, ikkunallinen Mini-ITX -kotelo, musta",
+      "price_cents": 13290,
+      "url": "https://www.jimms.fi/fi/Product/Show/186927/fd-c-def7n-02/fractal-design-define-7-nano-black-tg-light-tint-ikkunallinen-mini-itx-kotelo-musta",
+      "external_id": "186927",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-DEF7N-02",
+      "identity": null
+    },
+    {
+      "name": "SilverStone Grandia GD04B USB3.0 HTPC-kotelo, Micro ATX, musta",
+      "price_cents": 13490,
+      "url": "https://www.jimms.fi/fi/Product/Show/33832/sst-gd04b-usb-3-0/silverstone-grandia-gd04b-usb3-0-htpc-kotelo-micro-atx-musta",
+      "external_id": "33832",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-GD04B-USB-3.0",
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech 4U 4129L, räkkiasennettava serverikotelo, musta/harmaa",
+      "price_cents": 20690,
+      "url": "https://www.jimms.fi/fi/Product/Show/180507/88887007/inter-tech-4u-4129l-rakkiasennettava-serverikotelo-musta-harmaa",
+      "external_id": "180507",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "88887007",
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech 2U 2098-SL, räkkiasennettava serverikotelo, musta",
+      "price_cents": 22790,
+      "url": "https://www.jimms.fi/fi/Product/Show/184257/88887127/inter-tech-2u-2098-sl-rakkiasennettava-serverikotelo-musta",
+      "external_id": "184257",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "88887127",
+      "identity": null
+    },
+    {
+      "name": "be quiet! LIGHT BASE 900 DX - White, ikkunallinen täystornikotelo, valkoinen",
+      "price_cents": 23490,
+      "url": "https://www.jimms.fi/fi/Product/Show/207079/bgw70/be-quiet-light-base-900-dx-white-ikkunallinen-taystornikotelo-valkoinen",
+      "external_id": "207079",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BGW70",
+      "identity": null
+    },
+    {
+      "name": "Corsair Frame 5000D RS ARGB, ikkunallinen miditornikotelo, musta",
+      "price_cents": 18090,
+      "url": "https://www.jimms.fi/fi/Product/Show/212528/cc-9011309-ww/corsair-frame-5000d-rs-argb-ikkunallinen-miditornikotelo-musta",
+      "external_id": "212528",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CC-9011309-WW",
+      "identity": null
+    },
+    {
+      "name": "Jonsplus BO400, ikkunallinen miditornikotelo, harmaa/musta",
+      "price_cents": 25690,
+      "url": "https://www.jimms.fi/fi/Product/Show/212530/bo400/jonsplus-bo400-ikkunallinen-miditornikotelo-harmaa-musta",
+      "external_id": "212530",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BO400",
+      "identity": null
+    },
+    {
+      "name": "NZXT H7 Flow (2024), ikkunallinen miditornikotelo, musta",
+      "price_cents": 14590,
+      "url": "https://www.jimms.fi/fi/Product/Show/203274/cm-h72fb-01/nzxt-h7-flow-2024-ikkunallinen-miditornikotelo-musta",
+      "external_id": "203274",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CM-H72FB-01",
+      "identity": null
+    },
+    {
+      "name": "Hyte X50, ikkunallinen miditornikotelo, Matcha Milk",
+      "price_cents": 17690,
+      "url": "https://www.jimms.fi/fi/Product/Show/214318/cs-hyte-x50g-mm/hyte-x50-ikkunallinen-miditornikotelo-matcha-milk",
+      "external_id": "214318",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CS-HYTE-X50G-MM",
+      "identity": null
+    },
+    {
+      "name": "SilverStone RM22-308, räkkiasennettava kotelo, 2U, musta/harmaa",
+      "price_cents": 46690,
+      "url": "https://www.jimms.fi/fi/Product/Show/176885/sst-rm22-308/silverstone-rm22-308-rakkiasennettava-kotelo-2u-musta-harmaa",
+      "external_id": "176885",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-RM22-308",
+      "identity": null
+    }
+  ],
+  "page": 16,
+  "site_total_products": null,
+  "run_id": "3e2d8ec4660b4ecbb6e8ce0011f91a90",
+  "item_count": 25
+}

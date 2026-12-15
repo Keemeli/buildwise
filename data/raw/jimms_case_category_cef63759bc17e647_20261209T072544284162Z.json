@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00J/komponentit--kotelot?page=9",
+  "fetched_at": "2026-12-09T07:25:44+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/cef63759bc17e647a52d1246e2b72f3b451872efd40b316f8ac338dde1a59d1b.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Fractal Design Meshify 3 XL - Black TG Light Tint, ikkunallinen tornikotelo, musta",
+      "price_cents": 21190,
+      "url": "https://www.jimms.fi/fi/Product/Show/211330/fd-c-mes3x-02/fractal-design-meshify-3-xl-black-tg-light-tint-ikkunallinen-tornikotelo-musta",
+      "external_id": "211330",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-MES3X-02",
+      "identity": null
+    },
+    {
+      "name": "Chieftec Apex Lumo, ikkunallinen miditornikotelo, musta",
+      "price_cents": 9290,
+      "url": "https://www.jimms.fi/fi/Product/Show/209929/ga-01b-l-op/chieftec-apex-lumo-ikkunallinen-miditornikotelo-musta",
+      "external_id": "209929",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GA-01B-L-OP",
+      "identity": null
+    },
+    {
+      "name": "Asus ROG Cronox GR801 ARGB, ikkunallinen tornikotelo, musta",
+      "price_cents": 66990,
+      "url": "https://www.jimms.fi/fi/Product/Show/219872/90dc00t0-b09030/asus-rog-cronox-gr801-argb-ikkunallinen-tornikotelo-musta",
+      "external_id": "219872",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00T0-B09030",
+      "identity": null
+    },
+    {
+      "name": "Chieftec UNC-210T-B, 19\" räkkiasennettava ATX-serverikotelo, 2U, musta/harmaa",
+      "price_cents": 19290,
+      "url": "https://www.jimms.fi/fi/Product/Show/155003/unc-210t-b-u3-op/chieftec-unc-210t-b-19-rakkiasennettava-atx-serverikotelo-2u-musta-harmaa",
+      "external_id": "155003",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "UNC-210T-B-U3-OP",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Epoch White TG RGB Clear Tint, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 13590,
+      "url": "https://www.jimms.fi/fi/Product/Show/212228/fd-c-epo1a-05/fractal-design-epoch-white-tg-rgb-clear-tint-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "212228",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-EPO1A-05",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo TK-0 Black, ikkunallinen Mini-ITX -kotelo, musta",
+      "price_cents": 13890,
+      "url": "https://www.jimms.fi/fi/Product/Show/208828/tk-0-black/jonsbo-tk-0-black-ikkunallinen-mini-itx-kotelo-musta",
+      "external_id": "208828",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "TK-0-BLACK",
+      "identity": null
+    },
+    {
+      "name": "SilverStone ML09 Milo Mini-ITX -kotelo, musta",
+      "price_cents": 9890,
+      "url": "https://www.jimms.fi/fi/Product/Show/120609/sst-ml09b/silverstone-ml09-milo-mini-itx-kotelo-musta",
+      "external_id": "120609",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-ML09B",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Epoch XL Black TG RGB Light Tint, ikkunallinen miditornikotelo, musta",
+      "price_cents": 15990,
+      "url": "https://www.jimms.fi/fi/Product/Show/215017/fd-c-epo1x-04/fractal-design-epoch-xl-black-tg-rgb-light-tint-ikkunallinen-miditornikotelo-musta",
+      "external_id": "215017",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-EPO1X-04",
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11 Dynamic EVO XL, ikkunallinen tornikotelo, valkoinen",
+      "price_cents": 29790,
+      "url": "https://www.jimms.fi/fi/Product/Show/193498/o11dexl-w/lian-li-o11-dynamic-evo-xl-ikkunallinen-tornikotelo-valkoinen",
+      "external_id": "193498",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "O11DEXL-W",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design North - Chalk White, miditornikotelo, valkoinen",
+      "price_cents": 15390,
+      "url": "https://www.jimms.fi/fi/Product/Show/187899/fd-c-nor1c-03/fractal-design-north-chalk-white-miditornikotelo-valkoinen",
+      "external_id": "187899",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-NOR1C-03",
+      "identity": null
+    },
+    {
+      "name": "Lian Li LANCOOL 217 INF, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 12990,
+      "url": "https://www.jimms.fi/fi/Product/Show/214230/g99-lan217infw-00/lian-li-lancool-217-inf-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "214230",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G99.LAN217INFW.00",
+      "identity": null
+    },
+    {
+      "name": "Lian Li LANCOOL 207 Digital, ikkunallinen miditornikotelo, musta",
+      "price_cents": 11990,
+      "url": "https://www.jimms.fi/fi/Product/Show/210436/lan207dx/lian-li-lancool-207-digital-ikkunallinen-miditornikotelo-musta",
+      "external_id": "210436",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "LAN207DX",
+      "identity": null
+    },
+    {
+      "name": "ARCTIC Xtender VG White, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 18790,
+      "url": "https://www.jimms.fi/fi/Product/Show/212843/acpcc00017a/arctic-xtender-vg-white-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "212843",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ACPCC00017A",
+      "identity": null
+    },
+    {
+      "name": "Chieftec Vista Max, ikkunallinen miditornikotelo, musta",
+      "price_cents": 9490,
+      "url": "https://www.jimms.fi/fi/Product/Show/219112/gx-30b-op/chieftec-vista-max-ikkunallinen-miditornikotelo-musta",
+      "external_id": "219112",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GX-30B-OP",
+      "identity": null
+    },
+    {
+      "name": "SilverStone Precision Series PS16, mATX-kotelo, musta",
+      "price_cents": 5990,
+      "url": "https://www.jimms.fi/fi/Product/Show/152739/sst-ps16b/silverstone-precision-series-ps16-matx-kotelo-musta",
+      "external_id": "152739",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-PS16B",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo U4 Mini Black MESH, mATX-kotelo, musta",
+      "price_cents": 7290,
+      "url": "https://www.jimms.fi/fi/Product/Show/197336/u4-mini-black-mesh/jonsbo-u4-mini-black-mesh-matx-kotelo-musta",
+      "external_id": "197336",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "U4-MINI-BLACK-MESH",
+      "identity": null
+    },
+    {
+      "name": "TRYX Flova F50 Pink, ikkunallinen miditornikotelo, pinkki",
+      "price_cents": 14990,
+      "url": "https://www.jimms.fi/fi/Product/Show/215437/c-f500f-fm1e-g0q/tryx-flova-f50-pink-ikkunallinen-miditornikotelo-pinkki",
+      "external_id": "215437",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "C-F500F-FM1E-G0Q",
+      "identity": null
+    },
+    {
+      "name": "be quiet! LIGHT BASE 600 DX - Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 17590,
+      "url": "https://www.jimms.fi/fi/Product/Show/207061/bgw65/be-quiet-light-base-600-dx-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "207061",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BGW65",
+      "identity": null
+    },
+    {
+      "name": "Lian Li A3-mATX - Glass Edition, ikkunallinen mATX-kotelo, valkoinen",
+      "price_cents": 10190,
+      "url": "https://www.jimms.fi/fi/Product/Show/217829/a3-matx-wdg-white/lian-li-a3-matx-glass-edition-ikkunallinen-matx-kotelo-valkoinen",
+      "external_id": "217829",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "A3-MATX-WDG-WHITE",
+      "identity": null
+    },
+    {
+      "name": "Asus ProArt PA602 Wood Edition - Metal Panel -tornikotelo, musta",
+      "price_cents": 33190,
+      "url": "https://www.jimms.fi/fi/Product/Show/207251/90dc00j0-b09020/asus-proart-pa602-wood-edition-metal-panel-tornikotelo-musta",
+      "external_id": "207251",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00J0-B09020",
+      "identity": null
+    },
+    {
+      "name": "Lian Li (Outlet) O11 Dynamic Mini - Snow Edition, ikkunallinen Mini-ITX/ATX -kotelo, valkoinen",
+      "price_cents": 12490,
+      "url": "https://www.jimms.fi/fi/Product/Show/176264/o11d-mini-s-bst1/lian-li-outlet-o11-dynamic-mini-snow-edition-ikkunallinen-mini-itx-atx-kotelo-valkoinen",
+      "external_id": "176264",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "O11D-MINI-S-BST1",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo TK-2 2.0 Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 11490,
+      "url": "https://www.jimms.fi/fi/Product/Show/198986/tk-2-black/jonsbo-tk-2-2-0-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "198986",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "TK-2-BLACK",
+      "identity": null
+    },
+    {
+      "name": "MSI MAG PANO M100R PZ WHITE, ikkunallinen mATX-kotelo, valkoinen",
+      "price_cents": 12690,
+      "url": "https://www.jimms.fi/fi/Product/Show/201008/mag-pano-m100r-pz-white/msi-mag-pano-m100r-pz-white-ikkunallinen-matx-kotelo-valkoinen",
+      "external_id": "201008",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MAG-PANO-M100R-PZ-WHITE",
+      "identity": null
+    },
+    {
+      "name": "SilverStone Milo ML03 Slim HTPC-kotelo, Micro ATX, musta",
+      "price_cents": 10490,
+      "url": "https://www.jimms.fi/fi/Product/Show/55003/sst-ml03b/silverstone-milo-ml03-slim-htpc-kotelo-micro-atx-musta",
+      "external_id": "55003",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-ML03B",
+      "identity": null
+    },
+    {
+      "name": "Montech AIR 100 ARGB, ikkunallinen mATX-kotelo, All White",
+      "price_cents": 6790,
+      "url": "https://www.jimms.fi/fi/Product/Show/187928/air-100-argb-wh/montech-air-100-argb-ikkunallinen-matx-kotelo-all-white",
+      "external_id": "187928",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AIR-100-ARGB-WH",
+      "identity": null
+    }
+  ],
+  "page": 9,
+  "site_total_products": null,
+  "run_id": "3e2d8ec4660b4ecbb6e8ce0011f91a90",
+  "item_count": 25
+}

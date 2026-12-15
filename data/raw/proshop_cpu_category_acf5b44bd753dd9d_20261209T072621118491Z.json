@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "cpu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/CPU?pn=3",
+  "fetched_at": "2026-12-09T07:26:21+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/acf5b44bd753dd9dbfe47e5e4ab6184481d9e6936235647328065542d03ee75c.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "AMD Ryzen 7 3800XT CPU - 8 ydintä - 3.9 GHz - AMD AM4 - AMD Boxed (ilman jäähdytintä)",
+      "price_cents": 44064,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-7-3800XT-CPU-8-ydintae-39-GHz-AMD-AM4-AMD-Boxed-ilman-jaeaehdytintae/2859113",
+      "external_id": "2859113",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 5600X Wraith Stealth -prosessori CPU - 6 ydintä - 3.7 GHz - AMD AM4 - AMD Boxed (jäähdyttimen kanssa)",
+      "price_cents": 17035,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-5-5600X-Wraith-Stealth-prosessori-CPU-6-ydintae-37-GHz-AMD-AM4-AMD-Boxed-jaeaehdyttimen-kanssa/2884168",
+      "external_id": "2884168",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i7-14700KF Raptor Lake-S (Tray) CPU - 20 ydintä - 3.4 GHz - Intel LGA1700 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 38100,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i7-14700KF-Raptor-Lake-S-Tray-CPU-20-ydintae-34-GHz-Intel-LGA1700-Bulk-Ilman-jaeaehdytintae/3296322",
+      "external_id": "3296322",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i7-12700KF Alder Lake CPU - 12 ydintä - 3.6 GHz - Intel LGA1700 - Intel Boxed (ilman jäähdytintä)",
+      "price_cents": 24690,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i7-12700KF-Alder-Lake-CPU-12-ydintae-36-GHz-Intel-LGA1700-Intel-Boxed-ilman-jaeaehdytintae/2993378",
+      "external_id": "2993378",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i9-13900K Raptor Lake CPU - 24 ydintä - 3 GHz - Intel LGA1700 - Intel Boxed (ilman jäähdytintä)",
+      "price_cents": 44411,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i9-13900K-Raptor-Lake-CPU-24-ydintae-3-GHz-Intel-LGA1700-Intel-Boxed-ilman-jaeaehdytintae/3104838",
+      "external_id": "3104838",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i7 13700F / 2.1 GHz processor - OEM CPU - 16 ydintä - 2.1 GHz - Intel LGA1700 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 25050,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i7-13700F-21-GHz-processor-OEM-CPU-16-ydintae-21-GHz-Intel-LGA1700-Bulk-Ilman-jaeaehdytintae/3229593",
+      "external_id": "3229593",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Athlon 3000G (Tray) CPU - 2 ydintä - 3.5 GHz - AMD AM4 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 3490,
+      "url": "https://www.proshop.fi/CPU/AMD-Athlon-3000G-Tray-CPU-2-ydintae-35-GHz-AMD-AM4-Bulk-Ilman-jaeaehdytintae/2810934",
+      "external_id": "2810934",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 8400F (Tray) CPU - 6 ydintä - 4.2 GHz - AMD AM5 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 12040,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-5-8400F-Tray-CPU-6-ydintae-42-GHz-AMD-AM5-Bulk-Ilman-jaeaehdytintae/3255646",
+      "external_id": "3255646",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i5-14500 Raptor Lake-S CPU - 14 ydintä - 2.6 GHz - Intel LGA1700 - Intel Boxed (jäähdyttimen kanssa)",
+      "price_cents": 27340,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i5-14500-Raptor-Lake-S-CPU-14-ydintae-26-GHz-Intel-LGA1700-Intel-Boxed-jaeaehdyttimen-kanssa/3218122",
+      "external_id": "3218122",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 7600 Wraith Stealth -prosessori CPU - 6 ydintä - 4 GHz - AMD AM5 - AMD Boxed (jäähdyttimen kanssa)",
+      "price_cents": 20089,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-5-7600-Wraith-Stealth-prosessori-CPU-6-ydintae-4-GHz-AMD-AM5-AMD-Boxed-jaeaehdyttimen-kanssa/3124116",
+      "external_id": "3124116",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i7-14700 Raptor Lake-S CPU - 20 ydintä - 2.1 GHz - Intel LGA1700 - Intel Boxed (jäähdyttimen kanssa)",
+      "price_cents": 37973,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i7-14700-Raptor-Lake-S-CPU-20-ydintae-21-GHz-Intel-LGA1700-Intel-Boxed-jaeaehdyttimen-kanssa/3218126",
+      "external_id": "3218126",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core Ultra 9 285K Arrow Lake-S CPU - 24 ydintä - 3.7 GHz - Intel LGA1851 - Intel Boxed (ilman jäähdytintä)",
+      "price_cents": 59974,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-Ultra-9-285K-Arrow-Lake-S-CPU-24-ydintae-37-GHz-Intel-LGA1851-Intel-Boxed-ilman-jaeaehdytintae/3295794",
+      "external_id": "3295794",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i5-14400 Raptor Lake-S CPU - 10 ydintä - 2.5 GHz - Intel LGA1700 - Intel Boxed (jäähdyttimen kanssa)",
+      "price_cents": 19506,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i5-14400-Raptor-Lake-S-CPU-10-ydintae-25-GHz-Intel-LGA1700-Intel-Boxed-jaeaehdyttimen-kanssa/3218115",
+      "external_id": "3218115",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i9-12900K Alder Lake CPU - 16 ydintä - 3.2 GHz - Intel LGA1700 - Intel Boxed (ilman jäähdytintä)",
+      "price_cents": 36290,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i9-12900K-Alder-Lake-CPU-16-ydintae-32-GHz-Intel-LGA1700-Intel-Boxed-ilman-jaeaehdytintae/2993380",
+      "external_id": "2993380",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i3-14100 Raptor Lake-S - Tray CPU - 4 ydintä - 3.5 GHz - Intel LGA1700 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 13320,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i3-14100-Raptor-Lake-S-Tray-CPU-4-ydintae-35-GHz-Intel-LGA1700-Bulk-Ilman-jaeaehdytintae/3218112",
+      "external_id": "3218112",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i7-12700K Alder Lake CPU - 12 ydintä - 3.6 GHz - Intel LGA1700 - Intel Boxed (ilman jäähdytintä)",
+      "price_cents": 30900,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i7-12700K-Alder-Lake-CPU-12-ydintae-36-GHz-Intel-LGA1700-Intel-Boxed-ilman-jaeaehdytintae/2993376",
+      "external_id": "2993376",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 3 4300GE / 3.5 GHz processor - OEM CPU - 4 ydintä - 3.5 GHz - AMD AM4 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 14257,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-3-4300GE-35-GHz-processor-OEM-CPU-4-ydintae-35-GHz-AMD-AM4-Bulk-Ilman-jaeaehdytintae/3443068",
+      "external_id": "3443068",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 7700X CPU - 8 ydintä - 4.5 GHz - AMD AM5 - AMD Boxed (ilman jäähdytintä)",
+      "price_cents": 27566,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-7-7700X-CPU-8-ydintae-45-GHz-AMD-AM5-AMD-Boxed-ilman-jaeaehdytintae/3098701",
+      "external_id": "3098701",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon Kulta processor CPU - 8 ydintä - 3.2 GHz - Intel LGA4189 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 81512,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Kulta-processor-CPU-8-ydintae-32-GHz-Intel-LGA4189-Bulk-Ilman-jaeaehdytintae/2956845",
+      "external_id": "2956845",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core Ultra 7 265KF Arrow Lake-S CPU - 20 ydintä - 3.9 GHz - Intel LGA1851 - Intel Boxed (ilman jäähdytintä)",
+      "price_cents": 33686,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-Ultra-7-265KF-Arrow-Lake-S-CPU-20-ydintae-39-GHz-Intel-LGA1851-Intel-Boxed-ilman-jaeaehdytintae/3295791",
+      "external_id": "3295791",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 9600 Wraith Stealth CPU - 6 ydintä - 3.9 GHz - AMD AM5 - AMD Boxed (jäähdyttimen kanssa)",
+      "price_cents": 21460,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-5-9600-Wraith-Stealth-CPU-6-ydintae-39-GHz-AMD-AM5-AMD-Boxed-jaeaehdyttimen-kanssa/3332690",
+      "external_id": "3332690",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i5-12400F Alder Lake CPU - 6 ydintä - 2.5 GHz - Intel LGA1700 - Intel Boxed (jäähdyttimen kanssa)",
+      "price_cents": 15690,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i5-12400F-Alder-Lake-CPU-6-ydintae-25-GHz-Intel-LGA1700-Intel-Boxed-jaeaehdyttimen-kanssa/3024245",
+      "external_id": "3024245",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i5-12600KF Alder Lake CPU - 10 ydintä - 3.7 GHz - Intel LGA1700 - Intel Boxed (ilman jäähdytintä)",
+      "price_cents": 19675,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i5-12600KF-Alder-Lake-CPU-10-ydintae-37-GHz-Intel-LGA1700-Intel-Boxed-ilman-jaeaehdytintae/2993374",
+      "external_id": "2993374",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 7600X (Tray) CPU - 6 ydintä - 4.7 GHz - AMD AM5 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 17000,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-5-7600X-Tray-CPU-6-ydintae-47-GHz-AMD-AM5-Bulk-Ilman-jaeaehdytintae/3210504",
+      "external_id": "3210504",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 3,
+  "site_total_products": 784,
+  "run_id": "9aba40fb163047c69666f9416da7cb08",
+  "item_count": 24
+}

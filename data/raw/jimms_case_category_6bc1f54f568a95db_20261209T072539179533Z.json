@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00J/komponentit--kotelot?page=4",
+  "fetched_at": "2026-12-09T07:18:22+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/6bc1f54f568a95dbc9033cdf26391c6af5ea7146d939ca11599d15b5d7d56eb2.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Lian Li Dan Cases B4, mATX-kotelo, musta",
+      "price_cents": 6990,
+      "url": "https://www.jimms.fi/fi/Product/Show/217803/g99-b4x-00/lian-li-dan-cases-b4-matx-kotelo-musta",
+      "external_id": "217803",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G99.B4X.00",
+      "identity": null
+    },
+    {
+      "name": "Asus ProArt PA401 Wood Edition - Metal Panel -miditornikotelo, musta",
+      "price_cents": 9490,
+      "url": "https://www.jimms.fi/fi/Product/Show/207597/90dc00m0-b39010/asus-proart-pa401-wood-edition-metal-panel-miditornikotelo-musta",
+      "external_id": "207597",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00M0-B39010",
+      "identity": null
+    },
+    {
+      "name": "Phanteks XT V3, ikkunallinen mATX-kotelo, musta",
+      "price_cents": 7290,
+      "url": "https://www.jimms.fi/fi/Product/Show/213201/ph-xt325v_dbk01/phanteks-xt-v3-ikkunallinen-matx-kotelo-musta",
+      "external_id": "213201",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-XT325V_DBK01",
+      "identity": null
+    },
+    {
+      "name": "Corsair FRAME 4000D RS, ikkunallinen miditornikotelo, musta",
+      "price_cents": 10490,
+      "url": "https://www.jimms.fi/fi/Product/Show/209436/cc-9011312-ww/corsair-frame-4000d-rs-ikkunallinen-miditornikotelo-musta",
+      "external_id": "209436",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CC-9011312-WW",
+      "identity": null
+    },
+    {
+      "name": "Phanteks XT M5, ikkunallinen miditornikotelo, musta",
+      "price_cents": 7490,
+      "url": "https://www.jimms.fi/fi/Product/Show/218030/ph-xt525m_dbk01/phanteks-xt-m5-ikkunallinen-miditornikotelo-musta",
+      "external_id": "218030",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-XT525M_DBK01",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo N5 Black, NAS-kotelo, E-ATX, musta",
+      "price_cents": 20690,
+      "url": "https://www.jimms.fi/fi/Product/Show/208504/n5-black/jonsbo-n5-black-nas-kotelo-e-atx-musta",
+      "external_id": "208504",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "N5-BLACK",
+      "identity": null
+    },
+    {
+      "name": "Lian Li A3-mATX, mATX-kotelo, valkoinen",
+      "price_cents": 8590,
+      "url": "https://www.jimms.fi/fi/Product/Show/202402/a3-matx-white/lian-li-a3-matx-matx-kotelo-valkoinen",
+      "external_id": "202402",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "A3-MATX-WHITE",
+      "identity": null
+    },
+    {
+      "name": "Lian Li LANCOOL 207, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 9090,
+      "url": "https://www.jimms.fi/fi/Product/Show/206506/lancool-207rw/lian-li-lancool-207-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "206506",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "LANCOOL-207RW",
+      "identity": null
+    },
+    {
+      "name": "Asus ProArt PA401 Wood Edition - Mesh Panel, miditornikotelo, beige",
+      "price_cents": 10490,
+      "url": "https://www.jimms.fi/fi/Product/Show/219661/90dc00m7-b39000/asus-proart-pa401-wood-edition-mesh-panel-miditornikotelo-beige",
+      "external_id": "219661",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00M7-B39000",
+      "identity": null
+    },
+    {
+      "name": "Phanteks EX5, ikkunallinen miditornikotelo, musta",
+      "price_cents": 11490,
+      "url": "https://www.jimms.fi/fi/Product/Show/218853/ph-ex526_dbk01/phanteks-ex5-ikkunallinen-miditornikotelo-musta",
+      "external_id": "218853",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-EX526_DBK01",
+      "identity": null
+    },
+    {
+      "name": "Phanteks NV5 MKII, ikkunallinen miditornikotelo, Matte White",
+      "price_cents": 8990,
+      "url": "https://www.jimms.fi/fi/Product/Show/204005/ph-nv523tg_dmw02/phanteks-nv5-mkii-ikkunallinen-miditornikotelo-matte-white",
+      "external_id": "204005",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-NV523TG_DMW02",
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11 Dynamic EVO XL, ikkunallinen tornikotelo, musta",
+      "price_cents": 27690,
+      "url": "https://www.jimms.fi/fi/Product/Show/193497/o11dexl-x/lian-li-o11-dynamic-evo-xl-ikkunallinen-tornikotelo-musta",
+      "external_id": "193497",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "O11DEXL-X",
+      "identity": null
+    },
+    {
+      "name": "Asus Prime AP201, mATX-kotelo, musta",
+      "price_cents": 6890,
+      "url": "https://www.jimms.fi/fi/Product/Show/184065/90dc00g0-b39000/asus-prime-ap201-matx-kotelo-musta",
+      "external_id": "184065",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00G0-B39000",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Meshify 3 - Black Solid, miditornikotelo, musta",
+      "price_cents": 17590,
+      "url": "https://www.jimms.fi/fi/Product/Show/211258/fd-c-mes3a-01/fractal-design-meshify-3-black-solid-miditornikotelo-musta",
+      "external_id": "211258",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-MES3A-01",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Pop Air Black - Solid, tornikotelo, musta",
+      "price_cents": 8790,
+      "url": "https://www.jimms.fi/fi/Product/Show/183359/fd-c-poa1a-01/fractal-design-pop-air-black-solid-tornikotelo-musta",
+      "external_id": "183359",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-POA1A-01",
+      "identity": null
+    },
+    {
+      "name": "Asus Prime AP303 - Mesh Panel -miditornikotelo, musta",
+      "price_cents": 7890,
+      "url": "https://www.jimms.fi/fi/Product/Show/215058/90dc00v0-b39000/asus-prime-ap303-mesh-panel-miditornikotelo-musta",
+      "external_id": "215058",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00V0-B39000",
+      "identity": null
+    },
+    {
+      "name": "Chieftec Gaming Cube, mATX-kotelo, musta",
+      "price_cents": 5190,
+      "url": "https://www.jimms.fi/fi/Product/Show/209928/ci-01b-op/chieftec-gaming-cube-matx-kotelo-musta",
+      "external_id": "209928",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CI-01B-OP",
+      "identity": null
+    },
+    {
+      "name": "Phanteks XT Pro Silent - Black, miditornikotelo, musta",
+      "price_cents": 9890,
+      "url": "https://www.jimms.fi/fi/Product/Show/207625/ph-xt523psc_bk01/phanteks-xt-pro-silent-black-miditornikotelo-musta",
+      "external_id": "207625",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-XT523PSC_BK01",
+      "identity": null
+    },
+    {
+      "name": "Phanteks NV7 D-RGB, ikkunallinen tornikotelo, Matte White",
+      "price_cents": 15790,
+      "url": "https://www.jimms.fi/fi/Product/Show/191604/ph-nv723tg_dmw01/phanteks-nv7-d-rgb-ikkunallinen-tornikotelo-matte-white",
+      "external_id": "191604",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-NV723TG_DMW01",
+      "identity": null
+    },
+    {
+      "name": "Phanteks Enthoo Pro II Server Edition Closed, täystornikotelo, musta",
+      "price_cents": 17990,
+      "url": "https://www.jimms.fi/fi/Product/Show/194112/ph-es620pc_bk02/phanteks-enthoo-pro-ii-server-edition-closed-taystornikotelo-musta",
+      "external_id": "194112",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-ES620PC_BK02",
+      "identity": null
+    },
+    {
+      "name": "Kolink Inspire K7 ARGB, ikkunallinen miditornikotelo, musta",
+      "price_cents": 4890,
+      "url": "https://www.jimms.fi/fi/Product/Show/163344/inspire-k7/kolink-inspire-k7-argb-ikkunallinen-miditornikotelo-musta",
+      "external_id": "163344",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "INSPIRE-K7",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Define 7 Compact - Black Solid -miditornikotelo, musta",
+      "price_cents": 21590,
+      "url": "https://www.jimms.fi/fi/Product/Show/162633/fd-c-def7c-01/fractal-design-define-7-compact-black-solid-miditornikotelo-musta",
+      "external_id": "162633",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-DEF7C-01",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design North XL - Chalk White, miditornikotelo, valkoinen",
+      "price_cents": 17990,
+      "url": "https://www.jimms.fi/fi/Product/Show/201057/fd-c-nor1x-03/fractal-design-north-xl-chalk-white-miditornikotelo-valkoinen",
+      "external_id": "201057",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-NOR1X-03",
+      "identity": null
+    },
+    {
+      "name": "Lian Li Dan Cases B4, mATX-kotelo, valkoinen",
+      "price_cents": 7490,
+      "url": "https://www.jimms.fi/fi/Product/Show/217807/g99-b4w-00/lian-li-dan-cases-b4-matx-kotelo-valkoinen",
+      "external_id": "217807",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G99.B4W.00",
+      "identity": null
+    }
+  ],
+  "page": 4,
+  "site_total_products": null,
+  "run_id": "3e2d8ec4660b4ecbb6e8ce0011f91a90",
+  "item_count": 24
+}

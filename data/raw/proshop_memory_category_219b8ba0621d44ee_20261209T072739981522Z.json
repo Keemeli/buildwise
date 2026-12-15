@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/RAM?pn=32",
+  "fetched_at": "2026-12-09T07:18:50+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/219b8ba0621d44ee2c6da16424396972059a953509bc783fbaea13ebfaa2327e.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "G.Skill Flare X5 DDR5-6000 - 64GB - CL28 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Valkoinen",
+      "price_cents": 290900,
+      "url": "https://www.proshop.fi/RAM/GSkill-Flare-X5-DDR5-6000-64GB-CL28-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-White/3341282",
+      "external_id": "3341282",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB DDR5-6000 - 16GB - CL36 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Harmaa RGB:lla",
+      "price_cents": 35683,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-DDR5-6000-16GB-CL36-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Harmaa-RGBlla/3365982",
+      "external_id": "3365982",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston ValueRAM Clocked (CSODIMM) DDR5-6400 - 32GB - CL52 - Single Channel (1 pcs) - Vihreä",
+      "price_cents": 77490,
+      "url": "https://www.proshop.fi/RAM/Kingston-ValueRAM-Clocked-CSODIMM-DDR5-6400-32GB-CL52-Single-Channel-1-pcs-Vihreae/3370756",
+      "external_id": "3370756",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws S5 DDR5-5200 - 32GB - CL40 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 71120,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-S5-DDR5-5200-32GB-CL40-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Musta/3431829",
+      "external_id": "3431829",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 RGB DDR5-5200 - 32GB - CL40 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 72090,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-RGB-DDR5-5200-32GB-CL40-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Musta/3431874",
+      "external_id": "3431874",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston System Specific Memory for HP DDR5-5600 Puskuroimaton/ECC - 32GB - CL46 - Single Channel (1 pcs)",
+      "price_cents": 176420,
+      "url": "https://www.proshop.fi/RAM/Kingston-System-Specific-Memory-for-HP-DDR5-5600-PuskuroimatonECC-32GB-CL46-Single-Channel-1-pcs/3401671",
+      "external_id": "3401671",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade PRO DDR5-7600 - 32GB - CL38 - Single Channel (1 pcs) - AMD EXPO & Intel EXPO - Musta",
+      "price_cents": 148540,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-PRO-DDR5-7600-32GB-CL38-Single-Channel-1-pcs-AMD-EXPO-Intel-EXPO-Musta/3462077",
+      "external_id": "3462077",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast RGB DDR5-5600 - 64GB - CL40 - Single Channel (1 pcs) - AMD EXPO - Musta RGB",
+      "price_cents": 158990,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-RGB-DDR5-5600-64GB-CL40-Single-Channel-1-pcs-AMD-EXPO-Musta-RGB/3379475",
+      "external_id": "3379475",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade RGB DDR5-8000 - 24GB - CL38 - Single Channel (1 pcs) - Intel XMP - Hopea, RGB",
+      "price_cents": 86990,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-RGB-DDR5-8000-24GB-CL38-Single-Channel-1-pcs-Intel-XMP-Hopea-RGB/3384347",
+      "external_id": "3384347",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston - DDR4 - module - 8 GB - SO-DIMM 260-pin - 3200 MHz / PC4-25600 - Puskuroimaton",
+      "price_cents": 39560,
+      "url": "https://www.proshop.fi/RAM/Kingston-DDR4-module-8-GB-SO-DIMM-260-pin-3200-MHz-PC4-25600-Puskuroimaton/3532015",
+      "external_id": "3532015",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston System Specific Memory For Lenovo DDR4-3200 Puskuroimaton/ECC - 16GB - CL22 - Single Channel (1 pcs)",
+      "price_cents": 39560,
+      "url": "https://www.proshop.fi/RAM/Kingston-System-Specific-Memory-For-Lenovo-DDR4-3200-PuskuroimatonECC-16GB-CL22-Single-Channel-1-pcs/3121661",
+      "external_id": "3121661",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB DDR5-6400 - 128GB - CL42 - Dual Channel (2 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 384947,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-DDR5-6400-128GB-CL42-Dual-Channel-2-pcs-Intel-XMP-Musta-RGB/3373721",
+      "external_id": "3373721",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Signature Line - DDR4 - module - 8 GB - SO-DIMM 260-pin - 1600 MHz / PC4-25600 - unbuffered",
+      "price_cents": 8687,
+      "url": "https://www.proshop.fi/RAM/Patriot-Signature-Line-DDR4-module-8-GB-SO-DIMM-260-pin-1600-MHz-PC4-25600-unbuffered/3425172",
+      "external_id": "3425172",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston Dell Specific DDR4-3200 Rekisteröity/ECC - 8GB - CL22 - Single Channel (1 pcs)",
+      "price_cents": 16830,
+      "url": "https://www.proshop.fi/RAM/Kingston-Dell-Specific-DDR4-3200-RekisteroeityECC-8GB-CL22-Single-Channel-1-pcs/2819382",
+      "external_id": "2819382",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance DDR5-5200 - 16GB - CL44 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Harmaa",
+      "price_cents": 45632,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-DDR5-5200-16GB-CL44-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Harmaa/3538467",
+      "external_id": "3538467",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast RGB DDR5-6800 - 32GB - CL34 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Valkoinen RGB",
+      "price_cents": 98030,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-RGB-DDR5-6800-32GB-CL34-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Valkoinen-RGB/3252831",
+      "external_id": "3252831",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade DDR5-6400 C32 SC - 16 Gt",
+      "price_cents": 293580,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-DDR5-6400-C32-SC-16-Gt/3206112",
+      "external_id": "3206112",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade DDR5-6400 C32 SC - 16 Gt",
+      "price_cents": 186690,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-DDR5-6400-C32-SC-16-Gt/3206111",
+      "external_id": "3206111",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade RGB DDR5-6400 - 64GB - CL32 - Dual Channel (2 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 187690,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-RGB-DDR5-6400-64GB-CL32-Dual-Channel-2-pcs-Intel-XMP-Musta-RGB/3218141",
+      "external_id": "3218141",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade Pro DDR5-5600 - 128GB - CL36 - Octa Channel (8 pcs) - Intel XMP - Musta",
+      "price_cents": 672190,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-Pro-DDR5-5600-128GB-CL36-Octa-Channel-8-pcs-Intel-XMP-Musta/3153456",
+      "external_id": "3153456",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast RGB DDR5-5600 - 16GB - CL36 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Valkoinen RGB",
+      "price_cents": 39099,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-RGB-DDR5-5600-16GB-CL36-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Valkoinen-RGB/3154003",
+      "external_id": "3154003",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston System Specific Memory DDR4-3200 - 16GB - CL22 - Single Channel (1 pcs) - Vihreä",
+      "price_cents": 28553,
+      "url": "https://www.proshop.fi/RAM/Kingston-System-Specific-Memory-DDR4-3200-16GB-CL22-Single-Channel-1-pcs-Vihreae/2871144",
+      "external_id": "2871144",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance DDR5-6000 - 64GB - CL36 - Quad Channel (4 pcs) - AMD EXPO & Intel XMP - Harmaa",
+      "price_cents": 161787,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-DDR5-6000-64GB-CL36-Quad-Channel-4-pcs-AMD-EXPO-Intel-XMP-Harmaa/3193396",
+      "external_id": "3193396",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Viper Steel 5 Infinite RGB DDR5-6000 - 64GB - CL36 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Harmaa RGB:lla",
+      "price_cents": 136790,
+      "url": "https://www.proshop.fi/RAM/Patriot-Viper-Steel-5-Infinite-RGB-DDR5-6000-64GB-CL36-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Harmaa-RGBlla/3542462",
+      "external_id": "3542462",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Crucial Micron DDR5-5600 Rekisteröity/ECC - 128GB - CL46 - Single Channel (1 pcs) - Vihreä",
+      "price_cents": 824015,
+      "url": "https://www.proshop.fi/RAM/Crucial-Micron-DDR5-5600-RekisteroeityECC-128GB-CL46-Single-Channel-1-pcs-Vihreae/3305081",
+      "external_id": "3305081",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 32,
+  "site_total_products": 1728,
+  "run_id": "04361316d01649c3817657d1692e3369",
+  "item_count": 25
+}

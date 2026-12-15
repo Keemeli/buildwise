@@ -1,0 +1,205 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Virtalaehde?pn=27",
+  "fetched_at": "2026-12-09T07:29:19+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/fdf3cbdf3a6254434514855c5f7e27746bd8b9f0da4966cc7408a605436045bb.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "TRENDnet - power supply - 150 Watt - TAA Compliant Virtalähde - 150 Watt - 80 Plus",
+      "price_cents": 10571,
+      "url": "https://www.proshop.fi/Virtalaehde/TRENDnet-power-supply-150-Watt-TAA-Compliant-Virtalaehde-150-Watt-80-Plus/3206875",
+      "external_id": "3206875",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Seasonic G12 GC-650 Virtalähde - 650 Watt - 120 mm - ATX 2.3 - 80 Plus Kulta sertifioitu",
+      "price_cents": 9153,
+      "url": "https://www.proshop.fi/Virtalaehde/Seasonic-G12-GC-650-Virtalaehde-650-Watt-120-mm-ATX-23-80-Plus-Kulta-sertifioitu/3317209",
+      "external_id": "3317209",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE GAMING 850GM PG5 Virtalähde - 850 Watt - 135 mm - 80 Plus Kulta sertifioitu",
+      "price_cents": 13120,
+      "url": "https://www.proshop.fi/Virtalaehde/GIGABYTE-GAMING-850GM-PG5-Virtalaehde-850-Watt-135-mm-80-Plus-Kulta-sertifioitu/3477042",
+      "external_id": "3477042",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec Core Series Virtalähde - 700 Watt - 120 mm - 80 Plus Kulta sertifioitu",
+      "price_cents": 9111,
+      "url": "https://www.proshop.fi/Virtalaehde/Chieftec-Core-Series-Virtalaehde-700-Watt-120-mm-80-Plus-Kulta-sertifioitu/2773881",
+      "external_id": "2773881",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake Toughpower XT 850W 80 Plus Gold Power Virtalähde - 80 Plus",
+      "price_cents": 10946,
+      "url": "https://www.proshop.fi/Virtalaehde/Thermaltake-Toughpower-XT-850W-80-Plus-Gold-Power-Virtalaehde-80-Plus/3545447",
+      "external_id": "3545447",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP DELTA Virtalähde - 100 Watt - 80 Plus",
+      "price_cents": 8937,
+      "url": "https://www.proshop.fi/Virtalaehde/QNAP-DELTA-Virtalaehde-100-Watt-80-Plus/2772474",
+      "external_id": "2772474",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "4smarts GaN Charger Flex Screen AI 100W - 2xUSB-C+1xUSB-A - White Virtalähde - 100 Watt - 80 Plus",
+      "price_cents": 3872,
+      "url": "https://www.proshop.fi/Virtalaehde/4smarts-GaN-Charger-Flex-Screen-AI-100W-2xUSB-C1xUSB-A-White-Virtalaehde-100-Watt-80-Plus/3539241",
+      "external_id": "3539241",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Phanteks AMP GH 750W Black Virtalähde - 750 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 9105,
+      "url": "https://www.proshop.fi/Virtalaehde/Phanteks-AMP-GH-750W-Black-Virtalaehde-750-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3303744",
+      "external_id": "3303744",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MikroTik 48V Virtalähde with 12V 7A output (for CCR r2 ve Virtalähde - 85 Watt - 80 Plus",
+      "price_cents": 5266,
+      "url": "https://www.proshop.fi/Virtalaehde/MikroTik-48V-Virtalaehde-with-12V-7A-output-for-CCR-r2-ve-Virtalaehde-85-Watt-80-Plus/2812007",
+      "external_id": "2812007",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "APC Power Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "price_cents": 120594,
+      "url": "https://www.proshop.fi/Virtalaehde/APC-Power-Distribution-Module-automatic-circuit-breaker-Virtalaehde-80-Plus/2716929",
+      "external_id": "2716929",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung AC-sovitin Virtalähde - 80 Plus",
+      "price_cents": 4340,
+      "url": "https://www.proshop.fi/Virtalaehde/Samsung-AC-sovitin-Virtalaehde-80-Plus/2428297",
+      "external_id": "2428297",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "FSP Hydro PTM PRO HPT2-1650M Virtalähde - 1650 Watt - 135 mm - ATX 3.0 - 80 Plus Platina sertifioitu",
+      "price_cents": 29663,
+      "url": "https://www.proshop.fi/Virtalaehde/FSP-Hydro-PTM-PRO-HPT2-1650M-Virtalaehde-1650-Watt-135-mm-ATX-30-80-Plus-Platina-sertifioitu/3538783",
+      "external_id": "3538783",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Socket Mobile - bar code scanner charging stand Virtalähde - 80 Plus",
+      "price_cents": 13206,
+      "url": "https://www.proshop.fi/Virtalaehde/Socket-Mobile-bar-code-scanner-charging-stand-Virtalaehde-80-Plus/3440408",
+      "external_id": "3440408",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Hewlett Packard Enterprise HPE - power supply - hot-plug / redundant - modular - 3200 Watt Virtalähde - 3200 watt - 80 Plus Titaani sertifioitu",
+      "price_cents": 424015,
+      "url": "https://www.proshop.fi/Virtalaehde/Hewlett-Packard-Enterprise-HPE-power-supply-hot-plug-redundant-modular-3200-Watt-Virtalaehde-3200-watt-80-Plus-Titaani-sertifioitu/3459662",
+      "external_id": "3459662",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Darkflash PMT1050 PSU Virtalähde - 80 Plus",
+      "price_cents": 13601,
+      "url": "https://www.proshop.fi/Virtalaehde/Darkflash-PMT1050-PSU-Virtalaehde-80-Plus/3438449",
+      "external_id": "3438449",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Honeywell - handheld charging stand + power adapter - booted Virtalähde - 80 Plus",
+      "price_cents": 55263,
+      "url": "https://www.proshop.fi/Virtalaehde/Honeywell-handheld-charging-stand-power-adapter-booted-Virtalaehde-80-Plus/3440509",
+      "external_id": "3440509",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE GP-P750BS Virtalähde - 750 Watt - 120 mm - ATX 2.52 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 5881,
+      "url": "https://www.proshop.fi/Virtalaehde/GIGABYTE-GP-P750BS-Virtalaehde-750-Watt-120-mm-ATX-252-80-Plus-Pronssi-sertifioitu/3348065",
+      "external_id": "3348065",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "APC IT Teho Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "price_cents": 130680,
+      "url": "https://www.proshop.fi/Virtalaehde/APC-IT-Teho-Distribution-Module-automatic-circuit-breaker-Virtalaehde-80-Plus/2704529",
+      "external_id": "2704529",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "APC IT Power Distribution Module Virtalähde - 80 Plus",
+      "price_cents": 70530,
+      "url": "https://www.proshop.fi/Virtalaehde/APC-IT-Power-Distribution-Module-Virtalaehde-80-Plus/2251226",
+      "external_id": "2251226",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "APC Teho Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "price_cents": 165325,
+      "url": "https://www.proshop.fi/Virtalaehde/APC-Teho-Distribution-Module-automatic-circuit-breaker-Virtalaehde-80-Plus/2738583",
+      "external_id": "2738583",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "APC IT Teho Distribution Module Virtalähde - 80 Plus",
+      "price_cents": 69440,
+      "url": "https://www.proshop.fi/Virtalaehde/APC-IT-Teho-Distribution-Module-Virtalaehde-80-Plus/2400994",
+      "external_id": "2400994",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 27,
+  "site_total_products": 1272,
+  "run_id": "0f04914d4b164b7ebb85a48a0b7048c4",
+  "item_count": 21
+}

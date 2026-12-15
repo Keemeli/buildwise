@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=31",
+  "fetched_at": "2026-12-09T07:28:51+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/6b050b5c2157e8742d976ee4962bfd61f7cbc0a049be19a0e4ed2a883f93bd42.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Verbatim Vi5000 PCI-E 4.0 SSD - 512GB",
+      "price_cents": 13037,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Vi5000-PCI-E-40-SSD-512GB/3205852",
+      "external_id": "3205852",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Synology Dysk SSD SAT5221-3840G 3.84TB 2.5 cala SATA 6Gb/s",
+      "price_cents": 450547,
+      "url": "https://www.proshop.fi/SSD/Synology-Dysk-SSD-SAT5221-3840G-384TB-25-cala-SATA-6Gbs/3314290",
+      "external_id": "3314290",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E Read Intensive",
+      "price_cents": 58221,
+      "url": "https://www.proshop.fi/SSD/HP-E-Read-Intensive/2945651",
+      "external_id": "2945651",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E Sekakäyttö",
+      "price_cents": 106667,
+      "url": "https://www.proshop.fi/SSD/HP-E-Sekakaeyttoe/2781901",
+      "external_id": "2781901",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP 400 Gt SAS 2,5 tuuman levy.",
+      "price_cents": 106667,
+      "url": "https://www.proshop.fi/SSD/HP-400-Gt-SAS-25-tuuman-levy/2780860",
+      "external_id": "2780860",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fujitsu - SSD - 512 GB - SATA 6Gb/s",
+      "price_cents": 58499,
+      "url": "https://www.proshop.fi/SSD/Fujitsu-SSD-512-GB-SATA-6Gbs/3429744",
+      "external_id": "3429744",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Pocket SSD - 1TB - USB 3.2 Gen 2 - Musta / Sininen",
+      "price_cents": 19067,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Pocket-SSD-1TB-USB-32-Gen-2-Musta-Sininen/3423568",
+      "external_id": "3423568",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E-luku Intensiivinen",
+      "price_cents": 255790,
+      "url": "https://www.proshop.fi/SSD/HP-E-luku-Intensiivinen/2945503",
+      "external_id": "2945503",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intenso External SSD TX100 - 500GB - Ulkoinen SSD - USB 3.2 Gen 1x1 - Sininen",
+      "price_cents": 11907,
+      "url": "https://www.proshop.fi/SSD/Intenso-External-SSD-TX100-500GB-Ulkoinen-SSD-USB-32-Gen-1x1-Sininen/3405948",
+      "external_id": "3405948",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 400S SSD - 1TB - PCIe 3.0 - M.2 2242",
+      "price_cents": 41677,
+      "url": "https://www.proshop.fi/SSD/Transcend-400S-SSD-1TB-PCIe-30-M2-2242/3145392",
+      "external_id": "3145392",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC Envoy Pro mini - 1TB - Hopea - Ulkoinen SSD - USB 3.2 Gen 2",
+      "price_cents": 41348,
+      "url": "https://www.proshop.fi/SSD/OWC-Envoy-Pro-mini-1TB-Hopea-Ulkoinen-SSD-USB-32-Gen-2/3202005",
+      "external_id": "3202005",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC Express 1M2 USB4 (80Gb/s) 4TB Bus-Powered Portable NVMe SSD",
+      "price_cents": 155039,
+      "url": "https://www.proshop.fi/SSD/OWC-Express-1M2-USB4-80Gbs-4TB-Bus-Powered-Portable-NVMe-SSD/3410288",
+      "external_id": "3410288",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM CL100 Gen.3 SSD - 960GB - 2.5\" - SATA-600",
+      "price_cents": 13999,
+      "url": "https://www.proshop.fi/SSD/GOODRAM-CL100-Gen3-SSD-960GB-25-SATA-600/2865253",
+      "external_id": "2865253",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Hewlett Packard Enterprise HPE - SSD - Mixed Use High Performance - 6.4 TB - U.3 PCIe 4.0 (NVMe)",
+      "price_cents": 9249217,
+      "url": "https://www.proshop.fi/SSD/Hewlett-Packard-Enterprise-HPE-SSD-Mixed-Use-High-Performance-64-TB-U3-PCIe-40-NVMe/3457400",
+      "external_id": "3457400",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Hewlett Packard Enterprise HPE - SSD - Mixed Use High Performance Enterprise Data Centre - 3.2 TB - PCI Express 5.0 (NVMe)",
+      "price_cents": 5833064,
+      "url": "https://www.proshop.fi/SSD/Hewlett-Packard-Enterprise-HPE-SSD-Mixed-Use-High-Performance-Enterprise-Data-Centre-32-TB-PCI-Express-50-NVMe/3456111",
+      "external_id": "3456111",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E - SSD - Mixed Use High Performance - 3.2 TB - U.3 PCIe 4.0 (NVMe)",
+      "price_cents": 5270037,
+      "url": "https://www.proshop.fi/SSD/HP-E-SSD-Mixed-Use-High-Performance-32-TB-U3-PCIe-40-NVMe/3479549",
+      "external_id": "3479549",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Hewlett Packard Enterprise HPE - SSD - Read Intensive Mainstream Performance - 3.84 TB - PCI Express 5.0 (NVMe)",
+      "price_cents": 3374944,
+      "url": "https://www.proshop.fi/SSD/Hewlett-Packard-Enterprise-HPE-SSD-Read-Intensive-Mainstream-Performance-384-TB-PCI-Express-50-NVMe/3516529",
+      "external_id": "3516529",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E-luku Intensiivinen",
+      "price_cents": 1869648,
+      "url": "https://www.proshop.fi/SSD/HP-E-luku-Intensiivinen/2973890",
+      "external_id": "2973890",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E - SSD - Mixed Use High Performance - 3.2 TB - U.3 PCIe 4.0 x4 (NVMe)",
+      "price_cents": 5325034,
+      "url": "https://www.proshop.fi/SSD/HP-E-SSD-Mixed-Use-High-Performance-32-TB-U3-PCIe-40-x4-NVMe/3516532",
+      "external_id": "3516532",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Panasonic FZ-VSD3G2T1U - SSD - 2 TB - quick release - PCIe (NVMe)",
+      "price_cents": 422334,
+      "url": "https://www.proshop.fi/SSD/Panasonic-FZ-VSD3G2T1U-SSD-2-TB-quick-release-PCIe-NVMe/3541921",
+      "external_id": "3541921",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Panasonic FZ-VSD3G0T1U - SSD - 512 GB - quick release - PCIe (NVMe)",
+      "price_cents": 108804,
+      "url": "https://www.proshop.fi/SSD/Panasonic-FZ-VSD3G0T1U-SSD-512-GB-quick-release-PCIe-NVMe/3541920",
+      "external_id": "3541920",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Panasonic FZ-VSD3G1T1U - SSD - 1 TB - quick release - PCIe (NVMe)",
+      "price_cents": 243894,
+      "url": "https://www.proshop.fi/SSD/Panasonic-FZ-VSD3G1T1U-SSD-1-TB-quick-release-PCIe-NVMe/3541919",
+      "external_id": "3541919",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E - SSD - Read Intensive High Performance - 3.84 TB - PCI Express 5.0 (NVMe)",
+      "price_cents": 4749834,
+      "url": "https://www.proshop.fi/SSD/HP-E-SSD-Read-Intensive-High-Performance-384-TB-PCI-Express-50-NVMe/3461336",
+      "external_id": "3461336",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E Static",
+      "price_cents": 10060124,
+      "url": "https://www.proshop.fi/SSD/HP-E-Static/3485632",
+      "external_id": "3485632",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Hewlett Packard Enterprise HPE - SSD - Mixed Use High Performance - 3.2 TB - PCI Express 5.0 (NVMe)",
+      "price_cents": 3092624,
+      "url": "https://www.proshop.fi/SSD/Hewlett-Packard-Enterprise-HPE-SSD-Mixed-Use-High-Performance-32-TB-PCI-Express-50-NVMe/3521495",
+      "external_id": "3521495",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 31,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 25
+}

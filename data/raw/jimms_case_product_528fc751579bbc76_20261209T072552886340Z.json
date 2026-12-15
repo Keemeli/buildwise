@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "case",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/212572/o11dmiv2x/lian-li-o11-dynamic-mini-v2-ikkunallinen-miditornikotelo-musta",
+  "fetched_at": "2026-12-09T07:25:52+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/528fc751579bbc76ec8bc859fda3ac5b5091ffaf5dbf32d2ec6d630a18591fe1.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Lian Li O11 Dynamic Mini V2, ikkunallinen miditornikotelo, musta",
+      "price_cents": 7290,
+      "url": "https://www.jimms.fi/fi/Product/Show/212572/o11dmiv2x/lian-li-o11-dynamic-mini-v2-ikkunallinen-miditornikotelo-musta",
+      "external_id": "212572",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "O11DMIV2X",
+      "identity": {
+        "gtin": "04718466019837",
+        "manufacturer_part_number": "O11DMIV2X",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4718466019837",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04718466019837",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "O11DMIV2X",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "O11DMIV2X",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "3e2d8ec4660b4ecbb6e8ce0011f91a90",
+  "item_count": 1
+}

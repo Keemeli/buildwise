@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Kotelot?pn=5",
+  "fetched_at": "2026-12-09T07:29:28+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/a6a284fdb900f1a0285d394b185e85a37b070dc83de6d572100b2aa3a17b0008.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "HYTE X50 Taro Milk / Purple (Purple) - Kotelot - Miditower - Violetti",
+      "price_cents": 16661,
+      "url": "https://www.proshop.fi/Kotelot/HYTE-X50-Taro-Milk-Purple-Purple-Kotelot-Miditower-Violetti/3419175",
+      "external_id": "3419175",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Montech HS01 Mesh - Kotelot - Miditower - Valkoinen",
+      "price_cents": 9655,
+      "url": "https://www.proshop.fi/Kotelot/Montech-HS01-Mesh-Kotelot-Miditower-Valkoinen/3374262",
+      "external_id": "3374262",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool CC560 WH V2 - Kotelot - Tower - Valkoinen",
+      "price_cents": 5235,
+      "url": "https://www.proshop.fi/Kotelot/DeepCool-CC560-WH-V2-Kotelot-Tower-Valkoinen/3227473",
+      "external_id": "3227473",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lanberg - rack-mountable - 4U - ATX - Kotelot - Server (Rack) - Musta",
+      "price_cents": 10908,
+      "url": "https://www.proshop.fi/Kotelot/Lanberg-rack-mountable-4U-ATX-Kotelot-Server-Rack-Musta/2864961",
+      "external_id": "2864961",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Jonsbo N2 Mini-ITX Case - Black - Kotelot - NAS tower - Musta",
+      "price_cents": 15696,
+      "url": "https://www.proshop.fi/Kotelot/Jonsbo-N2-Mini-ITX-Case-Black-Kotelot-NAS-tower-Musta/3197375",
+      "external_id": "3197375",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li A3 Wood White - Kotelot - Minitower - Valkoinen",
+      "price_cents": 9001,
+      "url": "https://www.proshop.fi/Kotelot/Lian-Li-A3-Wood-White-Kotelot-Minitower-Valkoinen/3396183",
+      "external_id": "3396183",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11D Mini V2 Flow White - Kotelot - Miditower - Valkoinen",
+      "price_cents": 11313,
+      "url": "https://www.proshop.fi/Kotelot/Lian-Li-O11D-Mini-V2-Flow-White-Kotelot-Miditower-Valkoinen/3395286",
+      "external_id": "3395286",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Montech Air 903 Max - Black - Kotelot - Miditower - Musta",
+      "price_cents": 7368,
+      "url": "https://www.proshop.fi/Kotelot/Montech-Air-903-Max-Black-Kotelot-Miditower-Musta/3184487",
+      "external_id": "3184487",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech IPC 1U-K-125L - Kotelot - Server (Rack) - Harmaa",
+      "price_cents": 6073,
+      "url": "https://www.proshop.fi/Kotelot/Inter-Tech-IPC-1U-K-125L-Kotelot-Server-Rack-Harmaa/2705150",
+      "external_id": "2705150",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "dezen C110 - Kotelot - Miditower - Musta",
+      "price_cents": 2690,
+      "url": "https://www.proshop.fi/Kotelot/dezen-C110-Kotelot-Miditower-Musta/3460327",
+      "external_id": "3460327",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair AIR 5400 LX-R LINK White - Kotelot - Miditower - Valkoinen",
+      "price_cents": 29990,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-AIR-5400-LX-R-LINK-White-Kotelot-Miditower-Valkoinen/3400243",
+      "external_id": "3400243",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! PURE BASE 501 Black - Kotelot - Miditower - Musta",
+      "price_cents": 7869,
+      "url": "https://www.proshop.fi/Kotelot/be-quiet-PURE-BASE-501-Black-Kotelot-Miditower-Musta/3317155",
+      "external_id": "3317155",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair FRAME 5000D WOOD RS - Kotelot - Miditower - Musta",
+      "price_cents": 18490,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-FRAME-5000D-WOOD-RS-Kotelot-Miditower-Musta/3450899",
+      "external_id": "3450899",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Montech XR Wood - Kotelot - Miditower - Valkoinen",
+      "price_cents": 7233,
+      "url": "https://www.proshop.fi/Kotelot/Montech-XR-Wood-Kotelot-Miditower-Valkoinen/3366046",
+      "external_id": "3366046",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Havn HS 420 Black - Kotelot - Miditower - Musta",
+      "price_cents": 20589,
+      "url": "https://www.proshop.fi/Kotelot/Havn-HS-420-Black-Kotelot-Miditower-Musta/3305328",
+      "external_id": "3305328",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair AIR 5400 LX-R LINK Black - Kotelot - Miditower - Musta",
+      "price_cents": 29990,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-AIR-5400-LX-R-LINK-Black-Kotelot-Miditower-Musta/3400240",
+      "external_id": "3400240",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair 3500X RSR ARGB Black - Kotelot - Miditower - Musta",
+      "price_cents": 15186,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-3500X-RSR-ARGB-Black-Kotelot-Miditower-Musta/3400247",
+      "external_id": "3400247",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11 Vision Compact Black - Kotelot - Miditower - Musta",
+      "price_cents": 14690,
+      "url": "https://www.proshop.fi/Kotelot/Lian-Li-O11-Vision-Compact-Black-Kotelot-Miditower-Musta/3308716",
+      "external_id": "3308716",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li V100 White (4x ARGB fans) - Kotelot - Miditower - Valkoinen",
+      "price_cents": 10885,
+      "url": "https://www.proshop.fi/Kotelot/Lian-Li-V100-White-4x-ARGB-fans-Kotelot-Miditower-Valkoinen/3388276",
+      "external_id": "3388276",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair FRAME 4000D RS (3 white fans) - Kotelot - Miditower - Valkoinen",
+      "price_cents": 11584,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-FRAME-4000D-RS-3-white-fans-Kotelot-Miditower-Valkoinen/3337177",
+      "external_id": "3337177",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Jonsbo D31 mesh - white - Kotelot - Minitower - Valkoinen",
+      "price_cents": 6990,
+      "url": "https://www.proshop.fi/Kotelot/Jonsbo-D31-mesh-white-Kotelot-Minitower-Valkoinen/3166279",
+      "external_id": "3166279",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG CRONOX GR801 - Kotelot - Fulltower - Musta",
+      "price_cents": 59069,
+      "url": "https://www.proshop.fi/Kotelot/ASUS-ROG-CRONOX-GR801-Kotelot-Fulltower-Musta/3470245",
+      "external_id": "3470245",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Define One Dark TG - Kotelot - Miditower - Musta",
+      "price_cents": 17247,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-Define-One-Dark-TG-Kotelot-Miditower-Musta/3479181",
+      "external_id": "3479181",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair 3200D RS Smoke - Kotelot - Miditower - Harmaa",
+      "price_cents": 8548,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-3200D-RS-Smoke-Kotelot-Miditower-Harmaa/3429602",
+      "external_id": "3429602",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li Vector V100 Mini - Kotelot - Minitower - Musta",
+      "price_cents": 8225,
+      "url": "https://www.proshop.fi/Kotelot/Lian-Li-Vector-V100-Mini-Kotelot-Minitower-Musta/3429506",
+      "external_id": "3429506",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 5,
+  "site_total_products": 1214,
+  "run_id": "af648a98efe5434a9df7189176c2407b",
+  "item_count": 25
+}

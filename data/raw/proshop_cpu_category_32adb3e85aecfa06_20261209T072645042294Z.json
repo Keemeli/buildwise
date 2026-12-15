@@ -1,0 +1,88 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "cpu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/CPU?pn=25",
+  "fetched_at": "2026-12-09T07:26:45+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/32adb3e85aecfa068f3a538abfdd7f23cf2e548c61aa81f3bdf49bd723633d0f.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Intel Xeon Gold 5433N / 2.3 GHz processor - OEM CPU - 20 ydintä - 2.3 GHz - Intel FCLGA4677 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 272740,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Gold-5433N-23-GHz-processor-OEM-CPU-20-ydintae-23-GHz-Intel-FCLGA4677-Bulk-Ilman-jaeaehdytintae/3241474",
+      "external_id": "3241474",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon Gold 6548Y+ / 2.5 GHz processor - OEM CPU - 20 ydintä - 2.5 GHz - Intel FCLGA4677 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 453470,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Gold-6548Y-25-GHz-processor-OEM-CPU-20-ydintae-25-GHz-Intel-FCLGA4677-Bulk-Ilman-jaeaehdytintae/3229847",
+      "external_id": "3229847",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4484PX - Tray CPU - 12 ydintä - 4.4 GHz - AMD AM5 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 77510,
+      "url": "https://www.proshop.fi/CPU/AMD-EPYC-4484PX-Tray-CPU-12-ydintae-44-GHz-AMD-AM5-Bulk-Ilman-jaeaehdytintae/3295831",
+      "external_id": "3295831",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Hewlett Packard Enterprise AMD EPYC 9845 / 2.1 GHz processor CPU - 160 ydintä - 2.1 GHz",
+      "price_cents": 4066210,
+      "url": "https://www.proshop.fi/CPU/Hewlett-Packard-Enterprise-AMD-EPYC-9845-21-GHz-processor-CPU-160-ydintae-21-GHz/3509980",
+      "external_id": "3509980",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon Gold 6423N / 2 GHz processor - OEM CPU - 28 ydintä - 2 GHz - Intel FCLGA4677 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 324190,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Gold-6423N-2-GHz-processor-OEM-CPU-28-ydintae-2-GHz-Intel-FCLGA4677-Bulk-Ilman-jaeaehdytintae/3195207",
+      "external_id": "3195207",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon Gold 5515+ / 3.2 GHz processor - Box CPU - 8 ydintä - 3.2 GHz - Intel FCLGA4677 - Intel Boxed (jäähdyttimen kanssa)",
+      "price_cents": 155730,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Gold-5515-32-GHz-processor-Box-CPU-8-ydintae-32-GHz-Intel-FCLGA4677-Intel-Boxed-jaeaehdyttimen-kanssa/3238253",
+      "external_id": "3238253",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP Intel Xeon 6710E / 2.4 GHz processor CPU - 64 ydintä - 2.4 GHz",
+      "price_cents": 829650,
+      "url": "https://www.proshop.fi/CPU/HP-Intel-Xeon-6710E-24-GHz-processor-CPU-64-ydintae-24-GHz/3456127",
+      "external_id": "3456127",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 PRO 9745 (Tray) CPU - 8 ydintä - 3.8 GHz - AMD AM5 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 60360,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-7-Pro-9745-Tray-CPU-8-cores-38-GHz-AMD-AM5-OEMtray-without-cooler/3414100",
+      "external_id": "3414100",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 25,
+  "site_total_products": 784,
+  "run_id": "9aba40fb163047c69666f9416da7cb08",
+  "item_count": 8
+}

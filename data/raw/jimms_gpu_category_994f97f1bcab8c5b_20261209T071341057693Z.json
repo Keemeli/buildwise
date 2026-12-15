@@ -1,0 +1,223 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "gpu",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00P/komponentit--naytonohjaimet?page=1",
+  "fetched_at": "2026-12-09T07:13:40+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/994f97f1bcab8c5b55ee2aecb38fe26c5ca4dcdaca8a01aeb030524c97433d5d.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Asus Radeon RX 9070 XT PRIME - OC Edition -näytönohjain, 16GB GDDR6",
+      "price_cents": 112990,
+      "url": "https://www.jimms.fi/fi/Product/Show/208568/prime-rx9070xt-o16g/asus-radeon-rx-9070-xt-prime-oc-edition-naytonohjain-16gb-gddr6",
+      "external_id": "208568",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PRIME-RX9070XT-O16G",
+      "identity": null
+    },
+    {
+      "name": "Asus GeForce RTX 5070 PRIME - OC Edition -näytönohjain, 12GB GDDR7",
+      "price_cents": 94990,
+      "url": "https://www.jimms.fi/fi/Product/Show/209432/prime-rtx5070-o12g/asus-geforce-rtx-5070-prime-oc-edition-naytonohjain-12gb-gddr7",
+      "external_id": "209432",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PRIME-RTX5070-O12G",
+      "identity": null
+    },
+    {
+      "name": "Asus GeForce RTX 5060 Ti DUAL - OC Edition -näytönohjain, 8GB GDDR7",
+      "price_cents": 56990,
+      "url": "https://www.jimms.fi/fi/Product/Show/210620/dual-rtx5060ti-o8g/asus-geforce-rtx-5060-ti-dual-oc-edition-naytonohjain-8gb-gddr7",
+      "external_id": "210620",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "DUAL-RTX5060TI-O8G",
+      "identity": null
+    },
+    {
+      "name": "Asus GeForce RTX 5070 Dual - OC Edition -näytönohjain, 12GB GDDR7",
+      "price_cents": 92990,
+      "url": "https://www.jimms.fi/fi/Product/Show/211300/dual-rtx5070-o12g/asus-geforce-rtx-5070-dual-oc-edition-naytonohjain-12gb-gddr7",
+      "external_id": "211300",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "DUAL-RTX5070-O12G",
+      "identity": null
+    },
+    {
+      "name": "Asus GeForce RTX 5080 PRIME - OC Edition -näytönohjain, 16GB GDDR7",
+      "price_cents": 194990,
+      "url": "https://www.jimms.fi/fi/Product/Show/208572/prime-rtx5080-o16g/asus-geforce-rtx-5080-prime-oc-edition-naytonohjain-16gb-gddr7",
+      "external_id": "208572",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PRIME-RTX5080-O16G",
+      "identity": null
+    },
+    {
+      "name": "Asus GeForce RTX 5070 Ti PRIME - OC Edition -näytönohjain, 16GB GDDR7",
+      "price_cents": 145990,
+      "url": "https://www.jimms.fi/fi/Product/Show/209110/prime-rtx5070ti-o16g/asus-geforce-rtx-5070-ti-prime-oc-edition-naytonohjain-16gb-gddr7",
+      "external_id": "209110",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PRIME-RTX5070TI-O16G",
+      "identity": null
+    },
+    {
+      "name": "Asus GeForce RTX 5060 DUAL - OC Edition Advanced -näytönohjain, 8GB GDDR7",
+      "price_cents": 54990,
+      "url": "https://www.jimms.fi/fi/Product/Show/219244/dual-rtx5060-o8g-a/asus-geforce-rtx-5060-dual-oc-edition-advanced-naytonohjain-8gb-gddr7",
+      "external_id": "219244",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "DUAL-RTX5060-O8G-A",
+      "identity": null
+    },
+    {
+      "name": "ASRock Intel Arc B570 Challenger OC -näytönohjain, 10GB GDDR6",
+      "price_cents": 31990,
+      "url": "https://www.jimms.fi/fi/Product/Show/208210/b570-cl-10go/asrock-intel-arc-b570-challenger-oc-naytonohjain-10gb-gddr6",
+      "external_id": "208210",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "B570-CL-10GO",
+      "identity": null
+    },
+    {
+      "name": "PowerColor Radeon RX 9070 XT Reaper -näytönohjain, 16GB GDDR6",
+      "price_cents": 109990,
+      "url": "https://www.jimms.fi/fi/Product/Show/208871/rx9070xt-16g-a/powercolor-radeon-rx-9070-xt-reaper-naytonohjain-16gb-gddr6",
+      "external_id": "208871",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "RX9070XT-16G-A",
+      "identity": null
+    },
+    {
+      "name": "Asus GeForce RTX 5090 ROG Astral - OC Edition -näytönohjain, 32GB GDDR7",
+      "price_cents": 679990,
+      "url": "https://www.jimms.fi/fi/Product/Show/209093/rog-astral-rtx5090-o32g-gaming/asus-geforce-rtx-5090-rog-astral-oc-edition-naytonohjain-32gb-gddr7",
+      "external_id": "209093",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ROG-ASTRAL-RTX5090-O32G-GAMING",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte GeForce RTX 5060 Ti WINDFORCE MAX OC -näytönohjain, 8GB GDDR7",
+      "price_cents": 65990,
+      "url": "https://www.jimms.fi/fi/Product/Show/219489/gv-n506twf2max-oc-8gd/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-naytonohjain-8gb-gddr7",
+      "external_id": "219489",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GV-N506TWF2MAX-OC-8GD",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte GeForce RTX 5070 Ti GAMING OC -näytönohjain, 16GB GDDR7",
+      "price_cents": 142890,
+      "url": "https://www.jimms.fi/fi/Product/Show/208914/gv-n507tgaming-oc-16gd/gigabyte-geforce-rtx-5070-ti-gaming-oc-naytonohjain-16gb-gddr7",
+      "external_id": "208914",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GV-N507TGAMING-OC-16GD",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte GeForce RTX 5070 EAGLE OC ICE SFF -näytönohjain, 12GB GDDR7",
+      "price_cents": 98490,
+      "url": "https://www.jimms.fi/fi/Product/Show/208919/gv-n5070eagleoc-ice-12gd/gigabyte-geforce-rtx-5070-eagle-oc-ice-sff-naytonohjain-12gb-gddr7",
+      "external_id": "208919",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GV-N5070EAGLEOC-ICE-12GD",
+      "identity": null
+    },
+    {
+      "name": "PNY GeForce RTX 5070 Ti OC Triple Fan -näytönohjain, 16GB GDDR7",
+      "price_cents": 146990,
+      "url": "https://www.jimms.fi/fi/Product/Show/209821/vcg5070t16tfxpb1-o/pny-geforce-rtx-5070-ti-oc-triple-fan-naytonohjain-16gb-gddr7",
+      "external_id": "209821",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCG5070T16TFXPB1-O",
+      "identity": null
+    },
+    {
+      "name": "PowerColor Radeon RX 9070 GRE Reaper -näytönohjain, 12GB GDDR6",
+      "price_cents": 82990,
+      "url": "https://www.jimms.fi/fi/Product/Show/219327/rx9070-gre-12g-a/powercolor-radeon-rx-9070-gre-reaper-naytonohjain-12gb-gddr6",
+      "external_id": "219327",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "RX9070-GRE-12G-A",
+      "identity": null
+    },
+    {
+      "name": "Asus Radeon RX 9060 XT Dual -näytönohjain, 16GB GDDR6",
+      "price_cents": 79490,
+      "url": "https://www.jimms.fi/fi/Product/Show/213140/dual-rx9060xt-16g/asus-radeon-rx-9060-xt-dual-naytonohjain-16gb-gddr6",
+      "external_id": "213140",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "DUAL-RX9060XT-16G",
+      "identity": null
+    },
+    {
+      "name": "Asus GeForce RTX 3060 DUAL - OC Edition V2 -näytönohjain, 12GB GDDR6",
+      "price_cents": 54990,
+      "url": "https://www.jimms.fi/fi/Product/Show/172864/dual-rtx3060-o12g-v2/asus-geforce-rtx-3060-dual-oc-edition-v2-naytonohjain-12gb-gddr6",
+      "external_id": "172864",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "DUAL-RTX3060-O12G-V2",
+      "identity": null
+    },
+    {
+      "name": "Asus Radeon RX 9060 XT Dual -näytönohjain, 8GB GDDR6",
+      "price_cents": 67490,
+      "url": "https://www.jimms.fi/fi/Product/Show/211198/dual-rx9060xt-8g/asus-radeon-rx-9060-xt-dual-naytonohjain-8gb-gddr6",
+      "external_id": "211198",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "DUAL-RX9060XT-8G",
+      "identity": null
+    },
+    {
+      "name": "PNY GeForce RTX 5060 Ti EPIC-X RGB OC Triple Fan -näytönohjain, 16GB GDDR7",
+      "price_cents": 104490,
+      "url": "https://www.jimms.fi/fi/Product/Show/219379/vcg5060t16tfxxpb1-o/pny-geforce-rtx-5060-ti-epic-x-rgb-oc-triple-fan-naytonohjain-16gb-gddr7",
+      "external_id": "219379",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCG5060T16TFXXPB1-O",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte GeForce RTX 5070 Ti WINDFORCE OC SFF -näytönohjain, 16GB GDDR7",
+      "price_cents": 216290,
+      "url": "https://www.jimms.fi/fi/Product/Show/208910/gv-n507twf3oc-16gd/gigabyte-geforce-rtx-5070-ti-windforce-oc-sff-naytonohjain-16gb-gddr7",
+      "external_id": "208910",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GV-N507TWF3OC-16GD",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte GeForce RTX 5080 GAMING OC -näytönohjain, 16GB GDDR7",
+      "price_cents": 203990,
+      "url": "https://www.jimms.fi/fi/Product/Show/208850/gv-n5080gaming-oc-16gd/gigabyte-geforce-rtx-5080-gaming-oc-naytonohjain-16gb-gddr7",
+      "external_id": "208850",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GV-N5080GAMING-OC-16GD",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte GeForce RTX 5060 GAMING OC V2 -näytönohjain, 8GB GDDR7",
+      "price_cents": 62990,
+      "url": "https://www.jimms.fi/fi/Product/Show/219463/gv-n5060gaming-ocv2-8gd/gigabyte-geforce-rtx-5060-gaming-oc-v2-naytonohjain-8gb-gddr7",
+      "external_id": "219463",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GV-N5060GAMING-OCV2-8GD",
+      "identity": null
+    },
+    {
+      "name": "Asus Radeon RX 9060 XT Prime - OC Edition -näytönohjain, 16GB GDDR6",
+      "price_cents": 96890,
+      "url": "https://www.jimms.fi/fi/Product/Show/211201/prime-rx9060xt-o16g/asus-radeon-rx-9060-xt-prime-oc-edition-naytonohjain-16gb-gddr6",
+      "external_id": "211201",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PRIME-RX9060XT-O16G",
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": null,
+  "run_id": "f633c26f51ee4541a7081de2722b48b3",
+  "item_count": 23
+}

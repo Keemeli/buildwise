@@ -1,0 +1,97 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/RAM?pn=53",
+  "fetched_at": "2026-12-09T07:28:05+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/d00cd4197ec01f08bc91ca3adb07430a6642a2c1cb6bb763c645a9e72c7f0d37.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Samsung - DDR4 - 16 GB - DIMM 288-pin - Rekisteröity",
+      "price_cents": 42700,
+      "url": "https://www.proshop.fi/RAM/Samsung-DDR4-16-GB-DIMM-288-pin-Rekisteroeity/2852442",
+      "external_id": "2852442",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston Dell Specific DDR5-5600 - Rekisteröity/ECC - 16GB - CL46 - Single Channel (1 pcs) - Vihreä",
+      "price_cents": 95536,
+      "url": "https://www.proshop.fi/RAM/Kingston-Dell-Specific-DDR5-5600-RekisteroeityECC-16GB-CL46-Single-Channel-1-pcs-Vihreae/3255769",
+      "external_id": "3255769",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 4 gigatavua DDR3 1333 megahertsin taajuudella",
+      "price_cents": 14670,
+      "url": "https://www.proshop.fi/RAM/Transcend-4-gigatavua-DDR3-1333-megahertsin-taajuudella/2238262",
+      "external_id": "2238262",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 RGB DDR5-5200 - 32GB - CL40 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Hopea, RGB",
+      "price_cents": 77890,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-RGB-DDR5-5200-32GB-CL40-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Hopea-RGB/3102528",
+      "external_id": "3102528",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Flare X5 DDR5-5600 - 32GB - CL36 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 76200,
+      "url": "https://www.proshop.fi/RAM/GSkill-Flare-X5-DDR5-5600-32GB-CL36-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Musta/3110517",
+      "external_id": "3110517",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend JetRAM",
+      "price_cents": 51910,
+      "url": "https://www.proshop.fi/RAM/Transcend-JetRAM/2882896",
+      "external_id": "2882896",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB DDR5-7200 C34 DC - 32GB --> Vengeance RGB DDR5-7200 C34 DC - 32 Gt",
+      "price_cents": 96037,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-DDR5-7200-C34-DC-32GB-Vengeance-RGB-DDR5-7200-C34-DC-32-Gt/3123867",
+      "external_id": "3123867",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung - DDR4 - module - 64 GB - DIMM 288-pin - Rekisteröity",
+      "price_cents": 146283,
+      "url": "https://www.proshop.fi/RAM/Samsung-DDR4-module-64-GB-DIMM-288-pin-Rekisteroeity/2918411",
+      "external_id": "2918411",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade DDR5-6400 C32 SC - 16 Gt",
+      "price_cents": 186690,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-DDR5-6400-C32-SC-16-Gt/3206120",
+      "external_id": "3206120",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 53,
+  "site_total_products": 1728,
+  "run_id": "04361316d01649c3817657d1692e3369",
+  "item_count": 9
+}

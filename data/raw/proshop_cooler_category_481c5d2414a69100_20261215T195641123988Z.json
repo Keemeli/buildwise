@@ -1,0 +1,205 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "cooler",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/CPU-jaeaehdytys?pn=11",
+  "fetched_at": "2026-12-15T19:56:41+00:00",
+  "raw_html": "raw/html/proshop/2026-12-15/481c5d2414a691002aefce93ab95532566dc61a74db277c64bc6c73a7fb7e5a4.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "ID-Cooling FROZN A620 PRO SE ARGB SNOW - CPU-ilmajäähdytin - Max 27 dBA",
+      "price_cents": 4390,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ID-Cooling-FROZN-A620-PRO-SE-ARGB-SNOW-CPU-ilmajaeaehdytin-Max-27-dBA/3326498",
+      "external_id": "3326498",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG RYUO IV 360 ARGB WHITE - CPU Vesijäähdytys - Max 30 dBA",
+      "price_cents": 39990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ASUS-ROG-RYUO-IV-360-ARGB-WHITE-CPU-Vesijaeaehdytys-Max-30-dBA/3436944",
+      "external_id": "3436944",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly Kryonaut Extreme - 6g",
+      "price_cents": 3601,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-Kryonaut-Extreme-6g/3491984",
+      "external_id": "3491984",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly Miinus Pad 8 - 30×30×1mm - Lämpölevy",
+      "price_cents": 690,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-Miinus-Pad-8-30301mm-Laempoelevy/2493500",
+      "external_id": "2493500",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-D15 chromax.musta - CPU-ilmajäähdytin - Max 24 dBA",
+      "price_cents": 12992,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NH-D15-chromaxmusta-CPU-ilmajaeaehdytin-Max-24-dBA/2804310",
+      "external_id": "2804310",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-D12L chromax.black - CPU-ilmajäähdytin - Max 23 dBA",
+      "price_cents": 12157,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NH-D12L-chromaxblack-CPU-ilmajaeaehdytin-Max-23-dBA/3247655",
+      "external_id": "3247655",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NA-HC4 chromax.valkoinen - Modaus",
+      "price_cents": 3170,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NA-HC4-chromaxvalkoinen-Modaus/2626236",
+      "external_id": "2626236",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly Suojakilpi suojaava lakka - 5 ml - Modaus",
+      "price_cents": 1490,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-Suojakilpi-suojaava-lakka-5-ml-Modaus/3115517",
+      "external_id": "3115517",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic Liquid Freezer III Pro 360 A-RGB (White) - CPU Vesijäähdytys",
+      "price_cents": 9251,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-Liquid-Freezer-III-Pro-360-A-RGB-White-CPU-Vesijaeaehdytys/3358412",
+      "external_id": "3358412",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li Hydroshift II LCD-S 360CL Wireless - CPU Vesijäähdytys - Max 31 dBA",
+      "price_cents": 17076,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Lian-Li-Hydroshift-II-LCD-S-360CL-Wireless-CPU-Vesijaeaehdytys-Max-31-dBA/3422407",
+      "external_id": "3422407",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic Liquid Freezer III Pro 240 A-RGB - CPU Vesijäähdytys",
+      "price_cents": 7427,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-Liquid-Freezer-III-Pro-240-A-RGB-CPU-Vesijaeaehdytys/3358392",
+      "external_id": "3358392",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic Liquid Freezer III Pro 420 A-RGB (White) - CPU Vesijäähdytys",
+      "price_cents": 11457,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-Liquid-Freezer-III-Pro-420-A-RGB-White-CPU-Vesijaeaehdytys/3358443",
+      "external_id": "3358443",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic TP-3 - thermal pad - Lämpölevy",
+      "price_cents": 1083,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-TP-3-thermal-pad-Laempoelevy/3472750",
+      "external_id": "3472750",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright Assassin X 120 R Digital Argb Black - CPU-ilmajäähdytin - Max 30 dBA",
+      "price_cents": 4535,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermalright-Assassin-X-120-R-Digital-Argb-Black-CPU-ilmajaeaehdytin-Max-30-dBA/3351691",
+      "external_id": "3351691",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NT-H1 AM5 Lämpötahnan suoja ja lämpörasva - 3,5 g - Lämpötahna",
+      "price_cents": 1290,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NT-H1-AM5-Laempoetahnan-suoja-ja-laempoerasva-35-g-Laempoetahna/3112576",
+      "external_id": "3112576",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li Hydroshift II LCD-S 360N fanless - CPU Vesijäähdytys - Max 28 dBA",
+      "price_cents": 16565,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Lian-Li-Hydroshift-II-LCD-S-360N-fanless-CPU-Vesijaeaehdytys-Max-28-dBA/3422402",
+      "external_id": "3422402",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ID-Cooling FROZN A410 SE ARGB WHITE - CPU-ilmajäähdytin",
+      "price_cents": 2990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ID-Cooling-FROZN-A410-SE-ARGB-WHITE-CPU-ilmajaeaehdytin/3357702",
+      "external_id": "3357702",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic Liquid Freezer III Pro 420 A-RGB - CPU Vesijäähdytys",
+      "price_cents": 10999,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-Liquid-Freezer-III-Pro-420-A-RGB-CPU-Vesijaeaehdytys/3358439",
+      "external_id": "3358439",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair iCUE LINK TITAN II 360 RX LCD - CPU Vesijäähdytys - Max 32 dBA",
+      "price_cents": 26167,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Corsair-iCUE-LINK-TITAN-II-360-RX-LCD-CPU-Vesijaeaehdytys-Max-32-dBA/3482249",
+      "external_id": "3482249",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly Minus Pad Advance - 100x100x2.0 mm 2pcs - Lämpölevy",
+      "price_cents": 2435,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-Minus-Pad-Advance-100x100x20-mm-2pcs-Laempoelevy/3345728",
+      "external_id": "3345728",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly Minus Pad 8 - 120x 20x 2.0 mm - 2 pcs",
+      "price_cents": 1344,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-Minus-Pad-8-120x-20x-20-mm-2-pcs/3491980",
+      "external_id": "3491980",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 11,
+  "site_total_products": 1005,
+  "run_id": "0caf047edbff4c41b2a3ea57b520bb94",
+  "item_count": 21
+}

@@ -19,6 +19,7 @@ EXPECTED_FIELDS = {
     "storage": ("capacity_gb", "interface", "form_factor", "pcie_gen"),
     "psu": ("wattage_w", "efficiency", "atx_version", "form_factor"),
     "case": ("form_factor", "color"),
+    "cooler": ("sockets", "height_mm"),
 }
 
 # Facet fields the UI filters on. Their distinct values are listed in the report so a
@@ -32,6 +33,7 @@ FACET_FIELDS = {
     "storage": ("interface", "form_factor"),
     "psu": ("efficiency",),
     "case": ("tower_size",),
+    "cooler": ("sockets",),
 }
 
 # Most specific alternatives first: a loose pattern would otherwise match

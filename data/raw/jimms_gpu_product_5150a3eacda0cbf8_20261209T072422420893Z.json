@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "gpu",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/212676/ne75070019k9-gb2050s/palit-geforce-rtx-5070-infinity-3-naytonohjain-12gb-gddr7",
+  "fetched_at": "2026-12-09T07:24:22+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/5150a3eacda0cbf8c6022db55339e8289829d5143390d1893b2a49422cf4ca7e.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Palit GeForce RTX 5070 Infinity 3 -näytönohjain, 12GB GDDR7",
+      "price_cents": 93990,
+      "url": "https://www.jimms.fi/fi/Product/Show/212676/ne75070019k9-gb2050s/palit-geforce-rtx-5070-infinity-3-naytonohjain-12gb-gddr7",
+      "external_id": "212676",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "NE75070019K9-GB2050S",
+      "identity": {
+        "gtin": "04710562245097",
+        "manufacturer_part_number": "NE75070019K9-GB2050S",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4710562245097",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04710562245097",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "NE75070019K9-GB2050S",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "NE75070019K9-GB2050S",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "630a0b88dd544bde9d59f550e36c1998",
+  "item_count": 1
+}

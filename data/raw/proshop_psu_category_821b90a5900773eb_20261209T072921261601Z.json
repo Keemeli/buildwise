@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Virtalaehde?pn=28",
+  "fetched_at": "2026-12-09T07:29:21+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/821b90a5900773eb9cb661b0f403465d9f80eae46afc3a27eedd0f5c26afa0ea.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "APC IT Teho Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "price_cents": 73870,
+      "url": "https://www.proshop.fi/Virtalaehde/APC-IT-Teho-Distribution-Module-automatic-circuit-breaker-Virtalaehde-80-Plus/3118516",
+      "external_id": "3118516",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP Virtalähde 4 paikan NAS:lle Virtalähde - 250 Watt - 80 Plus",
+      "price_cents": 8937,
+      "url": "https://www.proshop.fi/Virtalaehde/QNAP-Virtalaehde-4-paikan-NASlle-Virtalaehde-250-Watt-80-Plus/2412092",
+      "external_id": "2412092",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP Poly Focus Virtalähde - 80 Plus",
+      "price_cents": 10529,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-Poly-Focus-Virtalaehde-80-Plus/3501807",
+      "external_id": "3501807",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Panasonic - tablet battery - 40 Wh Virtalähde - 80 Plus",
+      "price_cents": 27817,
+      "url": "https://www.proshop.fi/Virtalaehde/Panasonic-tablet-battery-40-Wh-Virtalaehde-80-Plus/3541918",
+      "external_id": "3541918",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "TRENDnet TI-SG104 - PoE-jakaja - 95 wattia Virtalähde - 95 Watt - 80 Plus",
+      "price_cents": 7740,
+      "url": "https://www.proshop.fi/Virtalaehde/TRENDnet-TI-SG104-PoE-jakaja-95-wattia-Virtalaehde-95-Watt-80-Plus/2698579",
+      "external_id": "2698579",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Microsoft Surface Slim Pen Charger - charging cradle Virtalähde - 80 Plus",
+      "price_cents": 2965,
+      "url": "https://www.proshop.fi/Virtalaehde/Microsoft-Surface-Slim-Pen-Charger-charging-cradle-Virtalaehde-80-Plus/3349122",
+      "external_id": "3349122",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SilverStone SilvStone SST-TX700-G 700W Virtalähde - 700 Watt - 80 mm - ATX 2.4 - 80 Plus Kulta sertifioitu",
+      "price_cents": 17776,
+      "url": "https://www.proshop.fi/Virtalaehde/SilverStone-SilvStone-SST-TX700-G-700W-Virtalaehde-700-Watt-80-mm-ATX-24-80-Plus-Kulta-sertifioitu/2928755",
+      "external_id": "2928755",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake ÄLYKÄS SE 630W Virtalähde - 630 Watt - 140 mm - ATX 2.3 - 80 Plus",
+      "price_cents": 7420,
+      "url": "https://www.proshop.fi/Virtalaehde/Thermaltake-AeLYKAeS-SE-630W-Virtalaehde-630-Watt-140-mm-ATX-23-80-Plus/2708852",
+      "external_id": "2708852",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP 800W DELTA Virtalähde ACCS Virtalähde - 800 Watt - 80 Plus",
+      "price_cents": 50472,
+      "url": "https://www.proshop.fi/Virtalaehde/QNAP-800W-DELTA-Virtalaehde-ACCS-Virtalaehde-800-Watt-80-Plus/2696813",
+      "external_id": "2696813",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E Flex Slot Virtalähde - 1500 Watt - 80 Plus",
+      "price_cents": 234467,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-E-Flex-Slot-Virtalaehde-1500-Watt-80-Plus/2964506",
+      "external_id": "2964506",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E MSL3040 Upgrade Virtalähde Kit Virtalähde - 80 Plus",
+      "price_cents": 57615,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-E-MSL3040-Upgrade-Virtalaehde-Kit-Virtalaehde-80-Plus/2789766",
+      "external_id": "2789766",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "CyberPower Tracer III P0420SUD0-FR surge protector Virtalähde - 80 Plus",
+      "price_cents": 1532,
+      "url": "https://www.proshop.fi/Virtalaehde/CyberPower-Tracer-III-P0420SUD0-FR-surge-protector-Virtalaehde-80-Plus/3531963",
+      "external_id": "3531963",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "APC IT Teho Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "price_cents": 102267,
+      "url": "https://www.proshop.fi/Virtalaehde/APC-IT-Teho-Distribution-Module-automatic-circuit-breaker-Virtalaehde-80-Plus/2794371",
+      "external_id": "2794371",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG STRIX Gold Aura Edition - 1200W Virtalähde - 1200 Watt - 135 mm - ATX 3.0 - 80 Plus Kulta sertifioitu",
+      "price_cents": 23840,
+      "url": "https://www.proshop.fi/Virtalaehde/ASUS-ROG-STRIX-Gold-Aura-Edition-1200W-Virtalaehde-1200-Watt-135-mm-ATX-30-80-Plus-Kulta-sertifioitu/3228200",
+      "external_id": "3228200",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Xilence Gaming GOLD Series XP850R12 Virtalähde - 850 Watt - 120 mm - ATX 2.52 - 80 Plus Kulta sertifioitu",
+      "price_cents": 8526,
+      "url": "https://www.proshop.fi/Virtalaehde/Xilence-Gaming-GOLD-Series-XP850R12-Virtalaehde-850-Watt-120-mm-ATX-252-80-Plus-Kulta-sertifioitu/3262881",
+      "external_id": "3262881",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP Single PSU for TS-809U-RP NAS Virtalähde - 300 Watt - 80 Plus",
+      "price_cents": 25905,
+      "url": "https://www.proshop.fi/Virtalaehde/QNAP-Single-PSU-for-TS-809U-RP-NAS-Virtalaehde-300-Watt-80-Plus/2199186",
+      "external_id": "2199186",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Honeywell - handheld charging cradle Virtalähde - 80 Plus",
+      "price_cents": 34866,
+      "url": "https://www.proshop.fi/Virtalaehde/Honeywell-handheld-charging-cradle-Virtalaehde-80-Plus/3438042",
+      "external_id": "3438042",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec Smart Sarja GPS-400A8 Virtalähde - 400 Watt - 120 mm - 80 Plus Valkoinen sertifioitu",
+      "price_cents": 5123,
+      "url": "https://www.proshop.fi/Virtalaehde/Chieftec-Smart-Sarja-GPS-400A8-Virtalaehde-400-Watt-120-mm-80-Plus-Valkoinen-sertifioitu/2378485",
+      "external_id": "2378485",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Netgear APS550 wattia Virtalähde - 550 Watt - 80 Plus",
+      "price_cents": 48073,
+      "url": "https://www.proshop.fi/Virtalaehde/Netgear-APS550-wattia-Virtalaehde-550-Watt-80-Plus/2542005",
+      "external_id": "2542005",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Brother PA-BT-001-B Virtalähde - 80 Plus",
+      "price_cents": 13140,
+      "url": "https://www.proshop.fi/Virtalaehde/Brother-PA-BT-001-B-Virtalaehde-80-Plus/2482897",
+      "external_id": "2482897",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! Dark Power Pro 13 - 1300W Virtalähde - 1300 Watt - 135 mm - 80 Plus Titaani sertifioitu",
+      "price_cents": 35820,
+      "url": "https://www.proshop.fi/Virtalaehde/be-quiet-Dark-Power-Pro-13-1300W-Virtalaehde-1300-Watt-135-mm-80-Plus-Titaani-sertifioitu/3164768",
+      "external_id": "3164768",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT C-Series C1000 (2024) Black Virtalähde - 1000 Watt - 135 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 19503,
+      "url": "https://www.proshop.fi/Virtalaehde/NZXT-C-Series-C1000-2024-Black-Virtalaehde-1000-Watt-135-mm-ATX-31-80-Plus-Kulta-sertifioitu/3292351",
+      "external_id": "3292351",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li RS1000G With Hub Virtalähde - 1000 Watt - 135 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 16490,
+      "url": "https://www.proshop.fi/Virtalaehde/Lian-Li-RS1000G-With-Hub-Virtalaehde-1000-Watt-135-mm-ATX-31-80-Plus-Kulta-sertifioitu/3438333",
+      "external_id": "3438333",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Antec SF850X - power supply - 850 Watt Virtalähde - 850 Watt - 92 mm - 80 Plus Kulta sertifioitu",
+      "price_cents": 18290,
+      "url": "https://www.proshop.fi/Virtalaehde/Antec-SF850X-power-supply-850-Watt-Virtalaehde-850-Watt-92-mm-80-Plus-Kulta-sertifioitu/3480814",
+      "external_id": "3480814",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool Gamer Storm PS-G Series PS750G Virtalähde - 850 Watt - 92 mm - 80 Plus",
+      "price_cents": 14358,
+      "url": "https://www.proshop.fi/Virtalaehde/DeepCool-Gamer-Storm-PS-G-Series-PS750G-Virtalaehde-850-Watt-92-mm-80-Plus/3546465",
+      "external_id": "3546465",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 28,
+  "site_total_products": 1272,
+  "run_id": "0f04914d4b164b7ebb85a48a0b7048c4",
+  "item_count": 25
+}

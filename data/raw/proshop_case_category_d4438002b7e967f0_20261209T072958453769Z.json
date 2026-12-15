@@ -1,0 +1,214 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Kotelot?pn=32",
+  "fetched_at": "2026-12-09T07:19:13+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/d4438002b7e967f04de6a31307893f8bfb5d4a5c75aa88b5b0410b8a50cf7c96.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Darkflash DS900WS ATX Computer Case - Kotelot - Valkoinen",
+      "price_cents": 3762,
+      "url": "https://www.proshop.fi/Kotelot/Darkflash-DS900WS-ATX-Computer-Case-Kotelot-Valkoinen/3438103",
+      "external_id": "3438103",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Phanteks Evolv Series X2 - Kotelot - Tower - Musta",
+      "price_cents": 17244,
+      "url": "https://www.proshop.fi/Kotelot/Phanteks-Evolv-Series-X2-Kotelot-Tower-Musta/3416685",
+      "external_id": "3416685",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS - case - Kotelot",
+      "price_cents": 5291,
+      "url": "https://www.proshop.fi/Kotelot/ASUS-case-Kotelot/3390309",
+      "external_id": "3390309",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI MPG SEKIRA 500 grammaa - Kotelot - Tower - Kulta",
+      "price_cents": 32217,
+      "url": "https://www.proshop.fi/Kotelot/MSI-MPG-SEKIRA-500-grammaa-Kotelot-Tower-Kulta/2801328",
+      "external_id": "2801328",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI MPG SEKIRA 500P - Kotelot - Tower - Musta",
+      "price_cents": 27719,
+      "url": "https://www.proshop.fi/Kotelot/MSI-MPG-SEKIRA-500P-Kotelot-Tower-Musta/2808343",
+      "external_id": "2808343",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Supermicro SC826 BE1C-R920LPB - Kotelot - Server (Rack) - Musta",
+      "price_cents": 191948,
+      "url": "https://www.proshop.fi/Kotelot/Supermicro-SC826-BE1C-R920LPB-Kotelot-Server-Rack-Musta/2472869",
+      "external_id": "2472869",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Meshify 3 XL Black - Kotelot - Miditower - Musta",
+      "price_cents": 22817,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-Meshify-3-XL-Black-Kotelot-Miditower-Musta/3335537",
+      "external_id": "3335537",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech IPC 4U-4736 - Kotelot - Server (Rack) - Musta",
+      "price_cents": 101600,
+      "url": "https://www.proshop.fi/Kotelot/Inter-Tech-IPC-4U-4736-Kotelot-Server-Rack-Musta/3026226",
+      "external_id": "3026226",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HYTE Y60 - Musta/Punainen - Kotelot - Miditower - Punainen",
+      "price_cents": 18100,
+      "url": "https://www.proshop.fi/Kotelot/HYTE-Y60-MustaPunainen-Kotelot-Miditower-Punainen/3064408",
+      "external_id": "3064408",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SilverStone ALTA G1M - Kotelot - Tower - Musta",
+      "price_cents": 16990,
+      "url": "https://www.proshop.fi/Kotelot/SilverStone-ALTA-G1M-Kotelot-Tower-Musta/3014101",
+      "external_id": "3014101",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair iCUE LINK 5000T LX RGB Black - Kotelot - Miditower - Musta",
+      "price_cents": 31893,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-iCUE-LINK-5000T-LX-RGB-Black-Kotelot-Miditower-Musta/3308766",
+      "external_id": "3308766",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Pop Mini Air RGB - Black TG Clear Tint - Kotelot - Miditower - Musta",
+      "price_cents": 12297,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-Pop-Mini-Air-RGB-Black-TG-Clear-Tint-Kotelot-Miditower-Musta/3093759",
+      "external_id": "3093759",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! PURE BASE 501 DX - Kotelot - Miditower - Musta",
+      "price_cents": 11422,
+      "url": "https://www.proshop.fi/Kotelot/be-quiet-PURE-BASE-501-DX-Kotelot-Miditower-Musta/3348147",
+      "external_id": "3348147",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Antec Flux Rear - mid tower - ATX - Kotelot - Tower - Ruskea",
+      "price_cents": 12546,
+      "url": "https://www.proshop.fi/Kotelot/Antec-Flux-Rear-mid-tower-ATX-Kotelot-Tower-Ruskea/3434145",
+      "external_id": "3434145",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake View 270 Plus WS ARGB - Kotelot - Tower - Musta",
+      "price_cents": 10195,
+      "url": "https://www.proshop.fi/Kotelot/Thermaltake-View-270-Plus-WS-ARGB-Kotelot-Tower-Musta/3434132",
+      "external_id": "3434132",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "REDRAGON GC-588 AXE - Kotelot",
+      "price_cents": 13900,
+      "url": "https://www.proshop.fi/Kotelot/REDRAGON-GC-588-AXE-Kotelot/3398808",
+      "external_id": "3398808",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI MAG PANO M100R PZ - Kotelot - Tower - Musta",
+      "price_cents": 12004,
+      "url": "https://www.proshop.fi/Kotelot/MSI-MAG-PANO-M100R-PZ-Kotelot-Tower-Musta/3257128",
+      "external_id": "3257128",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Meshify 3 XL White RGB - Kotelot - Miditower - Valkoinen",
+      "price_cents": 22736,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-Meshify-3-XL-White-RGB-Kotelot-Miditower-Valkoinen/3335541",
+      "external_id": "3335541",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ProArt PA602 Wood Metal Panel - Kotelot - Fulltower - Musta",
+      "price_cents": 28089,
+      "url": "https://www.proshop.fi/Kotelot/ASUS-ProArt-PA602-Wood-Metal-Panel-Kotelot-Fulltower-Musta/3304228",
+      "external_id": "3304228",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Zalman Z9 Iceberg MS - mid tower - extended ATX - Kotelot - Tower - Musta",
+      "price_cents": 13127,
+      "url": "https://www.proshop.fi/Kotelot/Zalman-Z9-Iceberg-MS-mid-tower-extended-ATX-Kotelot-Tower-Musta/3249526",
+      "external_id": "3249526",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Supermicro SC216 BE1C4-R1K23LPB - Kotelot - Server (Rack) - Musta",
+      "price_cents": 284801,
+      "url": "https://www.proshop.fi/Kotelot/Supermicro-SC216-BE1C4-R1K23LPB-Kotelot-Server-Rack-Musta/3518652",
+      "external_id": "3518652",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Joy-It Magneettinen muovikotelo kahdella tuulettimella - Kotelot - Läpinäkyvä",
+      "price_cents": 1491,
+      "url": "https://www.proshop.fi/Kotelot/Joy-It-Magneettinen-muovikotelo-kahdella-tuulettimella-Kotelot-Laepinaekyvae/3017893",
+      "external_id": "3017893",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 32,
+  "site_total_products": 1214,
+  "run_id": "af648a98efe5434a9df7189176c2407b",
+  "item_count": 22
+}

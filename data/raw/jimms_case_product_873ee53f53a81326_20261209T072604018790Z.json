@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "case",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/215055/90dc00v3-b39010/asus-prime-ap303-tempered-glass-panel-ikkunallinen-miditornikotelo-valkoinen",
+  "fetched_at": "2026-12-09T07:26:03+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/873ee53f53a813267023f544653412e2e825dc82350b91f7659c25e2aebf5844.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Asus Prime AP303 - Tempered Glass Panel, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 7990,
+      "url": "https://www.jimms.fi/fi/Product/Show/215055/90dc00v3-b39010/asus-prime-ap303-tempered-glass-panel-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "215055",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "90DC00V3-B39010",
+      "identity": {
+        "gtin": "04711636165167",
+        "manufacturer_part_number": "90DC00V3-B39010",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4711636165167",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04711636165167",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "90DC00V3-B39010",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "90DC00V3-B39010",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "3e2d8ec4660b4ecbb6e8ce0011f91a90",
+  "item_count": 1
+}

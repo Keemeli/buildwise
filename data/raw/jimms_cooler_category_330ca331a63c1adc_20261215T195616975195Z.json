@@ -1,0 +1,43 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "cooler",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-059/jaahdytys-ja-erikoistuotteet--jaahdytyssiilit--prosessori?page=9",
+  "fetched_at": "2026-12-15T19:56:16+00:00",
+  "raw_html": "raw/html/jimms/2026-12-15/330ca331a63c1adca9324c99551ec4c7dcd207d363b56f6233cc4541f4681ffe.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "SilverStone XE04-4677B -prosessorijäähdytin, 4U",
+      "price_cents": 11990,
+      "url": "https://www.jimms.fi/fi/Product/Show/205607/sst-xe04-4677b/silverstone-xe04-4677b-prosessorijaahdytin-4u",
+      "external_id": "205607",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE04-4677B",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE04-4189B -prosessorijäähdytin, 4U, musta",
+      "price_cents": 11190,
+      "url": "https://www.jimms.fi/fi/Product/Show/202300/sst-xe04-4189b/silverstone-xe04-4189b-prosessorijaahdytin-4u-musta",
+      "external_id": "202300",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE04-4189B",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE04-4189 -prosessorijäähdytin, 4U, hopea/musta",
+      "price_cents": 13190,
+      "url": "https://www.jimms.fi/fi/Product/Show/198794/sst-xe04-4189/silverstone-xe04-4189-prosessorijaahdytin-4u-hopea-musta",
+      "external_id": "198794",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE04-4189",
+      "identity": null
+    }
+  ],
+  "page": 9,
+  "site_total_products": null,
+  "run_id": "6dc06e69fb384504b58a8e0430d9dcb6",
+  "item_count": 3
+}

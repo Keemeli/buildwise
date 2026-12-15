@@ -1,0 +1,160 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Virtalaehde?pn=31",
+  "fetched_at": "2026-12-09T07:29:25+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/651ecaa95322c322345353043d1037f26b2184046508fba5d0c8427e63badd38.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Ubiquiti - power supply - 550 Watt Virtalähde - 550 Watt - 80 Plus",
+      "price_cents": 17351,
+      "url": "https://www.proshop.fi/Virtalaehde/Ubiquiti-power-supply-550-Watt-Virtalaehde-550-Watt-80-Plus/3445615",
+      "external_id": "3445615",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Allied Telesis - power supply - 240 Watt Virtalähde - 240 Watt - 80 Plus",
+      "price_cents": 26853,
+      "url": "https://www.proshop.fi/Virtalaehde/Allied-Telesis-power-supply-240-Watt-Virtalaehde-240-Watt-80-Plus/3129665",
+      "external_id": "3129665",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Global Technology Systems GTS Virtalähde - 80 Plus",
+      "price_cents": 14207,
+      "url": "https://www.proshop.fi/Virtalaehde/Global-Technology-Systems-GTS-Virtalaehde-80-Plus/2913658",
+      "external_id": "2913658",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Honeywell - käsikäyttöinen akku - Li-Ion Virtalähde - 80 Plus",
+      "price_cents": 14535,
+      "url": "https://www.proshop.fi/Virtalaehde/Honeywell-kaesikaeyttoeinen-akku-Li-Ion-Virtalaehde-80-Plus/2870835",
+      "external_id": "2870835",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT C750 Virtalähde - 750 Watt - 120 mm - ATX 3.1 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 8152,
+      "url": "https://www.proshop.fi/Virtalaehde/NZXT-C750-Virtalaehde-750-Watt-120-mm-ATX-31-80-Plus-Pronssi-sertifioitu/3383248",
+      "external_id": "3383248",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Netgear APS350W - power supply - hot-plug / redundant - 350 Watt Virtalähde - 350 Watt - 80 Plus",
+      "price_cents": 39571,
+      "url": "https://www.proshop.fi/Virtalaehde/Netgear-APS350W-power-supply-hot-plug-redundant-350-Watt-Virtalaehde-350-Watt-80-Plus/3238170",
+      "external_id": "3238170",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Newland - handheld battery - Li-pol - 3700 mAh Virtalähde - 80 Plus",
+      "price_cents": 4719,
+      "url": "https://www.proshop.fi/Virtalaehde/Newland-handheld-battery-Li-pol-3700-mAh-Virtalaehde-80-Plus/3214530",
+      "external_id": "3214530",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake KovaVirta GF1 750W Virtalähde - 750 Watt - 120 mm - 80 Plus Platina sertifioitu",
+      "price_cents": 12500,
+      "url": "https://www.proshop.fi/Virtalaehde/Thermaltake-KovaVirta-GF1-750W-Virtalaehde-750-Watt-120-mm-80-Plus-Platina-sertifioitu/2867951",
+      "external_id": "2867951",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Akyga Pro-sarja Virtalähde - 300 Watt - 80 mm - 80 Plus",
+      "price_cents": 3501,
+      "url": "https://www.proshop.fi/Virtalaehde/Akyga-Pro-sarja-Virtalaehde-300-Watt-80-mm-80-Plus/2868415",
+      "external_id": "2868415",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI MAG A650GLS PCIE5 Virtalähde - 650 Watt - 135 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 13010,
+      "url": "https://www.proshop.fi/Virtalaehde/MSI-MAG-A650GLS-PCIE5-Virtalaehde-650-Watt-135-mm-ATX-31-80-Plus-Kulta-sertifioitu/3403700",
+      "external_id": "3403700",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Darkflash EMT850 Computer Power Supply Virtalähde - 80 Plus",
+      "price_cents": 7328,
+      "url": "https://www.proshop.fi/Virtalaehde/Darkflash-EMT850-Computer-Power-Supply-Virtalaehde-80-Plus/3438185",
+      "external_id": "3438185",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AZZA - power supply - 550 Watt Virtalähde - 550 Watt - 120 mm - 80 Plus Pronssi sertifioitu",
+      "price_cents": 5305,
+      "url": "https://www.proshop.fi/Virtalaehde/AZZA-power-supply-550-Watt-Virtalaehde-550-Watt-120-mm-80-Plus-Pronssi-sertifioitu/3431654",
+      "external_id": "3431654",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Antec SIGNATURE 2200 Platinum power supply unit Virtalähde - 2200 Watt - 80 Plus Platina sertifioitu",
+      "price_cents": 53890,
+      "url": "https://www.proshop.fi/Virtalaehde/Antec-SIGNATURE-2200-Platinum-power-supply-unit-Virtalaehde-2200-Watt-80-Plus-Platina-sertifioitu/3480827",
+      "external_id": "3480827",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Antec SIGNATURE CSK1000 PRO ATX3.1 power supply unit Virtalähde - 1000 Watt - 80 Plus Pronssi sertifioitu",
+      "price_cents": 10290,
+      "url": "https://www.proshop.fi/Virtalaehde/Antec-SIGNATURE-CSK1000-PRO-ATX31-power-supply-unit-Virtalaehde-1000-Watt-80-Plus-Pronssi-sertifioitu/3480820",
+      "external_id": "3480820",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Antec GSK750 - power supply - 750 Watt Virtalähde - 750 Watt - 120 mm - 80 Plus Kulta sertifioitu",
+      "price_cents": 11894,
+      "url": "https://www.proshop.fi/Virtalaehde/Antec-GSK750-power-supply-750-Watt-Virtalaehde-750-Watt-120-mm-80-Plus-Kulta-sertifioitu/3480813",
+      "external_id": "3480813",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Antec Cuprum Strike CSK650 Virtalähde - 650 Watt - 120 mm - ATX 2.31 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 7437,
+      "url": "https://www.proshop.fi/Virtalaehde/Antec-Cuprum-Strike-CSK650-Virtalaehde-650-Watt-120-mm-ATX-231-80-Plus-Pronssi-sertifioitu/3480810",
+      "external_id": "3480810",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 31,
+  "site_total_products": 1272,
+  "run_id": "0f04914d4b164b7ebb85a48a0b7048c4",
+  "item_count": 16
+}

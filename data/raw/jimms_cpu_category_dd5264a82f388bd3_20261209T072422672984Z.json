@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "cpu",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00R/komponentit--prosessorit?page=2",
+  "fetched_at": "2026-12-09T07:14:34+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/dd5264a82f388bd314e3bde43d8558e23a057e7cddf28ccf0b777e9fc595c556.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Intel Core Ultra 5 250KF Plus, LGA1851, 4.2 GHz, 30MB, Boxed",
+      "price_cents": 22990,
+      "url": "https://www.jimms.fi/fi/Product/Show/215952/bx80768250kf/intel-core-ultra-5-250kf-plus-lga1851-4-2-ghz-30mb-boxed",
+      "external_id": "215952",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX80768250KF",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i5-14400F, LGA1700, 2.50 GHz, 20MB, Boxed",
+      "price_cents": 16890,
+      "url": "https://www.jimms.fi/fi/Product/Show/197973/bx8071514400f/intel-core-i5-14400f-lga1700-2-50-ghz-20mb-boxed",
+      "external_id": "197973",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071514400F",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 7700X, AM5, 4.5 GHz, 8-Core, WOF",
+      "price_cents": 22990,
+      "url": "https://www.jimms.fi/fi/Product/Show/184604/100-100000591wof/amd-ryzen-7-7700x-am5-4-5-ghz-8-core-wof",
+      "external_id": "184604",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000591WOF",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i5-14600K, LGA1700, 3.50 GHz, 24MB, Boxed",
+      "price_cents": 28190,
+      "url": "https://www.jimms.fi/fi/Product/Show/195756/bx8071514600k/intel-core-i5-14600k-lga1700-3-50-ghz-24mb-boxed",
+      "external_id": "195756",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071514600K",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 7600, AM5, 3.8 GHz, 6-Core, Boxed",
+      "price_cents": 19490,
+      "url": "https://www.jimms.fi/fi/Product/Show/188073/100-100001015box/amd-ryzen-5-7600-am5-3-8-ghz-6-core-boxed",
+      "external_id": "188073",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001015BOX",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 9 9900X3D, AM5, 4.4 GHz, 12-Core, WOF",
+      "price_cents": 52990,
+      "url": "https://www.jimms.fi/fi/Product/Show/209860/100-100001368wof/amd-ryzen-9-9900x3d-am5-4-4-ghz-12-core-wof",
+      "external_id": "209860",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001368WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 5500F, AM4, 3.0 GHz, 6-Core, Boxed",
+      "price_cents": 10790,
+      "url": "https://www.jimms.fi/fi/Product/Show/218677/100-100001905box/amd-ryzen-5-5500f-am4-3-0-ghz-6-core-boxed",
+      "external_id": "218677",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001905BOX",
+      "identity": null
+    },
+    {
+      "name": "Intel Core Ultra 9 285K, LGA1851, 3.7 GHz, 36MB, Boxed",
+      "price_cents": 59090,
+      "url": "https://www.jimms.fi/fi/Product/Show/205710/bx80768285k/intel-core-ultra-9-285k-lga1851-3-7-ghz-36mb-boxed",
+      "external_id": "205710",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX80768285K",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i7-14700KF, LGA1700, 3.40 GHz, 33MB, Boxed",
+      "price_cents": 35390,
+      "url": "https://www.jimms.fi/fi/Product/Show/195759/bx8071514700kf/intel-core-i7-14700kf-lga1700-3-40-ghz-33mb-boxed",
+      "external_id": "195759",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071514700KF",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i5-12600KF, LGA1700, 3.70 GHz, 20MB, Boxed",
+      "price_cents": 20890,
+      "url": "https://www.jimms.fi/fi/Product/Show/176051/bx8071512600kf/intel-core-i5-12600kf-lga1700-3-70-ghz-20mb-boxed",
+      "external_id": "176051",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071512600KF",
+      "identity": null
+    },
+    {
+      "name": "Intel Core Ultra 7 265KF, LGA1851, 3.9 GHz, 30MB, Boxed",
+      "price_cents": 31090,
+      "url": "https://www.jimms.fi/fi/Product/Show/205709/bx80768265kf/intel-core-ultra-7-265kf-lga1851-3-9-ghz-30mb-boxed",
+      "external_id": "205709",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX80768265KF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 7400, AM5, 3.3 GHz, 6-Core, Boxed",
+      "price_cents": 13990,
+      "url": "https://www.jimms.fi/fi/Product/Show/213363/100-100001900box/amd-ryzen-5-7400-am5-3-3-ghz-6-core-boxed",
+      "external_id": "213363",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001900BOX",
+      "identity": null
+    },
+    {
+      "name": "Intel Core Ultra 5 250K Plus, LGA1851, 4.2 GHz, 30MB, Boxed",
+      "price_cents": 25490,
+      "url": "https://www.jimms.fi/fi/Product/Show/215955/bx80768250k/intel-core-ultra-5-250k-plus-lga1851-4-2-ghz-30mb-boxed",
+      "external_id": "215955",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX80768250K",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i7-12700K, LGA1700, 3.60 GHz, 25MB, Boxed",
+      "price_cents": 37890,
+      "url": "https://www.jimms.fi/fi/Product/Show/176048/bx8071512700k/intel-core-i7-12700k-lga1700-3-60-ghz-25mb-boxed",
+      "external_id": "176048",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071512700K",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i9-14900KF, LGA1700, 3.20 GHz, 36MB, Boxed",
+      "price_cents": 60790,
+      "url": "https://www.jimms.fi/fi/Product/Show/195761/bx8071514900kf/intel-core-i9-14900kf-lga1700-3-20-ghz-36mb-boxed",
+      "external_id": "195761",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071514900KF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 4500, AM4, 3.6 GHz, 6-Core, Boxed",
+      "price_cents": 8690,
+      "url": "https://www.jimms.fi/fi/Product/Show/180899/100-100000644box/amd-ryzen-5-4500-am4-3-6-ghz-6-core-boxed",
+      "external_id": "180899",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000644BOX",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i3-14100, LGA1700, 3.50 GHz, 12MB, Boxed",
+      "price_cents": 15190,
+      "url": "https://www.jimms.fi/fi/Product/Show/197970/bx8071514100/intel-core-i3-14100-lga1700-3-50-ghz-12mb-boxed",
+      "external_id": "197970",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071514100",
+      "identity": null
+    },
+    {
+      "name": "Intel Core Ultra 5 245K, LGA1851, 4.2 GHz, 24MB, Boxed",
+      "price_cents": 22090,
+      "url": "https://www.jimms.fi/fi/Product/Show/205706/bx80768245k/intel-core-ultra-5-245k-lga1851-4-2-ghz-24mb-boxed",
+      "external_id": "205706",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX80768245K",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 8500G, AM5, 3.5 GHz, 6-Core, Boxed",
+      "price_cents": 14790,
+      "url": "https://www.jimms.fi/fi/Product/Show/198966/100-100000931box/amd-ryzen-5-8500g-am5-3-5-ghz-6-core-boxed",
+      "external_id": "198966",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000931BOX",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i5-12600K, LGA1700, 3.70 GHz, 20MB, Boxed",
+      "price_cents": 22890,
+      "url": "https://www.jimms.fi/fi/Product/Show/176050/bx8071512600k/intel-core-i5-12600k-lga1700-3-70-ghz-20mb-boxed",
+      "external_id": "176050",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071512600K",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 9600, AM5, 3.8 GHz, 6-Core, Boxed",
+      "price_cents": 23900,
+      "url": "https://www.jimms.fi/fi/Product/Show/209097/100-100000718box/amd-ryzen-5-9600-am5-3-8-ghz-6-core-boxed",
+      "external_id": "209097",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000718BOX",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 9 5950X, AM4, 3.4 GHz, 16-Core, Boxed",
+      "price_cents": 37900,
+      "url": "https://www.jimms.fi/fi/Product/Show/166062/100-100000059wof/amd-ryzen-9-5950x-am4-3-4-ghz-16-core-boxed",
+      "external_id": "166062",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000059WOF",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i7-13700F, LGA1700, 2.10 GHz, 30MB, Boxed",
+      "price_cents": 33990,
+      "url": "https://www.jimms.fi/fi/Product/Show/187647/bx8071513700f/intel-core-i7-13700f-lga1700-2-10-ghz-30mb-boxed",
+      "external_id": "187647",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071513700F",
+      "identity": null
+    },
+    {
+      "name": "Intel Core Ultra 5 245KF, LGA1851, 4.2 GHz, 24MB, Boxed",
+      "price_cents": 19590,
+      "url": "https://www.jimms.fi/fi/Product/Show/205707/bx80768245kf/intel-core-ultra-5-245kf-lga1851-4-2-ghz-24mb-boxed",
+      "external_id": "205707",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX80768245KF",
+      "identity": null
+    },
+    {
+      "name": "Intel Core Ultra 5 225F, LGA1851, 3.3 GHz, 20MB, Boxed",
+      "price_cents": 18490,
+      "url": "https://www.jimms.fi/fi/Product/Show/209030/bx80768225f/intel-core-ultra-5-225f-lga1851-3-3-ghz-20mb-boxed",
+      "external_id": "209030",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX80768225F",
+      "identity": null
+    }
+  ],
+  "page": 2,
+  "site_total_products": null,
+  "run_id": "79e94f0e37e84480aa89bfd2a1c38911",
+  "item_count": 25
+}

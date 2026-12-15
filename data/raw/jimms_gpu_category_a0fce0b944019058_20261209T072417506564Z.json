@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "gpu",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00P/komponentit--naytonohjaimet?page=6",
+  "fetched_at": "2026-12-09T07:24:17+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/a0fce0b944019058dc506640bba50146bac25dd90ebb0d1c54f1fa6206e1faf9.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Asus Radeon RX 7600 DUAL EVO - OC Edition -näytönohjain, 8GB GDDR6",
+      "price_cents": 61690,
+      "url": "https://www.jimms.fi/fi/Product/Show/220295/dual-rx7600-o8g-evo/asus-radeon-rx-7600-dual-evo-oc-edition-naytonohjain-8gb-gddr6",
+      "external_id": "220295",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "DUAL-RX7600-O8G-EVO",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte GeForce RTX 5070 EAGLE OC SFF -näytönohjain, 12GB GDDR7",
+      "price_cents": 140390,
+      "url": "https://www.jimms.fi/fi/Product/Show/208918/gv-n5070eagle-oc-12gd/gigabyte-geforce-rtx-5070-eagle-oc-sff-naytonohjain-12gb-gddr7",
+      "external_id": "208918",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GV-N5070EAGLE-OC-12GD",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte GeForce RTX 5060 Ti WINDFORCE OC -näytönohjain, 16GB GDDR7",
+      "price_cents": 104590,
+      "url": "https://www.jimms.fi/fi/Product/Show/210859/gv-n506twf2oc-16gd/gigabyte-geforce-rtx-5060-ti-windforce-oc-naytonohjain-16gb-gddr7",
+      "external_id": "210859",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GV-N506TWF2OC-16GD",
+      "identity": null
+    },
+    {
+      "name": "PNY NVIDIA RTX PRO 2000 Blackwell -näytönohjain, 16GB GDDR7",
+      "price_cents": 225190,
+      "url": "https://www.jimms.fi/fi/Product/Show/215185/vcnrtxpro2000-pb/pny-nvidia-rtx-pro-2000-blackwell-naytonohjain-16gb-gddr7",
+      "external_id": "215185",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTXPRO2000-PB",
+      "identity": null
+    },
+    {
+      "name": "PNY NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition - OEM Version -näytönohjain, 96GB GDDR7",
+      "price_cents": 2242590,
+      "url": "https://www.jimms.fi/fi/Product/Show/213601/vcnrtxpro6000mq-sb/pny-nvidia-rtx-pro-6000-blackwell-max-q-workstation-edition-oem-version-naytonohjain-96gb-gddr7",
+      "external_id": "213601",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTXPRO6000MQ-SB",
+      "identity": null
+    },
+    {
+      "name": "Asus Radeon RX 9070 PRIME - OC Edition -näytönohjain, 16GB GDDR6",
+      "price_cents": 102190,
+      "url": "https://www.jimms.fi/fi/Product/Show/208569/prime-rx9070-o16g/asus-radeon-rx-9070-prime-oc-edition-naytonohjain-16gb-gddr6",
+      "external_id": "208569",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PRIME-RX9070-O16G",
+      "identity": null
+    },
+    {
+      "name": "Asus GeForce RTX 5070 ROG Strix - OC Edition -näytönohjain, 12GB GDDR7",
+      "price_cents": 119690,
+      "url": "https://www.jimms.fi/fi/Product/Show/209430/rog-strix-rtx5070-o12g-gaming/asus-geforce-rtx-5070-rog-strix-oc-edition-naytonohjain-12gb-gddr7",
+      "external_id": "209430",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ROG-STRIX-RTX5070-O12G-GAMING",
+      "identity": null
+    },
+    {
+      "name": "INNO3D GeForce RTX 5080 X3 -näytönohjain, 16GB GDDR7",
+      "price_cents": 230190,
+      "url": "https://www.jimms.fi/fi/Product/Show/210281/n50803-16d7-176068n/inno3d-geforce-rtx-5080-x3-naytonohjain-16gb-gddr7",
+      "external_id": "210281",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "N50803-16D7-176068N",
+      "identity": null
+    },
+    {
+      "name": "ASRock Radeon AI PRO R9700 Creator -näytönohjain, 32GB GDDR6",
+      "price_cents": 318390,
+      "url": "https://www.jimms.fi/fi/Product/Show/213992/90-ga5xzz-00uanf/asrock-radeon-ai-pro-r9700-creator-naytonohjain-32gb-gddr6",
+      "external_id": "213992",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90-GA5XZZ-00UANF",
+      "identity": null
+    },
+    {
+      "name": "PNY GeForce RTX 5070 ARGB EPIC-X RGB OC Triple Fan -näytönohjain, 12GB GDDR7",
+      "price_cents": 109990,
+      "url": "https://www.jimms.fi/fi/Product/Show/219378/vcg507012tfxxpb1-o/pny-geforce-rtx-5070-argb-epic-x-rgb-oc-triple-fan-naytonohjain-12gb-gddr7",
+      "external_id": "219378",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCG507012TFXXPB1-O",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte GeForce RTX 5060 WINDFORCE MAX OC V2 -näytönohjain, 8GB GDDR7",
+      "price_cents": 59390,
+      "url": "https://www.jimms.fi/fi/Product/Show/219488/gv-n5060wf2max-ocv2-8gd/gigabyte-geforce-rtx-5060-windforce-max-oc-v2-naytonohjain-8gb-gddr7",
+      "external_id": "219488",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GV-N5060WF2MAX-OCV2-8GD",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte GeForce RTX 5060 Ti WINDFORCE MAX OC -näytönohjain, 16GB GDDR7",
+      "price_cents": 108190,
+      "url": "https://www.jimms.fi/fi/Product/Show/213440/gv-n506twf2max-oc-16gd/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-naytonohjain-16gb-gddr7",
+      "external_id": "213440",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GV-N506TWF2MAX-OC-16GD",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte GeForce RTX 5070 Ti AORUS INFINITY -näytönohjain, 16GB GDDR7",
+      "price_cents": 182890,
+      "url": "https://www.jimms.fi/fi/Product/Show/217967/gv-n507taorus-if-16gd/gigabyte-geforce-rtx-5070-ti-aorus-infinity-naytonohjain-16gb-gddr7",
+      "external_id": "217967",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GV-N507TAORUS-IF-16GD",
+      "identity": null
+    },
+    {
+      "name": "AMD Radeon PRO W7900 -näytönohjain, 48GB GDDR6",
+      "price_cents": 459490,
+      "url": "https://www.jimms.fi/fi/Product/Show/193261/100-300000074/amd-radeon-pro-w7900-naytonohjain-48gb-gddr6",
+      "external_id": "193261",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-300000074",
+      "identity": null
+    },
+    {
+      "name": "ASRock Intel Arc A310 Low Profile -näytönohjain, 4GB GDDR6",
+      "price_cents": 24990,
+      "url": "https://www.jimms.fi/fi/Product/Show/195851/a310-lp-4g/asrock-intel-arc-a310-low-profile-naytonohjain-4gb-gddr6",
+      "external_id": "195851",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "A310-LP-4G",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte GeForce RTX 5070 AERO OC -näytönohjain, 12GB GDDR7",
+      "price_cents": 121290,
+      "url": "https://www.jimms.fi/fi/Product/Show/208917/gv-n5070aero-oc-12gd/gigabyte-geforce-rtx-5070-aero-oc-naytonohjain-12gb-gddr7",
+      "external_id": "208917",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GV-N5070AERO-OC-12GD",
+      "identity": null
+    },
+    {
+      "name": "Asus GeForce RTX 5070 Ti ProArt - OC Edition -näytönohjain, 16GB GDDR7",
+      "price_cents": 201790,
+      "url": "https://www.jimms.fi/fi/Product/Show/212908/proart-rtx5070ti-o16g/asus-geforce-rtx-5070-ti-proart-oc-edition-naytonohjain-16gb-gddr7",
+      "external_id": "212908",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PROART-RTX5070TI-O16G",
+      "identity": null
+    },
+    {
+      "name": "Asus Radeon RX 9060 XT Dual White Edition -näytönohjain, 16GB GDDR6",
+      "price_cents": 106990,
+      "url": "https://www.jimms.fi/fi/Product/Show/213138/dual-rx9060xt-16g-white/asus-radeon-rx-9060-xt-dual-white-edition-naytonohjain-16gb-gddr6",
+      "external_id": "213138",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "DUAL-RX9060XT-16G-WHITE",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte GeForce RTX 5060 Ti GAMING OC -näytönohjain, 8GB GDDR7",
+      "price_cents": 76990,
+      "url": "https://www.jimms.fi/fi/Product/Show/211076/gv-n506tgaming-oc-8gd/gigabyte-geforce-rtx-5060-ti-gaming-oc-naytonohjain-8gb-gddr7",
+      "external_id": "211076",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GV-N506TGAMING-OC-8GD",
+      "identity": null
+    },
+    {
+      "name": "ASRock Intel Arc A380 Challenger ITX OC -näytönohjain, 6GB GDDR6",
+      "price_cents": 25990,
+      "url": "https://www.jimms.fi/fi/Product/Show/186253/a380-cli-6go/asrock-intel-arc-a380-challenger-itx-oc-naytonohjain-6gb-gddr6",
+      "external_id": "186253",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "A380-CLI-6GO",
+      "identity": null
+    },
+    {
+      "name": "Asus GeForce RTX 5060 Ti DUAL - White OC Edition -näytönohjain, 8GB GDDR7",
+      "price_cents": 72990,
+      "url": "https://www.jimms.fi/fi/Product/Show/213142/dual-rtx5060ti-o8g-white/asus-geforce-rtx-5060-ti-dual-white-oc-edition-naytonohjain-8gb-gddr7",
+      "external_id": "213142",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "DUAL-RTX5060TI-O8G-WHITE",
+      "identity": null
+    },
+    {
+      "name": "NVIDIA RTX PRO 4000 Blackwell -näytönohjain, 24GB GDDR7, Bulk",
+      "price_cents": 420790,
+      "url": "https://www.jimms.fi/fi/Product/Show/216368/900-5g147-2270-000/nvidia-rtx-pro-4000-blackwell-naytonohjain-24gb-gddr7-bulk",
+      "external_id": "216368",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "900-5G147-2270-000",
+      "identity": null
+    },
+    {
+      "name": "Lenovo NVIDIA RTX 2000 Ada Generation -näytönohjain, 16GB GDDR6",
+      "price_cents": 121390,
+      "url": "https://www.jimms.fi/fi/Product/Show/219138/4x61p69962/lenovo-nvidia-rtx-2000-ada-generation-naytonohjain-16gb-gddr6",
+      "external_id": "219138",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "4X61P69962",
+      "identity": null
+    },
+    {
+      "name": "PNY GeForce RTX 5070 Overclocked Triple Fan -näytönohjain, 12GB GDDR7",
+      "price_cents": 104990,
+      "url": "https://www.jimms.fi/fi/Product/Show/212687/vcg507012tfxpb1-o/pny-geforce-rtx-5070-overclocked-triple-fan-naytonohjain-12gb-gddr7",
+      "external_id": "212687",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCG507012TFXPB1-O",
+      "identity": null
+    },
+    {
+      "name": "Asus GeForce RTX 5060 Ti TUF Gaming - OC Edition -näytönohjain, 16GB GDDR7",
+      "price_cents": 106890,
+      "url": "https://www.jimms.fi/fi/Product/Show/210616/tuf-rtx5060ti-o16g-gaming/asus-geforce-rtx-5060-ti-tuf-gaming-oc-edition-naytonohjain-16gb-gddr7",
+      "external_id": "210616",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "TUF-RTX5060TI-O16G-GAMING",
+      "identity": null
+    }
+  ],
+  "page": 6,
+  "site_total_products": null,
+  "run_id": "630a0b88dd544bde9d59f550e36c1998",
+  "item_count": 25
+}

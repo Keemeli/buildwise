@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "cpu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/CPU?pn=5",
+  "fetched_at": "2026-12-09T07:26:22+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/7b7cdec7aaad4a0f0fc97b7b4cfa1ff489105b95780d45b1aad95a5036be21f4.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "AMD EPYC 7413 CPU - 24 ydintä - 2.65 GHz - AMD SP3 - AMD Boxed (ilman jäähdytintä)",
+      "price_cents": 201490,
+      "url": "https://www.proshop.fi/CPU/AMD-EPYC-7413-CPU-24-ydintae-265-GHz-AMD-SP3-AMD-Boxed-ilman-jaeaehdytintae/3295919",
+      "external_id": "3295919",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon Silver 4516Y+ / 2.2 GHz processor - OEM CPU - 24 ydintä - 2.2 GHz - Intel FCLGA4677 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 148577,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Silver-4516Y-22-GHz-processor-OEM-CPU-24-ydintae-22-GHz-Intel-FCLGA4677-Bulk-Ilman-jaeaehdytintae/3229858",
+      "external_id": "3229858",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4124P - Tray CPU - 4 ydintä - 3.8 GHz - AMD AM5 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 17026,
+      "url": "https://www.proshop.fi/CPU/AMD-EPYC-4124P-Tray-CPU-4-ydintae-38-GHz-AMD-AM5-Bulk-Ilman-jaeaehdytintae/3281978",
+      "external_id": "3281978",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon 6511P / 2.3 GHz processor - OEM CPU - 16 ydintä - 2.3 GHz - Intel LGA4710 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 104784,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-6511P-23-GHz-processor-OEM-CPU-16-ydintae-23-GHz-Intel-LGA4710-Bulk-Ilman-jaeaehdytintae/3361147",
+      "external_id": "3361147",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon E-2436 / 2.9 GHz processor - Box CPU - 6 ydintä - 2.9 GHz - Intel LGA1700 - Intel Boxed (jäähdyttimen kanssa)",
+      "price_cents": 54170,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-E-2436-29-GHz-processor-Box-CPU-6-ydintae-29-GHz-Intel-LGA1700-Intel-Boxed-jaeaehdyttimen-kanssa/3232567",
+      "external_id": "3232567",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 7500X3D CPU - 6 ydintä - 4 GHz - AMD AM5 - AMD Boxed (ilman jäähdytintä)",
+      "price_cents": 25610,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-5-7500X3D-CPU-6-ydintae-4-GHz-AMD-AM5-AMD-Boxed-ilman-jaeaehdytintae/3409341",
+      "external_id": "3409341",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 9600X (Tray) CPU - 6 ydintä - 3.9 GHz - AMD AM5 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 18793,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-5-9600X-Tray-CPU-6-ydintae-39-GHz-AMD-AM5-Bulk-Ilman-jaeaehdytintae/3273285",
+      "external_id": "3273285",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon E-2414 / 2.6 GHz processor - Box CPU - 4 ydintä - 2.6 GHz - Intel LGA1700 - Intel Boxed (jäähdyttimen kanssa)",
+      "price_cents": 37550,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-E-2414-26-GHz-processor-Box-CPU-4-ydintae-26-GHz-Intel-LGA1700-Intel-Boxed-jaeaehdyttimen-kanssa/3234038",
+      "external_id": "3234038",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon 6333P / 3.1 GHz processor - OEM CPU - 6 ydintä - 3.1 GHz - Intel LGA1700 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 49857,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-6333P-31-GHz-processor-OEM-CPU-6-ydintae-31-GHz-Intel-LGA1700-Bulk-Ilman-jaeaehdytintae/3380229",
+      "external_id": "3380229",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon 6520P / 2.4 GHz processor - OEM CPU - 24 ydintä - 2.4 GHz - Intel LGA4710 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 179707,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-6520P-24-GHz-processor-OEM-CPU-24-ydintae-24-GHz-Intel-LGA4710-Bulk-Ilman-jaeaehdytintae/3380231",
+      "external_id": "3380231",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i3 12100F / 3.3 GHz prosessori - OEM CPU - 4 ydintä - 3.3 GHz - Intel LGA1700 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 10970,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i3-12100F-33-GHz-prosessori-OEM-CPU-4-ydintae-33-GHz-Intel-LGA1700-Bulk-Ilman-jaeaehdytintae/3127692",
+      "external_id": "3127692",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9995WX CPU - 96 ydintä - 2.5 GHz - AMD sTR5 - AMD Boxed (ilman jäähdytintä)",
+      "price_cents": 1288536,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-Threadripper-PRO-9995WX-CPU-96-ydintae-25-GHz-AMD-sTR5-AMD-Boxed-ilman-jaeaehdytintae/3387930",
+      "external_id": "3387930",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i5-14600KF Raptor Lake-S CPU - 14 ydintä - 3.5 GHz - Intel LGA1700 - Intel Boxed (ilman jäähdytintä)",
+      "price_cents": 27390,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i5-14600KF-Raptor-Lake-S-CPU-14-ydintae-35-GHz-Intel-LGA1700-Intel-Boxed-ilman-jaeaehdytintae/3195718",
+      "external_id": "3195718",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 5800XT Wraith Prism CPU - 8 ydintä - 3.8 GHz - AMD AM4 - AMD Boxed (jäähdyttimen kanssa)",
+      "price_cents": 30863,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-7-5800XT-Wraith-Prism-CPU-8-ydintae-38-GHz-AMD-AM4-AMD-Boxed-jaeaehdyttimen-kanssa/3273275",
+      "external_id": "3273275",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 5500F Wraith Stealth CPU - 6 ydintä - 3.6 GHz - AMD AM4 - AMD Boxed (jäähdyttimen kanssa)",
+      "price_cents": 11056,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-5-5500F-Wraith-Stealth-CPU-6-ydintae-36-GHz-AMD-AM4-AMD-Boxed-jaeaehdyttimen-kanssa/3505089",
+      "external_id": "3505089",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 5700G Wraith Stealth -prosessori CPU - 8 ydintä - 3.8 GHz - AMD AM4 - AMD Boxed (jäähdyttimen kanssa)",
+      "price_cents": 25842,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-7-5700G-Wraith-Stealth-prosessori-CPU-8-ydintae-38-GHz-AMD-AM4-AMD-Boxed-jaeaehdyttimen-kanssa/2970078",
+      "external_id": "2970078",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP Intel Xeon Platinum 8490H / 1.9 GHz processor CPU - 60 ydintä - 1.9 GHz",
+      "price_cents": 8479240,
+      "url": "https://www.proshop.fi/CPU/HP-Intel-Xeon-Platinum-8490H-19-GHz-processor-CPU-60-ydintae-19-GHz/3209158",
+      "external_id": "3209158",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i5 12600KF / 3.7 GHz processor - OEM CPU - 10 ydintä - 3.7 GHz - Intel LGA1700 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 17420,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i5-12600KF-37-GHz-processor-OEM-CPU-10-ydintae-37-GHz-Intel-LGA1700-Bulk-Ilman-jaeaehdytintae/3162696",
+      "external_id": "3162696",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen ThreadRipper PRO 3945WX / 4 GHz processor - OEM CPU - 12 ydintä - 4 GHz - AMD sWRX8 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 19990,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-ThreadRipper-PRO-3945WX-4-GHz-processor-OEM-CPU-12-ydintae-4-GHz-AMD-sWRX8-Bulk-Ilman-jaeaehdytintae/3292513",
+      "external_id": "3292513",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9995WX (Tray) CPU - 96 ydintä - 2.5 GHz - AMD sTR5 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 1279990,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-Threadripper-PRO-9995WX-Tray-CPU-96-ydintae-25-GHz-AMD-sTR5-Bulk-Ilman-jaeaehdytintae/3387931",
+      "external_id": "3387931",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 8700F Wraith Stealth CPU - 8 ydintä - 4.1 GHz - AMD AM5 - AMD Boxed (jäähdyttimen kanssa)",
+      "price_cents": 22753,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-7-8700F-Wraith-Stealth-CPU-8-ydintae-41-GHz-AMD-AM5-AMD-Boxed-jaeaehdyttimen-kanssa/3255647",
+      "external_id": "3255647",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP AMD EPYC 9634 / 2.25 GHz processor CPU - 84 ydintä - 2.2 GHz - AMD SP5",
+      "price_cents": 2694292,
+      "url": "https://www.proshop.fi/CPU/HP-AMD-EPYC-9634-225-GHz-processor-CPU-84-ydintae-22-GHz-AMD-SP5/3209213",
+      "external_id": "3209213",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 7700X3D CPU - 8 ydintä - 4 GHz - AMD AM5 - AMD Boxed (ilman jäähdytintä)",
+      "price_cents": 32900,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-7-7700X3D-CPU-8-ydintae-4-GHz-AMD-AM5-AMD-Boxed-ilman-jaeaehdytintae/3484928",
+      "external_id": "3484928",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Core i7-14700F Raptor Lake-S CPU - 20 ydintä - 2.1 GHz - Intel LGA1700 - Intel Boxed (jäähdyttimen kanssa)",
+      "price_cents": 35164,
+      "url": "https://www.proshop.fi/CPU/Intel-Core-i7-14700F-Raptor-Lake-S-CPU-20-ydintae-21-GHz-Intel-LGA1700-Intel-Boxed-jaeaehdyttimen-kanssa/3218128",
+      "external_id": "3218128",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 3 3200G Wraith Spire -prosessori CPU - 4 ydintä - 3.6 GHz - AMD AM4 - AMD Boxed (jäähdyttimen kanssa)",
+      "price_cents": 7436,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-3-3200G-Wraith-Spire-prosessori-CPU-4-ydintae-36-GHz-AMD-AM4-AMD-Boxed-jaeaehdyttimen-kanssa/2776910",
+      "external_id": "2776910",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 5,
+  "site_total_products": 784,
+  "run_id": "9aba40fb163047c69666f9416da7cb08",
+  "item_count": 25
+}

@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "cooler",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/CPU-jaeaehdytys?pn=9",
+  "fetched_at": "2026-12-15T19:56:38+00:00",
+  "raw_html": "raw/html/proshop/2026-12-15/4b189ab20db415940e3e1fc78700bca8d2268cc6bf608e6ae2f381a5d2624862.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Lian Li HydroShift II OLED Curved 360P28 - CPU Vesijäähdytys - Max 36 dBA",
+      "price_cents": 30657,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Lian-Li-HydroShift-II-OLED-Curved-360P28-CPU-Vesijaeaehdytys-Max-36-dBA/3476457",
+      "external_id": "3476457",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly Duronaut Pro - 2g",
+      "price_cents": 1942,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-Duronaut-Pro-2g/3491981",
+      "external_id": "3491981",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly Conductonaut Extreme (Liquid Metal) - 5g - Lämpötahna",
+      "price_cents": 7291,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-Conductonaut-Extreme-Liquid-Metal-5g-Laempoetahna/3197372",
+      "external_id": "3197372",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT Kraken Elite 420 RGB V2 - CPU Vesijäähdytys",
+      "price_cents": 26990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/NZXT-Kraken-420-Elite-V2-CPU-Water-cooling/3369985",
+      "external_id": "3369985",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright Heilos 40x60x0.25mm V2 - Lämpölevy",
+      "price_cents": 774,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermalright-Heilos-40x60x025mm-V2-Laempoelevy/3351682",
+      "external_id": "3351682",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright Heilos 40x50x0.25mm V2 - Lämpölevy",
+      "price_cents": 774,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermalright-Heilos-40x50x025mm-V2-Laempoelevy/3351677",
+      "external_id": "3351677",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic MX-7 (2 g) - Lämpötahna",
+      "price_cents": 999,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-MX-7-2-g-Laempoetahna/3417391",
+      "external_id": "3417391",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic Freezer 36-S - CPU-ilmajäähdytin",
+      "price_cents": 2170,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-Freezer-36-S-CPU-ilmajaeaehdytin/3499861",
+      "external_id": "3499861",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-D15S kromi-musta. - CPU-ilmajäähdytin - Max 25 dBA",
+      "price_cents": 11992,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NH-D15S-kromi-musta-CPU-ilmajaeaehdytin-Max-25-dBA/2912680",
+      "external_id": "2912680",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic Liquid Freezer WS360-SP6 - CPU Vesijäähdytys",
+      "price_cents": 15892,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-Liquid-Freezer-WS360-SP6-CPU-Vesijaeaehdytys/3498205",
+      "external_id": "3498205",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DUTZO Kōri LGA1700 Bracket",
+      "price_cents": 1300,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/DUTZO-Kri-LGA1700-Bracket/3012644",
+      "external_id": "3012644",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li HydroShift II OLED Curved 360TL - CPU Vesijäähdytys - Max 33 dBA",
+      "price_cents": 35171,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Lian-Li-HydroShift-II-OLED-Curved-360TL-CPU-Vesijaeaehdytys-Max-33-dBA/3476455",
+      "external_id": "3476455",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-L9x65 - CPU-ilmajäähdytin - Max 23 dBA",
+      "price_cents": 6491,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NH-L9x65-CPU-ilmajaeaehdytin-Max-23-dBA/2510512",
+      "external_id": "2510512",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NA-FD1 - Fan duct kit for NH-L9 Sarja - Modaus",
+      "price_cents": 1590,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NA-FD1-Fan-duct-kit-for-NH-L9-Sarja-Modaus/3016310",
+      "external_id": "3016310",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic Freezer 36-S A-RGB - CPU-ilmajäähdytin",
+      "price_cents": 2578,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-Freezer-36-S-A-RGB-CPU-ilmajaeaehdytin/3498164",
+      "external_id": "3498164",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-L9i-17xx - CPU-ilmajäähdytin - Max 24 dBA",
+      "price_cents": 5337,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NH-L9i-17xx-CPU-ilmajaeaehdytin-Max-24-dBA/3016303",
+      "external_id": "3016303",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic Freezer 36-S - CPU-ilmajäähdytin",
+      "price_cents": 2358,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-Freezer-36-S-CPU-ilmajaeaehdytin/3499859",
+      "external_id": "3499859",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic Liquid Freezer III Pro 420 - CPU Vesijäähdytys",
+      "price_cents": 8882,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-Liquid-Freezer-III-Pro-420-CPU-Vesijaeaehdytys/3358416",
+      "external_id": "3358416",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright Assassin Spirit 120 V2 PLUS - CPU-ilmajäähdytin - Max 26 dBA",
+      "price_cents": 2990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermalright-Assassin-Spirit-120-V2-PLUS-CPU-ilmajaeaehdytin-Max-26-dBA/3204288",
+      "external_id": "3204288",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NT-H2 Korkean suorituskyvyn lämpötahna - 10g - Lämpötahna",
+      "price_cents": 2990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NT-H2-Korkean-suorituskyvyn-laempoetahna-10g-Laempoetahna/2717315",
+      "external_id": "2717315",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! Puhtaan rockin LP - CPU-ilmajäähdytin - Max 31 dBA",
+      "price_cents": 4830,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/be-quiet-Puhtaan-rockin-LP-CPU-ilmajaeaehdytin-Max-31-dBA/3128843",
+      "external_id": "3128843",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly CPU Contact Frame Intel 1700 LT - Modaus",
+      "price_cents": 1378,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-CPU-Contact-Frame-Intel-1700-LT-Modaus/3524557",
+      "external_id": "3524557",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li HydroShift II OLED Curved 360 FANLESS - CPU Vesijäähdytys",
+      "price_cents": 28657,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Lian-Li-HydroShift-II-OLED-Curved-360-FANLESS-CPU-Vesijaeaehdytys/3476460",
+      "external_id": "3476460",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic MX-7 (4 g) - Lämpötahna",
+      "price_cents": 1099,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-MX-7-4-g-Laempoetahna/3417410",
+      "external_id": "3417410",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 9,
+  "site_total_products": 1005,
+  "run_id": "0caf047edbff4c41b2a3ea57b520bb94",
+  "item_count": 24
+}

@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "motherboard",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00H/komponentit--emolevyt?page=5",
+  "fetched_at": "2026-12-09T07:24:30+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/5a3e96ae8c65a6bbc0d96cfd79f998eea4aa736d422eba6ced47c157edfbed07.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Asus ASUS TUF GAMING B850M-PLUS II, mATX-emolevy",
+      "price_cents": 24890,
+      "url": "https://www.jimms.fi/fi/Product/Show/213538/tuf-gaming-b850m-plus-ii/asus-asus-tuf-gaming-b850m-plus-ii-matx-emolevy",
+      "external_id": "213538",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "TUF-GAMING-B850M-PLUS-II",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte X870I AORUS PRO ICE, Mini-ITX -emolevy",
+      "price_cents": 34990,
+      "url": "https://www.jimms.fi/fi/Product/Show/207869/x870i-aorus-pro-ice/gigabyte-x870i-aorus-pro-ice-mini-itx-emolevy",
+      "external_id": "207869",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "X870I-AORUS-PRO-ICE",
+      "identity": null
+    },
+    {
+      "name": "Asus Pro WS WRX90E-SAGE SE, EEB-emolevy",
+      "price_cents": 174090,
+      "url": "https://www.jimms.fi/fi/Product/Show/199092/pro-ws-wrx90e-sage-se/asus-pro-ws-wrx90e-sage-se-eeb-emolevy",
+      "external_id": "199092",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PRO-WS-WRX90E-SAGE-SE",
+      "identity": null
+    },
+    {
+      "name": "MSI MPG X870E CARBON WIFI, ATX-emolevy",
+      "price_cents": 53490,
+      "url": "https://www.jimms.fi/fi/Product/Show/205775/mpg-x870e-carbon-wifi/msi-mpg-x870e-carbon-wifi-atx-emolevy",
+      "external_id": "205775",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MPG-X870E-CARBON-WIFI",
+      "identity": null
+    },
+    {
+      "name": "Asus PRIME Z890-P WIFI, ATX-emolevy",
+      "price_cents": 23990,
+      "url": "https://www.jimms.fi/fi/Product/Show/206977/prime-z890-p-wifi/asus-prime-z890-p-wifi-atx-emolevy",
+      "external_id": "206977",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PRIME-Z890-P-WIFI",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte X870M AORUS ELITE WIFI7 ICE, mATX-emolevy",
+      "price_cents": 28990,
+      "url": "https://www.jimms.fi/fi/Product/Show/214594/x870m-a-elite-wf7-ice/gigabyte-x870m-aorus-elite-wifi7-ice-matx-emolevy",
+      "external_id": "214594",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "X870M-A-ELITE-WF7-ICE",
+      "identity": null
+    },
+    {
+      "name": "Asus TUF GAMING B850I WIFI NEO, Mini-ITX -emolevy",
+      "price_cents": 24990,
+      "url": "https://www.jimms.fi/fi/Product/Show/216525/tuf-gaming-b850i-wifi-neo/asus-tuf-gaming-b850i-wifi-neo-mini-itx-emolevy",
+      "external_id": "216525",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "TUF-GAMING-B850I-WIFI-NEO",
+      "identity": null
+    },
+    {
+      "name": "Asus ROG STRIX B850-I GAMING WIFI, Mini-ITX -emolevy",
+      "price_cents": 33190,
+      "url": "https://www.jimms.fi/fi/Product/Show/208581/rog-strix-b850-i-gaming-wifi/asus-rog-strix-b850-i-gaming-wifi-mini-itx-emolevy",
+      "external_id": "208581",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ROG-STRIX-B850-I-GAMING-WIFI",
+      "identity": null
+    },
+    {
+      "name": "Asus PRIME B860M-K, mATX-emolevy",
+      "price_cents": 12490,
+      "url": "https://www.jimms.fi/fi/Product/Show/209061/prime-b860m-k/asus-prime-b860m-k-matx-emolevy",
+      "external_id": "209061",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PRIME-B860M-K",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte B850 Eagle WiFi6E + 9800X3D + 32GB DDR5 6000MHz -tuotepaketti",
+      "price_cents": 111900,
+      "url": "https://www.jimms.fi/fi/Product/Show/220533/b850-eagle-wifi-9800x3d-32gb-v/gigabyte-b850-eagle-wifi6e-9800x3d-32gb-ddr5-6000mhz-tuotepaketti",
+      "external_id": "220533",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "B850-EAGLE-WIFI-9800X3D-32GB-V",
+      "identity": null
+    },
+    {
+      "name": "MSI B550M PRO-VDH WIFI, mATX-emolevy",
+      "price_cents": 13290,
+      "url": "https://www.jimms.fi/fi/Product/Show/163079/b550m-pro-vdh-wifi/msi-b550m-pro-vdh-wifi-matx-emolevy",
+      "external_id": "163079",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "B550M-PRO-VDH-WIFI",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte B850M FORCE, mATX-emolevy",
+      "price_cents": 15490,
+      "url": "https://www.jimms.fi/fi/Product/Show/213064/b850m-force/gigabyte-b850m-force-matx-emolevy",
+      "external_id": "213064",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "B850M-FORCE",
+      "identity": null
+    },
+    {
+      "name": "Asus TUF GAMING B550-PLUS + 5800X3D + 32GB DDR4 -tuotepaketti",
+      "price_cents": 72900,
+      "url": "https://www.jimms.fi/fi/Product/Show/219774/tuf-b550plus-5800x3d-32gb/asus-tuf-gaming-b550-plus-5800x3d-32gb-ddr4-tuotepaketti",
+      "external_id": "219774",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "TUF-B550PLUS-5800X3D-32GB",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte Z890 GAMING X WIFI7, ATX-emolevy",
+      "price_cents": 28090,
+      "url": "https://www.jimms.fi/fi/Product/Show/206995/z890-gaming-x-wifi7/gigabyte-z890-gaming-x-wifi7-atx-emolevy",
+      "external_id": "206995",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "Z890-GAMING-X-WIFI7",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte B860M GAMING X WIFI6E, mATX-emolevy",
+      "price_cents": 16990,
+      "url": "https://www.jimms.fi/fi/Product/Show/208334/b860m-gaming-x-wifi6e/gigabyte-b860m-gaming-x-wifi6e-matx-emolevy",
+      "external_id": "208334",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "B860M-GAMING-X-WIFI6E",
+      "identity": null
+    },
+    {
+      "name": "ASRock B550M-HDV, mATX-emolevy",
+      "price_cents": 8090,
+      "url": "https://www.jimms.fi/fi/Product/Show/162826/b550m-hdv/asrock-b550m-hdv-matx-emolevy",
+      "external_id": "162826",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "B550M-HDV",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte B850 AORUS ELITE WIFI7, ATX-emolevy",
+      "price_cents": 22290,
+      "url": "https://www.jimms.fi/fi/Product/Show/208316/b850-a-elite-wf7/gigabyte-b850-aorus-elite-wifi7-atx-emolevy",
+      "external_id": "208316",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "B850-A-ELITE-WF7",
+      "identity": null
+    },
+    {
+      "name": "Asus TUF GAMING A520M-PLUS WIFI, mATX-emolevy",
+      "price_cents": 13590,
+      "url": "https://www.jimms.fi/fi/Product/Show/174864/tuf-gaming-a520m-plus-wifi/asus-tuf-gaming-a520m-plus-wifi-matx-emolevy",
+      "external_id": "174864",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "TUF-GAMING-A520M-PLUS-WIFI",
+      "identity": null
+    },
+    {
+      "name": "ASRock B850M Steel Legend WiFi, mATX-emolevy",
+      "price_cents": 19590,
+      "url": "https://www.jimms.fi/fi/Product/Show/208337/b850m-steel-legend-wifi/asrock-b850m-steel-legend-wifi-matx-emolevy",
+      "external_id": "208337",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "B850M-STEEL-LEGEND-WIFI",
+      "identity": null
+    },
+    {
+      "name": "ASRock A520M-HDV, mATX-emolevy",
+      "price_cents": 6190,
+      "url": "https://www.jimms.fi/fi/Product/Show/164575/a520m-hdv/asrock-a520m-hdv-matx-emolevy",
+      "external_id": "164575",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "A520M-HDV",
+      "identity": null
+    },
+    {
+      "name": "ASRock B650 Pro RS, ATX-emolevy",
+      "price_cents": 17490,
+      "url": "https://www.jimms.fi/fi/Product/Show/185953/b650-pro-rs/asrock-b650-pro-rs-atx-emolevy",
+      "external_id": "185953",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "B650-PRO-RS",
+      "identity": null
+    },
+    {
+      "name": "Asus ROG MAXIMUS Z890 HERO, ATX-emolevy",
+      "price_cents": 83090,
+      "url": "https://www.jimms.fi/fi/Product/Show/206970/rog-maximus-z890-hero/asus-rog-maximus-z890-hero-atx-emolevy",
+      "external_id": "206970",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ROG-MAXIMUS-Z890-HERO",
+      "identity": null
+    },
+    {
+      "name": "Asus ROG CROSSHAIR X870E HERO, ATX-emolevy",
+      "price_cents": 80590,
+      "url": "https://www.jimms.fi/fi/Product/Show/205882/rog-crosshair-x870e-hero/asus-rog-crosshair-x870e-hero-atx-emolevy",
+      "external_id": "205882",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ROG-CROSSHAIR-X870E-HERO",
+      "identity": null
+    },
+    {
+      "name": "ASRock B850 Pro-A, ATX-emolevy",
+      "price_cents": 16490,
+      "url": "https://www.jimms.fi/fi/Product/Show/208310/b850-pro-a/asrock-b850-pro-a-atx-emolevy",
+      "external_id": "208310",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "B850-PRO-A",
+      "identity": null
+    }
+  ],
+  "page": 5,
+  "site_total_products": null,
+  "run_id": "6c5b960109e141e9bca0dd8462292c58",
+  "item_count": 24
+}

@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Kotelot?pn=20",
+  "fetched_at": "2026-12-09T07:29:44+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/2ff5e921b4277b69a53b9892c7e64d057e2b971b912cf4e71890e963c20b2f38.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "ASUS TUF Gaming GT302 - Kotelot - Miditower - Musta",
+      "price_cents": 13630,
+      "url": "https://www.proshop.fi/Kotelot/ASUS-TUF-Gaming-GT302-Kotelot-Miditower-Musta/3244024",
+      "external_id": "3244024",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HYTE Y70 White - Kotelot - Miditower - Valkoinen",
+      "price_cents": 24800,
+      "url": "https://www.proshop.fi/Kotelot/HYTE-Y70-White-Kotelot-Miditower-Valkoinen/3247701",
+      "external_id": "3247701",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec Elox Sarja - Kotelot - Tower - Musta",
+      "price_cents": 6587,
+      "url": "https://www.proshop.fi/Kotelot/Chieftec-Elox-Sarja-Kotelot-Tower-Musta/2717553",
+      "external_id": "2717553",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ENDORFY Ventum 200 Solid - PC case - ATX - Kotelot - Tower - Musta",
+      "price_cents": 4778,
+      "url": "https://www.proshop.fi/Kotelot/ENDORFY-Ventum-200-Solid-PC-case-ATX-Kotelot-Tower-Musta/3185296",
+      "external_id": "3185296",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! Dark Base 701 - Kotelot - Kiosk - Valkoinen",
+      "price_cents": 17869,
+      "url": "https://www.proshop.fi/Kotelot/be-quiet-Dark-Base-701-Kotelot-Kiosk-Valkoinen/3244198",
+      "external_id": "3244198",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake The Tower 250 - Kotelot - Tower - Musta",
+      "price_cents": 11532,
+      "url": "https://www.proshop.fi/Kotelot/Thermaltake-The-Tower-250-Kotelot-Tower-Musta/3384631",
+      "external_id": "3384631",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! Shadow Base 800 - Black - Kotelot - Miditower - Musta",
+      "price_cents": 15697,
+      "url": "https://www.proshop.fi/Kotelot/be-quiet-Shadow-Base-800-Black-Kotelot-Miditower-Musta/3205314",
+      "external_id": "3205314",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Darkflash DS900 AIR computer case (black) + 6 ARGB - Kotelot - Miditower - Musta",
+      "price_cents": 6730,
+      "url": "https://www.proshop.fi/Kotelot/Darkflash-DS900-AIR-computer-case-black-6-ARGB-Kotelot-Miditower-Musta/3295599",
+      "external_id": "3295599",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "REDRAGON GC-570 PAGOS 1 - Kotelot",
+      "price_cents": 7483,
+      "url": "https://www.proshop.fi/Kotelot/REDRAGON-GC-570-PAGOS-1-Kotelot/3398807",
+      "external_id": "3398807",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS PRIME AP304 TG ARGB BLACK - Kotelot - Miditower - Musta",
+      "price_cents": 19180,
+      "url": "https://www.proshop.fi/Kotelot/ASUS-PRIME-AP304-TG-ARGB-BLACK-Kotelot-Miditower-Musta/3482322",
+      "external_id": "3482322",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AeroCool Hive FRGB - Tempered Glass Edition - MDT - ATX - Kotelot - Miditower - Musta",
+      "price_cents": 6096,
+      "url": "https://www.proshop.fi/Kotelot/AeroCool-Hive-FRGB-Tempered-Glass-Edition-MDT-ATX-Kotelot-Miditower-Musta/2890201",
+      "external_id": "2890201",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Darkflash B351 computer case - Kotelot - Musta",
+      "price_cents": 4219,
+      "url": "https://www.proshop.fi/Kotelot/Darkflash-B351-computer-case-Kotelot-Musta/3307361",
+      "external_id": "3307361",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Jonsbo D400 - Kotelot - Miditower - Musta",
+      "price_cents": 10462,
+      "url": "https://www.proshop.fi/Kotelot/Jonsbo-D400-Kotelot-Miditower-Musta/3407423",
+      "external_id": "3407423",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS A32 PLUS V2 TG ARGB - Kotelot - Miditower - Musta",
+      "price_cents": 13990,
+      "url": "https://www.proshop.fi/Kotelot/ASUS-A32-PLUS-V2-TG-ARGB-Kotelot-Miditower-Musta/3519583",
+      "external_id": "3519583",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Montech King 15 Pro White - Kotelot - Minitower - Valkoinen",
+      "price_cents": 12425,
+      "url": "https://www.proshop.fi/Kotelot/Montech-King-15-Pro-White-Kotelot-Minitower-Valkoinen/3410690",
+      "external_id": "3410690",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li Lancool 217 INF - Kotelot - Miditower - Valkoinen",
+      "price_cents": 12757,
+      "url": "https://www.proshop.fi/Kotelot/Lian-Li-Lancool-217-INF-Kotelot-Miditower-Valkoinen/3421737",
+      "external_id": "3421737",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Antec CX600M Wood ARGB - mid tower - ATX - Kotelot - Minitower - Musta",
+      "price_cents": 9190,
+      "url": "https://www.proshop.fi/Kotelot/Antec-CX600M-Wood-ARGB-mid-tower-ATX-Kotelot-Minitower-Musta/3523245",
+      "external_id": "3523245",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool CH370 - Kotelot - Miditower - Musta",
+      "price_cents": 6396,
+      "url": "https://www.proshop.fi/Kotelot/DeepCool-CH370-Kotelot-Miditower-Musta/3196612",
+      "external_id": "3196612",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS TUF GAMING GT502 PLUS - Kotelot - Miditower - Musta",
+      "price_cents": 16281,
+      "url": "https://www.proshop.fi/Kotelot/ASUS-TUF-GAMING-GT502-PLUS-Kotelot-Miditower-Musta/3244009",
+      "external_id": "3244009",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Carbide Series 175R RGB - Kotelot - Tower - Musta",
+      "price_cents": 7295,
+      "url": "https://www.proshop.fi/Kotelot/Corsair-Carbide-Series-175R-RGB-Kotelot-Tower-Musta/3537684",
+      "external_id": "3537684",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Darkflash FT418 computer case + 6 aRGB fans (white) - Kotelot - Minitower - Valkoinen",
+      "price_cents": 7596,
+      "url": "https://www.proshop.fi/Kotelot/Darkflash-FT418-computer-case-6-aRGB-fans-white-Kotelot-Minitower-Valkoinen/3321681",
+      "external_id": "3321681",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech H-606 - Kotelot - Tower - Musta",
+      "price_cents": 4953,
+      "url": "https://www.proshop.fi/Kotelot/Inter-Tech-H-606-Kotelot-Tower-Musta/2730073",
+      "external_id": "2730073",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Jonsbo T7 - Kotelot - Minitower - hopea",
+      "price_cents": 23711,
+      "url": "https://www.proshop.fi/Kotelot/Jonsbo-T7-Kotelot-Minitower-hopea/3407437",
+      "external_id": "3407437",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Jonsbo D31 STD - Kotelot",
+      "price_cents": 6490,
+      "url": "https://www.proshop.fi/Kotelot/Jonsbo-D31-STD-Kotelot/3480866",
+      "external_id": "3480866",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 20,
+  "site_total_products": 1214,
+  "run_id": "af648a98efe5434a9df7189176c2407b",
+  "item_count": 24
+}

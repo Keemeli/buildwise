@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "cooler",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/214463/x30-bkwnyxox-g/sama-x30-prosessorijaahdytin-musta",
+  "fetched_at": "2026-12-15T19:56:19+00:00",
+  "raw_html": "raw/html/jimms/2026-12-15/8b7982c932858b9a9d3cbe47b9d717071d61cebe0991809c8adab12fe2ea3f14.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "SAMA X30 -prosessorijäähdytin, musta",
+      "price_cents": 1390,
+      "url": "https://www.jimms.fi/fi/Product/Show/214463/x30-bkwnyxox-g/sama-x30-prosessorijaahdytin-musta",
+      "external_id": "214463",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "X30-BKWNYXOX-G",
+      "identity": {
+        "gtin": "06930788486915",
+        "manufacturer_part_number": "X30-BKWNYXOX-G",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "6930788486915",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "06930788486915",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "X30-BKWNYXOX-G",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "X30-BKWNYXOX-G",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "6dc06e69fb384504b58a8e0430d9dcb6",
+  "item_count": 1
+}

@@ -174,3 +174,4 @@ data/raw/html/
 
 # Operational specification command lock
 /data/normalised/specs.lock
+.DS_Store

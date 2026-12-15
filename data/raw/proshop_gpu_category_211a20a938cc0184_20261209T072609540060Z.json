@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "gpu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Naeytoenohjaimet?pn=6",
+  "fetched_at": "2026-12-09T07:26:09+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/211a20a938cc0184d5eb8090aff7ef8f58d449ec67adb0e498949ce109f60bd3.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "ASUS GeForce RTX 5060 DUAL OC - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 63990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5060-DUAL-OC-8GB-GDDR7-RAM-Naeytoenohjaimet/3365407",
+      "external_id": "3365407",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo RTX A1000 - 8GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 49267,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Lenovo-RTX-A1000-8GB-GDDR6-RAM-Naeytoenohjaimet/3316930",
+      "external_id": "3316930",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY RTX PRO 6000 Blackwell Workstation (Small Box) - 96GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 1829000,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-RTX-PRO-6000-Blackwell-Workstation-Small-Box-96GB-GDDR7-RAM-Naeytoenohjaimet/3358572",
+      "external_id": "3358572",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NVIDIA RTX PRO 5500 Blackwell Workstation Edition - 84GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 1549900,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/NVIDIA-RTX-PRO-5500-Blackwell-Workstation-Edition-84GB-GDDR7-RAM-Naeytoenohjaimet/3517227",
+      "external_id": "3517227",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY RTX A400 Small Box - 4GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 25951,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-RTX-A400-Small-Box-4GB-GDDR6-RAM-Naeytoenohjaimet/3271212",
+      "external_id": "3271212",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "XFX Radeon RX 9060 XT GAMING - 16GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 85265,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/XFX-Radeon-RX-9060-XT-GAMING-16GB-GDDR6-RAM-Naeytoenohjaimet/3383865",
+      "external_id": "3383865",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS Radeon RX 7600 DUAL EVO OC - 8GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 51157,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-Radeon-RX-7600-DUAL-EVO-OC-8GB-GDDR6-RAM-Naeytoenohjaimet/3310965",
+      "external_id": "3310965",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5080 ROG Astral White OC - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 247990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5080-ROG-Astral-White-OC-16GB-GDDR7-RAM-Naeytoenohjaimet/3377392",
+      "external_id": "3377392",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY RTX PRO 5500 Blackwell Workstation (Retail) - 84GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 15699900,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-RTX-PRO-5500-Blackwell-Workstation-Retail-84GB-GDDR7-RAM-Naeytoenohjaimet/3512652",
+      "external_id": "3512652",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE GeForce RTX 5070 Ti WindForce 3 OC V2 - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 159990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-GeForce-RTX-5070-Ti-WindForce-3-OC-V2-16GB-GDDR7-RAM-Naeytoenohjaimet/3443927",
+      "external_id": "3443927",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY RTX 2000 Ada Small Box - 16GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 115053,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-RTX-2000-Ada-Small-Box-16GB-GDDR6-RAM-Naeytoenohjaimet/3252613",
+      "external_id": "3252613",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NVIDIA RTX PRO 4500 Blackwell Retail - 32GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 524061,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/NVIDIA-RTX-PRO-4500-Blackwell-Retail-32GB-GDDR7-RAM-Naeytoenohjaimet/3358874",
+      "external_id": "3358874",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ZOTAC GeForce RTX 5080 AMP Extreme Infinity - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 221522,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ZOTAC-GeForce-RTX-5080-AMP-Extreme-Infinity-16GB-GDDR7-RAM-Naeytoenohjaimet/3331162",
+      "external_id": "3331162",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY RTX A1000 Small Box - 8GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 58431,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-RTX-A1000-Small-Box-8GB-GDDR6-RAM-Naeytoenohjaimet/3267531",
+      "external_id": "3267531",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ZOTAC GeForce RTX 5080 Solid OC White - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 200459,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ZOTAC-GeForce-RTX-5080-Solid-OC-White-16GB-GDDR7-RAM-Naeytoenohjaimet/3348031",
+      "external_id": "3348031",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASRock Arc A310 Low Profile - 4GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 23288,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASRock-Arc-A310-Low-Profile-4GB-GDDR6-RAM-Naeytoenohjaimet/3210067",
+      "external_id": "3210067",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NVIDIA RTX PRO 6000 Blackwell Workstation (Bulk) - 96GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 1829000,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/NVIDIA-RTX-PRO-6000-Blackwell-Workstation-Bulk-96GB-GDDR7-RAM-Naeytoenohjaimet/3358883",
+      "external_id": "3358883",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5060 Ti Twin X2 - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 69990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5060-Ti-Twin-X2-8GB-GDDR7-RAM-Naeytoenohjaimet/3359743",
+      "external_id": "3359743",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5090 TUF - 32GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 899990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5090-TUF-32GB-GDDR7-RAM-Naeytoenohjaimet/3331066",
+      "external_id": "3331066",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5080 Noctua OC - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 244990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5080-Noctua-OC-16GB-GDDR7-RAM-Naeytoenohjaimet/3399017",
+      "external_id": "3399017",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5060 Ti DUAL OC White - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 101990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5060-Ti-DUAL-OC-White-16GB-GDDR7-RAM-Naeytoenohjaimet/3399007",
+      "external_id": "3399007",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ZOTAC GeForce RTX 5080 Solid Core OC - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 231763,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ZOTAC-GeForce-RTX-5080-Solid-Core-OC-16GB-GDDR7-RAM-Naeytoenohjaimet/3341471",
+      "external_id": "3341471",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NVIDIA RTX PRO 4000 Blackwell Bulk - 24GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 343291,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/NVIDIA-RTX-PRO-4000-Blackwell-Bulk-24GB-GDDR7-RAM-Naeytoenohjaimet/3358862",
+      "external_id": "3358862",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS Radeon AI Pro R9700 Turbo - 32GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 279990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-Radeon-AI-Pro-R9700-Turbo-32GB-GDDR6-RAM-Naeytoenohjaimet/3399018",
+      "external_id": "3399018",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE GeForce RTX 5070 Ti AORUS INFINITY - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 184990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-GeForce-RTX-5070-Ti-AORUS-INFINITY-16GB-GDDR7-RAM-Naeytoenohjaimet/3488628",
+      "external_id": "3488628",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 6,
+  "site_total_products": 482,
+  "run_id": "8416a6d849d04aa8900c08b47c7b071c",
+  "item_count": 25
+}

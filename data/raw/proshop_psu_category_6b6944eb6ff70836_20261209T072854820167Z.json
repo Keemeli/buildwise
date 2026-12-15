@@ -1,0 +1,223 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Virtalaehde?pn=5",
+  "fetched_at": "2026-12-09T07:28:54+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/6b6944eb6ff7083687c549302ed6f706cfce10478f90fb482d98b15914757ede.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Corsair RMe Series RM750e (2025) Virtalähde - 750 Watt - 120 mm - 80 Plus Kulta sertifioitu",
+      "price_cents": 12080,
+      "url": "https://www.proshop.fi/Virtalaehde/Corsair-RMe-Series-RM750e-2025-Virtalaehde-750-Watt-120-mm-80-Plus-Kulta-sertifioitu/3385112",
+      "external_id": "3385112",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! PURE POWER 12 550W Virtalähde - 550 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 8574,
+      "url": "https://www.proshop.fi/Virtalaehde/be-quiet-PURE-POWER-12-550W-Virtalaehde-550-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3317046",
+      "external_id": "3317046",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "FSP Hydro Ti PRO ATX 3.0 - HTI-1000M Virtalähde - 1000 Watt - 135 mm - 80 Plus Titaani sertifioitu",
+      "price_cents": 23265,
+      "url": "https://www.proshop.fi/Virtalaehde/FSP-Hydro-Ti-PRO-ATX-30-HTI-1000M-Virtalaehde-1000-Watt-135-mm-80-Plus-Titaani-sertifioitu/3172254",
+      "external_id": "3172254",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair RMe Series RM650e (2025) Virtalähde - 650 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 9591,
+      "url": "https://www.proshop.fi/Virtalaehde/Corsair-RMe-Series-RM650e-2025-Virtalaehde-650-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3324406",
+      "external_id": "3324406",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Ion 3 Gold 1000W Virtalähde - 1000 Watt - 140 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 17490,
+      "url": "https://www.proshop.fi/Virtalaehde/Fractal-Design-Ion-3-Gold-1000W-Virtalaehde-1000-Watt-140-mm-ATX-31-80-Plus-Kulta-sertifioitu/3403686",
+      "external_id": "3403686",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MicroConnect - PoE splitter Virtalähde - 80 Plus",
+      "price_cents": 3461,
+      "url": "https://www.proshop.fi/Virtalaehde/MicroConnect-PoE-splitter-Virtalaehde-80-Plus/3517026",
+      "external_id": "3517026",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! PURE POWER 12 850W Virtalähde - 850 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 12654,
+      "url": "https://www.proshop.fi/Virtalaehde/be-quiet-PURE-POWER-12-850W-Virtalaehde-850-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3317054",
+      "external_id": "3317054",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li SX850P (White) Virtalähde - 850 Watt - 120 mm - ATX 3.1 - 80 Plus Platina sertifioitu",
+      "price_cents": 11899,
+      "url": "https://www.proshop.fi/Virtalaehde/Lian-Li-SX850P-White-Virtalaehde-850-Watt-120-mm-ATX-31-80-Plus-Platina-sertifioitu/3425019",
+      "external_id": "3425019",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool PF700X Virtalähde - 700 Watt - 120 mm - 80 Plus Pronssi sertifioitu",
+      "price_cents": 5671,
+      "url": "https://www.proshop.fi/Virtalaehde/DeepCool-PF700X-Virtalaehde-700-Watt-120-mm-80-Plus-Pronssi-sertifioitu/3408211",
+      "external_id": "3408211",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT C-Series C1200 (2024) White Virtalähde - 1200 Watt - 135 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 20326,
+      "url": "https://www.proshop.fi/Virtalaehde/NZXT-C-Series-C1200-2024-White-Virtalaehde-1200-Watt-135-mm-ATX-31-80-Plus-Kulta-sertifioitu/3292308",
+      "external_id": "3292308",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec Polaris Series 750W Virtalähde - 750 Watt - 120 mm - ATX 2.4 - 80 Plus Kulta sertifioitu",
+      "price_cents": 7806,
+      "url": "https://www.proshop.fi/Virtalaehde/Chieftec-Polaris-Series-750W-Virtalaehde-750-Watt-120-mm-ATX-24-80-Plus-Kulta-sertifioitu/2812365",
+      "external_id": "2812365",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG Strix 1200W Platinum Virtalähde - 1200 Watt - 135 mm - ATX 3.1 - 80 Plus Platina sertifioitu",
+      "price_cents": 20108,
+      "url": "https://www.proshop.fi/Virtalaehde/ASUS-ROG-Strix-1200W-Platinum-Virtalaehde-1200-Watt-135-mm-ATX-31-80-Plus-Platina-sertifioitu/3317011",
+      "external_id": "3317011",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech Argus FA-250 Virtalähde - 250 Watt - 40 mm - 80 Plus",
+      "price_cents": 4892,
+      "url": "https://www.proshop.fi/Virtalaehde/Inter-Tech-Argus-FA-250-Virtalaehde-250-Watt-40-mm-80-Plus/2744112",
+      "external_id": "2744112",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASRock PRO 650G Virtalähde - 650 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 6733,
+      "url": "https://www.proshop.fi/Virtalaehde/ASRock-PRO-650G-Virtalaehde-650-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3522200",
+      "external_id": "3522200",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG STRIX Platinum (ROG Equalizer) / musta - Virtalähde - 850 Watt - ATX 3.1 - 80 Plus Platina sertifioitu",
+      "price_cents": 22980,
+      "url": "https://www.proshop.fi/Virtalaehde/ASUS-ROG-STRIX-Platinum-ROG-Equalizer-musta-Virtalaehde-850-Watt-ATX-31-80-Plus-Platina-sertifioitu/3482320",
+      "external_id": "3482320",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake TR2 S 500W Virtalähde - 500 Watt - 120 mm - 80 Plus Valkoinen sertifioitu",
+      "price_cents": 4487,
+      "url": "https://www.proshop.fi/Virtalaehde/Thermaltake-TR2-S-500W-Virtalaehde-500-Watt-120-mm-80-Plus-Valkoinen-sertifioitu/2530200",
+      "external_id": "2530200",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo AC-sovitin 65W 20V 3.25A Virtalähde - 65 Watt - 80 Plus",
+      "price_cents": 3378,
+      "url": "https://www.proshop.fi/Virtalaehde/Lenovo-AC-sovitin-65W-20V-325A-Virtalaehde-65-Watt-80-Plus/2750469",
+      "external_id": "2750469",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Jackery SolarSaga - solar panel - mini - 40 watt Virtalähde - 40 Watt - 80 Plus",
+      "price_cents": 11399,
+      "url": "https://www.proshop.fi/Virtalaehde/Jackery-SolarSaga-solar-panel-mini-40-watt-Virtalaehde-40-Watt-80-Plus/3502086",
+      "external_id": "3502086",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair RM1000e (3rd gen) Virtalähde - 1000 Watt - 120 mm - ATX 3.1 - 80 Plus Platina sertifioitu",
+      "price_cents": 18978,
+      "url": "https://www.proshop.fi/Virtalaehde/Corsair-RM1000e-3rd-gen-Virtalaehde-1000-Watt-120-mm-ATX-31-80-Plus-Platina-sertifioitu/3519652",
+      "external_id": "3519652",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair RM1000x Shift Virtalähde - 1000 Watt - 140 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 20775,
+      "url": "https://www.proshop.fi/Virtalaehde/Corsair-RM1000x-Shift-Virtalaehde-1000-Watt-140-mm-ATX-31-80-Plus-Kulta-sertifioitu/3401881",
+      "external_id": "3401881",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Cooler Master MWE White V2 500 Virtalähde - 500 Watt - 120 mm - ATX 2.52 - 80 Plus Valkoinen sertifioitu",
+      "price_cents": 5471,
+      "url": "https://www.proshop.fi/Virtalaehde/Cooler-Master-MWE-White-V2-500-Virtalaehde-500-Watt-120-mm-ATX-252-80-Plus-Valkoinen-sertifioitu/2803782",
+      "external_id": "2803782",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASRock CL-650G Virtalähde - 650 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 6391,
+      "url": "https://www.proshop.fi/Virtalaehde/ASRock-CL-650G-Virtalaehde-650-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3332122",
+      "external_id": "3332122",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair CX550 (2026) Virtalähde - 550 Watt - 120 mm - ATX 3.1 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 5990,
+      "url": "https://www.proshop.fi/Virtalaehde/Corsair-CX550-2026-Virtalaehde-550-Watt-120-mm-ATX-31-80-Plus-Pronssi-sertifioitu/3509940",
+      "external_id": "3509940",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 5,
+  "site_total_products": 1272,
+  "run_id": "0f04914d4b164b7ebb85a48a0b7048c4",
+  "item_count": 23
+}

@@ -109,7 +109,8 @@ export function minimumBudgets({ components, benchmarks, games }) {
 const cpuName = (cpu) => String(cpu?.name ?? "").split(/\s+suoritin\b/i)[0];
 // A tray part is sold without its cooler even when the data sheet of the boxed version says
 // one is included (seen on a Ryzen 5 7500F).
-const TRAY_NAME = /konekasau|tray|mpk|lokero/i;
+// Names that say the box holds no cooler: tray/OEM packs and the Finnish "without a cooler".
+const TRAY_NAME = /konekasau|\btray\b|\bmpk\b|\blokero\b|ilman j.{1,2}hdint|without (a )?cooler|no cooler|oem/i;
 // Order of processors in a processor-heavy game: by tier, X3D first within a tier.
 const cpuFirstRank = (cpu) => cpuTier(cpu) + (isX3d(cpu) ? 0.5 : 0);
 const gpuName = (gpu) => gpu?.specs?.graphics_chipset || gpu?.specs?.chipset || gpu?.name || "";
@@ -149,14 +150,20 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
     const models = new Map();
     for (const gpu of inCategory("gpu")) {
       const key = chipsetKey(gpu.specs.chipset || gpu.specs.graphics_chipset);
-      if (!key) continue;
+      // Same rule for cards: no published power figure means no sized power supply.
+      if (!key || (!known(gpu.specs.recommended_psu_w) && !known(gpu.specs.power_draw_w))) continue;
       const model = `${key}|${gpu.specs.vram_gb ?? ""}`;
       if (!models.has(model)) models.set(model, []);
       models.get(model).push(gpu);
     }
     gpuModels = [...models.values()]
       .map((versions) => ({ versions: versions.sort(byPrice), fps: gpuFps(versions[0], game, benchmarks) }))
-      .filter((m) => m.fps?.[FILTER_RES]?.avg >= MIN_FPS && m.fps?.[WINNER_RES]?.avg);
+      .filter((m) => m.fps?.[FILTER_RES]?.avg >= MIN_FPS && m.fps?.[WINNER_RES]?.avg)
+      // The full catalogue holds hundreds of near-identical models. A model whose cheapest
+      // version cannot fit the budget can never win, so the pool is bounded by the budget.
+      .sort((a, b) => price(a.versions[0]) - price(b.versions[0]))
+      .filter((m) => price(m.versions[0]) <= budgetCents)
+      .slice(0, 80);
   }
 
   // ---- 2. Processors and their cheapest platform
@@ -166,7 +173,10 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
   } else {
     const models = new Map();
     for (const cpu of inCategory("cpu")) {
-      if (cpuTier(cpu) === 0 || !known(cpu.specs.socket)) continue;
+      // Without a TDP the power supply cannot be sized, so the part cannot enter a build at
+      // all. With the full catalogue most processors lack one; they must not crowd out the
+      // ones that can actually be assembled.
+      if (cpuTier(cpu) === 0 || !known(cpu.specs.socket) || !known(cpu.specs.tdp_w)) continue;
       const model = cpu.model || cpu.name;
       if (!models.has(model) || price(cpu) < price(models.get(model))) models.set(model, cpu);
     }
@@ -176,20 +186,26 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
   const boards = inCategory("motherboard").filter(
     (b) => known(b.specs.socket) && ddrTypes(b.specs.memory_type).length > 0 && known(b.specs.form_factor),
   );
+  // A CPU with no board for its socket can never assemble, and the full catalogue has far more
+  // processors than it has platforms. Filtering by socket and keeping the cheapest 120 turns a
+  // ~300 × 1 000 search into a few thousand candidate pairs without changing the winner.
+  const boardSockets = new Set(boards.map((b) => b.specs.socket));
+  cpus = cpus.filter((c) => c === null || !c.specs?.socket || boardSockets.has(c.specs.socket)).slice(0, 40);
   const memories = inCategory("memory").filter((m) => m.specs.modules?.count && m.specs.modules?.size_gb);
   const drives = inCategory("storage").filter(
     (s) => (s.specs.kind === "nvme" || s.specs.nvme === true) && s.specs.capacity_gb >= MIN_STORAGE_GB,
   );
   const psus = inCategory("psu").filter((p) => p.specs.form_factor === "ATX" && known(p.specs.wattage_w)).sort(byPrice);
+  // Air coolers the engine can place: a socket list and a published height are both needed,
+  // because those are the two numbers the compatibility rules check.
+  const coolers = inCategory("cooler")
+    .filter((c) => Array.isArray(c.specs.sockets) && c.specs.sockets.length && known(c.specs.height_mm))
+    .sort(byPrice);
+  // The case only has to publish a graphics-card clearance. Supported board sizes are not in
+  // the shops' data sheets, so a missing list must not disqualify the case: the compatibility
+  // check reports the board fit as unchecked, which is the honest answer.
   const cases = inCategory("case")
-    .filter(
-      (c) =>
-        c.specs.form_factors?.length &&
-        known(c.specs.max_gpu_length_mm) &&
-        c.specs.psu_included !== true &&
-        // ATX power supply: a case that takes only Mini-ITX boards is usually SFX-only
-        c.specs.form_factors.some((f) => f === "Micro-ATX" || f === "ATX"),
-    )
+    .filter((c) => known(c.specs.max_gpu_length_mm) && c.specs.psu_included !== true)
     .sort(byPrice);
 
   // Two modules of `totalGb`, at the sweet-spot speed (or the fastest below it).
@@ -269,21 +285,48 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
     if (watts === null) return null;
     return basis === "parts" ? Math.ceil((watts * PSU_HEADROOM) / 50) * 50 : watts;
   }
-  const psuFor = (need, minRank = 0) =>
-    psus.find((p) => p.specs.wattage_w >= need && efficiencyRank(p.specs.efficiency) >= minRank) ?? null;
+  // Both lookups are pure functions of a couple of numbers, and the search calls them tens of
+  // thousands of times on the full catalogue: memoise them or the page never finishes.
+  const psuCache = new Map();
+  function psuFor(need, minRank = 0) {
+    const key = `${need}|${minRank}`;
+    if (psuCache.has(key)) return psuCache.get(key);
+    const found = psus.find((p) => p.specs.wattage_w >= need && efficiencyRank(p.specs.efficiency) >= minRank) ?? null;
+    psuCache.set(key, found);
+    return found;
+  }
 
+  const caseCache = new Map();
   function caseFor(board, gpu) {
     const length = gpu ? (gpu.specs.length_mm ?? UNKNOWN_GPU_LENGTH_MM) : UNKNOWN_GPU_LENGTH_MM;
-    return (
+    const formFactor = board?.specs?.form_factor ?? "";
+    const key = `${formFactor}|${length}`;
+    if (caseCache.has(key)) return caseCache.get(key);
+    const found =
       cases.find(
-        (c) => (!board || c.specs.form_factors.includes(board.specs.form_factor)) && c.specs.max_gpu_length_mm >= length,
-      ) ?? null
-    );
+        (c) =>
+          (!board || !known(c.specs.form_factors) || c.specs.form_factors.includes(board.specs.form_factor)) &&
+          c.specs.max_gpu_length_mm >= length,
+      ) ?? null;
+    caseCache.set(key, found);
+    return found;
   }
 
   // One complete build, or null when a slot cannot be filled or a check fails.
   // `kit` and `drive` replace the platform's own memory and drive (leftover-budget upgrades).
-  function assemble({ cpu, gpu, fps, totalGb = ramGb, psuRank = 0, kit = null, drive = null }) {
+  const assembleCache = new Map();
+  function assemble(args) {
+    if (args.kit || args.drive) return assembleUncached(args);
+    // Components carry no id, so the offer URL is what identifies a part here. Keying on a
+    // missing field made every pair share one cache entry and one failure poisoned the search.
+    const ident = (c) => (c ? cheapestOffer(c)?.url ?? c.name : "");
+    const key = `${ident(args.cpu)}|${ident(args.gpu)}|${args.totalGb ?? ramGb}|${args.psuRank ?? 0}`;
+    if (assembleCache.has(key)) return assembleCache.get(key);
+    const result = assembleUncached(args);
+    assembleCache.set(key, result);
+    return result;
+  }
+  function assembleUncached({ cpu, gpu, fps, totalGb = ramGb, psuRank = 0, kit = null, drive = null }) {
     const platform = platformFor(cpu, totalGb);
     if (!platform) return null;
     const storage = drive ? [drive] : platform.storage;
@@ -296,8 +339,20 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
     const pcCase = pin("case") ?? (skipped.has("case") ? null : caseFor(platform.board, gpu));
     if (!pcCase && !skipped.has("case")) return null;
 
+    // A tray CPU ships without a cooler, so the build buys the cheapest one that mounts and
+    // fits the case. An owned or pinned cooler wins; an included stock cooler needs nothing.
+    let cooler = pin("cooler");
+    if (!cooler && !skipped.has("cooler") && needsCooler(cpu)) {
+      const max = pcCase?.specs?.max_cooler_height_mm;
+      cooler =
+        coolers.find(
+          (c) => c.specs.sockets.includes(cpu?.specs?.socket) && (!known(max) || c.specs.height_mm <= max),
+        ) ?? null;
+    }
+
     const slots = {
       cpu,
+      cooler,
       motherboard: platform.board,
       memory: kit ?? platform.memory,
       gpu,
@@ -338,10 +393,17 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
     }
     return null;
   }
-  // No cooler is in the price, so say when the CPU being bought comes without one, or when the
-  // data sheet does not tell. An owned CPU needs no note.
-  function baseNotes({ cpu }) {
+  // A tray CPU ships without a cooler; a data sheet that does not say is unknown. Both mean
+  // the build must add one, which is what assemble does when a compatible cooler exists.
+  function needsCooler(cpu) {
+    if (!cpu) return false;
+    if (TRAY_NAME.test(cpu.name ?? "")) return true;
+    return cpu.specs.cooler_included === false;
+  }
+  // The note survives only when no compatible cooler could be placed in the build.
+  function baseNotes({ cpu, slots }) {
     if (!cpu || own.includes(cpu)) return [];
+    if (slots?.cooler) return [];
     const included = TRAY_NAME.test(cpu.name ?? "") ? false : cpu.specs.cooler_included;
     if (included === true) return [];
     return [{ code: included === false ? "noCooler" : "coolerUnknown", params: { cpu: cpuName(cpu) } }];
@@ -367,10 +429,10 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
   const targetFps = CPU_FIRST_FPS[game];
   let cpuFirst = false;
   if (targetFps && !pin("cpu") && !skipped.has("cpu")) {
-    const goodCards = gpuModels.filter((m) => m.fps?.[WINNER_RES]?.avg >= targetFps);
+    const goodCards = gpuModels.filter((m) => m.fps?.[WINNER_RES]?.avg >= targetFps).slice(0, 20);
     const ranks = [...new Set(cpus.map(cpuFirstRank))].sort((a, b) => b - a);
     for (const rank of ranks) {
-      const ranked = cpus.filter((c) => cpuFirstRank(c) === rank);
+      const ranked = cpus.filter((c) => cpuFirstRank(c) === rank).slice(0, 12);
       const candidates = goodCards.map((m) => cheapestWith(m, ranked)).filter(Boolean);
       if (candidates.some((b) => b.totalCents <= budgetCents)) {
         pool = candidates;

@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "case",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/214481/v40-whada6x1-gl/sama-v40-white-ikkunallinen-miditornikotelo-valkoinen",
+  "fetched_at": "2026-12-09T07:25:55+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/c8da570e49e896b9351674aefd726f6375ae0dabcb0e8388b7f0dd638d6ca3ce.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "SAMA V40 White, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 6990,
+      "url": "https://www.jimms.fi/fi/Product/Show/214481/v40-whada6x1-gl/sama-v40-white-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "214481",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "V40-WHADA6X1-GL",
+      "identity": {
+        "gtin": "06930788450961",
+        "manufacturer_part_number": "V40-WHADA6X1-GL",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "6930788450961",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "06930788450961",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "V40-WHADA6X1-GL",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "V40-WHADA6X1-GL",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "3e2d8ec4660b4ecbb6e8ce0011f91a90",
+  "item_count": 1
+}
