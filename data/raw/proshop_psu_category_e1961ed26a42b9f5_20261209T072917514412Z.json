@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Virtalaehde?pn=25",
+  "fetched_at": "2026-12-09T07:29:17+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/e1961ed26a42b9f5331a86968bebfc18e117c068135193a62c1fd9967632c4fb.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "be quiet! System Power 11 650W Virtalähde - 650 Watt - 120 mm - ATX 3.1 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 6993,
+      "url": "https://www.proshop.fi/Virtalaehde/be-quiet-System-Power-11-650W-Virtalaehde-650-Watt-120-mm-ATX-31-80-Plus-Pronssi-sertifioitu/3391092",
+      "external_id": "3391092",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech Argus APS-720W Virtalähde - 720 Watt - 120 mm - 80 Plus",
+      "price_cents": 5024,
+      "url": "https://www.proshop.fi/Virtalaehde/Inter-Tech-Argus-APS-720W-Virtalaehde-720-Watt-120-mm-80-Plus/2492565",
+      "external_id": "2492565",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SilverStone SFX Series ST45SF Virtalähde - 450 Watt - 92 mm - ATX 2.4 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 10161,
+      "url": "https://www.proshop.fi/Virtalaehde/SilverStone-SFX-Series-ST45SF-Virtalaehde-450-Watt-92-mm-ATX-24-80-Plus-Pronssi-sertifioitu/2708667",
+      "external_id": "2708667",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AZZA PSAZ - Virtalähde - 750 Watt Virtalähde - 750 Watt - 120 mm - ATX 2.0 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 6842,
+      "url": "https://www.proshop.fi/Virtalaehde/AZZA-PSAZ-Virtalaehde-750-Watt-Virtalaehde-750-Watt-120-mm-ATX-20-80-Plus-Pronssi-sertifioitu/3096169",
+      "external_id": "3096169",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! System Power 11 450W Virtalähde - 450 Watt - 120 mm - ATX 3.1 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 5640,
+      "url": "https://www.proshop.fi/Virtalaehde/be-quiet-System-Power-11-450W-Virtalaehde-450-Watt-120-mm-ATX-31-80-Plus-Pronssi-sertifioitu/3391089",
+      "external_id": "3391089",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SilverStone SilvStone SST-TX500-G   500W TFX | SST-TX5 Virtalähde - 500 Watt - 80 mm - ATX 2.4 - 80 Plus Kulta sertifioitu",
+      "price_cents": 13544,
+      "url": "https://www.proshop.fi/Virtalaehde/SilverStone-SilvStone-SST-TX500-G-500W-TFX-SST-TX5-Virtalaehde-500-Watt-80-mm-ATX-24-80-Plus-Kulta-sertifioitu/2928753",
+      "external_id": "2928753",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DIGITUS - power supply - 12 V step-shape DIN-Rail slim class II - 24 watt Virtalähde - 24 Watt - 80 Plus",
+      "price_cents": 1876,
+      "url": "https://www.proshop.fi/Virtalaehde/DIGITUS-power-supply-12-V-step-shape-DIN-Rail-slim-class-II-24-watt-Virtalaehde-24-Watt-80-Plus/3525021",
+      "external_id": "3525021",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Targus HyperJuice - power bank - 200 watt Virtalähde - 200 Watt - 80 Plus",
+      "price_cents": 9025,
+      "url": "https://www.proshop.fi/Virtalaehde/Targus-HyperJuice-power-bank-200-watt-Virtalaehde-200-Watt-80-Plus/3521494",
+      "external_id": "3521494",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Brother 4 Slot Docking Cradle Charger - printer charging cradle Virtalähde - 80 Plus",
+      "price_cents": 39591,
+      "url": "https://www.proshop.fi/Virtalaehde/Brother-4-Slot-Docking-Cradle-Charger-printer-charging-cradle-Virtalaehde-80-Plus/3486358",
+      "external_id": "3486358",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Barracuda Networks Barracuda - power supply Virtalähde - 80 Plus",
+      "price_cents": 246967,
+      "url": "https://www.proshop.fi/Virtalaehde/Barracuda-Networks-Barracuda-power-supply-Virtalaehde-80-Plus/3135062",
+      "external_id": "3135062",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Xilence Gaming Bronze Series XP650R10 Virtalähde - 650 Watt - 140 mm - ATX 2.4 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 6941,
+      "url": "https://www.proshop.fi/Virtalaehde/Xilence-Gaming-Bronze-Series-XP650R10-Virtalaehde-650-Watt-140-mm-ATX-24-80-Plus-Pronssi-sertifioitu/3299134",
+      "external_id": "3299134",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP Poly - power supply Virtalähde - 80 Plus",
+      "price_cents": 3309,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-Poly-power-supply-Virtalaehde-80-Plus/3246162",
+      "external_id": "3246162",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SilverStone HELA 2050R Virtalähde - 2050 Watt - 135 mm - 80 Plus",
+      "price_cents": 61890,
+      "url": "https://www.proshop.fi/Virtalaehde/SilverStone-HELA-2050R-Virtalaehde-2050-Watt-135-mm-80-Plus/3355450",
+      "external_id": "3355450",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec ECO Series Virtalähde - 700 Watt - 120 mm - ATX 2.3 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 6050,
+      "url": "https://www.proshop.fi/Virtalaehde/Chieftec-ECO-Series-Virtalaehde-700-Watt-120-mm-ATX-23-80-Plus-Pronssi-sertifioitu/2871642",
+      "external_id": "2871642",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Pro Micro USB charger 1 A Virtalähde - 80 Plus",
+      "price_cents": 1086,
+      "url": "https://www.proshop.fi/Virtalaehde/Pro-Micro-USB-charger-1-A-Virtalaehde-80-Plus/2989989",
+      "external_id": "2989989",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Ubiquiti Power Module Virtalähde - 1200 Watt - 80 Plus",
+      "price_cents": 34900,
+      "url": "https://www.proshop.fi/Virtalaehde/Ubiquiti-Power-Module-Virtalaehde-1200-Watt-80-Plus/3438589",
+      "external_id": "3438589",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "TP-Link virtalähde Virtalähde - 80 Plus",
+      "price_cents": 9812,
+      "url": "https://www.proshop.fi/Virtalaehde/TP-Link-virtalaehde-Virtalaehde-80-Plus/2332234",
+      "external_id": "2332234",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "LC Power Office LC600H-12 V2.31 Virtalähde - 600 Watt - 120 mm - 80 Plus",
+      "price_cents": 4955,
+      "url": "https://www.proshop.fi/Virtalaehde/LC-Power-Office-LC600H-12-V231-Virtalaehde-600-Watt-120-mm-80-Plus/2515126",
+      "external_id": "2515126",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Enermax Revolution D.F.12 ETV850G Virtalähde - 850 Watt - 100 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 11522,
+      "url": "https://www.proshop.fi/Virtalaehde/Enermax-Revolution-DF12-ETV850G-Virtalaehde-850-Watt-100-mm-ATX-31-80-Plus-Kulta-sertifioitu/3255062",
+      "external_id": "3255062",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Honeywell CT4X-BTSC - handheld battery - Li-Ion - 4775 mAh - 18.5 Wh Virtalähde - 80 Plus",
+      "price_cents": 12780,
+      "url": "https://www.proshop.fi/Virtalaehde/Honeywell-CT4X-BTSC-handheld-battery-Li-Ion-4775-mAh-185-Wh-Virtalaehde-80-Plus/3211317",
+      "external_id": "3211317",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech Argus RGB-600W II Virtalähde - 600 Watt - 140 mm - ATX 2.3 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 6249,
+      "url": "https://www.proshop.fi/Virtalaehde/Inter-Tech-Argus-RGB-600W-II-Virtalaehde-600-Watt-140-mm-ATX-23-80-Plus-Pronssi-sertifioitu/2843721",
+      "external_id": "2843721",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech Coba CES-350B Virtalähde - 350 Watt - 120 mm - 80 Plus Pronssi sertifioitu",
+      "price_cents": 4307,
+      "url": "https://www.proshop.fi/Virtalaehde/Inter-Tech-Coba-CES-350B-Virtalaehde-350-Watt-120-mm-80-Plus-Pronssi-sertifioitu/2514472",
+      "external_id": "2514472",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Sharkoon SilentStorm SFX 500 Kulta Virtalähde - 500 Watt - 120 mm - 80 Plus Kulta sertifioitu",
+      "price_cents": 13015,
+      "url": "https://www.proshop.fi/Virtalaehde/Sharkoon-SilentStorm-SFX-500-Kulta-Virtalaehde-500-Watt-120-mm-80-Plus-Kulta-sertifioitu/2497977",
+      "external_id": "2497977",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Cambium Networks - power supply - no power cord - 930 Watt Virtalähde - 930 Watt - 80 Plus",
+      "price_cents": 89548,
+      "url": "https://www.proshop.fi/Virtalaehde/Cambium-Networks-power-supply-no-power-cord-930-Watt-Virtalaehde-930-Watt-80-Plus/3538183",
+      "external_id": "3538183",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 25,
+  "site_total_products": 1272,
+  "run_id": "0f04914d4b164b7ebb85a48a0b7048c4",
+  "item_count": 24
+}

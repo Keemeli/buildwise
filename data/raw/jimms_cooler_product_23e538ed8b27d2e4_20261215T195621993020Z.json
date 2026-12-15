@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "cooler",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/214454/a60-whwnnxox-g/sama-a60w-prosessorijaahdytin-valkoinen",
+  "fetched_at": "2026-12-15T19:56:21+00:00",
+  "raw_html": "raw/html/jimms/2026-12-15/23e538ed8b27d2e4dd92219feb9b561703a19c1cb14100afd6b3b783759a3e57.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "SAMA A60W -prosessorijäähdytin, valkoinen",
+      "price_cents": 3890,
+      "url": "https://www.jimms.fi/fi/Product/Show/214454/a60-whwnnxox-g/sama-a60w-prosessorijaahdytin-valkoinen",
+      "external_id": "214454",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "A60-WHWNNXOX-G",
+      "identity": {
+        "gtin": "06930788486373",
+        "manufacturer_part_number": "A60-WHWNNXOX-G",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "6930788486373",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "06930788486373",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "A60-WHWNNXOX-G",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "A60-WHWNNXOX-G",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "6dc06e69fb384504b58a8e0430d9dcb6",
+  "item_count": 1
+}

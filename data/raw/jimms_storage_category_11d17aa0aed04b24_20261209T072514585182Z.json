@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00K/komponentit--ssd-levyt-kiintolevyt?page=8",
+  "fetched_at": "2026-12-09T07:18:13+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/11d17aa0aed04b249853028477f3f711ea0c97dbdf7c09e6faaf7aebdea506fd.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Corsair 2TB MP600 MICRO SSD-levy, PCIe4 x4, NVMe 1.4, M.2 2242, 7000/6200 MB/s",
+      "price_cents": 35490,
+      "url": "https://www.jimms.fi/fi/Product/Show/206786/cssd-f2000gbmp600mcr2/corsair-2tb-mp600-micro-ssd-levy-pcie4-x4-nvme-1-4-m-2-2242-7000-6200-mb-s",
+      "external_id": "206786",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CSSD-F2000GBMP600MCR2",
+      "identity": null
+    },
+    {
+      "name": "Kingston 8TB FURY Renegade G5 SSD-levy, M.2 2280, PCIe 5.0 x4 NVMe, 3D TLC, 14,700/14,000 MB/s",
+      "price_cents": 274190,
+      "url": "https://www.jimms.fi/fi/Product/Show/213946/sfyr2d-8t1/kingston-8tb-fury-renegade-g5-ssd-levy-m-2-2280-pcie-5-0-x4-nvme-3d-tlc-14-700-14-000-mb-s",
+      "external_id": "213946",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SFYR2D/8T1",
+      "identity": null
+    },
+    {
+      "name": "Seagate 20TB Exos X20, sisäinen 3.5\" kiintolevy, SATA III, 7200 rpm, 256MB",
+      "price_cents": 108390,
+      "url": "https://www.jimms.fi/fi/Product/Show/185218/st20000nm007d/seagate-20tb-exos-x20-sisainen-3-5-kiintolevy-sata-iii-7200-rpm-256mb",
+      "external_id": "185218",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ST20000NM007D",
+      "identity": null
+    },
+    {
+      "name": "Crucial 4TB T705 PCIe Gen5 NVMe SSD, M.2 2280, 14 100/12 600 MB/s",
+      "price_cents": 76290,
+      "url": "https://www.jimms.fi/fi/Product/Show/203665/ct4000t705ssd3/crucial-4tb-t705-pcie-gen5-nvme-ssd-m-2-2280-14-100-12-600-mb-s",
+      "external_id": "203665",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CT4000T705SSD3",
+      "identity": null
+    },
+    {
+      "name": "Kingston 3840GB DC600ME (sekalaiseen käyttöön tarkoitettu) 2,5” yritystason SATA SSD, 560/530 MB/s",
+      "price_cents": 358090,
+      "url": "https://www.jimms.fi/fi/Product/Show/208020/sedc600me-3840g/kingston-3840gb-dc600me-sekalaiseen-kayttoon-tarkoitettu-2-5-yritystason-sata-ssd-560-530-mb-s",
+      "external_id": "208020",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SEDC600ME/3840G",
+      "identity": null
+    },
+    {
+      "name": "Seagate 24TB Skyhawk AI, sisäinen 3.5\" kiintolevy, SATA III, 7200 rpm, 512 MB",
+      "price_cents": 94990,
+      "url": "https://www.jimms.fi/fi/Product/Show/215263/st24000ve002/seagate-24tb-skyhawk-ai-sisainen-3-5-kiintolevy-sata-iii-7200-rpm-512-mb",
+      "external_id": "215263",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ST24000VE002",
+      "identity": null
+    },
+    {
+      "name": "Western Digital 4TB WD Red SN700 NVMe SSD -levy, M.2 2280, PCIe 3.0 x4, 3400/3100 MB/s",
+      "price_cents": 127490,
+      "url": "https://www.jimms.fi/fi/Product/Show/179728/wds400t1r0c/western-digital-4tb-wd-red-sn700-nvme-ssd-levy-m-2-2280-pcie-3-0-x4-3400-3100-mb-s",
+      "external_id": "179728",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS400T1R0C",
+      "identity": null
+    },
+    {
+      "name": "Seagate 4TB Exos 7E10, sisäinen 3.5\" kiintolevy, SATA III, 256MB",
+      "price_cents": 31290,
+      "url": "https://www.jimms.fi/fi/Product/Show/196076/st4000nm024b/seagate-4tb-exos-7e10-sisainen-3-5-kiintolevy-sata-iii-256mb",
+      "external_id": "196076",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ST4000NM024B",
+      "identity": null
+    },
+    {
+      "name": "Crucial 2TB T705 PCIe Gen5 NVMe SSD, M.2 2280, 14 500/12 700 MB/s",
+      "price_cents": 43590,
+      "url": "https://www.jimms.fi/fi/Product/Show/203664/ct2000t705ssd3/crucial-2tb-t705-pcie-gen5-nvme-ssd-m-2-2280-14-500-12-700-mb-s",
+      "external_id": "203664",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CT2000T705SSD3",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 2TB Optimus GX PRO 850X NVMe SSD -levy, M.2 2280, PCIe 4.0 x4, 7300/6600 MB/s",
+      "price_cents": 63900,
+      "url": "https://www.jimms.fi/fi/Product/Show/218883/sdsp81200tan-000e0/sandisk-2tb-optimus-gx-pro-850x-nvme-ssd-levy-m-2-2280-pcie-4-0-x4-7300-6600-mb-s",
+      "external_id": "218883",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SDSP81200TAN-000E0",
+      "identity": null
+    },
+    {
+      "name": "Kingston 15.36TB DC3000ME PCIe 5.0 NVMe U.2 SSD-levy, 14 000/9700 MB/s",
+      "price_cents": 931390,
+      "url": "https://www.jimms.fi/fi/Product/Show/210242/sedc3000me-15t3/kingston-15-36tb-dc3000me-pcie-5-0-nvme-u-2-ssd-levy-14-000-9700-mb-s",
+      "external_id": "210242",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SEDC3000ME/15T3",
+      "identity": null
+    },
+    {
+      "name": "Western Digital 4TB WD Purple, sisäinen 3.5\" kiintolevy, SATA III, 5400 rpm, 256MB",
+      "price_cents": 39600,
+      "url": "https://www.jimms.fi/fi/Product/Show/211556/wd43purz/western-digital-4tb-wd-purple-sisainen-3-5-kiintolevy-sata-iii-5400-rpm-256mb",
+      "external_id": "211556",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WD43PURZ",
+      "identity": null
+    },
+    {
+      "name": "Corsair 1TB MP600 PRO XT Gen4 PCIe X4 NVMe M.2 SSD-levy, M.2 2280, 3D TLC, 7100/5800 MB/s",
+      "price_cents": 39190,
+      "url": "https://www.jimms.fi/fi/Product/Show/174907/cssd-f1000gbmp600pxt/corsair-1tb-mp600-pro-xt-gen4-pcie-x4-nvme-m-2-ssd-levy-m-2-2280-3d-tlc-7100-5800-mb-s",
+      "external_id": "174907",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CSSD-F1000GBMP600PXT",
+      "identity": null
+    },
+    {
+      "name": "Corsair 2TB MP700 PRO SSD-levy, PCIe Gen5 x4, NVMe 2.0, M.2 2280, 12 400/11 800 MB/s",
+      "price_cents": 40790,
+      "url": "https://www.jimms.fi/fi/Product/Show/197019/cssd-f2000gbmp700pnh/corsair-2tb-mp700-pro-ssd-levy-pcie-gen5-x4-nvme-2-0-m-2-2280-12-400-11-800-mb-s",
+      "external_id": "197019",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CSSD-F2000GBMP700PNH",
+      "identity": null
+    },
+    {
+      "name": "Corsair 2TB MP700 PRO Hydro X Series SSD-levy, PCIe Gen5 x4, NVMe 2.0, M.2 2280, 12 400/11 800 MB/s",
+      "price_cents": 44790,
+      "url": "https://www.jimms.fi/fi/Product/Show/197022/cssd-f2000gbmp700phx/corsair-2tb-mp700-pro-hydro-x-series-ssd-levy-pcie-gen5-x4-nvme-2-0-m-2-2280-12-400-11-800-mb-s",
+      "external_id": "197022",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CSSD-F2000GBMP700PHX",
+      "identity": null
+    },
+    {
+      "name": "Western Digital 1TB WD Blue SA510 SATA SSD M.2 2280, 560/520 MB/s",
+      "price_cents": 29590,
+      "url": "https://www.jimms.fi/fi/Product/Show/203655/wds100t3b0b/western-digital-1tb-wd-blue-sa510-sata-ssd-m-2-2280-560-520-mb-s",
+      "external_id": "203655",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS100T3B0B",
+      "identity": null
+    },
+    {
+      "name": "Kingston 480GB DC2000B PCIe 4.0 NVMe M.2 SSD -levy, M.2 2280, 7000/800 MB/s",
+      "price_cents": 60090,
+      "url": "https://www.jimms.fi/fi/Product/Show/205610/sedc2000bm8-480g/kingston-480gb-dc2000b-pcie-4-0-nvme-m-2-ssd-levy-m-2-2280-7000-800-mb-s",
+      "external_id": "205610",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SEDC2000BM8/480G",
+      "identity": null
+    },
+    {
+      "name": "Verbatim 1TB Vi5000, NVMe SSD -levy, M.2 2280, PCIe Gen4 x4, 5000/4500 MB/s",
+      "price_cents": 26890,
+      "url": "https://www.jimms.fi/fi/Product/Show/212383/v31826/verbatim-1tb-vi5000-nvme-ssd-levy-m-2-2280-pcie-gen4-x4-5000-4500-mb-s",
+      "external_id": "212383",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "V31826",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 2TB Optimus 5100 NVMe SSD -levy, M.2 2280, PCIe 4.0 x4, 7100/6700 MB/s",
+      "price_cents": 40990,
+      "url": "https://www.jimms.fi/fi/Product/Show/218868/sdsp51200tan-000e0/sandisk-2tb-optimus-5100-nvme-ssd-levy-m-2-2280-pcie-4-0-x4-7100-6700-mb-s",
+      "external_id": "218868",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SDSP51200TAN-000E0",
+      "identity": null
+    },
+    {
+      "name": "Western Digital 6TB WD Blue, 3.5\" sisäinen kiintolevy, SATA III, 5400 rpm, 256MB",
+      "price_cents": 28790,
+      "url": "https://www.jimms.fi/fi/Product/Show/153064/wd60ezaz/western-digital-6tb-wd-blue-3-5-sisainen-kiintolevy-sata-iii-5400-rpm-256mb",
+      "external_id": "153064",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WD60EZAZ",
+      "identity": null
+    },
+    {
+      "name": "Corsair 2TB MP700 PRO SSD-levy, PCIe Gen5 x4, NVMe 2.0, M.2 2280, 12 400/11 800 MB/s",
+      "price_cents": 35790,
+      "url": "https://www.jimms.fi/fi/Product/Show/197021/cssd-f2000gbmp700pro/corsair-2tb-mp700-pro-ssd-levy-pcie-gen5-x4-nvme-2-0-m-2-2280-12-400-11-800-mb-s",
+      "external_id": "197021",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CSSD-F2000GBMP700PRO",
+      "identity": null
+    },
+    {
+      "name": "Crucial 4TB BX500, 2.5\" SSD-levy, SATA III, 540/500 MB/s",
+      "price_cents": 90900,
+      "url": "https://www.jimms.fi/fi/Product/Show/203262/ct4000bx500ssd1/crucial-4tb-bx500-2-5-ssd-levy-sata-iii-540-500-mb-s",
+      "external_id": "203262",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CT4000BX500SSD1",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 8TB Optimus GX PRO 8100 NVMe SSD With Heatsink, M.2 2280, PCIe 5.0 x4, 14 900/13 200 MB/s",
+      "price_cents": 292390,
+      "url": "https://www.jimms.fi/fi/Product/Show/218881/sdsp82800tah-000e0/sandisk-8tb-optimus-gx-pro-8100-nvme-ssd-with-heatsink-m-2-2280-pcie-5-0-x4-14-900-13-200-mb-s",
+      "external_id": "218881",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SDSP82800TAH-000E0",
+      "identity": null
+    },
+    {
+      "name": "Verbatim 2TB Vi7000G, NVMe SSD -levy, M.2 2280, PCIe Gen4 x4, 7000/6500 MB/s",
+      "price_cents": 54190,
+      "url": "https://www.jimms.fi/fi/Product/Show/212386/v49368/verbatim-2tb-vi7000g-nvme-ssd-levy-m-2-2280-pcie-gen4-x4-7000-6500-mb-s",
+      "external_id": "212386",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "V49368",
+      "identity": null
+    },
+    {
+      "name": "Corsair 2TB MP600 PRO XT Gen4 PCIe X4 NVMe M.2 SSD-levy, M.2 2280, 3D TLC, 7100/6800 MB/s",
+      "price_cents": 44190,
+      "url": "https://www.jimms.fi/fi/Product/Show/174908/cssd-f2000gbmp600pxt/corsair-2tb-mp600-pro-xt-gen4-pcie-x4-nvme-m-2-ssd-levy-m-2-2280-3d-tlc-7100-6800-mb-s",
+      "external_id": "174908",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CSSD-F2000GBMP600PXT",
+      "identity": null
+    }
+  ],
+  "page": 8,
+  "site_total_products": null,
+  "run_id": "5e8e4fce82a34d0c9d29ee942acf84b6",
+  "item_count": 25
+}

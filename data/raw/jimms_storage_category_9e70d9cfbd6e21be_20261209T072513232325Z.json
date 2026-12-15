@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00K/komponentit--ssd-levyt-kiintolevyt?page=6",
+  "fetched_at": "2026-12-09T07:25:13+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/9e70d9cfbd6e21bea123eb8c0aa4644133ed8653871586b5af93afb1fc0b23fe.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Kingston 512GB KC600, 2.5\" SSD-levy, SATA III, 3D TLC, 550/520 MB/s, Stand-alone",
+      "price_cents": 18990,
+      "url": "https://www.jimms.fi/fi/Product/Show/155126/skc600-512g/kingston-512gb-kc600-2-5-ssd-levy-sata-iii-3d-tlc-550-520-mb-s-stand-alone",
+      "external_id": "155126",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SKC600/512G",
+      "identity": null
+    },
+    {
+      "name": "Kingston 1.92TB DC600M (Mixed-Use) 2.5\" SATA Enterprise SSD, SATA III, 560/530 MB/s",
+      "price_cents": 202690,
+      "url": "https://www.jimms.fi/fi/Product/Show/192946/sedc600m-1920g/kingston-1-92tb-dc600m-mixed-use-2-5-sata-enterprise-ssd-sata-iii-560-530-mb-s",
+      "external_id": "192946",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SEDC600M/1920G",
+      "identity": null
+    },
+    {
+      "name": "Samsung 1TB 9100 PRO with Heatsink SSD-levy, PCIe 5.0 x4, NVMe 2.0, 14 700 / 13 300 MB/s",
+      "price_cents": 35990,
+      "url": "https://www.jimms.fi/fi/Product/Show/210302/mz-vap1t0cw/samsung-1tb-9100-pro-with-heatsink-ssd-levy-pcie-5-0-x4-nvme-2-0-14-700-13-300-mb-s",
+      "external_id": "210302",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MZ-VAP1T0CW",
+      "identity": null
+    },
+    {
+      "name": "Verbatim 1TB Vi3000, NVMe SSD -levy, M.2 2280, PCIe 3.0 x4, 3100/2200 MB/s",
+      "price_cents": 22290,
+      "url": "https://www.jimms.fi/fi/Product/Show/212379/v49375/verbatim-1tb-vi3000-nvme-ssd-levy-m-2-2280-pcie-3-0-x4-3100-2200-mb-s",
+      "external_id": "212379",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "V49375",
+      "identity": null
+    },
+    {
+      "name": "Kingston 1024GB KC600, 2.5\" SSD-levy, SATA III, 3D TLC, 550/520 MB/s, Stand-alone",
+      "price_cents": 32990,
+      "url": "https://www.jimms.fi/fi/Product/Show/155130/skc600-1024g/kingston-1024gb-kc600-2-5-ssd-levy-sata-iii-3d-tlc-550-520-mb-s-stand-alone",
+      "external_id": "155130",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SKC600/1024G",
+      "identity": null
+    },
+    {
+      "name": "Western Digital 1TB WD Blue SA510 SSD -levy, 2.5\", SATA III, 560/510 MB/s",
+      "price_cents": 23290,
+      "url": "https://www.jimms.fi/fi/Product/Show/190176/wds100t3b0a/western-digital-1tb-wd-blue-sa510-ssd-levy-2-5-sata-iii-560-510-mb-s",
+      "external_id": "190176",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS100T3B0A",
+      "identity": null
+    },
+    {
+      "name": "Verbatim 512GB Vi560 S3, SSD-levy, M.2 2280, SATA III, 520/480 MB/s",
+      "price_cents": 11890,
+      "url": "https://www.jimms.fi/fi/Product/Show/212376/v49363/verbatim-512gb-vi560-s3-ssd-levy-m-2-2280-sata-iii-520-480-mb-s",
+      "external_id": "212376",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "V49363",
+      "identity": null
+    },
+    {
+      "name": "Kingston 480GB DC600M (Mixed-Use) 2.5\" SATA Enterprise SSD, SATA III, 560/470 MB/s",
+      "price_cents": 59390,
+      "url": "https://www.jimms.fi/fi/Product/Show/192944/sedc600m-480g/kingston-480gb-dc600m-mixed-use-2-5-sata-enterprise-ssd-sata-iii-560-470-mb-s",
+      "external_id": "192944",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SEDC600M/480G",
+      "identity": null
+    },
+    {
+      "name": "Western Digital 18TB WD Red Pro, sisäinen 3.5\" kiintolevy, SATA III, 7200 rpm, 512MB",
+      "price_cents": 101190,
+      "url": "https://www.jimms.fi/fi/Product/Show/170271/wd181kfgx/western-digital-18tb-wd-red-pro-sisainen-3-5-kiintolevy-sata-iii-7200-rpm-512mb",
+      "external_id": "170271",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WD181KFGX",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 2TB WD Red SA500, sisäinen 2.5\" SSD-levy, SATA III, 560/520 MB/s",
+      "price_cents": 59900,
+      "url": "https://www.jimms.fi/fi/Product/Show/203438/wds200t2r0a/sandisk-2tb-wd-red-sa500-sisainen-2-5-ssd-levy-sata-iii-560-520-mb-s",
+      "external_id": "203438",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS200T2R0A",
+      "identity": null
+    },
+    {
+      "name": "Western Digital 16TB WD Gold HDD, 3.5\" sisäinen kiintolevy, SATA III, 7200 rpm, 512MB",
+      "price_cents": 101790,
+      "url": "https://www.jimms.fi/fi/Product/Show/164663/wd161kryz/western-digital-16tb-wd-gold-hdd-3-5-sisainen-kiintolevy-sata-iii-7200-rpm-512mb",
+      "external_id": "164663",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WD161KRYZ",
+      "identity": null
+    },
+    {
+      "name": "Corsair 2TB MP700 ELITE, PCIe 5.0 x4 NVMe M.2 SSD-levy, M.2 2280, 10 000/8500 MB/s",
+      "price_cents": 32790,
+      "url": "https://www.jimms.fi/fi/Product/Show/207305/cssd-f2000gbmp700enh/corsair-2tb-mp700-elite-pcie-5-0-x4-nvme-m-2-ssd-levy-m-2-2280-10-000-8500-mb-s",
+      "external_id": "207305",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CSSD-F2000GBMP700ENH",
+      "identity": null
+    },
+    {
+      "name": "Seagate 10TB IronWolf Pro, sisäinen 3.5\" kiintolevy, SATA III, 7200 rpm, 256 MB",
+      "price_cents": 67900,
+      "url": "https://www.jimms.fi/fi/Product/Show/184950/st10000nt001/seagate-10tb-ironwolf-pro-sisainen-3-5-kiintolevy-sata-iii-7200-rpm-256-mb",
+      "external_id": "184950",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ST10000NT001",
+      "identity": null
+    },
+    {
+      "name": "Seagate 18TB Exos X18, sisäinen 3.5\" kiintolevy, SATA III, 7200 rpm, 256MB",
+      "price_cents": 70090,
+      "url": "https://www.jimms.fi/fi/Product/Show/192439/st18000nm000j/seagate-18tb-exos-x18-sisainen-3-5-kiintolevy-sata-iii-7200-rpm-256mb",
+      "external_id": "192439",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ST18000NM000J",
+      "identity": null
+    },
+    {
+      "name": "Kingston 1920GB DC600ME (sekalaiseen käyttöön tarkoitettu) 2,5” yritystason SATA SSD, 560/530 MB/s",
+      "price_cents": 194790,
+      "url": "https://www.jimms.fi/fi/Product/Show/208019/sedc600me-1920g/kingston-1920gb-dc600me-sekalaiseen-kayttoon-tarkoitettu-2-5-yritystason-sata-ssd-560-530-mb-s",
+      "external_id": "208019",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SEDC600ME/1920G",
+      "identity": null
+    },
+    {
+      "name": "Kingston 512GB KC600, mSATA SSD-levy, SATA III, 3D TLC, 550/520 MB/s",
+      "price_cents": 17490,
+      "url": "https://www.jimms.fi/fi/Product/Show/171368/skc600ms-512g/kingston-512gb-kc600-msata-ssd-levy-sata-iii-3d-tlc-550-520-mb-s",
+      "external_id": "171368",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SKC600MS/512G",
+      "identity": null
+    },
+    {
+      "name": "Kingston 1024GB KC600, mSATA SSD-levy, SATA III, 3D TLC, 550/520 MB/s",
+      "price_cents": 31790,
+      "url": "https://www.jimms.fi/fi/Product/Show/171369/skc600ms-1024g/kingston-1024gb-kc600-msata-ssd-levy-sata-iii-3d-tlc-550-520-mb-s",
+      "external_id": "171369",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SKC600MS/1024G",
+      "identity": null
+    },
+    {
+      "name": "Western Digital 4TB WD Blue SA510 SATA SSD, 2.5\"/7mm, 560/520 MB/s",
+      "price_cents": 80790,
+      "url": "https://www.jimms.fi/fi/Product/Show/203654/wds400t3b0a/western-digital-4tb-wd-blue-sa510-sata-ssd-2-5-7mm-560-520-mb-s",
+      "external_id": "203654",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS400T3B0A",
+      "identity": null
+    },
+    {
+      "name": "Seagate 2TB Exos 7E10, sisäinen 3.5\" kiintolevy, SATA III, 256MB",
+      "price_cents": 29690,
+      "url": "https://www.jimms.fi/fi/Product/Show/213231/st2000nm000b/seagate-2tb-exos-7e10-sisainen-3-5-kiintolevy-sata-iii-256mb",
+      "external_id": "213231",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ST2000NM000B",
+      "identity": null
+    },
+    {
+      "name": "Western Digital 22TB WD Red Pro, sisäinen 3.5\" kiintolevy, SATA III, 7200 rpm, 512MB",
+      "price_cents": 149090,
+      "url": "https://www.jimms.fi/fi/Product/Show/193624/wd221kfgx/western-digital-22tb-wd-red-pro-sisainen-3-5-kiintolevy-sata-iii-7200-rpm-512mb",
+      "external_id": "193624",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WD221KFGX",
+      "identity": null
+    },
+    {
+      "name": "Corsair 8TB MP600 PRO LPX PCIe Gen4 x4 NVMe 1.4 SSD-levy, M.2 2280, 3D TLC, 7000/6100 MB/s",
+      "price_cents": 127390,
+      "url": "https://www.jimms.fi/fi/Product/Show/196120/cssd-f8000gbmp600plp/corsair-8tb-mp600-pro-lpx-pcie-gen4-x4-nvme-1-4-ssd-levy-m-2-2280-3d-tlc-7000-6100-mb-s",
+      "external_id": "196120",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CSSD-F8000GBMP600PLP",
+      "identity": null
+    },
+    {
+      "name": "Kingston 3.84TB DC3000ME PCIe 5.0 NVMe U.2 SSD-levy, 14 000/5800 MB/s",
+      "price_cents": 109990,
+      "url": "https://www.jimms.fi/fi/Product/Show/210239/sedc3000me-3t8/kingston-3-84tb-dc3000me-pcie-5-0-nvme-u-2-ssd-levy-14-000-5800-mb-s",
+      "external_id": "210239",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SEDC3000ME/3T8",
+      "identity": null
+    },
+    {
+      "name": "Corsair 1TB MP600 ELITE PCIe Gen4 x4 M.2 SSD-levy, NVMe 1.4, M.2 2280, 3D TLC, 7000/6200 MB/s",
+      "price_cents": 36990,
+      "url": "https://www.jimms.fi/fi/Product/Show/199274/cssd-f1000gbmp600enh/corsair-1tb-mp600-elite-pcie-gen4-x4-m-2-ssd-levy-nvme-1-4-m-2-2280-3d-tlc-7000-6200-mb-s",
+      "external_id": "199274",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CSSD-F1000GBMP600ENH",
+      "identity": null
+    },
+    {
+      "name": "Crucial 1TB T710 PCIe Gen5 NVMe SSD, M.2 2280, 14 900/13 700 MB/s",
+      "price_cents": 29900,
+      "url": "https://www.jimms.fi/fi/Product/Show/211969/ct1000t710ssd8/crucial-1tb-t710-pcie-gen5-nvme-ssd-m-2-2280-14-900-13-700-mb-s",
+      "external_id": "211969",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CT1000T710SSD8",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 4TB WD Red SA500, 2.5\" SSD-levy, SATA III, 560/520 MB/s",
+      "price_cents": 182690,
+      "url": "https://www.jimms.fi/fi/Product/Show/214847/wds400t2r0a/sandisk-4tb-wd-red-sa500-2-5-ssd-levy-sata-iii-560-520-mb-s",
+      "external_id": "214847",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS400T2R0A",
+      "identity": null
+    }
+  ],
+  "page": 6,
+  "site_total_products": null,
+  "run_id": "5e8e4fce82a34d0c9d29ee942acf84b6",
+  "item_count": 25
+}

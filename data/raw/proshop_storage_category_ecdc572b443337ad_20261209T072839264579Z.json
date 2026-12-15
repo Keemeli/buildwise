@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=21",
+  "fetched_at": "2026-12-09T07:28:39+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/ecdc572b443337adead1315bb3eebd16cd232d907a03ed5ba21f673552e6c819.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "A-Data SC740 Portable SSD - 500GB - Musta - Ulkoinen SSD - USB 3.2 Gen 2",
+      "price_cents": 12152,
+      "url": "https://www.proshop.fi/SSD/A-Data-SC740-Portable-SSD-500GB-Musta-Ulkoinen-SSD-USB-32-Gen-2/3420090",
+      "external_id": "3420090",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Creator Pro SSD - 2TB - Sininen - Ulkoinen SSD - USB 3.2 Gen 2x2",
+      "price_cents": 53685,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Creator-Pro-SSD-2TB-Sininen-Ulkoinen-SSD-USB-32-Gen-2x2/3359772",
+      "external_id": "3359772",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia CM9-R Series KCM9DRUL30T7 - SSD - Enterprise Read Intensive - 30720 GB - PCI Express 5.0 (NVMe)",
+      "price_cents": 2828104,
+      "url": "https://www.proshop.fi/SSD/Kioxia-CM9-R-Series-KCM9DRUL30T7-SSD-Enterprise-Read-Intensive-30720-GB-PCI-Express-50-NVMe/3526892",
+      "external_id": "3526892",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK PRO-BLADE SSD Mag -levy",
+      "price_cents": 40584,
+      "url": "https://www.proshop.fi/SSD/SANDISK-PRO-BLADE-SSD-Mag-levy/3087837",
+      "external_id": "3087837",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend MTE250H SSD - 2TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 147464,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTE250H-SSD-2TB-PCIe-40-M2-2280/3134414",
+      "external_id": "3134414",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia CM9-V Series KCM9DVUL12T8 - SSD - Enterprise Mixed Use - 12800 GB - PCI Express 5.0 (NVMe)",
+      "price_cents": 1501695,
+      "url": "https://www.proshop.fi/SSD/Kioxia-CM9-V-Series-KCM9DVUL12T8-SSD-Enterprise-Mixed-Use-12800-GB-PCI-Express-50-NVMe/3526900",
+      "external_id": "3526900",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia CM9-R Series KCM9DRUL61T4 - SSD - Enterprise Read Intensive - 7680 GB - PCI Express 5.0 x4 (NVMe)",
+      "price_cents": 5712838,
+      "url": "https://www.proshop.fi/SSD/Kioxia-CM9-R-Series-KCM9DRUL61T4-SSD-Enterprise-Read-Intensive-7680-GB-PCI-Express-50-x4-NVMe/3526895",
+      "external_id": "3526895",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia CM9-R Series KCM9DRJE30T7 - SSD - Enterprise Read Intensive - 30720 GB - PCI Express 5.0 (NVMe)",
+      "price_cents": 3256036,
+      "url": "https://www.proshop.fi/SSD/Kioxia-CM9-R-Series-KCM9DRJE30T7-SSD-Enterprise-Read-Intensive-30720-GB-PCI-Express-50-NVMe/3526890",
+      "external_id": "3526890",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Extreme Portable V3 - 500GB - Sininen - Ulkoinen SSD - USB 3.2 Gen 2x2",
+      "price_cents": 19780,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Extreme-Portable-V3-500GB-Sininen-Ulkoinen-SSD-USB-32-Gen-2x2/3479712",
+      "external_id": "3479712",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Creator Pro SSD - 1TB - Sininen - Ulkoinen SSD - USB 3.2 Gen 2x2",
+      "price_cents": 30777,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Creator-Pro-SSD-1TB-Sininen-Ulkoinen-SSD-USB-32-Gen-2x2/3359771",
+      "external_id": "3359771",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "LaCie Mobile Secure STKH2000800 - SSD - High Performance - 2 TB - USB 3.2 Gen 2",
+      "price_cents": 99078,
+      "url": "https://www.proshop.fi/SSD/LaCie-Mobile-Secure-STKH2000800-SSD-High-Performance-2-TB-USB-32-Gen-2/3269285",
+      "external_id": "3269285",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Transporter Lite - 512GB - Ulkoinen SSD - USB 3.2 Gen 2 - Musta",
+      "price_cents": 12260,
+      "url": "https://www.proshop.fi/SSD/Patriot-Transporter-Lite-512GB-Ulkoinen-SSD-USB-32-Gen-2-Musta/3464778",
+      "external_id": "3464778",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK WD My Passport SSD - 2TB - Harmaa - Ulkoinen SSD",
+      "price_cents": 35620,
+      "url": "https://www.proshop.fi/SSD/SANDISK-WD-My-Passport-SSD-2TB-Harmaa-Ulkoinen-SSD/2873510",
+      "external_id": "2873510",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE SSD - 480GB - SATA-600 - 2.5\"",
+      "price_cents": 10132,
+      "url": "https://www.proshop.fi/SSD/GIGABYTE-SSD-480GB-SATA-600-25/2770814",
+      "external_id": "2770814",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia EXCERIA G3 - SSD - 2 TB - PCI Express 5.0 x4 (NVMe)",
+      "price_cents": 51600,
+      "url": "https://www.proshop.fi/SSD/Kioxia-EXCERIA-G3-SSD-2-TB-PCI-Express-50-x4-NVMe/3546103",
+      "external_id": "3546103",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Emtec X205",
+      "price_cents": 12917,
+      "url": "https://www.proshop.fi/SSD/Emtec-X205/3466487",
+      "external_id": "3466487",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK WD Blue SA510 SSD - 500GB - SATA-600 - 2.5\"",
+      "price_cents": 18005,
+      "url": "https://www.proshop.fi/SSD/SANDISK-WD-Blue-SA510-SSD-500GB-SATA-600-25/3458398",
+      "external_id": "3458398",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY CS2241 SSD - 500GB - M.2 2280 - PCIe 4.0",
+      "price_cents": 11697,
+      "url": "https://www.proshop.fi/SSD/PNY-CS2241-SSD-500GB-M2-2280-PCIe-40/3425182",
+      "external_id": "3425182",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar NQ100 SSD - 1TB - SATA-600 - 2.5\"",
+      "price_cents": 16227,
+      "url": "https://www.proshop.fi/SSD/Lexar-NQ100-SSD-1TB-SATA-600-25/3400146",
+      "external_id": "3400146",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia CD8 Series - SSD - 3.84 TB - SAS 12Gb/s",
+      "price_cents": 224977,
+      "url": "https://www.proshop.fi/SSD/Kioxia-CD8-Series-SSD-384-TB-SAS-12Gbs/3210629",
+      "external_id": "3210629",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE AORUS Gen4 7300",
+      "price_cents": 43530,
+      "url": "https://www.proshop.fi/SSD/GIGABYTE-AORUS-Gen4-7300/3400129",
+      "external_id": "3400129",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Vx500 SSD - 2TB - Harmaa - Ulkoinen - USB 3.2 Gen 2",
+      "price_cents": 30187,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Vx500-SSD-2TB-Harmaa-Ulkoinen-USB-32-Gen-2/3369611",
+      "external_id": "3369611",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia CD9P-V Series KCD9DPJE12T8 - SSD - Mixed Use - 12800 GB - PCI Express 5.0 x4 (NVMe)",
+      "price_cents": 1476129,
+      "url": "https://www.proshop.fi/SSD/Kioxia-CD9P-V-Series-KCD9DPJE12T8-SSD-Mixed-Use-12800-GB-PCI-Express-50-x4-NVMe/3521714",
+      "external_id": "3521714",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Silicon Power Ace A55 SSD - 128GB - 2.5\" - SATA-600",
+      "price_cents": 3328,
+      "url": "https://www.proshop.fi/SSD/Silicon-Power-Ace-A55-SSD-128GB-25-SATA-600/2698199",
+      "external_id": "2698199",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair MP600 PRO XT PCIe 4.0 - 2 teratavua",
+      "price_cents": 54699,
+      "url": "https://www.proshop.fi/SSD/Corsair-MP600-PRO-XT-PCIe-40-2-teratavua/3001125",
+      "external_id": "3001125",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 21,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 25
+}

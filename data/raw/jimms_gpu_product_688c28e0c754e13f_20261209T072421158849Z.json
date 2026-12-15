@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "gpu",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/219571/tuf-rx9070xt-o16g-onimusha/asus-tuf-gaming-radeon-rx-9070-xt-onimusha-special-edition-naytonohjain-16gb-gddr6",
+  "fetched_at": "2026-12-09T07:24:21+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/688c28e0c754e13febe1bd56d4b0724f6734dbc6d9732f3059344816cd0f01e2.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Asus TUF Gaming Radeon RX 9070 XT Onimusha Special Edition -näytönohjain, 16GB GDDR6",
+      "price_cents": 137990,
+      "url": "https://www.jimms.fi/fi/Product/Show/219571/tuf-rx9070xt-o16g-onimusha/asus-tuf-gaming-radeon-rx-9070-xt-onimusha-special-edition-naytonohjain-16gb-gddr6",
+      "external_id": "219571",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "TUF-RX9070XT-O16G-ONIMUSHA",
+      "identity": {
+        "gtin": "04711636787666",
+        "manufacturer_part_number": "TUF-RX9070XT-O16G-ONIMUSHA",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4711636787666",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04711636787666",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "TUF-RX9070XT-O16G-ONIMUSHA",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "TUF-RX9070XT-O16G-ONIMUSHA",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "630a0b88dd544bde9d59f550e36c1998",
+  "item_count": 1
+}

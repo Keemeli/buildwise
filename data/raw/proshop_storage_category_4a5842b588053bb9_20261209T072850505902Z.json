@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=30",
+  "fetched_at": "2026-12-09T07:28:50+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/4a5842b588053bb95fea4e3ac6dd457316c300bab966ec2663c6446a0a5bc2eb.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Transcend 825S SSD - 500GB - SATA-600 - M.2 2280",
+      "price_cents": 27612,
+      "url": "https://www.proshop.fi/SSD/Transcend-825S-SSD-500GB-SATA-600-M2-2280/3108149",
+      "external_id": "3108149",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 820S SSD - 480GB - SATA-600 - M.2 2280",
+      "price_cents": 12938,
+      "url": "https://www.proshop.fi/SSD/Transcend-820S-SSD-480GB-SATA-600-M2-2280/2630304",
+      "external_id": "2630304",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 300S SSD - 1TB - PCIe 3.0 - M.2 2230",
+      "price_cents": 33633,
+      "url": "https://www.proshop.fi/SSD/Transcend-300S-SSD-1TB-PCIe-30-M2-2230/3194669",
+      "external_id": "3194669",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim SnapBack Ultra Slim SSD - 1TB - Musta - Ulkoinen - USB 3.2 Gen 2x2",
+      "price_cents": 24656,
+      "url": "https://www.proshop.fi/SSD/Verbatim-SnapBack-Ultra-Slim-SSD-1TB-Musta-Ulkoinen-USB-32-Gen-2x2/3456279",
+      "external_id": "3456279",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend MTE250S SSD - 2TB - M.2 2280 - PCIe 4.0",
+      "price_cents": 134467,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTE250S-SSD-2TB-M2-2280-PCIe-40/3118862",
+      "external_id": "3118862",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 830S SSD - 128GB - SATA-600 - M.2 2280",
+      "price_cents": 9318,
+      "url": "https://www.proshop.fi/SSD/Transcend-830S-SSD-128GB-SATA-600-M2-2280/2734550",
+      "external_id": "2734550",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Silicon Power UD85 SSD - 500GB - M.2 2280 - PCIe 4.0",
+      "price_cents": 14103,
+      "url": "https://www.proshop.fi/SSD/Silicon-Power-UD85-SSD-500GB-M2-2280-PCIe-40/3150260",
+      "external_id": "3150260",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Dell - Customer Kit - SSD - Read Intensive - 3.84 TB - SATA 6Gb/s",
+      "price_cents": 154227,
+      "url": "https://www.proshop.fi/SSD/Dell-Customer-Kit-SSD-Read-Intensive-384-TB-SATA-6Gbs/3168647",
+      "external_id": "3168647",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar SL300 - SSD - 1 TB - USB 3.2 Gen 2",
+      "price_cents": 28025,
+      "url": "https://www.proshop.fi/SSD/Lexar-SL300-SSD-1-TB-USB-32-Gen-2/3342158",
+      "external_id": "3342158",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend ESD410C SSD - 2TB - Sininen - Ulkoinen SSD - USB",
+      "price_cents": 56687,
+      "url": "https://www.proshop.fi/SSD/Transcend-ESD410C-SSD-2TB-Sininen-Ulkoinen-SSD-USB/3235455",
+      "external_id": "3235455",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E Static v2",
+      "price_cents": 338877,
+      "url": "https://www.proshop.fi/SSD/HP-E-Static-v2/3416034",
+      "external_id": "3416034",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Silicon Power PX10",
+      "price_cents": 58248,
+      "url": "https://www.proshop.fi/SSD/Silicon-Power-PX10/3244853",
+      "external_id": "3244853",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK 520 SSD - 500GB - 2.5\" - SATA-600",
+      "price_cents": 13457,
+      "url": "https://www.proshop.fi/SSD/SANDISK-520-SSD-500GB-25-SATA-600/3487629",
+      "external_id": "3487629",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Metal Pocket SSD - 256GB - Harmaa - Ulkoinen - USB 3.2 Gen 2",
+      "price_cents": 8617,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Metal-Pocket-SSD-256GB-Harmaa-Ulkoinen-USB-32-Gen-2/3533109",
+      "external_id": "3533109",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Dell - Customer Kit - SSD - 240 GB",
+      "price_cents": 52527,
+      "url": "https://www.proshop.fi/SSD/Dell-Customer-Kit-SSD-240-GB/3169713",
+      "external_id": "3169713",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Metal Pocket SSD - 2TB - Harmaa - Ulkoinen - USB 3.2 Gen 2",
+      "price_cents": 36302,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Metal-Pocket-SSD-2TB-Harmaa-Ulkoinen-USB-32-Gen-2/3533115",
+      "external_id": "3533115",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP Kingston DC3000ME",
+      "price_cents": 779374,
+      "url": "https://www.proshop.fi/SSD/QNAP-Kingston-DC3000ME/3521493",
+      "external_id": "3521493",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend MTS600S",
+      "price_cents": 135871,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTS600S/2870109",
+      "external_id": "2870109",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend SSD220Q",
+      "price_cents": 30267,
+      "url": "https://www.proshop.fi/SSD/Transcend-SSD220Q/2873488",
+      "external_id": "2873488",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC Envoy Pro mini",
+      "price_cents": 56257,
+      "url": "https://www.proshop.fi/SSD/OWC-Envoy-Pro-mini/3415643",
+      "external_id": "3415643",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar NQ100 SSD - 256GB - SATA-600 - 2.5\"",
+      "price_cents": 6000,
+      "url": "https://www.proshop.fi/SSD/Lexar-NQ100-SSD-256GB-SATA-600-25/3397114",
+      "external_id": "3397114",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 230S SSD - 128GB - SATA-600 - mSATA",
+      "price_cents": 10999,
+      "url": "https://www.proshop.fi/SSD/Transcend-230S-SSD-128GB-SATA-600-mSATA/2680875",
+      "external_id": "2680875",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend MTS600S",
+      "price_cents": 69812,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTS600S/2870110",
+      "external_id": "2870110",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung Portable SSD T7 Shield - 2TB - Sininen - Ulkoinen SSD - USB 3.2 Gen 2",
+      "price_cents": 53090,
+      "url": "https://www.proshop.fi/SSD/Samsung-Portable-SSD-T7-Shield-2TB-Sininen-Ulkoinen-SSD-USB-32-Gen-2/3068079",
+      "external_id": "3068079",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 110S SSD - 128GB - PCIe 3.0 - M.2 2280",
+      "price_cents": 7448,
+      "url": "https://www.proshop.fi/SSD/Transcend-110S-SSD-128GB-PCIe-30-M2-2280/2661138",
+      "external_id": "2661138",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 30,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 25
+}

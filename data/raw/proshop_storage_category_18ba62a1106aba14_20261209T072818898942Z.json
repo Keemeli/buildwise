@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=2",
+  "fetched_at": "2026-12-09T07:18:53+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/18ba62a1106aba14b63b2a36c4dda0abcb86efe84a324a9bc6a33823a6219659.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Samsung 9100 PRO SSD - 4TB - Ilman jäähdytyssiiliä - M.2 2280 - PCIe 5.0",
+      "price_cents": 99990,
+      "url": "https://www.proshop.fi/SSD/Samsung-9100-PRO-SSD-4TB-Ilman-jaeaehdytyssiiliae-M2-2280-PCIe-50/3347704",
+      "external_id": "3347704",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK WD Green SN3000 SSD - 2TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 27667,
+      "url": "https://www.proshop.fi/SSD/SANDISK-WD-Green-SN3000-SSD-2TB-PCIe-40-M2-2280/3324827",
+      "external_id": "3324827",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Vi560 S3 SSD - 512GB - SATA-600 - M.2 2280",
+      "price_cents": 8691,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Vi560-S3-SSD-512GB-SATA-600-M2-2280/3078473",
+      "external_id": "3078473",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung 990 Pro SSD - 4TB - Ilman jäähdytyssiiliä - M.2 2280 - PCIe 4.0",
+      "price_cents": 84846,
+      "url": "https://www.proshop.fi/SSD/Samsung-990-Pro-SSD-4TB-Ilman-jaeaehdytyssiiliae-M2-2280-PCIe-40/3103448",
+      "external_id": "3103448",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade G5 SSD - 1TB - PCIe 5.0 - M.2 2280",
+      "price_cents": 24900,
+      "url": "https://www.proshop.fi/SSD/Kingston-FURY-Renegade-G5-SSD-1TB-PCIe-50-M2-2280/3365865",
+      "external_id": "3365865",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY CS1030 SSD - 1TB - PCIe 3.0 - M.2 2280",
+      "price_cents": 15467,
+      "url": "https://www.proshop.fi/SSD/PNY-CS1030-SSD-1TB-PCIe-30-M2-2280/3115955",
+      "external_id": "3115955",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intenso SSD SATA III Korkean suorituskyvyn - 120GB",
+      "price_cents": 3051,
+      "url": "https://www.proshop.fi/SSD/Intenso-SSD-SATA-III-Korkean-suorituskyvyn-120GB/2554976",
+      "external_id": "2554976",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intenso Premium M.2 SSD - 250GB - PCIe 3.0 - M.2 2280",
+      "price_cents": 5460,
+      "url": "https://www.proshop.fi/SSD/Intenso-Premium-M2-SSD-250GB-PCIe-30-M2-2280/3072745",
+      "external_id": "3072745",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar NQ790 SSD - 2TB - M.2 2280 - PCIe 4.0",
+      "price_cents": 32302,
+      "url": "https://www.proshop.fi/SSD/Lexar-NQ790-SSD-2TB-M2-2280-PCIe-40/3303151",
+      "external_id": "3303151",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY CS1030 SSD - 500GB - PCIe 3.0 - M.2 2280",
+      "price_cents": 8617,
+      "url": "https://www.proshop.fi/SSD/PNY-CS1030-SSD-500GB-PCIe-30-M2-2280/3115954",
+      "external_id": "3115954",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung 990 Pro SSD - 1TB - Ilman jäähdytyssiiliä - M.2 2280 - PCIe 4.0",
+      "price_cents": 26357,
+      "url": "https://www.proshop.fi/SSD/Samsung-990-Pro-SSD-1TB-Ilman-jaeaehdytyssiiliae-M2-2280-PCIe-40/3103446",
+      "external_id": "3103446",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intenso SSD M.2 2280 SATA III Top - 128 Gt",
+      "price_cents": 3051,
+      "url": "https://www.proshop.fi/SSD/Intenso-SSD-M2-2280-SATA-III-Top-128-Gt/2628889",
+      "external_id": "2628889",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Vi560 S3 SSD - 256GB - SATA-600 - M.2 2280",
+      "price_cents": 5361,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Vi560-S3-SSD-256GB-SATA-600-M2-2280/3078485",
+      "external_id": "3078485",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY CS900 SSD - 2TB - SATA-600 - 2.5\"",
+      "price_cents": 25682,
+      "url": "https://www.proshop.fi/SSD/PNY-CS900-SSD-2TB-SATA-600-25/2970257",
+      "external_id": "2970257",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY CS1030 SSD - 250GB - PCIe 3.0 - M.2 2280",
+      "price_cents": 6300,
+      "url": "https://www.proshop.fi/SSD/PNY-CS1030-SSD-250GB-PCIe-30-M2-2280/3115953",
+      "external_id": "3115953",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC Express 1M2 USB4 (80Gb/s) Bus-Powered Portable NVMe SSD",
+      "price_cents": 24498,
+      "url": "https://www.proshop.fi/SSD/OWC-Express-1M2-USB4-80Gbs-Bus-Powered-Portable-NVMe-SSD/3410280",
+      "external_id": "3410280",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot P400 V4 SSD - 1TB - M.2 2280 - PCIe 4.0",
+      "price_cents": 19856,
+      "url": "https://www.proshop.fi/SSD/Patriot-P400-V4-SSD-1TB-M2-2280-PCIe-40/3408271",
+      "external_id": "3408271",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung Portable SSD T7 - 2TB - Harmaa - Ulkoinen SSD - USB 3.2 Gen 2",
+      "price_cents": 37572,
+      "url": "https://www.proshop.fi/SSD/Samsung-Portable-SSD-T7-2TB-Harmaa-Ulkoinen-SSD-USB-32-Gen-2/2859107",
+      "external_id": "2859107",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Optimus GX C50 Expansion Card for Xbox Series X|S - 2TB",
+      "price_cents": 59990,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Optimus-GX-C50-Expansion-Card-for-Xbox-Series-XS-2TB/3499137",
+      "external_id": "3499137",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston NV3 SSD - 500GB - PCIe 4.0 - M.2 2230",
+      "price_cents": 17074,
+      "url": "https://www.proshop.fi/SSD/Kingston-NV3-SSD-500GB-PCIe-40-M2-2230/3388172",
+      "external_id": "3388172",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intenso SSD SATA III Korkean suorituskyvyn - 120GB",
+      "price_cents": 8143,
+      "url": "https://www.proshop.fi/SSD/Intenso-SSD-SATA-III-Korkean-suorituskyvyn-120GB/2628885",
+      "external_id": "2628885",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "A-Data Ultimate SU650 SSD - 512GB - SATA-600 - 2.5\"",
+      "price_cents": 7389,
+      "url": "https://www.proshop.fi/SSD/A-Data-Ultimate-SU650-SSD-512GB-SATA-600-25/2928951",
+      "external_id": "2928951",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung 990 EVO Plus SSD - 1TB - M.2 2280 - PCIe 4.0",
+      "price_cents": 23787,
+      "url": "https://www.proshop.fi/SSD/Samsung-990-EVO-Plus-SSD-1TB-M2-2280-PCIe-40/3303620",
+      "external_id": "3303620",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston KC3000 SSD - 2TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 42799,
+      "url": "https://www.proshop.fi/SSD/Kingston-KC3000-SSD-2TB-PCIe-40-M2-2280/3009842",
+      "external_id": "3009842",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK WD Black SN850X SSD - 2TB - M.2 2280 - PCIe 4.0 - Ilman jäähdytyssiiliä",
+      "price_cents": 48911,
+      "url": "https://www.proshop.fi/SSD/SANDISK-WD-Black-SN850X-SSD-2TB-M2-2280-PCIe-40-Without-heatsink/3097426",
+      "external_id": "3097426",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 2,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 25
+}

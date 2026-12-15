@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/RAM?pn=64",
+  "fetched_at": "2026-12-09T07:18:52+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/9c096576b5f59451a7d41862ec9f94fe5f15d5ea9bba75566a12a960e9e1ffe4.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Hewlett Packard Enterprise HPE SmartMemory - DDR5 - module - 64 GB - DIMM 288-pin / PC5-25600 - registered",
+      "price_cents": 3343265,
+      "url": "https://www.proshop.fi/RAM/Hewlett-Packard-Enterprise-HPE-SmartMemory-DDR5-module-64-GB-DIMM-288-pin-PC5-25600-registered/3468613",
+      "external_id": "3468613",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung - DDR5 - module - 64 GB - DIMM 288-pin - 5600 MHz / PC5-44800 - registered",
+      "price_cents": 338791,
+      "url": "https://www.proshop.fi/RAM/Samsung-DDR5-module-64-GB-DIMM-288-pin-5600-MHz-PC5-44800-registered/3284251",
+      "external_id": "3284251",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung - DDR5 - module - 64 GB - DIMM 288-pin - 4800 MHz / PC5-38400 - registered",
+      "price_cents": 385600,
+      "url": "https://www.proshop.fi/RAM/Samsung-DDR5-module-64-GB-DIMM-288-pin-4800-MHz-PC5-38400-registered/3172632",
+      "external_id": "3172632",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast DDR5-5600 - 32GB - CL40 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 75434,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-DDR5-5600-32GB-CL40-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Musta/3383032",
+      "external_id": "3383032",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung - DDR4 - module - 32 GB - DIMM 288-pin - 3200 MHz / PC4-25600 - registered",
+      "price_cents": 76392,
+      "url": "https://www.proshop.fi/RAM/Samsung-DDR4-module-32-GB-DIMM-288-pin-3200-MHz-PC4-25600-registered/3060280",
+      "external_id": "3060280",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP RAM-2GDR3LA0-SO-1866 -muisti.",
+      "price_cents": 8308,
+      "url": "https://www.proshop.fi/RAM/QNAP-RAM-2GDR3LA0-SO-1866-muisti/2697852",
+      "external_id": "2697852",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill SNIPER DDR3-2133 CL10 QC - 16GB",
+      "price_cents": 14682,
+      "url": "https://www.proshop.fi/RAM/GSkill-SNIPER-DDR3-2133-CL10-QC-16GB/2823632",
+      "external_id": "2823632",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws Z DDR3-1866 CL10 OC - 64GB",
+      "price_cents": 47980,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-Z-DDR3-1866-CL10-OC-64GB/2823623",
+      "external_id": "2823623",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Arvo DDR4-2400 C17 SC - 4GB",
+      "price_cents": 9078,
+      "url": "https://www.proshop.fi/RAM/GSkill-Arvo-DDR4-2400-C17-SC-4GB/2610522",
+      "external_id": "2610522",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws V DDR4-2133 - 8GB - CL15 - Dual Channel (2 pcs) - Intel XMP - Punainen",
+      "price_cents": 10194,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-V-DDR4-2133-8GB-CL15-Dual-Channel-2-pcs-Intel-XMP-Punainen/2516931",
+      "external_id": "2516931",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Standard SO DDR3-1600 DC - 8GB",
+      "price_cents": 5828,
+      "url": "https://www.proshop.fi/RAM/GSkill-Standard-SO-DDR3-1600-DC-8GB/2509954",
+      "external_id": "2509954",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill ARES LP DDR3-1333 C9 QC - 32GB",
+      "price_cents": 21289,
+      "url": "https://www.proshop.fi/RAM/GSkill-ARES-LP-DDR3-1333-C9-QC-32GB/2422538",
+      "external_id": "2422538",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Apple RAM SO DDR3-1600 DC - 8GB",
+      "price_cents": 6061,
+      "url": "https://www.proshop.fi/RAM/GSkill-Apple-RAM-SO-DDR3-1600-DC-8GB/2422592",
+      "external_id": "2422592",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws3 SO DDR3L-1600 DC - 8GB",
+      "price_cents": 5906,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws3-SO-DDR3L-1600-DC-8GB/2422570",
+      "external_id": "2422570",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Zeta R5 DDR5-6000 - 256GB - CL30 - Octa Channel (8 pcs) - Intel XMP - Musta",
+      "price_cents": 1543939,
+      "url": "https://www.proshop.fi/RAM/GSkill-Zeta-R5-DDR5-6000-256GB-CL30-Octa-Channel-8-pcs-Intel-XMP-Musta/3363091",
+      "external_id": "3363091",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 Neo RGB DDR5-6000 - 48GB - CL26 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Valkoinen RGB",
+      "price_cents": 174164,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-Neo-RGB-DDR5-6000-48GB-CL26-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Valkoinen-RGB/3359329",
+      "external_id": "3359329",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Zeta R5 DDR5-6400 - 64GB - CL32 - Quad Channel (4 pcs) - Intel XMP - Musta",
+      "price_cents": 284936,
+      "url": "https://www.proshop.fi/RAM/GSkill-Zeta-R5-DDR5-6400-64GB-CL32-Quad-Channel-4-pcs-Intel-XMP-Musta/3363080",
+      "external_id": "3363080",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws M5 Neo RGB DDR5-6000 - 32GB - CL36 - Dual Channel (2 pcs) - AMD EXPO - Valkoinen RGB",
+      "price_cents": 86261,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-M5-Neo-RGB-DDR5-6000-32GB-CL36-Dual-Channel-2-pcs-AMD-EXPO-Valkoinen-RGB/3301893",
+      "external_id": "3301893",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws M5 RGB DDR5-6000 - 32GB - CL32 - Dual Channel (2 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 102368,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-M5-RGB-DDR5-6000-32GB-CL32-Dual-Channel-2-pcs-Intel-XMP-Musta-RGB/3274067",
+      "external_id": "3274067",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Arvo DDR3-1600 C11 DC - 8GB",
+      "price_cents": 5736,
+      "url": "https://www.proshop.fi/RAM/GSkill-Arvo-DDR3-1600-C11-DC-8GB/2509970",
+      "external_id": "2509970",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws3 SO DDR3L-1600 QC - 32GB",
+      "price_cents": 20500,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws3-SO-DDR3L-1600-QC-32GB/2509972",
+      "external_id": "2509972",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill ARES LP DDR3-1600 C9 QC - 16GB",
+      "price_cents": 13707,
+      "url": "https://www.proshop.fi/RAM/GSkill-ARES-LP-DDR3-1600-C9-QC-16GB/2422545",
+      "external_id": "2422545",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill ARES LP DDR3-1866 C9 QC - 16GB",
+      "price_cents": 16368,
+      "url": "https://www.proshop.fi/RAM/GSkill-ARES-LP-DDR3-1866-C9-QC-16GB/2422549",
+      "external_id": "2422549",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Zeta R5 DDR5-6400 - 256GB - CL32 - Octa Channel (8 pcs) - Intel XMP - Musta",
+      "price_cents": 1543939,
+      "url": "https://www.proshop.fi/RAM/GSkill-Zeta-R5-DDR5-6400-256GB-CL32-Octa-Channel-8-pcs-Intel-XMP-Musta/3363078",
+      "external_id": "3363078",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 64,
+  "site_total_products": 1728,
+  "run_id": "04361316d01649c3817657d1692e3369",
+  "item_count": 24
+}

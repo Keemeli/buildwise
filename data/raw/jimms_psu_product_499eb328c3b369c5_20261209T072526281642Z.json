@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "psu",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/206474/rog-strix-1200p-gaming/asus-1200w-rog-strix-platinum-atx-virtalahde-80-plus-platinum-musta",
+  "fetched_at": "2026-12-09T07:25:26+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/499eb328c3b369c54c75b40da9bb9c757202698640c0c2e7a979cfb0a9bd5c58.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Asus 1200W ROG STRIX Platinum, ATX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 18490,
+      "url": "https://www.jimms.fi/fi/Product/Show/206474/rog-strix-1200p-gaming/asus-1200w-rog-strix-platinum-atx-virtalahde-80-plus-platinum-musta",
+      "external_id": "206474",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "ROG-STRIX-1200P-GAMING",
+      "identity": {
+        "gtin": "04711387594247",
+        "manufacturer_part_number": "ROG-STRIX-1200P-GAMING",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4711387594247",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04711387594247",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "ROG-STRIX-1200P-GAMING",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "ROG-STRIX-1200P-GAMING",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "a9a25ae6494b4482b447a1e6d89ab299",
+  "item_count": 1
+}

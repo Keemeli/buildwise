@@ -1,0 +1,223 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Virtalaehde?pn=7",
+  "fetched_at": "2026-12-09T07:28:57+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/c97153a2306d5c521bbc4a3104f89fa803c0ad6d5458fb2c71d3fba249bac0e0.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "ASUS ROG THOR 1000W Platinum III (ROG Equalizer) Virtalähde - 1000 Watt - ATX 3.1 - 80 Plus Platina sertifioitu",
+      "price_cents": 42873,
+      "url": "https://www.proshop.fi/Virtalaehde/ASUS-ROG-THOR-1000W-Platinum-III-ROG-Equalizer-Virtalaehde-1000-Watt-ATX-31-80-Plus-Platina-sertifioitu/3483637",
+      "external_id": "3483637",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Ion 3 Gold 850W Virtalähde - 850 Watt - 140 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 14590,
+      "url": "https://www.proshop.fi/Virtalaehde/Fractal-Design-Ion-3-Gold-850W-Virtalaehde-850-Watt-140-mm-ATX-31-80-Plus-Kulta-sertifioitu/3403685",
+      "external_id": "3403685",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li Edge Gold 1200W Black Virtalähde - 1200 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 17997,
+      "url": "https://www.proshop.fi/Virtalaehde/Lian-Li-Edge-Gold-1200W-Black-Virtalaehde-1200-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3333931",
+      "external_id": "3333931",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DIGITUS Step Power Supply 24V DC 1.5A 36W Virtalähde - 36 Watt - 80 Plus",
+      "price_cents": 1850,
+      "url": "https://www.proshop.fi/Virtalaehde/DIGITUS-Step-Power-Supply-24V-DC-15A-36W-Virtalaehde-36-Watt-80-Plus/3489954",
+      "external_id": "3489954",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG Loki SFX-L 1200W Virtalähde - 1200 Watt - 120 mm - ATX 3.0 - 80 Plus Titaani sertifioitu",
+      "price_cents": 27732,
+      "url": "https://www.proshop.fi/Virtalaehde/ASUS-ROG-Loki-SFX-L-1200W-Virtalaehde-1200-Watt-120-mm-ATX-30-80-Plus-Titaani-sertifioitu/3241068",
+      "external_id": "3241068",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI MAG A850GL PCIE5 Virtalähde - 850 Watt - 120 mm - ATX 3.0 - 80 Plus Kulta sertifioitu",
+      "price_cents": 14699,
+      "url": "https://www.proshop.fi/Virtalaehde/MSI-MAG-A850GL-PCIE5-Virtalaehde-850-Watt-120-mm-ATX-30-80-Plus-Kulta-sertifioitu/3186958",
+      "external_id": "3186958",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec VITA SM3 BPX-850-C - power supply - 850 Watt Virtalähde - 850 Watt - 120 mm - 80 Plus Pronssi sertifioitu",
+      "price_cents": 5404,
+      "url": "https://www.proshop.fi/Virtalaehde/Chieftec-VITA-SM3-BPX-850-C-power-supply-850-Watt-Virtalaehde-850-Watt-120-mm-80-Plus-Pronssi-sertifioitu/3395006",
+      "external_id": "3395006",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Phanteks AMP GH 850W Black Virtalähde - 850 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 11390,
+      "url": "https://www.proshop.fi/Virtalaehde/Phanteks-AMP-GH-850W-Black-Virtalaehde-850-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3303757",
+      "external_id": "3303757",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Enermax REVOLUTION III Virtalähde - 850 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 23088,
+      "url": "https://www.proshop.fi/Virtalaehde/Enermax-REVOLUTION-III-Virtalaehde-850-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3330880",
+      "external_id": "3330880",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech ASPOWER R2A-DV0800-N Virtalähde - 800 Watt - 40 mm - 80 Plus Platina sertifioitu",
+      "price_cents": 39492,
+      "url": "https://www.proshop.fi/Virtalaehde/Inter-Tech-ASPOWER-R2A-DV0800-N-Virtalaehde-800-Watt-40-mm-80-Plus-Platina-sertifioitu/2708382",
+      "external_id": "2708382",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS Pro WS 2200 Virtalähde - 2200 Watt - ATX 3.1 - 80 Plus Platina sertifioitu",
+      "price_cents": 65799,
+      "url": "https://www.proshop.fi/Virtalaehde/ASUS-Pro-WS-2200-Virtalaehde-2200-Watt-ATX-31-80-Plus-Platina-sertifioitu/3396043",
+      "external_id": "3396043",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Zalman GigaMax III ZM850-GV3 Virtalähde - 850 Watt - 120 mm - 80 Plus Pronssi sertifioitu",
+      "price_cents": 8466,
+      "url": "https://www.proshop.fi/Virtalaehde/Zalman-GigaMax-III-ZM850-GV3-Virtalaehde-850-Watt-120-mm-80-Plus-Pronssi-sertifioitu/3328039",
+      "external_id": "3328039",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Seasonic Focus SGX 650 Virtalähde - 650 Watt - 120 mm - 80 Plus Kulta sertifioitu",
+      "price_cents": 15990,
+      "url": "https://www.proshop.fi/Virtalaehde/Seasonic-Focus-SGX-650-Virtalaehde-650-Watt-120-mm-80-Plus-Kulta-sertifioitu/2683851",
+      "external_id": "2683851",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright TG S (Non-Modular) musta - Virtalähde - 850 Watt - 120 mm - ATX 3.0 - 80 Plus Kulta sertifioitu",
+      "price_cents": 7990,
+      "url": "https://www.proshop.fi/Virtalaehde/Thermalright-TG-S-Non-Modular-musta-Virtalaehde-850-Watt-120-mm-ATX-30-80-Plus-Kulta-sertifioitu/3226770",
+      "external_id": "3226770",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! Dark Power Pro 13 - 1600W Virtalähde - 1600 Watt - 135 mm - ATX 3.0 - 80 Plus Titaani sertifioitu",
+      "price_cents": 47833,
+      "url": "https://www.proshop.fi/Virtalaehde/be-quiet-Dark-Power-Pro-13-1600W-Virtalaehde-1600-Watt-135-mm-ATX-30-80-Plus-Titaani-sertifioitu/3164769",
+      "external_id": "3164769",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Enermax MAXPRO IV Power supply - 650 Watt - 120 mm - ATX - 80 Plus Yes Virtalähde - 650 Watt - 120 mm - 80 Plus Kyllä",
+      "price_cents": 5415,
+      "url": "https://www.proshop.fi/Virtalaehde/Enermax-MAXPRO-IV-Power-supply-650-Watt-120-mm-ATX-80-Plus-Yes-Virtalaehde-650-Watt-120-mm-80-Plus-Kyllae/3359888",
+      "external_id": "3359888",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair HX1500i SHIFT Virtalähde - 1500 Watt - 135 mm - ATX 3.1 - 80 Plus Platina sertifioitu",
+      "price_cents": 41355,
+      "url": "https://www.proshop.fi/Virtalaehde/Corsair-HX1500i-SHIFT-Virtalaehde-1500-Watt-135-mm-ATX-31-80-Plus-Platina-sertifioitu/3513652",
+      "external_id": "3513652",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Seasonic CORE GC-650 Virtalähde - 650 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 14846,
+      "url": "https://www.proshop.fi/Virtalaehde/Seasonic-CORE-GC-650-Virtalaehde-650-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3523526",
+      "external_id": "3523526",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair RM850e (3rd gen) Virtalähde - 850 Watt - 120 mm - ATX 3.1 - 80 Plus Platina sertifioitu",
+      "price_cents": 15091,
+      "url": "https://www.proshop.fi/Virtalaehde/Corsair-RM850e-3rd-gen-Virtalaehde-850-Watt-120-mm-ATX-31-80-Plus-Platina-sertifioitu/3519653",
+      "external_id": "3519653",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! System Power 11 550W Virtalähde - 550 Watt - 120 mm - ATX 3.1 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 6242,
+      "url": "https://www.proshop.fi/Virtalaehde/be-quiet-System-Power-11-550W-Virtalaehde-550-Watt-120-mm-ATX-31-80-Plus-Pronssi-sertifioitu/3391091",
+      "external_id": "3391091",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! PURE POWER 12 750W Virtalähde - 750 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 11722,
+      "url": "https://www.proshop.fi/Virtalaehde/be-quiet-PURE-POWER-12-750W-Virtalaehde-750-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3317051",
+      "external_id": "3317051",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo Smart Laptop Power Bank - power bank - Li-Ion - 20000 mAh - 73 Wh Virtalähde - 80 Plus",
+      "price_cents": 12517,
+      "url": "https://www.proshop.fi/Virtalaehde/Lenovo-Smart-Laptop-Power-Bank-power-bank-Li-Ion-20000-mAh-73-Wh-Virtalaehde-80-Plus/3504874",
+      "external_id": "3504874",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Deltaco GT-990 socket-outlet Virtalähde - 80 Plus",
+      "price_cents": 547,
+      "url": "https://www.proshop.fi/Virtalaehde/Deltaco-GT-990-socket-outlet-Virtalaehde-80-Plus/3523460",
+      "external_id": "3523460",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 7,
+  "site_total_products": 1272,
+  "run_id": "0f04914d4b164b7ebb85a48a0b7048c4",
+  "item_count": 23
+}

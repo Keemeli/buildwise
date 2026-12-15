@@ -1,6 +1,6 @@
-# Normalisation report — 2026-11-27
+# Normalisation report — 2026-12-15
 
-Scanned 4583 raw products from `data/raw/`, produced **3934 unique components** (547 duplicate rows merged).
+Scanned 12544 raw products from `data/raw/`, produced **11352 unique components** (818 duplicate rows merged).
 
 Missing values are reported, not filled. A `null` spec means the shop's product name does not contain that information.
 
@@ -8,9 +8,11 @@ Missing values are reported, not filled. A `null` spec means the shop's product 
 
 Cross-retailer groups require every pair to match validated identifiers. Titles alone do not merge listings. See `identity_matches.json` for source evidence, contradictions and ambiguous groups.
 
-- review: 99 components
-- unresolved: 3835 components
-- Conflicting product-page fields retained as null: 1; values and source URLs remain in each component’s `spec_conflicts`.
+- conflict: 114 components
+- review: 1113 components
+- unresolved: 10087 components
+- verified: 38 components
+- Conflicting product-page fields retained as null: 6; values and source URLs remain in each component’s `spec_conflicts`.
 
 ## Standardised GPU specification values
 
@@ -20,53 +22,56 @@ Cross-retailer groups require every pair to match validated identifiers. Titles 
 
 | Category | Components | Field | Parsed | Coverage |
 |---|---|---|---|---|
-| gpu | 539 | `chipset` | 431 | 80% |
-| gpu | 539 | `vram_gb` | 520 | 96% |
-| gpu | 539 | `memory_type` | 522 | 97% |
-| gpu | 539 | `gpu_vendor` | 534 | 99% |
-| cpu | 167 | `family` | 108 | 65% |
-| cpu | 167 | `socket` | 161 | 96% |
-| cpu | 167 | `base_clock_ghz` | 109 | 65% |
-| cpu | 167 | `cache_mb` | 163 | 98% |
-| motherboard | 643 | `chipset` | 639 | 99% |
-| motherboard | 643 | `socket` | 613 | 95% |
-| motherboard | 643 | `form_factor` | 621 | 97% |
-| motherboard | 643 | `memory_type` | 628 | 98% |
-| memory | 740 | `memory_type` | 730 | 99% |
-| memory | 740 | `capacity_gb` | 739 | 100% |
-| memory | 740 | `modules` | 700 | 95% |
-| memory | 740 | `speed_mhz` | 657 | 89% |
-| memory | 740 | `cas_latency` | 638 | 86% |
-| storage | 562 | `capacity_gb` | 558 | 99% |
-| storage | 562 | `interface` | 535 | 95% |
-| storage | 562 | `form_factor` | 533 | 95% |
-| storage | 562 | `pcie_gen` | 256 | 46% |
-| psu | 664 | `wattage_w` | 642 | 97% |
-| psu | 664 | `efficiency` | 594 | 89% |
-| psu | 664 | `atx_version` | 456 | 69% |
-| psu | 664 | `form_factor` | 588 | 89% |
-| case | 619 | `form_factor` | 411 | 66% |
-| case | 619 | `color` | 585 | 95% |
+| gpu | 1020 | `chipset` | 790 | 77% |
+| gpu | 1020 | `vram_gb` | 996 | 98% |
+| gpu | 1020 | `memory_type` | 998 | 98% |
+| gpu | 1020 | `gpu_vendor` | 1012 | 99% |
+| cpu | 1076 | `family` | 368 | 34% |
+| cpu | 1076 | `socket` | 405 | 38% |
+| cpu | 1076 | `base_clock_ghz` | 1015 | 94% |
+| cpu | 1076 | `cache_mb` | 163 | 15% |
+| cooler | 361 | `sockets` | 190 | 53% |
+| cooler | 361 | `height_mm` | 58 | 16% |
+| motherboard | 1430 | `chipset` | 1396 | 98% |
+| motherboard | 1430 | `socket` | 741 | 52% |
+| motherboard | 1430 | `form_factor` | 1381 | 97% |
+| motherboard | 1430 | `memory_type` | 1260 | 88% |
+| memory | 2594 | `memory_type` | 2525 | 97% |
+| memory | 2594 | `capacity_gb` | 2561 | 99% |
+| memory | 2594 | `modules` | 1114 | 43% |
+| memory | 2594 | `speed_mhz` | 2386 | 92% |
+| memory | 2594 | `cas_latency` | 2236 | 86% |
+| storage | 1470 | `capacity_gb` | 1446 | 98% |
+| storage | 1470 | `interface` | 958 | 65% |
+| storage | 1470 | `form_factor` | 1113 | 76% |
+| storage | 1470 | `pcie_gen` | 632 | 43% |
+| psu | 1611 | `wattage_w` | 934 | 58% |
+| psu | 1611 | `efficiency` | 857 | 53% |
+| psu | 1611 | `atx_version` | 800 | 50% |
+| psu | 1611 | `form_factor` | 1089 | 68% |
+| case | 1790 | `form_factor` | 876 | 49% |
+| case | 1790 | `color` | 1644 | 92% |
 
 ## Facet vocabulary (values a UI filter would offer)
 
-- **gpu.gpu_vendor**: NVIDIA ×385, AMD ×122, Intel ×27
-- **gpu.memory_type**: GDDR7 ×293, GDDR6 ×215, GDDR5 ×7, GDDR4 ×4, GDDR3 ×3
-- **cpu.socket**: LGA1700 ×42, AM5 ×36, AM4 ×21, LGA1851 ×15, SP5 ×13, STR5 ×13
-- **motherboard.memory_type**: DDR5 ×510, DDR4 ×117, DDR3 ×2
-- **motherboard.socket**: AM5 ×279, LGA1700 ×131, LGA1851 ×125, AM4 ×65, STR5 ×5, LGA4677 ×3
-- **motherboard.form_factor**: ATX ×283, mikro ATX ×271, Mini ITX ×31, Micro-ATX ×13, Laajennettu ATX ×13, EEB ×3
-- **memory.memory_type**: DDR5 ×466, DDR4 ×237, DDR3 ×26, DDR2 ×1
-- **memory.speed_mhz**: 3200 ×139, 6000 ×124, 5600 ×112, 6400 ×51, 4800 ×46, 2666 ×35
-- **storage.interface**: SATA III ×197, PCI Express 4.0 ×149, PCI Express 5.0 ×63, SATA ×39, PCI Express 3.0 ×35, SAS ×22
-- **storage.form_factor**: M.2 2280 ×148, M.2 ×129, 3.5" ×128, 2.5" ×115, M.2 2242 ×5, M.2 2230 ×5
-- **psu.efficiency**: 80 PLUS Gold ×153, 90% ×90, 80 PLUS Bronze ×63, 80 PLUS Platinum ×62, 85% ×32, 92% ×29
+- **gpu.gpu_vendor**: NVIDIA ×742, AMD ×218, Intel ×52
+- **gpu.memory_type**: GDDR7 ×566, GDDR6 ×404, GDDR5 ×17, GDDR3 ×7, GDDR4 ×4
+- **cpu.socket**: LGA1700 ×125, AM5 ×114, AM4 ×64, LGA1851 ×55, SP5 ×13, STR5 ×13
+- **cooler.sockets**: LGA1700 ×172, AM4 ×171, AM5 ×168, LGA1851 ×148, LGA1200 ×142, LGA1155 ×138
+- **motherboard.memory_type**: DDR5 ×977, DDR4 ×282, DDR3 ×2
+- **motherboard.socket**: AM5 ×279, LGA1700 ×200, LGA1851 ×177, AM4 ×65, STR5 ×5, LGA4677 ×4
+- **motherboard.form_factor**: ATX ×824, mikro ATX ×271, Micro-ATX ×165, Mini-ITX ×53, Mini ITX ×31, E-ATX ×14
+- **memory.memory_type**: DDR5 ×1641, DDR4 ×764, DDR3 ×119, DDR2 ×1
+- **memory.speed_mhz**: 6000 ×540, 3200 ×428, 5600 ×400, 6400 ×212, 5200 ×142, 4800 ×102
+- **storage.interface**: SATA ×264, NVMe ×214, SATA III ×197, PCI Express 4.0 ×149, PCI Express 5.0 ×63, PCI Express 3.0 ×35
+- **storage.form_factor**: M.2 2280 ×470, 2.5" ×245, M.2 ×203, 3.5" ×172, U.2 ×13, M.2 2242 ×5
+- **psu.efficiency**: 80 PLUS Gold ×153, Gold ×120, 90% ×90, Platinum ×87, 80 PLUS Bronze ×63, 80 PLUS Platinum ×62
 - **case.tower_size**: Midi Tower ×307, Mini Tower ×59, Tower ×53, Micro Tower ×34, Full Tower ×30, Small Form Factor (SFF) ×11
 
 ## Values parsed from product pages (data sheet)
 
-- Components matched to a product page: **3558**
-- Fields filled in from the data sheet: 23022 (1890 gaps in the name-based specs closed)
+- Components matched to a product page: **3771**
+- Fields filled in from the data sheet: 23399 (2121 gaps in the name-based specs closed)
 - Guessed values replaced by parsed ones: 414
 - CPU sockets now parsed instead of inferred: 100
 - Storage capacities left unknown because the name and the data sheet disagree: 1
@@ -84,21 +89,21 @@ Each such field is recorded in the component's `spec_sources` as `parsed_product
 
 ## Products needing review (fewest specs found)
 
+- **memory** — `QNAP RAM-4GDR3LA0-SO-1600` — missing: memory_type, capacity_gb, modules, speed_mhz, cas_latency
+- **memory** — `QNAP RAM-32GDR4ECT0-RD-2133 -muisti.` — missing: memory_type, capacity_gb, modules, speed_mhz, cas_latency
+- **memory** — `QNAP RAM-2GDR3LA0-SO-1866 -muisti.` — missing: memory_type, capacity_gb, modules, speed_mhz, cas_latency
+- **psu** — `be quiet! TFX Power 3 Virtalähde - 300 Watt - 80 mm - 80 Plus Kulta sertifioitu` — missing: wattage_w, efficiency, atx_version, form_factor
+- **psu** — `Zebra PowerPrecision Virtalähde - 80 Plus` — missing: wattage_w, efficiency, atx_version, form_factor
+- **psu** — `Zebra PowerPrecision Plus -voima-akku Virtalähde - 80 Plus` — missing: wattage_w, efficiency, atx_version, form_factor
+- **psu** — `Zebra LAJITELTU AKKU ZQ51 ZQ52:lle Virtalähde - 80 Plus` — missing: wattage_w, efficiency, atx_version, form_factor
+- **psu** — `Zebra 36XX PERHEEN VARAVIRTALÄHDE Virtalähde - 80 Plus` — missing: wattage_w, efficiency, atx_version, form_factor
+- **psu** — `Zalman GigaMax III ZM850-GV3 Virtalähde - 850 Watt - 120 mm - 80 Plus Pronssi se` — missing: wattage_w, efficiency, atx_version, form_factor
+- **psu** — `Xilence Performance C+ Series XP750R6.2 Virtalähde - 750 Watt - 120 mm - 80 Plus` — missing: wattage_w, efficiency, atx_version, form_factor
+- **psu** — `Xilence Performance C+ Series XP650R6.2 Virtalähde - 650 Watt - 120 mm - 80 Plus` — missing: wattage_w, efficiency, atx_version, form_factor
+- **psu** — `Xilence Performance C Series XP600 Virtalähde - 600 Watt - 0 - Ilman tuuletinta ` — missing: wattage_w, efficiency, atx_version, form_factor
+- **psu** — `Xilence Performance C Series XP500 Virtalähde - 500 Watt - 0 - Ilman tuuletinta ` — missing: wattage_w, efficiency, atx_version, form_factor
+- **psu** — `Xilence Performance C Series XP400 Virtalähde - 400 Watt - 0 - Ilman tuuletinta ` — missing: wattage_w, efficiency, atx_version, form_factor
 - **storage** — `WD BLACK SN8100 SED ATA` — missing: capacity_gb, interface, form_factor, pcie_gen
-- **storage** — `Seagate ST10000VN000 sisäinen kiintolevy` — missing: capacity_gb, interface, form_factor, pcie_gen
-- **psu** — `SS-500L1U Bulk (grau 500 Watt Bulk)` — missing: wattage_w, efficiency, atx_version, form_factor
-- **psu** — `SAMA G850 virtalähdeyksikkö` — missing: wattage_w, efficiency, atx_version, form_factor
-- **psu** — `MSI Netzteil PRO A1000PL PCI5 1000Watt` — missing: wattage_w, efficiency, atx_version, form_factor
-- **psu** — `MSI Netzteil MAG A750BN PCIE5 III 750Watt` — missing: wattage_w, efficiency, atx_version, form_factor
-- **psu** — `MSI Netzteil MAG A650BN PCIE5 III 650Watt` — missing: wattage_w, efficiency, atx_version, form_factor
-- **psu** — `MSI Netzteil MAG A1200PLS PCI5 1200Watt` — missing: wattage_w, efficiency, atx_version, form_factor
-- **psu** — `MSI Netzteil MAG A1000PLS PCI5 1000Watt` — missing: wattage_w, efficiency, atx_version, form_factor
-- **memory** — `Goodram GR00C5-64L52S/16G muistimoduuli` — missing: memory_type, capacity_gb, modules, speed_mhz
-- **psu** — `GAMER STORM PS850P (schwarz 1x 12 Pin High Power GPU 3x PCIe Kabelmanagement 850` — missing: wattage_w, efficiency, atx_version, form_factor
-- **psu** — `GAMER STORM PS1000P (schwarz 1x 12 Pin High Power GPU 3x PCIe Kabelmanagement 10` — missing: wattage_w, efficiency, atx_version, form_factor
-- **psu** — `GAMER STORM PF750L (schwarz 2x PCIe 750 Watt)` — missing: wattage_w, efficiency, atx_version, form_factor
-- **psu** — `GAMER STORM PF650L (schwarz 2x PCIe 650 Watt)` — missing: wattage_w, efficiency, atx_version, form_factor
-- **memory** — `G.Skill F5-6000J2836G32GX2-RS5W muistimoduuli 64 GB` — missing: memory_type, modules, speed_mhz, cas_latency
 
 ## Rows excluded as non-components
 
@@ -115,9 +120,9 @@ Each such field is recorded in the component's `spec_sources` as `parsed_product
 
 ## Rows excluded for contradicting their category
 
-94 scraped rows do not belong to the shop category they were found in. They are listed in `excluded_category_mismatch.json` with a reason: `accessory` (the product type in the name is a cooler, fan, cable, ...), `unverifiable` (no category-defining value and no sign of the category in the name) or `form_factor` (a parsed value that cannot belong to the category).
+366 scraped rows do not belong to the shop category they were found in. They are listed in `excluded_category_mismatch.json` with a reason: `accessory` (the product type in the name is a cooler, fan, cable, ...), `unverifiable` (no category-defining value and no sign of the category in the name) or `form_factor` (a parsed value that cannot belong to the category).
 
-### `accessory` — 92
+### `accessory` — 180
 
 - **case** — `Cooler Master Hyper 612 APEX Suoritin Ilmanjäähdytin 12 cm musta 1 kpl`
 - **case** — `HAVN HVN-FS-H1230-01-TRI Tietokoneen jäähdytysjärjestelmä Tietokonekotelo Tuulet`
@@ -130,14 +135,22 @@ Each such field is recorded in the component's `spec_sources` as `parsed_product
 - **cpu** — `Intel Wireless-N 7260 Plus Bluetooth Sisäinen WLAN / Bluetooth 300 Mbit/s`
 - **gpu** — `NZXT AB-RH175-B1 tietokonekotelon osa Universaali Grafiikkakortin pidike`
 
-### `unverifiable` — 2
+### `unverifiable` — 186
 
-- **cpu** — `K DeepCool AG300 G2`
-- **storage** — `Seagate Storage Expansion Card Tallennuksen laajennuskortti`
+- **cooler** — `DUTZO Kōri LGA1700 Bracket`
+- **cooler** — `Montech Light Flow ARGB 360 Black`
+- **cooler** — `Sudokoo SK700`
+- **cooler** — `Thermal Grizzly AM5 High Performance Heatspreader - Modaus`
+- **cooler** — `Thermal Grizzly AM5 Short Backplate Black - CPU Kiinnityskannattimet`
+- **cooler** — `Thermal Grizzly CPU Contact Frame Intel 1700 LT - Modaus`
+- **cooler** — `Thermal Grizzly CPU Contact Frame Intel 1851 - Modaus`
+- **cooler** — `Thermal Grizzly CPU Contact Frame for Intel 13th gen Raptor Lake & 14th gen Rapt`
+- **cooler** — `Thermal Grizzly - CPU contact sealing frame`
+- **cooler** — `Thermal Grizzly Digital Caliper`
 
 ## Rows moved to the category their name states
 
-22 scraped rows name a product type of another category we carry (a power supply on a storage page) and nothing in the name points to the page's category. They are parsed as the named category.
+24 scraped rows name a product type of another category we carry (a power supply on a storage page) and nothing in the name points to the page's category. They are parsed as the named category.
 
 - gpu → **case** — `NZXT H9 Flow RGB Midi Tower musta`
 - gpu → **case** — `NZXT H9 Flow Midi Tower musta`
@@ -170,7 +183,7 @@ Each such field is recorded in the component's `spec_sources` as `parsed_product
 
 ## Sanity check
 
-- Component listings with a price: 3886
-- Median price: 230.40 €
-- Min 20.90 € / max 53405.00 €
+- Component listings with a price: 11317
+- Median price: 251.19 €
+- Min 5.47 € / max 160080.74 €
 

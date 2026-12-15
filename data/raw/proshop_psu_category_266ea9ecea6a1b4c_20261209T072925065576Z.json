@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Virtalaehde?pn=32",
+  "fetched_at": "2026-12-09T07:19:06+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/266ea9ecea6a1b4c17021eea9b5f38037a160e915f76ea4f3adab0c63034934a.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Antec CX600M RGB - MT - micro ATX Virtalähde - 80 Plus",
+      "price_cents": 8190,
+      "url": "https://www.proshop.fi/Virtalaehde/Antec-CX600M-RGB-MT-micro-ATX-Virtalaehde-80-Plus/3480808",
+      "external_id": "3480808",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PLANET MEAN WELL MDR-60-24 Virtalähde - 60 Watt - 80 Plus",
+      "price_cents": 3946,
+      "url": "https://www.proshop.fi/Virtalaehde/PLANET-MEAN-WELL-MDR-60-24-Virtalaehde-60-Watt-80-Plus/3472501",
+      "external_id": "3472501",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Atomos AtomX Fast Battery Charger & Power Supply Virtalähde - 80 Plus",
+      "price_cents": 12931,
+      "url": "https://www.proshop.fi/Virtalaehde/Atomos-AtomX-Fast-Battery-Charger-Power-Supply-Virtalaehde-80-Plus/3448613",
+      "external_id": "3448613",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Honeywell Charge Base - handheld charging stand + power adapter - 5 bay non-booted Virtalähde - 80 Plus",
+      "price_cents": 74147,
+      "url": "https://www.proshop.fi/Virtalaehde/Honeywell-Charge-Base-handheld-charging-stand-power-adapter-5-bay-non-booted-Virtalaehde-80-Plus/3489207",
+      "external_id": "3489207",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake Toughpower XT 850W 80 Plus Gold Power Virtalähde - 80 Plus",
+      "price_cents": 10722,
+      "url": "https://www.proshop.fi/Virtalaehde/Thermaltake-Toughpower-XT-850W-80-Plus-Gold-Power-Virtalaehde-80-Plus/3545448",
+      "external_id": "3545448",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Nedis Power Inverter Modified Sine Wave | Input voltage: 12 V DC Virtalähde - 1000 Watt - 80 Plus",
+      "price_cents": 14480,
+      "url": "https://www.proshop.fi/Virtalaehde/Nedis-Power-Inverter-Modified-Sine-Wave-Input-voltage-12-V-DC-Virtalaehde-1000-Watt-80-Plus/3288093",
+      "external_id": "3288093",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Poly - power supply - with power cord and CAT-5 Virtalähde - 80 Plus",
+      "price_cents": 15979,
+      "url": "https://www.proshop.fi/Virtalaehde/Poly-power-supply-with-power-cord-and-CAT-5-Virtalaehde-80-Plus/3210847",
+      "external_id": "3210847",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Goal Zero Yeti Roll Cart Virtalähde - 80 Plus",
+      "price_cents": 14990,
+      "url": "https://www.proshop.fi/Virtalaehde/Goal-Zero-Yeti-Roll-Cart-Virtalaehde-80-Plus/2908913",
+      "external_id": "2908913",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Extreme Networks - Virtalähde - 920 Watt Virtalähde - 920 Watt - 80 Plus",
+      "price_cents": 103003,
+      "url": "https://www.proshop.fi/Virtalaehde/Extreme-Networks-Virtalaehde-920-Watt-Virtalaehde-920-Watt-80-Plus/3150256",
+      "external_id": "3150256",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Barracuda Networks Barracuda - power supply Virtalähde - 80 Plus",
+      "price_cents": 13105,
+      "url": "https://www.proshop.fi/Virtalaehde/Barracuda-Networks-Barracuda-power-supply-Virtalaehde-80-Plus/3135056",
+      "external_id": "3135056",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Sinox MagSafe™ USB C 65W Virtalähde replacement Virtalähde - 80 Plus",
+      "price_cents": 3955,
+      "url": "https://www.proshop.fi/Virtalaehde/Sinox-MagSafe-USB-C-65W-Virtalaehde-replacement-Virtalaehde-80-Plus/2919205",
+      "external_id": "2919205",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ConnecTech MagSafe™ USB C 45W Virtalähde replacement Virtalähde - 80 Plus",
+      "price_cents": 3657,
+      "url": "https://www.proshop.fi/Virtalaehde/ConnecTech-MagSafe-USB-C-45W-Virtalaehde-replacement-Virtalaehde-80-Plus/2919204",
+      "external_id": "2919204",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Global Technology Systems GTS HMC9000-Li(24) Virtalähde - 80 Plus",
+      "price_cents": 14454,
+      "url": "https://www.proshop.fi/Virtalaehde/Global-Technology-Systems-GTS-HMC9000-Li24-Virtalaehde-80-Plus/2871537",
+      "external_id": "2871537",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Hama 00223614 power supply unit Virtalähde - 12 Watt - 80 Plus",
+      "price_cents": 2781,
+      "url": "https://www.proshop.fi/Virtalaehde/Hama-00223614-power-supply-unit-Virtalaehde-12-Watt-80-Plus/3229488",
+      "external_id": "3229488",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Honeywell Akku-pakkaus - käsikäyttöinen akku - Li-Ion - 4020 mAh - 15,5 Wh Virtalähde - 80 Plus",
+      "price_cents": 19224,
+      "url": "https://www.proshop.fi/Virtalaehde/Honeywell-Akku-pakkaus-kaesikaeyttoeinen-akku-Li-Ion-4020-mAh-155-Wh-Virtalaehde-80-Plus/3012934",
+      "external_id": "3012934",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "LevelOne POW-4821 - Virtalähde - 75 Watt Virtalähde - 75 Watt - 80 Plus",
+      "price_cents": 7511,
+      "url": "https://www.proshop.fi/Virtalaehde/LevelOne-POW-4821-Virtalaehde-75-Watt-Virtalaehde-75-Watt-80-Plus/2771380",
+      "external_id": "2771380",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SilverStone Strider Essential Series ST50F-ES230 Virtalähde - 500 Watt - 120 mm - 80 Plus Valkoinen sertifioitu",
+      "price_cents": 5174,
+      "url": "https://www.proshop.fi/Virtalaehde/SilverStone-Strider-Essential-Series-ST50F-ES230-Virtalaehde-500-Watt-120-mm-80-Plus-Valkoinen-sertifioitu/2639199",
+      "external_id": "2639199",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Datalogic RBP-9001 - viivakoodinlukijan akku Virtalähde - 80 Plus",
+      "price_cents": 5046,
+      "url": "https://www.proshop.fi/Virtalaehde/Datalogic-RBP-9001-viivakoodinlukijan-akku-Virtalaehde-80-Plus/2855177",
+      "external_id": "2855177",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Brother PA-BT-001-A Virtalähde - 80 Plus",
+      "price_cents": 9684,
+      "url": "https://www.proshop.fi/Virtalaehde/Brother-PA-BT-001-A-Virtalaehde-80-Plus/2508182",
+      "external_id": "2508182",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Honeywell Kädessä pidettävä akku viivakoodinlukijalle Virtalähde - 80 Plus",
+      "price_cents": 7464,
+      "url": "https://www.proshop.fi/Virtalaehde/Honeywell-Kaedessae-pidettaevae-akku-viivakoodinlukijalle-Virtalaehde-80-Plus/2353304",
+      "external_id": "2353304",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Brother Virtalähde - 80 Plus",
+      "price_cents": 13070,
+      "url": "https://www.proshop.fi/Virtalaehde/Brother-Virtalaehde-80-Plus/2579104",
+      "external_id": "2579104",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Honeywell - charging dock - with battery charger Virtalähde - 80 Plus",
+      "price_cents": 64410,
+      "url": "https://www.proshop.fi/Virtalaehde/Honeywell-charging-dock-with-battery-charger-Virtalaehde-80-Plus/3419952",
+      "external_id": "3419952",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "APC Galaxy VS -akkukatkaisijasarja 100-200 kW 400 V Virtalähde - 80 Plus",
+      "price_cents": 176260,
+      "url": "https://www.proshop.fi/Virtalaehde/APC-Galaxy-VS-akkukatkaisijasarja-100-200-kW-400-V-Virtalaehde-80-Plus/2954598",
+      "external_id": "2954598",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DIGITUS Industrial - power supply - 48 V metal case - 240 watt Virtalähde - 240 Watt - 80 Plus",
+      "price_cents": 8203,
+      "url": "https://www.proshop.fi/Virtalaehde/DIGITUS-Industrial-power-supply-48-V-metal-case-240-watt-Virtalaehde-240-Watt-80-Plus/3500976",
+      "external_id": "3500976",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "LC Power Integrator Pro Series LC6650B-SI V3.1 - power supply - 650 Watt Virtalähde - 650 Watt - 135 mm - 80 Plus Pronssi sertifioitu",
+      "price_cents": 7463,
+      "url": "https://www.proshop.fi/Virtalaehde/LC-Power-Integrator-Pro-Series-LC6650B-SI-V31-power-supply-650-Watt-Virtalaehde-650-Watt-135-mm-80-Plus-Pronssi-sertifioitu/3438586",
+      "external_id": "3438586",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 32,
+  "site_total_products": 1272,
+  "run_id": "0f04914d4b164b7ebb85a48a0b7048c4",
+  "item_count": 25
+}

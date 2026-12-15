@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "gpu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Naeytoenohjaimet?pn=5",
+  "fetched_at": "2026-12-09T07:26:08+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/678c23f1fb8f701001ba3ad379d31666acf734c7339a2e7e024b867fbc208320.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Inno3D GeForce RTX 5090 iCHILL Frostbite - 32GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 969990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5090-iCHILL-Frostbite-32GB-GDDR7-RAM-Naeytoenohjaimet/3332311",
+      "external_id": "3332311",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition - 96GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 2099000,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/NVIDIA-RTX-PRO-6000-Blackwell-Server-Edition-96GB-GDDR7-RAM-Naeytoenohjaimet/3371545",
+      "external_id": "3371545",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE Radeon RX 9070 XT AORUS Elite - 16GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 124761,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-Radeon-RX-9070-XT-AORUS-Elite-16GB-GDDR6-RAM-Naeytoenohjaimet/3331582",
+      "external_id": "3331582",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce GT 1030 Silent Low Profile - 2GB GDDR5 RAM - Näytönohjaimet",
+      "price_cents": 12606,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-GT-1030-Silent-Low-Profile-2GB-GDDR5-RAM-Naeytoenohjaimet/2592767",
+      "external_id": "2592767",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5060 Ti PRO Single Slot - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 109990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5060-Ti-PRO-Single-Slot-16GB-GDDR7-RAM-Naeytoenohjaimet/3532204",
+      "external_id": "3532204",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY RTX PRO 6000 Blackwell Workstation (Retail) - 96GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 1849000,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-RTX-PRO-6000-Blackwell-Workstation-Retail-96GB-GDDR7-RAM-Naeytoenohjaimet/3358571",
+      "external_id": "3358571",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE GeForce RTX 5090 AORUS Stealth ICE - 32GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 999990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-GeForce-RTX-5090-AORUS-Stealth-ICE-32GB-GDDR7-RAM-Naeytoenohjaimet/3438574",
+      "external_id": "3438574",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5090 X3 - 32GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 929990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5090-X3-32GB-GDDR7-RAM-Naeytoenohjaimet/3331276",
+      "external_id": "3331276",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "XFX Radeon RX 9060 XT GAMING - 16GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 82694,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/XFX-Radeon-RX-9060-XT-GAMING-16GB-GDDR6-RAM-Naeytoenohjaimet/3383867",
+      "external_id": "3383867",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE GeForce RTX 5060 Ti EAGLE MAX OC - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 99990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-GeForce-RTX-5060-Ti-EAGLE-MAX-OC-16GB-GDDR7-RAM-Naeytoenohjaimet/3418870",
+      "external_id": "3418870",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PowerColor Radeon RX 9060 XT Reaper - 16GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 86580,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PowerColor-Radeon-RX-9060-XT-Reaper-16GB-GDDR6-RAM-Naeytoenohjaimet/3371307",
+      "external_id": "3371307",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce GT 730 Silent - 2GB GDDR5 RAM - Näytönohjaimet",
+      "price_cents": 10567,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-GT-730-Silent-2GB-GDDR5-RAM-Naeytoenohjaimet/2989676",
+      "external_id": "2989676",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Sparkle Arc A310 ECO - 4GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 24587,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Sparkle-Arc-A310-ECO-4GB-GDDR6-RAM-Naeytoenohjaimet/3376173",
+      "external_id": "3376173",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "XFX Radeon RX 6400 Speedster - 4GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 26190,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/XFX-Radeon-RX-6400-Speedster-4GB-GDDR6-RAM-Naeytoenohjaimet/3094147",
+      "external_id": "3094147",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE Radeon RX 9060 XT GAMING OC - 16GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 93247,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-Radeon-RX-9060-XT-GAMING-OC-16GB-GDDR6-RAM-Naeytoenohjaimet/3380498",
+      "external_id": "3380498",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE GeForce RTX 5090 AORUS AI BOX - 32GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 899990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-GeForce-RTX-5090-AORUS-AI-BOX-32GB-GDDR7-RAM-Naeytoenohjaimet/3444716",
+      "external_id": "3444716",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5060 Low Profile - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 64990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5060-Low-Profile-8GB-GDDR7-RAM-Naeytoenohjaimet/3434140",
+      "external_id": "3434140",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5090 ROG Astral OC - 32GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 929990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5090-ROG-Astral-OC-32GB-GDDR7-RAM-Naeytoenohjaimet/3331069",
+      "external_id": "3331069",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 3050 DUAL OC V2 - 8GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 44990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-3050-DUAL-OC-V2-8GB-GDDR6-RAM-Naeytoenohjaimet/3146608",
+      "external_id": "3146608",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5090 ROG Astral 20th Edition - 32GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 969990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5090-ROG-Astral-20th-Edition-32GB-GDDR7-RAM-Naeytoenohjaimet/3482347",
+      "external_id": "3482347",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5080 Prime OC - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 230990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5080-Prime-OC-16GB-GDDR7-RAM-Naeytoenohjaimet/3326547",
+      "external_id": "3326547",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS Radeon RX 9060 XT DUAL White - 16GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 84347,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-Radeon-RX-9060-XT-DUAL-White-16GB-GDDR6-RAM-Naeytoenohjaimet/3369605",
+      "external_id": "3369605",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5070 Ti TUF White OC - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 169990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-5070-Ti-TUF-White-OC-16GB-GDDR7-RAM-Naeytoenohjaimet/3369599",
+      "external_id": "3369599",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS GeForce RTX 3050 Low Profile OC - 6GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 37299,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASUS-GeForce-RTX-3050-Low-Profile-OC-6GB-GDDR6-RAM-Naeytoenohjaimet/3235799",
+      "external_id": "3235799",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 5,
+  "site_total_products": 482,
+  "run_id": "8416a6d849d04aa8900c08b47c7b071c",
+  "item_count": 24
+}

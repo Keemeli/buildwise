@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "cpu",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00R/komponentit--prosessorit?page=5",
+  "fetched_at": "2026-12-09T07:24:25+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/3d5dadcb5edd0a70442047739e92e9947ac1b654b749f4a781caaaee47b82d40.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "AMD Ryzen Threadripper 9980X, sTR5, 3.2 GHz, 64-core, WOF",
+      "price_cents": 561900,
+      "url": "https://www.jimms.fi/fi/Product/Show/212613/100-100001593wof/amd-ryzen-threadripper-9980x-str5-3-2-ghz-64-core-wof",
+      "external_id": "212613",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001593WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9985WX, sTR5, 3.2GHz, 324MB, 64-core, WOF",
+      "price_cents": 938900,
+      "url": "https://www.jimms.fi/fi/Product/Show/212548/100-100000722wof/amd-ryzen-threadripper-pro-9985wx-str5-3-2ghz-324mb-64-core-wof",
+      "external_id": "212548",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000722WOF",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i7-13700, LGA1700, 2.10 GHz, 30MB, Boxed",
+      "price_cents": 34990,
+      "url": "https://www.jimms.fi/fi/Product/Show/187646/bx8071513700/intel-core-i7-13700-lga1700-2-10-ghz-30mb-boxed",
+      "external_id": "187646",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071513700",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 7965WX, sTR5, 4.2GHz, 153.5MB, 24-core, WOF",
+      "price_cents": 297900,
+      "url": "https://www.jimms.fi/fi/Product/Show/196924/100-100000885wof/amd-ryzen-threadripper-pro-7965wx-str5-4-2ghz-153-5mb-24-core-wof",
+      "external_id": "196924",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000885WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 9975WX, sTR5, 4.0GHz, 162MB, 32-core, WOF",
+      "price_cents": 507900,
+      "url": "https://www.jimms.fi/fi/Product/Show/212549/100-100000723wof/amd-ryzen-threadripper-pro-9975wx-str5-4-0ghz-162mb-32-core-wof",
+      "external_id": "212549",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000723WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9845, SP5, 2.10 GHz, 160-core, Tray",
+      "price_cents": 1164290,
+      "url": "https://www.jimms.fi/fi/Product/Show/217904/100-000001458/amd-epyc-9845-sp5-2-10-ghz-160-core-tray",
+      "external_id": "217904",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001458",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 5995WX, sWRX8, 2.7GHz, 292MB, 64-core",
+      "price_cents": 771900,
+      "url": "https://www.jimms.fi/fi/Product/Show/183344/100-100000444wof/amd-ryzen-threadripper-pro-5995wx-swrx8-2-7ghz-292mb-64-core",
+      "external_id": "183344",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000444WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4245P, AM5, 3.90 GHz, 6-core, Tray",
+      "price_cents": 26390,
+      "url": "https://www.jimms.fi/fi/Product/Show/213645/100-000001555/amd-epyc-4245p-am5-3-90-ghz-6-core-tray",
+      "external_id": "213645",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001555",
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon W-3335, LGA4189, 3.40GHz, 24MB, Tray",
+      "price_cents": 187690,
+      "url": "https://www.jimms.fi/fi/Product/Show/192029/cd8068904708401/intel-xeon-w-3335-lga4189-3-40ghz-24mb-tray",
+      "external_id": "192029",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CD8068904708401",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4364P, AM5, 4.5 GHz, 8-core, Tray",
+      "price_cents": 43390,
+      "url": "https://www.jimms.fi/fi/Product/Show/203232/100-000001477/amd-epyc-4364p-am5-4-5-ghz-8-core-tray",
+      "external_id": "203232",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001477",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper 7960X, sTR5, 4.2GHz, 153.5MB, 24-core, WOF",
+      "price_cents": 179900,
+      "url": "https://www.jimms.fi/fi/Product/Show/196921/100-100001352wof/amd-ryzen-threadripper-7960x-str5-4-2ghz-153-5mb-24-core-wof",
+      "external_id": "196921",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001352WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 8324PN, SP6, 2.05 GHz, 32-core, Tray",
+      "price_cents": 289290,
+      "url": "https://www.jimms.fi/fi/Product/Show/196450/100-000001162/amd-epyc-8324pn-sp6-2-05-ghz-32-core-tray",
+      "external_id": "196450",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001162",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4244P, AM5, 3.8 GHz, 6-core, Tray",
+      "price_cents": 25190,
+      "url": "https://www.jimms.fi/fi/Product/Show/203228/100-000001480/amd-epyc-4244p-am5-3-8-ghz-6-core-tray",
+      "external_id": "203228",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001480",
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon w3-2425, LGA4677, 3.00GHz, 15MB, Tray",
+      "price_cents": 86490,
+      "url": "https://www.jimms.fi/fi/Product/Show/191502/pk8071305129101/intel-xeon-w3-2425-lga4677-3-00ghz-15mb-tray",
+      "external_id": "191502",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PK8071305129101",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4564P, AM5, 4.5 GHz, 16-core, WOF",
+      "price_cents": 68290,
+      "url": "https://www.jimms.fi/fi/Product/Show/203237/100-100001476wof/amd-epyc-4564p-am5-4-5-ghz-16-core-wof",
+      "external_id": "203237",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001476WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 5955WX, sWRX8, 4.0GHz, 73MB, 16-core",
+      "price_cents": 98900,
+      "url": "https://www.jimms.fi/fi/Product/Show/185915/100-100000447wof/amd-ryzen-threadripper-pro-5955wx-swrx8-4-0ghz-73mb-16-core",
+      "external_id": "185915",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000447WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 7995WX, sTR5, 2.5GHz, 486MB, 96-core, WOF",
+      "price_cents": 1241900,
+      "url": "https://www.jimms.fi/fi/Product/Show/196927/100-100000884wof/amd-ryzen-threadripper-pro-7995wx-str5-2-5ghz-486mb-96-core-wof",
+      "external_id": "196927",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000884WOF",
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon w3-2435, LGA4677, 3.10GHz, 22.5MB, Tray",
+      "price_cents": 91790,
+      "url": "https://www.jimms.fi/fi/Product/Show/191503/pk8071305128700/intel-xeon-w3-2435-lga4677-3-10ghz-22-5mb-tray",
+      "external_id": "191503",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PK8071305128700",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9654, SP5, 2.40 GHz, 96-core, Tray",
+      "price_cents": 452690,
+      "url": "https://www.jimms.fi/fi/Product/Show/187552/100-000000789/amd-epyc-9654-sp5-2-40-ghz-96-core-tray",
+      "external_id": "187552",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000000789",
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon w7-3445, LGA4677, 2.60GHz, 52.5MB, Tray",
+      "price_cents": 287990,
+      "url": "https://www.jimms.fi/fi/Product/Show/192039/pk8071305081900/intel-xeon-w7-3445-lga4677-2-60ghz-52-5mb-tray",
+      "external_id": "192039",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PK8071305081900",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4464P, AM5, 3.7 GHz, 12-core, WOF",
+      "price_cents": 49990,
+      "url": "https://www.jimms.fi/fi/Product/Show/203233/100-100001478wof/amd-epyc-4464p-am5-3-7-ghz-12-core-wof",
+      "external_id": "203233",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001478WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4545P, AM5, 3.00 GHz, 16-core, Tray",
+      "price_cents": 64190,
+      "url": "https://www.jimms.fi/fi/Product/Show/217941/100-000001764/amd-epyc-4545p-am5-3-00-ghz-16-core-tray",
+      "external_id": "217941",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001764",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9965, SP5, 2.25 GHz, 192-core, Tray",
+      "price_cents": 1146790,
+      "url": "https://www.jimms.fi/fi/Product/Show/217903/100-000000976/amd-epyc-9965-sp5-2-25-ghz-192-core-tray",
+      "external_id": "217903",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000000976",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9734, SP5, 2.2 GHz, 112-core, Tray",
+      "price_cents": 597790,
+      "url": "https://www.jimms.fi/fi/Product/Show/193814/100-000001235/amd-epyc-9734-sp5-2-2-ghz-112-core-tray",
+      "external_id": "193814",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001235",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4124P, AM5, 3.8 GHz, 4-core, Tray",
+      "price_cents": 18090,
+      "url": "https://www.jimms.fi/fi/Product/Show/203219/100-000001570/amd-epyc-4124p-am5-3-8-ghz-4-core-tray",
+      "external_id": "203219",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001570",
+      "identity": null
+    }
+  ],
+  "page": 5,
+  "site_total_products": null,
+  "run_id": "79e94f0e37e84480aa89bfd2a1c38911",
+  "item_count": 25
+}

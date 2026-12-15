@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/RAM?pn=14",
+  "fetched_at": "2026-12-09T07:27:20+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/bdd18bf04d6e89607e7f638a3421382234d2757cb79c335a41ca73eaf3fd6b51.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "G.Skill Trident Z5 Neo RGB DDR5-6000 - 32GB - CL26 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Musta RGB",
+      "price_cents": 202820,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-Neo-RGB-DDR5-6000-32GB-CL26-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Musta-RGB/3359343",
+      "external_id": "3359343",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast DDR5-6000 - 8GB - CL36 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 22758,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-DDR5-6000-8GB-CL36-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Black/3136899",
+      "external_id": "3136899",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Flare X5 DDR5-6000 - 64GB - CL30 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 169300,
+      "url": "https://www.proshop.fi/RAM/GSkill-Flare-X5-DDR5-6000-64GB-CL30-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Black/3190427",
+      "external_id": "3190427",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 Royal Neo RGB DDR5-6000 - 64GB - CL26 - Dual Channel (2 pcs) - AMD EXPO - Kulta, RGB",
+      "price_cents": 352172,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-Royal-Neo-RGB-DDR5-6000-64GB-CL26-Dual-Channel-2-pcs-AMD-EXPO-Gold-with-RGB/3359337",
+      "external_id": "3359337",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Signature Line Premium DDR4-2666 - 32GB - CL19 - Dual Channel (2 pcs) - Musta",
+      "price_cents": 27352,
+      "url": "https://www.proshop.fi/RAM/Patriot-Signature-Line-Premium-DDR4-2666-32GB-CL19-Dual-Channel-2-pcs-Musta/2852881",
+      "external_id": "2852881",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade Pro DDR5-5600 - 256GB - CL36 - Octa Channel (8 pcs) - Intel XMP - Musta",
+      "price_cents": 1332140,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-Pro-DDR5-5600-256GB-CL36-Octa-Channel-8-pcs-Intel-XMP-Musta/3153457",
+      "external_id": "3153457",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast DDR5-6000 - 32GB - CL30 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 83721,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-DDR5-6000-32GB-CL30-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Black/3251781",
+      "external_id": "3251781",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast DDR4-3200 - 16GB - CL16 - Single Channel (1 pcs) - Intel XMP - Musta",
+      "price_cents": 21714,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-DDR4-3200-16GB-CL16-Single-Channel-1-pcs-Intel-XMP-Musta/2978816",
+      "external_id": "2978816",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 Neo DDR5-6000 - 64GB - CL30 - Dual Channel (2 pcs) - AMD EXPO - Musta",
+      "price_cents": 164595,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-Neo-DDR5-6000-64GB-CL30-Dual-Channel-2-pcs-AMD-EXPO-Musta/3119874",
+      "external_id": "3119874",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 Royal Neo RGB DDR5-6000 - 96GB - CL28 - Dual Channel (2 pcs) - AMD EXPO - Kulta, RGB",
+      "price_cents": 327270,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-Royal-Neo-RGB-DDR5-6000-96GB-CL28-Dual-Channel-2-pcs-AMD-EXPO-Gold-with-RGB/3341270",
+      "external_id": "3341270",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast DDR5-5600 - 16GB - CL40 - Single Channel (1 pcs) - Intel XMP - Musta",
+      "price_cents": 37549,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-DDR5-5600-16GB-CL40-Single-Channel-1-pcs-Intel-XMP-Musta/3022591",
+      "external_id": "3022591",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM IRDM DDR5-7200 - 32GB - CL34 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 60322,
+      "url": "https://www.proshop.fi/RAM/GOODRAM-IRDM-DDR5-7200-32GB-CL34-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Musta/3528463",
+      "external_id": "3528463",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Patriot Viper 3 Black Mamba edition DDR3-1866 - 16GB - CL10 - Dual Channel (2 pcs) - Musta",
+      "price_cents": 7067,
+      "url": "https://www.proshop.fi/RAM/Patriot-Patriot-Viper-3-Black-Mamba-edition-DDR3-1866-16GB-CL10-Dual-Channel-2-pcs-Musta/2387193",
+      "external_id": "2387193",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Team Group T-Force DELTAα RGB DDR4-3600 - 16GB - CL18 - Dual Channel (2 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 15500,
+      "url": "https://www.proshop.fi/RAM/Team-Group-T-Force-DELTA-RGB-DDR4-3600-16GB-CL18-Dual-Channel-2-pcs-Intel-XMP-Musta-RGB/2928372",
+      "external_id": "2928372",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 Royal Neo RGB DDR5-8000 - 32GB - CL38 - Dual Channel (2 pcs) - AMD EXPO - Hopea, RGB",
+      "price_cents": 150630,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-Royal-Neo-RGB-DDR5-8000-32GB-CL38-Dual-Channel-2-pcs-AMD-EXPO-Silver-with-RGB/3288928",
+      "external_id": "3288928",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast DDR5-6000 - 8GB - CL30 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 22778,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-DDR5-6000-8GB-CL30-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Black/3251779",
+      "external_id": "3251779",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance DDR5-6400 - 64GB - CL32 - Dual Channel (2 pcs) - Intel XMP - Musta",
+      "price_cents": 167877,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-DDR5-6400-64GB-CL32-Dual-Channel-2-pcs-Intel-XMP-Musta/3141452",
+      "external_id": "3141452",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast DDR5-6000 - 16GB - CL30 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 42800,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-DDR5-6000-16GB-CL30-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Black/3251780",
+      "external_id": "3251780",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Viper Venom DDR5-6000 - 32GB - CL30 - Dual Channel (2 pcs) - AMD EXPO - Musta",
+      "price_cents": 65088,
+      "url": "https://www.proshop.fi/RAM/Patriot-Viper-Venom-DDR5-6000-32GB-CL30-Dual-Channel-2-pcs-AMD-EXPO-Musta/3506296",
+      "external_id": "3506296",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Impact DDR5-5600 - 64GB - CL40 - Dual Channel (2 pcs) - Musta",
+      "price_cents": 155238,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Impact-DDR5-5600-64GB-CL40-Dual-Channel-2-pcs-Black/3136914",
+      "external_id": "3136914",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "KLEVV CRAS V RGB DDR5-6000 - 32GB - CL28 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Musta RGB",
+      "price_cents": 79000,
+      "url": "https://www.proshop.fi/RAM/KLEVV-CRAS-V-RGB-DDR5-6000-32GB-CL28-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Musta-RGB/3531378",
+      "external_id": "3531378",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM IRDM DDR5-7400 - 32GB - CL36 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 60834,
+      "url": "https://www.proshop.fi/RAM/GOODRAM-IRDM-DDR5-7400-32GB-CL36-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Musta/3528465",
+      "external_id": "3528465",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 Neo RGB DDR5-6000 - 64GB - CL28 - Dual Channel (2 pcs) - AMD EXPO - Musta RGB",
+      "price_cents": 288070,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-Neo-RGB-DDR5-6000-64GB-CL28-Dual-Channel-2-pcs-AMD-EXPO-Musta-RGB/3343457",
+      "external_id": "3343457",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance DDR5-6000 - 96GB - CL36 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 248167,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-DDR5-6000-96GB-CL36-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Musta/3372746",
+      "external_id": "3372746",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Renegade DDR5-8400 - 48GB - CUDIMM Intelille - CL40 - Dual Channel (2 pcs) - Intel XMP - Valkoinen",
+      "price_cents": 148519,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Renegade-DDR5-8400-48GB-CUDIMM-Intelille-CL40-Dual-Channel-2-pcs-Intel-XMP-Valkoinen/3319619",
+      "external_id": "3319619",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 14,
+  "site_total_products": 1728,
+  "run_id": "04361316d01649c3817657d1692e3369",
+  "item_count": 25
+}

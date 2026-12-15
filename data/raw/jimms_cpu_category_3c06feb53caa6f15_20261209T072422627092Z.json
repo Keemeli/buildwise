@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "cpu",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00R/komponentit--prosessorit?page=1",
+  "fetched_at": "2026-12-09T07:14:33+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/3c06feb53caa6f157709958bd21bc7ce3ed474b0f969a2139b0eb12e76e54b96.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "AMD Ryzen 7 9800X3D, AM5, 4.7 GHz, 8-Core, WOF",
+      "price_cents": 43990,
+      "url": "https://www.jimms.fi/fi/Product/Show/207359/100-100001084wof/amd-ryzen-7-9800x3d-am5-4-7-ghz-8-core-wof",
+      "external_id": "207359",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001084WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 9850X3D, AM5, 4.7 GHz, 8-Core, WOF",
+      "price_cents": 46990,
+      "url": "https://www.jimms.fi/fi/Product/Show/214779/100-100001973wof/amd-ryzen-7-9850x3d-am5-4-7-ghz-8-core-wof",
+      "external_id": "214779",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001973WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 5800X3D 10th Anniversary Edition, AM4, 3.4 GHz, 8-Core",
+      "price_cents": 37900,
+      "url": "https://www.jimms.fi/fi/Product/Show/217573/100-100000651pof/amd-ryzen-7-5800x3d-10th-anniversary-edition-am4-3-4-ghz-8-core",
+      "external_id": "217573",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000651POF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 9600X, AM5, 3.9 GHz, 6-Core, WOF",
+      "price_cents": 19490,
+      "url": "https://www.jimms.fi/fi/Product/Show/203643/100-100001405wof/amd-ryzen-5-9600x-am5-3-9-ghz-6-core-wof",
+      "external_id": "203643",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001405WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 7800X3D, AM5, 4.2 GHz, 8-Core, WOF",
+      "price_cents": 33990,
+      "url": "https://www.jimms.fi/fi/Product/Show/188803/100-100000910wof/amd-ryzen-7-7800x3d-am5-4-2-ghz-8-core-wof",
+      "external_id": "188803",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000910WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 5600, AM4, 3.5 GHz, 6-Core, Boxed",
+      "price_cents": 14990,
+      "url": "https://www.jimms.fi/fi/Product/Show/180896/100-100000927box/amd-ryzen-5-5600-am4-3-5-ghz-6-core-boxed",
+      "external_id": "180896",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000927BOX",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 5700X, AM4, 3.4 GHz, 8-Core, Boxed",
+      "price_cents": 21290,
+      "url": "https://www.jimms.fi/fi/Product/Show/180895/100-100000926wof/amd-ryzen-7-5700x-am4-3-4-ghz-8-core-boxed",
+      "external_id": "180895",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000926WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 9 9950X3D, AM5, 4.3 GHz, 16-Core, WOF",
+      "price_cents": 64990,
+      "url": "https://www.jimms.fi/fi/Product/Show/209536/100-100000719wof/amd-ryzen-9-9950x3d-am5-4-3-ghz-16-core-wof",
+      "external_id": "209536",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000719WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 5600X, AM4, 3.7 GHz, 6-Core, Boxed",
+      "price_cents": 17090,
+      "url": "https://www.jimms.fi/fi/Product/Show/166056/100-100000065box/amd-ryzen-5-5600x-am4-3-7-ghz-6-core-boxed",
+      "external_id": "166056",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000065BOX",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 9700X, AM5, 3.8 GHz, 8-Core, WOF",
+      "price_cents": 30490,
+      "url": "https://www.jimms.fi/fi/Product/Show/203642/100-100001404wof/amd-ryzen-7-9700x-am5-3-8-ghz-8-core-wof",
+      "external_id": "203642",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001404WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 5500, AM4, 3.6 GHz, 6-Core, Boxed",
+      "price_cents": 10390,
+      "url": "https://www.jimms.fi/fi/Product/Show/180897/100-100000457box/amd-ryzen-5-5500-am4-3-6-ghz-6-core-boxed",
+      "external_id": "180897",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000457BOX",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 5800X, AM4, 3.8 GHz, 8-Core, Boxed",
+      "price_cents": 21990,
+      "url": "https://www.jimms.fi/fi/Product/Show/166059/100-100000063wof/amd-ryzen-7-5800x-am4-3-8-ghz-8-core-boxed",
+      "external_id": "166059",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000063WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 9 9900X, AM5, 4.4 GHz, 12-Core, WOF",
+      "price_cents": 36900,
+      "url": "https://www.jimms.fi/fi/Product/Show/203641/100-100000662wof/amd-ryzen-9-9900x-am5-4-4-ghz-12-core-wof",
+      "external_id": "203641",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000662WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 9 5900XT, AM4, 3.3 GHz, 16-Core, WOF",
+      "price_cents": 36900,
+      "url": "https://www.jimms.fi/fi/Product/Show/203644/100-100001581wof/amd-ryzen-9-5900xt-am4-3-3-ghz-16-core-wof",
+      "external_id": "203644",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001581WOF",
+      "identity": null
+    },
+    {
+      "name": "Intel Core Ultra 7 270K Plus, LGA1851, 3.7 GHz, 36MB, Boxed",
+      "price_cents": 35890,
+      "url": "https://www.jimms.fi/fi/Product/Show/215958/bx80768270k/intel-core-ultra-7-270k-plus-lga1851-3-7-ghz-36mb-boxed",
+      "external_id": "215958",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX80768270K",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 7500X3D, AM5, 4.0 GHz, 6-Core, WOF",
+      "price_cents": 24900,
+      "url": "https://www.jimms.fi/fi/Product/Show/213537/100-100001904wof/amd-ryzen-5-7500x3d-am5-4-0-ghz-6-core-wof",
+      "external_id": "213537",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001904WOF",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i5-14600KF, LGA1700, 3.50 GHz, 24MB, Boxed",
+      "price_cents": 27390,
+      "url": "https://www.jimms.fi/fi/Product/Show/195757/bx8071514600kf/intel-core-i5-14600kf-lga1700-3-50-ghz-24mb-boxed",
+      "external_id": "195757",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071514600KF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 9 9950X3D2 Dual Edition, AM5, 4.3 GHz, 16-Core, WOF",
+      "price_cents": 89990,
+      "url": "https://www.jimms.fi/fi/Product/Show/216013/100-100001978wof/amd-ryzen-9-9950x3d2-dual-edition-am5-4-3-ghz-16-core-wof",
+      "external_id": "216013",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001978WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 7600X, AM5, 4.7 GHz, 6-Core, WOF",
+      "price_cents": 19900,
+      "url": "https://www.jimms.fi/fi/Product/Show/184605/100-100000593wof/amd-ryzen-5-7600x-am5-4-7-ghz-6-core-wof",
+      "external_id": "184605",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000593WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 9 9950X, AM5, 4.3 GHz, 16-Core, WOF",
+      "price_cents": 56990,
+      "url": "https://www.jimms.fi/fi/Product/Show/203640/100-100001277wof/amd-ryzen-9-9950x-am5-4-3-ghz-16-core-wof",
+      "external_id": "203640",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001277WOF",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i5-12400F, LGA1700, 2.50 GHz, 18MB, Boxed",
+      "price_cents": 15690,
+      "url": "https://www.jimms.fi/fi/Product/Show/178224/bx8071512400f/intel-core-i5-12400f-lga1700-2-50-ghz-18mb-boxed",
+      "external_id": "178224",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071512400F",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 5 5600XT, AM4, 3.7 GHz, 6-Core, Boxed",
+      "price_cents": 16690,
+      "url": "https://www.jimms.fi/fi/Product/Show/207515/100-100001585box/amd-ryzen-5-5600xt-am4-3-7-ghz-6-core-boxed",
+      "external_id": "207515",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001585BOX",
+      "identity": null
+    },
+    {
+      "name": "Intel Core i7-14700K, LGA1700, 3.40 GHz, 33MB, Boxed",
+      "price_cents": 43900,
+      "url": "https://www.jimms.fi/fi/Product/Show/195758/bx8071514700k/intel-core-i7-14700k-lga1700-3-40-ghz-33mb-boxed",
+      "external_id": "195758",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX8071514700K",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 5700G, AM4, 3.8 GHz, 8-Core, Boxed",
+      "price_cents": 26390,
+      "url": "https://www.jimms.fi/fi/Product/Show/173336/100-100000263box/amd-ryzen-7-5700g-am4-3-8-ghz-8-core-boxed",
+      "external_id": "173336",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000263BOX",
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 5700, AM4, 3.7 GHz, 8-Core, Boxed",
+      "price_cents": 19590,
+      "url": "https://www.jimms.fi/fi/Product/Show/214902/100-100000743sbx/amd-ryzen-7-5700-am4-3-7-ghz-8-core-boxed",
+      "external_id": "214902",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100000743SBX",
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": null,
+  "run_id": "79e94f0e37e84480aa89bfd2a1c38911",
+  "item_count": 25
+}

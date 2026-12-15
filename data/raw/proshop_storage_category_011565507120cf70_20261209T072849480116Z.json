@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=29",
+  "fetched_at": "2026-12-09T07:28:49+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/011565507120cf70fa059daea0a5460e2d88486c543bee1ff57d2ffb5d7f426f.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Corsair MP600 PRO XT PCIe 4.0 - 8TB",
+      "price_cents": 163560,
+      "url": "https://www.proshop.fi/SSD/Corsair-MP600-PRO-XT-PCIe-40-8TB/3106492",
+      "external_id": "3106492",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung PM1653 2.5\" SAS-4 - 1.92TB",
+      "price_cents": 249567,
+      "url": "https://www.proshop.fi/SSD/Samsung-PM1653-25-SAS-4-192TB/3183077",
+      "external_id": "3183077",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston IronKey Vault Privacy 80 - 1.9TB - Ulkoinen SSD - USB 3.2 Gen 1",
+      "price_cents": 81522,
+      "url": "https://www.proshop.fi/SSD/Kingston-IronKey-Vault-Privacy-80-19TB-Ulkoinen-SSD-USB-32-Gen-1/3082933",
+      "external_id": "3082933",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Extreme Portable V3 - 4TB - Sininen - Ulkoinen SSD - USB 3.2 Gen 2x2",
+      "price_cents": 114436,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Extreme-Portable-V3-4TB-Sininen-Ulkoinen-SSD-USB-32-Gen-2x2/3458656",
+      "external_id": "3458656",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Hewlett Packard Enterprise HPE - SSD - Read Intensive - 15.36 TB - SAS 24Gb/s",
+      "price_cents": 1989877,
+      "url": "https://www.proshop.fi/SSD/Hewlett-Packard-Enterprise-HPE-SSD-Read-Intensive-1536-TB-SAS-24Gbs/3454803",
+      "external_id": "3454803",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair MP700 MICRO SSD - 2TB - PCIe 5.0 - M.2 2242",
+      "price_cents": 59567,
+      "url": "https://www.proshop.fi/SSD/Corsair-MP700-MICRO-SSD-2TB-PCIe-50-M2-2242/3429264",
+      "external_id": "3429264",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair MP700 ELITE SSD - 4TB - Jäähdytyssiilillä - M.2 2280 - PCIe 5.0",
+      "price_cents": 91778,
+      "url": "https://www.proshop.fi/SSD/Corsair-MP700-ELITE-SSD-4TB-Jaeaehdytyssiilillae-M2-2280-PCIe-50/3409198",
+      "external_id": "3409198",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia CD8-R Series KCD8XRUG1T92 - SSD - Read Intensive - 1920 GB - data centre SSD - PCIe 4.0 x4 (NVMe)",
+      "price_cents": 165825,
+      "url": "https://www.proshop.fi/SSD/Kioxia-CD8-R-Series-KCD8XRUG1T92-SSD-Read-Intensive-1920-GB-data-centre-SSD-PCIe-40-x4-NVMe/3210628",
+      "external_id": "3210628",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "A-Data SE880 SSD - 2TB - Harmaa - Ulkoinen SSD - USB 3.2 Gen 2x2",
+      "price_cents": 32829,
+      "url": "https://www.proshop.fi/SSD/A-Data-SE880-SSD-2TB-Harmaa-Ulkoinen-SSD-USB-32-Gen-2x2/3221186",
+      "external_id": "3221186",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia PM7-R Series KPM7VRUG15T3 - SSD - Enterprise Read Intensive - 15360 GB - SAS 22.5Gb/s",
+      "price_cents": 1326199,
+      "url": "https://www.proshop.fi/SSD/Kioxia-PM7-R-Series-KPM7VRUG15T3-SSD-Enterprise-Read-Intensive-15360-GB-SAS-225Gbs/3258207",
+      "external_id": "3258207",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot P220 - SSD - 128 GB - SATA 3Gb/sP220 - SSD-levy - 128 Gt - SATA 3 Gb/s",
+      "price_cents": 8825,
+      "url": "https://www.proshop.fi/SSD/Patriot-P220-SSD-128-GB-SATA-3GbsP220-SSD-levy-128-Gt-SATA-3-Gbs/3136469",
+      "external_id": "3136469",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK PRO-BLADE SSD Mag -levy",
+      "price_cents": 71648,
+      "url": "https://www.proshop.fi/SSD/SANDISK-PRO-BLADE-SSD-Mag-levy/3087843",
+      "external_id": "3087843",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung PM9A3 SSD - 960GB - M.2 22110 PCIe 4.0",
+      "price_cents": 160416,
+      "url": "https://www.proshop.fi/SSD/Samsung-PM9A3-SSD-960GB-M2-22110-PCIe-40/2977249",
+      "external_id": "2977249",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend MTS600S",
+      "price_cents": 39399,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTS600S/2870108",
+      "external_id": "2870108",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ORICO TCM2-C3 M.2 NVME to USB-C 10Gb/s Disk Drive - Black",
+      "price_cents": 1809,
+      "url": "https://www.proshop.fi/SSD/ORICO-TCM2-C3-M2-NVME-to-USB-C-10Gbs-Disk-Drive-Black/3454563",
+      "external_id": "3454563",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "A-Data Legend 900 Pro SSD - 2TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 40827,
+      "url": "https://www.proshop.fi/SSD/A-Data-Legend-900-Pro-SSD-2TB-PCIe-40-M2-2280/3388043",
+      "external_id": "3388043",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston SSDNow KC600 SSD - 256 Gt",
+      "price_cents": 30269,
+      "url": "https://www.proshop.fi/SSD/Kingston-SSDNow-KC600-SSD-256-Gt/2805131",
+      "external_id": "2805131",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Synology SAT5210 - SSD - 7 TB - SATA 6Gb/sSAT5210 - SSD-levy - 7 TB tallennuskapasiteetti - SATA 6 Gb/s liitäntänopeus",
+      "price_cents": 707847,
+      "url": "https://www.proshop.fi/SSD/Synology-SAT5210-SSD-7-TB-SATA-6GbsSAT5210-SSD-levy-7-TB-tallennuskapasiteetti-SATA-6-Gbs-liitaentaenopeus/3150666",
+      "external_id": "3150666",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar ARMOR 700 SSD - 4TB - Ulkoinen SSD - USB 3.2 Gen 2x2",
+      "price_cents": 161832,
+      "url": "https://www.proshop.fi/SSD/Lexar-ARMOR-700-SSD-4TB-Ulkoinen-SSD-USB-32-Gen-2x2/3280335",
+      "external_id": "3280335",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair MP700 Pro HydroX SSD - 2TB - M.2 2280 - PCIe 5.0",
+      "price_cents": 59282,
+      "url": "https://www.proshop.fi/SSD/Corsair-MP700-Pro-HydroX-SSD-2TB-M2-2280-PCIe-50/3208367",
+      "external_id": "3208367",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend MTE250S SSD - 1TB - M.2 2280 - PCIe 4.0",
+      "price_cents": 106722,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTE250S-SSD-1TB-M2-2280-PCIe-40/3118861",
+      "external_id": "3118861",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 230S SSD - 256GB - SATA-600 - mSATA",
+      "price_cents": 20201,
+      "url": "https://www.proshop.fi/SSD/Transcend-230S-SSD-256GB-SATA-600-mSATA/2806928",
+      "external_id": "2806928",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston Data Center DC3000ME SSD - 3.84TB - PCIe 5.0 - U.2",
+      "price_cents": 286572,
+      "url": "https://www.proshop.fi/SSD/Kingston-Data-Center-DC3000ME-SSD-384TB-PCIe-50-U2/3346023",
+      "external_id": "3346023",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend MTS800",
+      "price_cents": 135868,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTS800/2627362",
+      "external_id": "2627362",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 29,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 24
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "psu",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/218712/90ye0102-b0na00/asus-850w-tuf-gaming-platinum-atx-virtalahde-80-plus-platinum-musta",
+  "fetched_at": "2026-12-09T07:25:24+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/0506c6dcfd3853b3cda866bbe9aafc951fc20bfc453cdb5ae1aa7c8e8939eafb.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Asus 850W TUF Gaming Platinum, ATX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 11990,
+      "url": "https://www.jimms.fi/fi/Product/Show/218712/90ye0102-b0na00/asus-850w-tuf-gaming-platinum-atx-virtalahde-80-plus-platinum-musta",
+      "external_id": "218712",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "90YE0102-B0NA00",
+      "identity": {
+        "gtin": "04711636489911",
+        "manufacturer_part_number": "90YE0102-B0NA00",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4711636489911",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04711636489911",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "90YE0102-B0NA00",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "90YE0102-B0NA00",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "a9a25ae6494b4482b447a1e6d89ab299",
+  "item_count": 1
+}

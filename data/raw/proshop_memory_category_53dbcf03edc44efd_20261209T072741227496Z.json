@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/RAM?pn=33",
+  "fetched_at": "2026-12-09T07:27:41+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/53dbcf03edc44efd0b54c5b777d4d793089295fb2bb2a77ce2e6cb5bba06853d.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "HP E 16 gigatavun 1Rx4 PC4-2933Y-R älykäs paketti",
+      "price_cents": 55806,
+      "url": "https://www.proshop.fi/RAM/HP-E-16-gigatavun-1Rx4-PC4-2933Y-R-aelykaes-paketti/2804535",
+      "external_id": "2804535",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast DDR5-5200 - 8GB - CL40 - Single Channel (1 pcs) - Intel XMP - Musta",
+      "price_cents": 22716,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-DDR5-5200-8GB-CL40-Single-Channel-1-pcs-Intel-XMP-Musta/3058466",
+      "external_id": "3058466",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws S5 DDR5-6000 - 32GB - CL36 - Dual Channel (2 pcs) - Intel XMP - Musta",
+      "price_cents": 68200,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-S5-DDR5-6000-32GB-CL36-Dual-Channel-2-pcs-Intel-XMP-Musta/3110362",
+      "external_id": "3110362",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend JetRAM",
+      "price_cents": 7321,
+      "url": "https://www.proshop.fi/RAM/Transcend-JetRAM/2684898",
+      "external_id": "2684898",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP - DDR5 - module - 16 GB - SO-DIMM 262-pin - 5600 MHz / PC5-44800",
+      "price_cents": 33345,
+      "url": "https://www.proshop.fi/RAM/HP-DDR5-module-16-GB-SO-DIMM-262-pin-5600-MHz-PC5-44800/3338344",
+      "external_id": "3338344",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "KLEVV CRAS V RGB DDR5-6400 - 32GB - CL30 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Musta RGB",
+      "price_cents": 74815,
+      "url": "https://www.proshop.fi/RAM/KLEVV-CRAS-V-RGB-DDR5-6400-32GB-CL30-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Musta-RGB/3539384",
+      "external_id": "3539384",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Team Group Elitistinen",
+      "price_cents": 2215,
+      "url": "https://www.proshop.fi/RAM/Team-Group-Elitistinen/2494869",
+      "external_id": "2494869",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance LPX DDR4-2133 - 16GB - CL13 - Dual Channel (2 pcs) - Intel XMP - Musta",
+      "price_cents": 20961,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-LPX-DDR4-2133-16GB-CL13-Dual-Channel-2-pcs-Intel-XMP-Musta/2511118",
+      "external_id": "2511118",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend JetRAM",
+      "price_cents": 14500,
+      "url": "https://www.proshop.fi/RAM/Transcend-JetRAM/2914569",
+      "external_id": "2914569",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Signature Line",
+      "price_cents": 15700,
+      "url": "https://www.proshop.fi/RAM/Patriot-Signature-Line/2877019",
+      "external_id": "2877019",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "KLEVV UDIMM DDR5-5600 - 32GB - CL46 - Single Channel (1 pcs) - Musta",
+      "price_cents": 56271,
+      "url": "https://www.proshop.fi/RAM/KLEVV-UDIMM-DDR5-5600-32GB-CL46-Single-Channel-1-pcs-Musta/3539495",
+      "external_id": "3539495",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend JetRAM - DDR5 - module - 16 GB - DIMM 288-pin - 4800 MHz / PC5-38400 - Puskuroimaton",
+      "price_cents": 41087,
+      "url": "https://www.proshop.fi/RAM/Transcend-JetRAM-DDR5-module-16-GB-DIMM-288-pin-4800-MHz-PC5-38400-Puskuroimaton/3150327",
+      "external_id": "3150327",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance SODIMM DDR4-2400 - 16GB - CL16 - Dual Channel (2 pcs) - Musta",
+      "price_cents": 20699,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-SODIMM-DDR4-2400-16GB-CL16-Dual-Channel-2-pcs-Musta/2531454",
+      "external_id": "2531454",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "CoreParts - DDR2 - module - 4 GB - DIMM 240-pin - 667 MHz / PC2-5300 - registered",
+      "price_cents": 3985,
+      "url": "https://www.proshop.fi/RAM/CoreParts-DDR2-module-4-GB-DIMM-240-pin-667-MHz-PC2-5300-registered/3455992",
+      "external_id": "3455992",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance SODIMM DDR4-2666 - 16GB - CL18 - Single Channel (1 pcs) - Musta",
+      "price_cents": 20122,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-SODIMM-DDR4-2666-16GB-CL18-Single-Channel-1-pcs-Musta/2735066",
+      "external_id": "2735066",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend JetRAM",
+      "price_cents": 28400,
+      "url": "https://www.proshop.fi/RAM/Transcend-JetRAM/2882893",
+      "external_id": "2882893",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP 16GB 4Rx4 PC3-8500R-7 Kit",
+      "price_cents": 13494,
+      "url": "https://www.proshop.fi/RAM/HP-16GB-4Rx4-PC3-8500R-7-Kit/2185288",
+      "external_id": "2185288",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston FURY Beast RGB DDR5-6000 - 64GB - CL36 - Dual Channel (2 pcs) - AMD EXPO - Valkoinen RGB",
+      "price_cents": 163300,
+      "url": "https://www.proshop.fi/RAM/Kingston-FURY-Beast-RGB-DDR5-6000-64GB-CL36-Dual-Channel-2-pcs-AMD-EXPO-Valkoinen-RGB/3154028",
+      "external_id": "3154028",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB DDR5-5200 - 8GB - CL44 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Harmaa RGB:lla",
+      "price_cents": 17867,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-DDR5-5200-8GB-CL44-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Harmaa-RGBlla/3538470",
+      "external_id": "3538470",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston Server Premier DDR5-5600 Puskuroimaton/ECC - 32GB - CL46 - Single Channel (1 pcs)",
+      "price_cents": 149788,
+      "url": "https://www.proshop.fi/RAM/Kingston-Server-Premier-DDR5-5600-PuskuroimatonECC-32GB-CL46-Single-Channel-1-pcs/3183191",
+      "external_id": "3183191",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM RIVAL Radiant DDR4-3200 - 32GB - CL16 - Single Channel (1 pcs) - Punainen",
+      "price_cents": 31117,
+      "url": "https://www.proshop.fi/RAM/GOODRAM-RIVAL-Radiant-DDR4-3200-32GB-CL16-Single-Channel-1-pcs-Punainen/3530232",
+      "external_id": "3530232",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "KLEVV SODIMM DDR5-5600 - 32GB - CL46 - Single Channel (1 pcs) - Musta",
+      "price_cents": 57098,
+      "url": "https://www.proshop.fi/RAM/KLEVV-SODIMM-DDR5-5600-32GB-CL46-Single-Channel-1-pcs-Musta/3539410",
+      "external_id": "3539410",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws Z DDR3-2133 CL10 QC - 32GB",
+      "price_cents": 25884,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-Z-DDR3-2133-CL10-QC-32GB/2823627",
+      "external_id": "2823627",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z Neo DDR4-3200 - 16GB - CL16 - Dual Channel (2 pcs) - AMD Optimized - Musta RGB",
+      "price_cents": 16494,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z-Neo-DDR4-3200-16GB-CL16-Dual-Channel-2-pcs-AMD-Optimized-Musta-RGB/2792035",
+      "external_id": "2792035",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill AEGIS DDR3-1333 C9 SC - 4GB",
+      "price_cents": 3353,
+      "url": "https://www.proshop.fi/RAM/GSkill-AEGIS-DDR3-1333-C9-SC-4GB/2509962",
+      "external_id": "2509962",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 33,
+  "site_total_products": 1728,
+  "run_id": "04361316d01649c3817657d1692e3369",
+  "item_count": 25
+}

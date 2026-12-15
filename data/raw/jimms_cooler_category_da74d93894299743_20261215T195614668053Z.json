@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "cooler",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-059/jaahdytys-ja-erikoistuotteet--jaahdytyssiilit--prosessori?page=7",
+  "fetched_at": "2026-12-15T19:56:14+00:00",
+  "raw_html": "raw/html/jimms/2026-12-15/da74d93894299743c5ab1b59995bf71f6ef523be333c235dbe1a1f9519e28ad2.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Akasa SOHO H4 Plus, tornijäähdytin, 120mm tuuletin, ARGB, Intel/AMD",
+      "price_cents": 5190,
+      "url": "https://www.jimms.fi/fi/Product/Show/187326/ak-cc4022hp01/akasa-soho-h4-plus-tornijaahdytin-120mm-tuuletin-argb-intel-amd",
+      "external_id": "187326",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CC4022HP01",
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-U9 DX-4677 -prosessorijäähdytin",
+      "price_cents": 14990,
+      "url": "https://www.jimms.fi/fi/Product/Show/190442/nh-u9-dx-4677/noctua-nh-u9-dx-4677-prosessorijaahdytin",
+      "external_id": "190442",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-U9-DX-4677",
+      "identity": null
+    },
+    {
+      "name": "be quiet! Pure Rock 2 FX -prosessorijäähdytin",
+      "price_cents": 5690,
+      "url": "https://www.jimms.fi/fi/Product/Show/184985/bk033/be-quiet-pure-rock-2-fx-prosessorijaahdytin",
+      "external_id": "184985",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BK033",
+      "identity": null
+    },
+    {
+      "name": "ARCTIC Alpine 17 LP -prosessorijäähdytin",
+      "price_cents": 790,
+      "url": "https://www.jimms.fi/fi/Product/Show/199401/acalp00042a/arctic-alpine-17-lp-prosessorijaahdytin",
+      "external_id": "199401",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ACALP00042A",
+      "identity": null
+    },
+    {
+      "name": "SAMA A40L WH -prosessorijäähdytin, valkoinen",
+      "price_cents": 3090,
+      "url": "https://www.jimms.fi/fi/Product/Show/215866/a40-whwayxox-g/sama-a40l-wh-prosessorijaahdytin-valkoinen",
+      "external_id": "215866",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "A40-WHWAYXOX-G",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo CR-1400 EVO Standard -prosessorijäähdytin",
+      "price_cents": 2090,
+      "url": "https://www.jimms.fi/fi/Product/Show/196990/cr-1400-evo/jonsbo-cr-1400-evo-standard-prosessorijaahdytin",
+      "external_id": "196990",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CR-1400-EVO",
+      "identity": null
+    },
+    {
+      "name": "Kolink Umbra EX180 ARGB White -prosessorijäähdytin",
+      "price_cents": 3490,
+      "url": "https://www.jimms.fi/fi/Product/Show/201300/umbra-ex180w-argb/kolink-umbra-ex180-argb-white-prosessorijaahdytin",
+      "external_id": "201300",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "UMBRA-EX180W-ARGB",
+      "identity": null
+    },
+    {
+      "name": "Akasa Prosessorijäähdytin, 59,2mm, 95mm tuuletin, Intel, push-pin, musta",
+      "price_cents": 1590,
+      "url": "https://www.jimms.fi/fi/Product/Show/181202/ak-cc6603ep01/akasa-prosessorijaahdytin-59-2mm-95mm-tuuletin-intel-push-pin-musta",
+      "external_id": "181202",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CC6603EP01",
+      "identity": null
+    },
+    {
+      "name": "Akasa Matalaprofiilinen prosessorijäähdytin, 21mm, Intel, hopea/musta",
+      "price_cents": 2190,
+      "url": "https://www.jimms.fi/fi/Product/Show/187331/ak-cc7129bp01/akasa-matalaprofiilinen-prosessorijaahdytin-21mm-intel-hopea-musta",
+      "external_id": "187331",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CC7129BP01",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo CR-1400 EVO Color White -prosessorijäähdytin",
+      "price_cents": 2290,
+      "url": "https://www.jimms.fi/fi/Product/Show/196989/cr-1400-evo-color-white/jonsbo-cr-1400-evo-color-white-prosessorijaahdytin",
+      "external_id": "196989",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CR-1400-EVO-COLOR-WHITE",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo CR-1000 EVO Color Black -prosessorijäähdytin",
+      "price_cents": 2490,
+      "url": "https://www.jimms.fi/fi/Product/Show/197048/cr-1000-evo-color/jonsbo-cr-1000-evo-color-black-prosessorijaahdytin",
+      "external_id": "197048",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CR-1000-EVO-COLOR",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE04-SP6P -prosessorijäähdytin, 4U",
+      "price_cents": 13190,
+      "url": "https://www.jimms.fi/fi/Product/Show/202387/sst-xe04-sp6p/silverstone-xe04-sp6p-prosessorijaahdytin-4u",
+      "external_id": "202387",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE04-SP6P",
+      "identity": null
+    },
+    {
+      "name": "Akasa Matalaprofiilinen prosessorijäähdytin, 30,5mm, sivupuhallin, Intel, musta",
+      "price_cents": 6190,
+      "url": "https://www.jimms.fi/fi/Product/Show/187324/ak-cc7401bp01/akasa-matalaprofiilinen-prosessorijaahdytin-30-5mm-sivupuhallin-intel-musta",
+      "external_id": "187324",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CC7401BP01",
+      "identity": null
+    },
+    {
+      "name": "Noctua (Outlet) Prosessorijäähdytin NH-D9L (LGA 115x/2011, AMD AM2/AM3/FMx)",
+      "price_cents": 5750,
+      "url": "https://www.jimms.fi/fi/Product/Show/143450/nh-d9l-bst1/noctua-outlet-prosessorijaahdytin-nh-d9l-lga-115x-2011-amd-am2-am3-fmx",
+      "external_id": "143450",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-D9L-BST1",
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-D9 DX-4677 4U -prosessorijäähdytin",
+      "price_cents": 13790,
+      "url": "https://www.jimms.fi/fi/Product/Show/190443/nh-d9-dx-4677-4u/noctua-nh-d9-dx-4677-4u-prosessorijaahdytin",
+      "external_id": "190443",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-D9-DX-4677-4U",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo CR-1000 EVO ARGB Black -prosessorijäähdytin",
+      "price_cents": 2690,
+      "url": "https://www.jimms.fi/fi/Product/Show/197023/cr-1000-evo-argb/jonsbo-cr-1000-evo-argb-black-prosessorijaahdytin",
+      "external_id": "197023",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CR-1000-EVO-ARGB",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo CR-1000 EVO Color White -prosessorijäähdytin",
+      "price_cents": 2490,
+      "url": "https://www.jimms.fi/fi/Product/Show/197049/cr-1000-evo-color-white/jonsbo-cr-1000-evo-color-white-prosessorijaahdytin",
+      "external_id": "197049",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CR-1000-EVO-COLOR-WHITE",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE02-3647SB -prosessorijäähdytin, 2U",
+      "price_cents": 7990,
+      "url": "https://www.jimms.fi/fi/Product/Show/205604/sst-xe02-3647sb/silverstone-xe02-3647sb-prosessorijaahdytin-2u",
+      "external_id": "205604",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE02-3647SB",
+      "identity": null
+    },
+    {
+      "name": "SilverStone Hydrogon H90 ARGB -prosessorijäähdytin",
+      "price_cents": 4990,
+      "url": "https://www.jimms.fi/fi/Product/Show/183440/sst-hyh90-argb/silverstone-hydrogon-h90-argb-prosessorijaahdytin",
+      "external_id": "183440",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-HYH90-ARGB",
+      "identity": null
+    },
+    {
+      "name": "Akasa Alucia H4 Plus, tornijäähdytin, 120mm tuuletin, Intel/AMD, musta",
+      "price_cents": 4590,
+      "url": "https://www.jimms.fi/fi/Product/Show/187327/ak-cc4021hp01/akasa-alucia-h4-plus-tornijaahdytin-120mm-tuuletin-intel-amd-musta",
+      "external_id": "187327",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CC4021HP01",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE01-1700A -prosessorijäähdytin, 1U",
+      "price_cents": 3990,
+      "url": "https://www.jimms.fi/fi/Product/Show/196005/sst-xe01-1700a/silverstone-xe01-1700a-prosessorijaahdytin-1u",
+      "external_id": "196005",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE01-1700A",
+      "identity": null
+    },
+    {
+      "name": "SilverStone Hydrogon D140 ARGB -prosessorijäähdytin",
+      "price_cents": 7690,
+      "url": "https://www.jimms.fi/fi/Product/Show/202385/sst-hyd140-argb/silverstone-hydrogon-d140-argb-prosessorijaahdytin",
+      "external_id": "202385",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-HYD140-ARGB",
+      "identity": null
+    },
+    {
+      "name": "SilverStone Argon SST-AR11 proseossrijäähdytin",
+      "price_cents": 3900,
+      "url": "https://www.jimms.fi/fi/Product/Show/140652/sst-ar11/silverstone-argon-sst-ar11-proseossrijaahdytin",
+      "external_id": "140652",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-AR11",
+      "identity": null
+    },
+    {
+      "name": "SilverStone Nitrogon Series NT09-1700 -prosessorijäähdytin",
+      "price_cents": 1990,
+      "url": "https://www.jimms.fi/fi/Product/Show/182078/sst-nt09-1700/silverstone-nitrogon-series-nt09-1700-prosessorijaahdytin",
+      "external_id": "182078",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-NT09-1700",
+      "identity": null
+    },
+    {
+      "name": "SilverStone Argon SST-AR04 Low-Profile CPU-jäähdytin 80mm tuulettimella",
+      "price_cents": 3190,
+      "url": "https://www.jimms.fi/fi/Product/Show/107571/sst-ar04/silverstone-argon-sst-ar04-low-profile-cpu-jaahdytin-80mm-tuulettimella",
+      "external_id": "107571",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-AR04",
+      "identity": null
+    }
+  ],
+  "page": 7,
+  "site_total_products": null,
+  "run_id": "6dc06e69fb384504b58a8e0430d9dcb6",
+  "item_count": 25
+}

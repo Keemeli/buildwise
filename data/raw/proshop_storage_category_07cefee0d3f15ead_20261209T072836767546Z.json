@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=19",
+  "fetched_at": "2026-12-09T07:28:36+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/07cefee0d3f15eaddea760e428a4d37e1dc2bfaea77da0e579115fb65343af94.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Patriot Viper VP4300 Lite SSD - 4TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 65520,
+      "url": "https://www.proshop.fi/SSD/Patriot-Viper-VP4300-Lite-SSD-4TB-PCIe-40-M2-2280/3202593",
+      "external_id": "3202593",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair MP700 Pro SSD - 2TB - Ilman jäähdytyssiiliä - M.2 2280 - PCIe 5.0",
+      "price_cents": 56402,
+      "url": "https://www.proshop.fi/SSD/Corsair-MP700-Pro-SSD-2TB-Ilman-jaeaehdytyssiiliae-M2-2280-PCIe-50/3208366",
+      "external_id": "3208366",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair MP600 GS PCIe 4.0 NVMe M.2 - 1TB",
+      "price_cents": 34213,
+      "url": "https://www.proshop.fi/SSD/Corsair-MP600-GS-PCIe-40-NVMe-M2-1TB/3112918",
+      "external_id": "3112918",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Pocket SSD - 256GB - USB 3.2 Gen 2 - Musta / Sininen",
+      "price_cents": 9386,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Pocket-SSD-256GB-USB-32-Gen-2-Musta-Sininen/3444722",
+      "external_id": "3444722",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC 8.0TB Express 1M2 USB4 - over 3000MB/s on USB4 equipped Macs & PCs",
+      "price_cents": 165598,
+      "url": "https://www.proshop.fi/SSD/OWC-80TB-Express-1M2-USB4-over-3000MBs-on-USB4-equipped-Macs-PCs/3355604",
+      "external_id": "3355604",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 820S SSD - 960GB - SATA-600 - M.2 2280",
+      "price_cents": 30107,
+      "url": "https://www.proshop.fi/SSD/Transcend-820S-SSD-960GB-SATA-600-M2-2280/2801163",
+      "external_id": "2801163",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC 1.0TB Express 1M2 USB4 - over 3000MB/s on USB4 equipped Macs & PCs",
+      "price_cents": 50888,
+      "url": "https://www.proshop.fi/SSD/OWC-10TB-Express-1M2-USB4-over-3000MBs-on-USB4-equipped-Macs-PCs/3283222",
+      "external_id": "3283222",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 430S SSD - 128GB - M.2 2242 (42mm) SATA-600",
+      "price_cents": 8398,
+      "url": "https://www.proshop.fi/SSD/Transcend-430S-SSD-128GB-M2-2242-42mm-SATA-600/2734547",
+      "external_id": "2734547",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair EX400U Survivor Portable SSD - 2TB - Ulkoinen SSD - Musta - USB4",
+      "price_cents": 51567,
+      "url": "https://www.proshop.fi/SSD/Corsair-EX400U-Survivor-Portable-SSD-2TB-Ulkoinen-SSD-Musta-USB4/3409201",
+      "external_id": "3409201",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Extreme Portable v2 SSD - 2TB - Sininen - Ulkoinen SSD - USB 3.2 Gen 2",
+      "price_cents": 50641,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Extreme-Portable-v2-SSD-2TB-Sininen-Ulkoinen-SSD-USB-32-Gen-2/3321009",
+      "external_id": "3321009",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC Envoy Pro mini - 500GB - Hopea - Ulkoinen SSD - USB 3.2 Gen 2",
+      "price_cents": 29981,
+      "url": "https://www.proshop.fi/SSD/OWC-Envoy-Pro-mini-500GB-Hopea-Ulkoinen-SSD-USB-32-Gen-2/3201964",
+      "external_id": "3201964",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 225S SSD - 500GB - SATA-600 - 2.5\"",
+      "price_cents": 13747,
+      "url": "https://www.proshop.fi/SSD/Transcend-225S-SSD-500GB-SATA-600-25/3097034",
+      "external_id": "3097034",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM CL100 Gen.3 SSD - 240GB - 2.5\" - SATA-600",
+      "price_cents": 5295,
+      "url": "https://www.proshop.fi/SSD/GOODRAM-CL100-Gen3-SSD-240GB-25-SATA-600/2864967",
+      "external_id": "2864967",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC ThunderBlade",
+      "price_cents": 263045,
+      "url": "https://www.proshop.fi/SSD/OWC-ThunderBlade/2928713",
+      "external_id": "2928713",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim SnapBack Ultra Slim SSD - 512GB - Musta - Ulkoinen - USB 3.2 Gen 2x2",
+      "price_cents": 16887,
+      "url": "https://www.proshop.fi/SSD/Verbatim-SnapBack-Ultra-Slim-SSD-512GB-Musta-Ulkoinen-USB-32-Gen-2x2/3456283",
+      "external_id": "3456283",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK WD My Passport SSD - 500GB - Harmaa - Ulkoinen SSD",
+      "price_cents": 17492,
+      "url": "https://www.proshop.fi/SSD/SANDISK-WD-My-Passport-SSD-500GB-Harmaa-Ulkoinen-SSD/2873503",
+      "external_id": "2873503",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK NAS 800 SSD - 3.8TB - PCIe 5.0 - M.2 2280",
+      "price_cents": 143547,
+      "url": "https://www.proshop.fi/SSD/SANDISK-NAS-800-SSD-38TB-PCIe-50-M2-2280/3519902",
+      "external_id": "3519902",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ORICO TXM2-C3 M.2 NVME USB-C 3.2 10Gb/s Disk Drive - Gray",
+      "price_cents": 1809,
+      "url": "https://www.proshop.fi/SSD/ORICO-TXM2-C3-M2-NVME-USB-C-32-10Gbs-Disk-Drive-Gray/3454560",
+      "external_id": "3454560",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend MTS420S SSD - 480GB - SATA-600 - M.2 2242",
+      "price_cents": 16217,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTS420S-SSD-480GB-SATA-600-M2-2242/2859925",
+      "external_id": "2859925",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Pocket SSD - 1TB - USB 3.2 Gen 2 - External - Purppura",
+      "price_cents": 25362,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Pocket-SSD-1TB-USB-32-Gen-2-External-Purppura/3528549",
+      "external_id": "3528549",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 110S SSD - 256GB - PCIe 3.0 - M.2 2280",
+      "price_cents": 9048,
+      "url": "https://www.proshop.fi/SSD/Transcend-110S-SSD-256GB-PCIe-30-M2-2280/2661135",
+      "external_id": "2661135",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 830S SSD - 256GB - SATA-600 - M.2 2280",
+      "price_cents": 18050,
+      "url": "https://www.proshop.fi/SSD/Transcend-830S-SSD-256GB-SATA-600-M2-2280/2734554",
+      "external_id": "2734554",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 430S SSD - 512GB - M.2 2242 (42mm) SATA-600",
+      "price_cents": 20527,
+      "url": "https://www.proshop.fi/SSD/Transcend-430S-SSD-512GB-M2-2242-42mm-SATA-600/2744079",
+      "external_id": "2744079",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 220S SSD - 512GB - PCIe 3.0 - M.2 2280",
+      "price_cents": 27357,
+      "url": "https://www.proshop.fi/SSD/Transcend-220S-SSD-512GB-PCIe-30-M2-2280/2720209",
+      "external_id": "2720209",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI Spatium M480 PRO SSD - 2TB - Ilman jäähdytyssiiliä - M.2 2280 - PCIe 4.0",
+      "price_cents": 52567,
+      "url": "https://www.proshop.fi/SSD/MSI-Spatium-M480-PRO-SSD-2TB-Ilman-jaeaehdytyssiiliae-M2-2280-PCIe-40/3235870",
+      "external_id": "3235870",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 19,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 25
+}

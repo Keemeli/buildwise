@@ -1,0 +1,151 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Virtalaehde?pn=22",
+  "fetched_at": "2026-12-09T07:29:13+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/7617b5c815e339a51961e5ce0604d29a6521c403584e43b518be5765573e32e5.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "APC IT Power Distribution Module Virtalähde - 80 Plus",
+      "price_cents": 69960,
+      "url": "https://www.proshop.fi/Virtalaehde/APC-IT-Power-Distribution-Module-Virtalaehde-80-Plus/2382274",
+      "external_id": "2382274",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AeroCool VX PLUS 600 Virtalähde - 600 Watt - 120 mm - ATX 2.3 - 80 Plus",
+      "price_cents": 5957,
+      "url": "https://www.proshop.fi/Virtalaehde/AeroCool-VX-PLUS-600-Virtalaehde-600-Watt-120-mm-ATX-23-80-Plus/2892939",
+      "external_id": "2892939",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PLANET MEAN WELL NDR-120-48 Virtalähde - 120 Watt - 80 Plus",
+      "price_cents": 5245,
+      "url": "https://www.proshop.fi/Virtalaehde/PLANET-MEAN-WELL-NDR-120-48-Virtalaehde-120-Watt-80-Plus/3498129",
+      "external_id": "3498129",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Honeywell BAT-EDA50 - handheld battery - 3.8V ROW - Li-Ion - 4000 mAh - 15.2 Wh Virtalähde - 80 Plus",
+      "price_cents": 6211,
+      "url": "https://www.proshop.fi/Virtalaehde/Honeywell-BAT-EDA50-handheld-battery-38V-ROW-Li-Ion-4000-mAh-152-Wh-Virtalaehde-80-Plus/3497112",
+      "external_id": "3497112",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SOPHOS XRP2000 - power supply - redundant Virtalähde - 80 Plus",
+      "price_cents": 95085,
+      "url": "https://www.proshop.fi/Virtalaehde/SOPHOS-XRP2000-power-supply-redundant-Virtalaehde-80-Plus/3513974",
+      "external_id": "3513974",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Extreme Networks - Virtalähde - hot-plug - 750 Watt Virtalähde - 750 Watt - 80 Plus",
+      "price_cents": 272267,
+      "url": "https://www.proshop.fi/Virtalaehde/Extreme-Networks-Virtalaehde-hot-plug-750-Watt-Virtalaehde-750-Watt-80-Plus/3153306",
+      "external_id": "3153306",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Extreme Networks - Virtalähde - 715 Watt Virtalähde - 710 Watt - 80 Plus",
+      "price_cents": 126565,
+      "url": "https://www.proshop.fi/Virtalaehde/Extreme-Networks-Virtalaehde-715-Watt-Virtalaehde-710-Watt-80-Plus/3105224",
+      "external_id": "3105224",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Avaya - power supply - hot-plug / redundant - 800 Watt Virtalähde - 800 Watt - 80 Plus",
+      "price_cents": 108796,
+      "url": "https://www.proshop.fi/Virtalaehde/Avaya-power-supply-hot-plug-redundant-800-Watt-Virtalaehde-800-Watt-80-Plus/3156137",
+      "external_id": "3156137",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Extreme Networks - Virtalähde - 2000 Watt Virtalähde - 2000 Watt - 80 Plus",
+      "price_cents": 340729,
+      "url": "https://www.proshop.fi/Virtalaehde/Extreme-Networks-Virtalaehde-2000-Watt-Virtalaehde-2000-Watt-80-Plus/3150254",
+      "external_id": "3150254",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Extreme Networks - Virtalähde - 40 Watt Virtalähde - 40 Watt - 80 Plus",
+      "price_cents": 20254,
+      "url": "https://www.proshop.fi/Virtalaehde/Extreme-Networks-Virtalaehde-40-Watt-Virtalaehde-40-Watt-80-Plus/3150225",
+      "external_id": "3150225",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech SAMA FTX-1200-A Panssari Virtalähde - 1200 Watt - 120 mm - ATX 2.4 - 80 Plus Platina sertifioitu",
+      "price_cents": 20864,
+      "url": "https://www.proshop.fi/Virtalaehde/Inter-Tech-SAMA-FTX-1200-A-Panssari-Virtalaehde-1200-Watt-120-mm-ATX-24-80-Plus-Platina-sertifioitu/2995816",
+      "external_id": "2995816",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E Virtalähde - 80 Plus",
+      "price_cents": 39222,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-E-Virtalaehde-80-Plus/2967928",
+      "external_id": "2967928",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech Argus GPS-800 Virtalähde - 800 Watt - 140 mm - ATX 2.4 - 80 Plus Kulta sertifioitu",
+      "price_cents": 9029,
+      "url": "https://www.proshop.fi/Virtalaehde/Inter-Tech-Argus-GPS-800-Virtalaehde-800-Watt-140-mm-ATX-24-80-Plus-Kulta-sertifioitu/2975787",
+      "external_id": "2975787",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec ECO Sarja GPE-600S Virtalähde - 600 Watt - 0 - Ilman tuuletinta - 80 Plus",
+      "price_cents": 4544,
+      "url": "https://www.proshop.fi/Virtalaehde/Chieftec-ECO-Sarja-GPE-600S-Virtalaehde-600-Watt-0-Ilman-tuuletinta-80-Plus/2551517",
+      "external_id": "2551517",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Brother tulostimen akun latausteline Virtalähde - 80 Plus",
+      "price_cents": 15728,
+      "url": "https://www.proshop.fi/Virtalaehde/Brother-tulostimen-akun-latausteline-Virtalaehde-80-Plus/2683887",
+      "external_id": "2683887",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 22,
+  "site_total_products": 1272,
+  "run_id": "0f04914d4b164b7ebb85a48a0b7048c4",
+  "item_count": 15
+}

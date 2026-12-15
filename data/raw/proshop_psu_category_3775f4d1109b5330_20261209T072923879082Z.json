@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Virtalaehde?pn=30",
+  "fetched_at": "2026-12-09T07:29:23+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/3775f4d1109b5330f4caa134a9eb3569eb34d8dc10ebd40363980e10def3fc74.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Lenovo - power supply - hot-plug / redundant - 1300 Watt Virtalähde - 1300 Watt - 80 Plus Titaani sertifioitu",
+      "price_cents": 52644,
+      "url": "https://www.proshop.fi/Virtalaehde/Lenovo-power-supply-hot-plug-redundant-1300-Watt-Virtalaehde-1300-Watt-80-Plus-Titaani-sertifioitu/3532766",
+      "external_id": "3532766",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Zebra 36XX PERHEEN VARAVIRTALÄHDE Virtalähde - 80 Plus",
+      "price_cents": 7649,
+      "url": "https://www.proshop.fi/Virtalaehde/Zebra-36XX-PERHEEN-VARAVIRTALAeHDE-Virtalaehde-80-Plus/2707864",
+      "external_id": "2707864",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake Teho PF1 ARGB 1200 Virtalähde - 1200 Watt - 140 mm - 80 Plus Platina sertifioitu",
+      "price_cents": 33310,
+      "url": "https://www.proshop.fi/Virtalaehde/Thermaltake-Teho-PF1-ARGB-1200-Virtalaehde-1200-Watt-140-mm-80-Plus-Platina-sertifioitu/2798607",
+      "external_id": "2798607",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec TASK Series Virtalähde - 700 Watt - 120 mm - 80 Plus Pronssi sertifioitu",
+      "price_cents": 6747,
+      "url": "https://www.proshop.fi/Virtalaehde/Chieftec-TASK-Series-Virtalaehde-700-Watt-120-mm-80-Plus-Pronssi-sertifioitu/2826777",
+      "external_id": "2826777",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec Smart Sarja SFX-250VS Virtalähde - 250 Watt - 80 mm - 80 Plus",
+      "price_cents": 4753,
+      "url": "https://www.proshop.fi/Virtalaehde/Chieftec-Smart-Sarja-SFX-250VS-Virtalaehde-250-Watt-80-mm-80-Plus/2485125",
+      "external_id": "2485125",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec Smart Sarja GPS-500A8 Virtalähde - 500 Watt - 120 mm - 80 Plus Valkoinen sertifioitu",
+      "price_cents": 4690,
+      "url": "https://www.proshop.fi/Virtalaehde/Chieftec-Smart-Sarja-GPS-500A8-Virtalaehde-500-Watt-120-mm-80-Plus-Valkoinen-sertifioitu/2387061",
+      "external_id": "2387061",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ABB S751/3-E63 - automatic circuit breaker Virtalähde - 80 Plus",
+      "price_cents": 14100,
+      "url": "https://www.proshop.fi/Virtalaehde/ABB-S7513-E63-automatic-circuit-breaker-Virtalaehde-80-Plus/3529801",
+      "external_id": "3529801",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Sharkoon Rebel P30 Virtalähde - 1000 Watt - 135 mm - ATX 3.0 - 80 Plus Kulta sertifioitu",
+      "price_cents": 25323,
+      "url": "https://www.proshop.fi/Virtalaehde/Sharkoon-Rebel-P30-Virtalaehde-1000-Watt-135-mm-ATX-30-80-Plus-Kulta-sertifioitu/3524986",
+      "external_id": "3524986",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Shelly Pro 2CB Virtalähde - 80 Plus",
+      "price_cents": 8748,
+      "url": "https://www.proshop.fi/Virtalaehde/Shelly-Pro-2CB-Virtalaehde-80-Plus/3504859",
+      "external_id": "3504859",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Shelly Pro 2CB Virtalähde - 80 Plus",
+      "price_cents": 8542,
+      "url": "https://www.proshop.fi/Virtalaehde/Shelly-Pro-2CB-Virtalaehde-80-Plus/3501827",
+      "external_id": "3501827",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "LC Power Super Silent Modular Series LC6850M V3.0 - power supply - 850 Watt Virtalähde - 850 Watt - 135 mm - 80 Plus Kulta sertifioitu",
+      "price_cents": 16400,
+      "url": "https://www.proshop.fi/Virtalaehde/LC-Power-Super-Silent-Modular-Series-LC6850M-V30-power-supply-850-Watt-Virtalaehde-850-Watt-135-mm-80-Plus-Kulta-sertifioitu/3419033",
+      "external_id": "3419033",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Socket - barcode scanner charging dock Virtalähde - 80 Plus",
+      "price_cents": 9087,
+      "url": "https://www.proshop.fi/Virtalaehde/Socket-barcode-scanner-charging-dock-Virtalaehde-80-Plus/3434381",
+      "external_id": "3434381",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "LevelOne POW-4861 - Virtalähde - 480 Watt Virtalähde - 480 Watt - 80 Plus",
+      "price_cents": 23700,
+      "url": "https://www.proshop.fi/Virtalaehde/LevelOne-POW-4861-Virtalaehde-480-Watt-Virtalaehde-480-Watt-80-Plus/2771381",
+      "external_id": "2771381",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech ASPOWER U2A-B20600-S Virtalähde - 600 Watt - 80 mm - 80 Plus",
+      "price_cents": 16400,
+      "url": "https://www.proshop.fi/Virtalaehde/Inter-Tech-ASPOWER-U2A-B20600-S-Virtalaehde-600-Watt-80-mm-80-Plus/2733341",
+      "external_id": "2733341",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "CoreParts Akku - käsikäyttöinen akku - Li-Ion - 6800 mAh - 25 Wh Virtalähde - 80 Plus",
+      "price_cents": 6051,
+      "url": "https://www.proshop.fi/Virtalaehde/CoreParts-Akku-kaesikaeyttoeinen-akku-Li-Ion-6800-mAh-25-Wh-Virtalaehde-80-Plus/2781459",
+      "external_id": "2781459",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MikroTik - Virtalähde - hot-plug - 150 Watt Virtalähde - 150 Watt - 80 Plus",
+      "price_cents": 15500,
+      "url": "https://www.proshop.fi/Virtalaehde/MikroTik-Virtalaehde-hot-plug-150-Watt-Virtalaehde-150-Watt-80-Plus/2820499",
+      "external_id": "2820499",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "LevelOne ESP-2400 - PoE-suojauslaite virtasähköiskuja vastaan Virtalähde - 80 Plus",
+      "price_cents": 87386,
+      "url": "https://www.proshop.fi/Virtalaehde/LevelOne-ESP-2400-PoE-suojauslaite-virtasaehkoeiskuja-vastaan-Virtalaehde-80-Plus/2816619",
+      "external_id": "2816619",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP Hot Plug -varmennettu virtalähde (redundantti) Virtalähde - 460 Watt - 80 Plus Kulta sertifioitu",
+      "price_cents": 18200,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-Hot-Plug-varmennettu-virtalaehde-redundantti-Virtalaehde-460-Watt-80-Plus-Kulta-sertifioitu/2154071",
+      "external_id": "2154071",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Shelly Pro 2CB Virtalähde - 80 Plus",
+      "price_cents": 8748,
+      "url": "https://www.proshop.fi/Virtalaehde/Shelly-Pro-2CB-Virtalaehde-80-Plus/3504861",
+      "external_id": "3504861",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Honeywell - charging cup - universal with insert Virtalähde - 80 Plus",
+      "price_cents": 4530,
+      "url": "https://www.proshop.fi/Virtalaehde/Honeywell-charging-cup-universal-with-insert-Virtalaehde-80-Plus/3447633",
+      "external_id": "3447633",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Antec GSK850 V2 power supply unit Virtalähde - 850 Watt - 80 Plus Kulta sertifioitu",
+      "price_cents": 12800,
+      "url": "https://www.proshop.fi/Virtalaehde/Antec-GSK850-V2-power-supply-unit-Virtalaehde-850-Watt-80-Plus-Kulta-sertifioitu/3480826",
+      "external_id": "3480826",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool PF 350 Virtalähde - 350 Watt - 120 mm - 80 Plus 80 Plus White",
+      "price_cents": 4722,
+      "url": "https://www.proshop.fi/Virtalaehde/DeepCool-PF-350-Virtalaehde-350-Watt-120-mm-80-Plus-80-Plus-White/3378323",
+      "external_id": "3378323",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Socket Charging Mount Virtalähde - 80 Plus",
+      "price_cents": 8394,
+      "url": "https://www.proshop.fi/Virtalaehde/Socket-Charging-Mount-Virtalaehde-80-Plus/3360916",
+      "external_id": "3360916",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Extreme Networks Zebra PowerPrecision - handheld battery - Li-Ion - 3800 mAh Virtalähde - 80 Plus",
+      "price_cents": 14869,
+      "url": "https://www.proshop.fi/Virtalaehde/Extreme-Networks-Zebra-PowerPrecision-handheld-battery-Li-Ion-3800-mAh-Virtalaehde-80-Plus/3218052",
+      "external_id": "3218052",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 30,
+  "site_total_products": 1272,
+  "run_id": "0f04914d4b164b7ebb85a48a0b7048c4",
+  "item_count": 24
+}

@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=20",
+  "fetched_at": "2026-12-09T07:28:38+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/534abb6685773c2f5946a9c39a0d276c6e43f9a7f45b36ce75bc5b987abd8dba.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "MSI SPATIUM M580 SSD - 4TB - M.2 2280 - PCIe 5.0",
+      "price_cents": 88567,
+      "url": "https://www.proshop.fi/SSD/MSI-SPATIUM-M580-SSD-4TB-M2-2280-PCIe-50/3539197",
+      "external_id": "3539197",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E-luku intensiivinen",
+      "price_cents": 180318,
+      "url": "https://www.proshop.fi/SSD/HP-E-luku-intensiivinen/2795597",
+      "external_id": "2795597",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI SPATIUM M452 SSD - 1TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 23599,
+      "url": "https://www.proshop.fi/SSD/MSI-SPATIUM-M452-SSD-1TB-PCIe-40-M2-2280/3539079",
+      "external_id": "3539079",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK 320 SSD - 500GB - 2.5\" - SATA-600",
+      "price_cents": 14499,
+      "url": "https://www.proshop.fi/SSD/SANDISK-320-SSD-500GB-25-SATA-600/3487599",
+      "external_id": "3487599",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 225S SSD - 2TB - SATA-600 - 2.5\"",
+      "price_cents": 53407,
+      "url": "https://www.proshop.fi/SSD/Transcend-225S-SSD-2TB-SATA-600-25/3150339",
+      "external_id": "3150339",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend ESD360C Portable SSD - 1TB - Harmaa - Ulkoinen SSD - USB 3.2 Gen 2x2",
+      "price_cents": 32427,
+      "url": "https://www.proshop.fi/SSD/Transcend-ESD360C-Portable-SSD-1TB-Harmaa-Ulkoinen-SSD-USB-32-Gen-2x2/3244855",
+      "external_id": "3244855",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Metal Pocket SSD with Hub - 2TB - Ulkoinen SSD - Sininen - USB 3.2 Gen 2",
+      "price_cents": 35082,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Metal-Pocket-SSD-with-Hub-2TB-Ulkoinen-SSD-Sininen-USB-32-Gen-2/3545009",
+      "external_id": "3545009",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend ESD410C SSD - 4TB - Sininen - Ulkoinen SSD - USB",
+      "price_cents": 96567,
+      "url": "https://www.proshop.fi/SSD/Transcend-ESD410C-SSD-4TB-Sininen-Ulkoinen-SSD-USB/3244858",
+      "external_id": "3244858",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend SSD370S 2,5\" SSD Alu S - 64GB",
+      "price_cents": 33699,
+      "url": "https://www.proshop.fi/SSD/Transcend-SSD370S-25-SSD-Alu-S-64GB/2495493",
+      "external_id": "2495493",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Emtec Power Pro X300",
+      "price_cents": 12199,
+      "url": "https://www.proshop.fi/SSD/Emtec-Power-Pro-X300/3222953",
+      "external_id": "3222953",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE SSD - 256GB - SATA-600 - 2.5\"",
+      "price_cents": 6616,
+      "url": "https://www.proshop.fi/SSD/GIGABYTE-SSD-256GB-SATA-600-25/2770813",
+      "external_id": "2770813",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ORICO TC20-M2-10G M.2 NVME USB-C 3.2 Disk Caddy - Transparent",
+      "price_cents": 1618,
+      "url": "https://www.proshop.fi/SSD/ORICO-TC20-M2-10G-M2-NVME-USB-C-32-Disk-Caddy-Transparent/3454558",
+      "external_id": "3454558",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Xerox Productivity Kit - SSD - 16 GB",
+      "price_cents": 60124,
+      "url": "https://www.proshop.fi/SSD/Xerox-Productivity-Kit-SSD-16-GB/3167155",
+      "external_id": "3167155",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Hewlett Packard Enterprise HPE - SSD - Mixed Use High Performance Enterprise Data Centre - 6.4 TB - PCI Express 5.0 (NVMe)",
+      "price_cents": 8158926,
+      "url": "https://www.proshop.fi/SSD/Hewlett-Packard-Enterprise-HPE-SSD-Mixed-Use-High-Performance-Enterprise-Data-Centre-64-TB-PCI-Express-50-NVMe/3456114",
+      "external_id": "3456114",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E - SSD - Mixed Use High Performance - 3.2 TB - PCI Express 5.0 (NVMe)",
+      "price_cents": 4749834,
+      "url": "https://www.proshop.fi/SSD/HP-E-SSD-Mixed-Use-High-Performance-32-TB-PCI-Express-50-NVMe/3457403",
+      "external_id": "3457403",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung PM9A3 U.2 PCIe 4.0 x4 (NVMe) - 1.92TB",
+      "price_cents": 154867,
+      "url": "https://www.proshop.fi/SSD/Samsung-PM9A3-U2-PCIe-40-x4-NVMe-192TB/2977105",
+      "external_id": "2977105",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend MTS425S SSD - 250GB - M.2 2242 - SATA-600",
+      "price_cents": 7716,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTS425S-SSD-250GB-M2-2242-SATA-600/3108147",
+      "external_id": "3108147",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 110S SSD - 2TB - PCIe 3.0 - M.2 2280",
+      "price_cents": 73456,
+      "url": "https://www.proshop.fi/SSD/Transcend-110S-SSD-2TB-PCIe-30-M2-2280/3189290",
+      "external_id": "3189290",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia CM7-R Series KCMYXRUG1T92 - SSD - Enterprise Read Intensive - 1920 GB - PCI Express 5.0 (NVMe)",
+      "price_cents": 241464,
+      "url": "https://www.proshop.fi/SSD/Kioxia-CM7-R-Series-KCMYXRUG1T92-SSD-Enterprise-Read-Intensive-1920-GB-PCI-Express-50-NVMe/3210651",
+      "external_id": "3210651",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Team Group MP33 Pro 512 Gt PCIe Gen3 x4 NVMe M.2 SS",
+      "price_cents": 28099,
+      "url": "https://www.proshop.fi/SSD/Team-Group-MP33-Pro-512-Gt-PCIe-Gen3-x4-NVMe-M2-SS/2915259",
+      "external_id": "2915259",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 240S SSD - 1TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 69052,
+      "url": "https://www.proshop.fi/SSD/Transcend-240S-SSD-1TB-PCIe-40-M2-2280/2939952",
+      "external_id": "2939952",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend SSD220S - 120GB",
+      "price_cents": 5548,
+      "url": "https://www.proshop.fi/SSD/Transcend-SSD220S-120GB/2554240",
+      "external_id": "2554240",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC Lähettiläs Pro FX",
+      "price_cents": 67554,
+      "url": "https://www.proshop.fi/SSD/OWC-Laehettilaes-Pro-FX/3058973",
+      "external_id": "3058973",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Hewlett Packard Enterprise HPE - SSD - Mixed Use - 1.6 TB - SAS 12Gb/s",
+      "price_cents": 392847,
+      "url": "https://www.proshop.fi/SSD/Hewlett-Packard-Enterprise-HPE-SSD-Mixed-Use-16-TB-SAS-12Gbs/3439365",
+      "external_id": "3439365",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend ESD420",
+      "price_cents": 56367,
+      "url": "https://www.proshop.fi/SSD/Transcend-ESD420/3400157",
+      "external_id": "3400157",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 20,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 25
+}

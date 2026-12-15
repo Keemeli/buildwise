@@ -1,0 +1,214 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "cooler",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-059/jaahdytys-ja-erikoistuotteet--jaahdytyssiilit--prosessori?page=2",
+  "fetched_at": "2026-12-15T19:56:08+00:00",
+  "raw_html": "raw/html/jimms/2026-12-15/850f8dcf701f5035eae0f0cff0aceb927d980404ad2f95068db5646afe99f03b.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Noctua NH-D15 G2 LBC -prosessorijäähdytin",
+      "price_cents": 15990,
+      "url": "https://www.jimms.fi/fi/Product/Show/203798/nh-d15-g2-lbc/noctua-nh-d15-g2-lbc-prosessorijaahdytin",
+      "external_id": "203798",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-D15-G2-LBC",
+      "identity": null
+    },
+    {
+      "name": "Thermalright Assassin X 120 R Digital ARGB BLACK -prosessorijäähdytin",
+      "price_cents": 2990,
+      "url": "https://www.jimms.fi/fi/Product/Show/210861/assassin-x120rdigitalargbblack/thermalright-assassin-x-120-r-digital-argb-black-prosessorijaahdytin",
+      "external_id": "210861",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ASSASSIN-X120RDIGITALARGBBLACK",
+      "identity": null
+    },
+    {
+      "name": "ARCTIC Freezer 36 A-RGB (White) -prosessorijäähdytin",
+      "price_cents": 2890,
+      "url": "https://www.jimms.fi/fi/Product/Show/200610/acfre00125a/arctic-freezer-36-a-rgb-white-prosessorijaahdytin",
+      "external_id": "200610",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ACFRE00125A",
+      "identity": null
+    },
+    {
+      "name": "Thermalright Assassin X 120 Refined SE WHITE ARGB -prosessorijäähdytin",
+      "price_cents": 2790,
+      "url": "https://www.jimms.fi/fi/Product/Show/206059/ax120-r-se-white-argb-1700/thermalright-assassin-x-120-refined-se-white-argb-prosessorijaahdytin",
+      "external_id": "206059",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AX120-R-SE-WHITE-ARGB-1700",
+      "identity": null
+    },
+    {
+      "name": "Noctua Prosessorijäähdytin NH-L9x65",
+      "price_cents": 6490,
+      "url": "https://www.jimms.fi/fi/Product/Show/111648/nh-l9x65/noctua-prosessorijaahdytin-nh-l9x65",
+      "external_id": "111648",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-L9X65",
+      "identity": null
+    },
+    {
+      "name": "ARCTIC Freezer 36 CO -prosessorijäähdytin",
+      "price_cents": 2690,
+      "url": "https://www.jimms.fi/fi/Product/Show/200607/acfre00122a/arctic-freezer-36-co-prosessorijaahdytin",
+      "external_id": "200607",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ACFRE00122A",
+      "identity": null
+    },
+    {
+      "name": "Thermalright Phantom Spirit 120 EVO -prosessorijäähdytin",
+      "price_cents": 5990,
+      "url": "https://www.jimms.fi/fi/Product/Show/203001/phantom-spirit-120-evo/thermalright-phantom-spirit-120-evo-prosessorijaahdytin",
+      "external_id": "203001",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PHANTOM-SPIRIT-120-EVO",
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-U12S redux -prosessorijäähdytin",
+      "price_cents": 6190,
+      "url": "https://www.jimms.fi/fi/Product/Show/171325/nh-u12s-redux/noctua-nh-u12s-redux-prosessorijaahdytin",
+      "external_id": "171325",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-U12S-REDUX",
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-U12A -prosessorijäähdytin",
+      "price_cents": 12990,
+      "url": "https://www.jimms.fi/fi/Product/Show/150038/nh-u12a/noctua-nh-u12a-prosessorijaahdytin",
+      "external_id": "150038",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-U12A",
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-D15S chromax.black -prosessorijäähdytin",
+      "price_cents": 11590,
+      "url": "https://www.jimms.fi/fi/Product/Show/166894/nh-d15s-ch-bk/noctua-nh-d15s-chromax-black-prosessorijaahdytin",
+      "external_id": "166894",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-D15S-CH.BK",
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-D15 G2 -prosessorijäähdytin",
+      "price_cents": 15990,
+      "url": "https://www.jimms.fi/fi/Product/Show/203797/nh-d15-g2/noctua-nh-d15-g2-prosessorijaahdytin",
+      "external_id": "203797",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-D15-G2",
+      "identity": null
+    },
+    {
+      "name": "AMD Vakio prosessorijäähdytin, AM4/AM5, 65W TDP *BULK*",
+      "price_cents": 1190,
+      "url": "https://www.jimms.fi/fi/Product/Show/154972/amd-wraith-stealth-65w/amd-vakio-prosessorijaahdytin-am4-am5-65w-tdp-bulk",
+      "external_id": "154972",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AMD-WRAITH-STEALTH-65W",
+      "identity": null
+    },
+    {
+      "name": "Cooler Master Hyper 212 3DHP Black -prosessorijäähdytin, musta",
+      "price_cents": 3390,
+      "url": "https://www.jimms.fi/fi/Product/Show/214851/may-t2hp-217pk-r1/cooler-master-hyper-212-3dhp-black-prosessorijaahdytin-musta",
+      "external_id": "214851",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MAY-T2HP-217PK-R1",
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-U12S chromax.black -prosessorijäähdytin",
+      "price_cents": 9490,
+      "url": "https://www.jimms.fi/fi/Product/Show/155092/nh-u12s-chromax-black/noctua-nh-u12s-chromax-black-prosessorijaahdytin",
+      "external_id": "155092",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-U12S-CHROMAX.BLACK",
+      "identity": null
+    },
+    {
+      "name": "Noctua Prosessorijäähdytin NH-C14S",
+      "price_cents": 9490,
+      "url": "https://www.jimms.fi/fi/Product/Show/111798/nh-c14s/noctua-prosessorijaahdytin-nh-c14s",
+      "external_id": "111798",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-C14S",
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-D12L -prosessorijäähdytin",
+      "price_cents": 10790,
+      "url": "https://www.jimms.fi/fi/Product/Show/181458/nh-d12l/noctua-nh-d12l-prosessorijaahdytin",
+      "external_id": "181458",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-D12L",
+      "identity": null
+    },
+    {
+      "name": "Thermalright Phantom Spirit 120 -prosessorijäähdytin",
+      "price_cents": 4690,
+      "url": "https://www.jimms.fi/fi/Product/Show/195868/phantom-spirit-120/thermalright-phantom-spirit-120-prosessorijaahdytin",
+      "external_id": "195868",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PHANTOM-SPIRIT-120",
+      "identity": null
+    },
+    {
+      "name": "ARCTIC Freezer 36-S (Black) -prosessorijäähdytin, musta",
+      "price_cents": 2490,
+      "url": "https://www.jimms.fi/fi/Product/Show/217971/acfre00196a/arctic-freezer-36-s-black-prosessorijaahdytin-musta",
+      "external_id": "217971",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ACFRE00196A",
+      "identity": null
+    },
+    {
+      "name": "Akasa KS12, matalaprofiilinen prosessorijäähdytin, 31,8mm, Intel, musta",
+      "price_cents": 1290,
+      "url": "https://www.jimms.fi/fi/Product/Show/165628/ak-cc6308ep01/akasa-ks12-matalaprofiilinen-prosessorijaahdytin-31-8mm-intel-musta",
+      "external_id": "165628",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CC6308EP01",
+      "identity": null
+    },
+    {
+      "name": "Akasa Matalaprofiilinen prosessorijäähdytin, 29,5mm, Intel, push-pin",
+      "price_cents": 2290,
+      "url": "https://www.jimms.fi/fi/Product/Show/52026/ak-cce-7106hp/akasa-matalaprofiilinen-prosessorijaahdytin-29-5mm-intel-push-pin",
+      "external_id": "52026",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CCE-7106HP",
+      "identity": null
+    },
+    {
+      "name": "be quiet! Dark Rock 6 Pro -prosessorijäähdytin, musta",
+      "price_cents": 10790,
+      "url": "https://www.jimms.fi/fi/Product/Show/216733/bk048/be-quiet-dark-rock-6-pro-prosessorijaahdytin-musta",
+      "external_id": "216733",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BK048",
+      "identity": null
+    },
+    {
+      "name": "SAMA X20 -prosessorijäähdytin, hopea/musta",
+      "price_cents": 1390,
+      "url": "https://www.jimms.fi/fi/Product/Show/214465/x20-xxwayxox-g/sama-x20-prosessorijaahdytin-hopea-musta",
+      "external_id": "214465",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "X20-XXWAYXOX-G",
+      "identity": null
+    }
+  ],
+  "page": 2,
+  "site_total_products": null,
+  "run_id": "6dc06e69fb384504b58a8e0430d9dcb6",
+  "item_count": 22
+}

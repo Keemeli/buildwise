@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Virtalaehde?pn=29",
+  "fetched_at": "2026-12-09T07:29:22+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/01279245c65faffb58ca58fcd8d95568fd468a646541127dc256f54c3ca63ab0.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Extreme Networks - power supply - front-to-back airflow - 800 Watt Virtalähde - 800 Watt - 80 Plus",
+      "price_cents": 210527,
+      "url": "https://www.proshop.fi/Virtalaehde/Extreme-Networks-power-supply-front-to-back-airflow-800-Watt-Virtalaehde-800-Watt-80-Plus/3184401",
+      "external_id": "3184401",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Extreme Networks - Virtalähde - hot-plug - 750 Watt Virtalähde - 750 Watt - 80 Plus",
+      "price_cents": 170437,
+      "url": "https://www.proshop.fi/Virtalaehde/Extreme-Networks-Virtalaehde-hot-plug-750-Watt-Virtalaehde-750-Watt-80-Plus/3150209",
+      "external_id": "3150209",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Extreme Networks - Virtalähde - 280 Watt Virtalähde - 280 Watt - 80 Plus",
+      "price_cents": 68404,
+      "url": "https://www.proshop.fi/Virtalaehde/Extreme-Networks-Virtalaehde-280-Watt-Virtalaehde-280-Watt-80-Plus/3150224",
+      "external_id": "3150224",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "APC IT Teho Distribution Module Virtalähde - 80 Plus",
+      "price_cents": 77897,
+      "url": "https://www.proshop.fi/Virtalaehde/APC-IT-Teho-Distribution-Module-Virtalaehde-80-Plus/2467299",
+      "external_id": "2467299",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG THOR 1200W Platinum III White (ROG Equalizer) Virtalähde - 1200 Watt - ATX 3.1 - 80 Plus Platina sertifioitu",
+      "price_cents": 52688,
+      "url": "https://www.proshop.fi/Virtalaehde/ASUS-ROG-THOR-1200W-Platinum-III-White-ROG-Equalizer-Virtalaehde-1200-Watt-ATX-31-80-Plus-Platina-sertifioitu/3483635",
+      "external_id": "3483635",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec Compact Sarja Virtalähde - 450 Watt - 80 mm - ATX 2.3 - 80 Plus Kulta sertifioitu",
+      "price_cents": 9201,
+      "url": "https://www.proshop.fi/Virtalaehde/Chieftec-Compact-Sarja-Virtalaehde-450-Watt-80-mm-ATX-23-80-Plus-Kulta-sertifioitu/2777373",
+      "external_id": "2777373",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech HiPower SP-550 Virtalähde - 550 Watt - 120 mm - ATX 2.4 - 80 Plus",
+      "price_cents": 3942,
+      "url": "https://www.proshop.fi/Virtalaehde/Inter-Tech-HiPower-SP-550-Virtalaehde-550-Watt-120-mm-ATX-24-80-Plus/2921663",
+      "external_id": "2921663",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Zebra PowerPrecision Virtalähde - 80 Plus",
+      "price_cents": 102727,
+      "url": "https://www.proshop.fi/Virtalaehde/Zebra-PowerPrecision-Virtalaehde-80-Plus/2889184",
+      "external_id": "2889184",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS - power adapter - 65 Watt Virtalähde - 80 Plus",
+      "price_cents": 6028,
+      "url": "https://www.proshop.fi/Virtalaehde/ASUS-power-adapter-65-Watt-Virtalaehde-80-Plus/3544705",
+      "external_id": "3544705",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Xilence Gaming GOLD Series XP650R12 Virtalähde - 650 Watt - 120 mm - ATX 2.52 - 80 Plus Kulta sertifioitu",
+      "price_cents": 6575,
+      "url": "https://www.proshop.fi/Virtalaehde/Xilence-Gaming-GOLD-Series-XP650R12-Virtalaehde-650-Watt-120-mm-ATX-252-80-Plus-Kulta-sertifioitu/3262880",
+      "external_id": "3262880",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP JG840A#ABB - Virtalähde Virtalähde - 1800 Watt - 80 Plus",
+      "price_cents": 307497,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-JG840AABB-Virtalaehde-Virtalaehde-1800-Watt-80-Plus/2455927",
+      "external_id": "2455927",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP - power supply - 350 Watt Virtalähde - 350 Watt - 80 Plus",
+      "price_cents": 21147,
+      "url": "https://www.proshop.fi/Virtalaehde/QNAP-power-supply-350-Watt-Virtalaehde-350-Watt-80-Plus/3323421",
+      "external_id": "3323421",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo FSP - power supply - 240 Watt Virtalähde - 240 Watt - 80 Plus",
+      "price_cents": 25677,
+      "url": "https://www.proshop.fi/Virtalaehde/Lenovo-FSP-power-supply-240-Watt-Virtalaehde-240-Watt-80-Plus/3205346",
+      "external_id": "3205346",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP FSP - Virtalähde - 350 Watt Virtalähde - 350 Watt - 80 Plus",
+      "price_cents": 21010,
+      "url": "https://www.proshop.fi/Virtalaehde/QNAP-FSP-Virtalaehde-350-Watt-Virtalaehde-350-Watt-80-Plus/3117591",
+      "external_id": "3117591",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright TG (Modular) musta - Virtalähde - 1000 Watt - 120 mm - ATX 3.0 - 80 Plus Kulta sertifioitu",
+      "price_cents": 12579,
+      "url": "https://www.proshop.fi/Virtalaehde/Thermalright-TG-Modular-musta-Virtalaehde-1000-Watt-120-mm-ATX-30-80-Plus-Kulta-sertifioitu/3204300",
+      "external_id": "3204300",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E X362 Virtalähde - 1110 Watt - 80 Plus",
+      "price_cents": 117132,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-E-X362-Virtalaehde-1110-Watt-80-Plus/2625589",
+      "external_id": "2625589",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E Aruba X371 Virtalähde - 250 Watt - 80 Plus",
+      "price_cents": 67181,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-E-Aruba-X371-Virtalaehde-250-Watt-80-Plus/3404725",
+      "external_id": "3404725",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E Aruba X371 Virtalähde - 250 Watt - 80 Plus",
+      "price_cents": 39291,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-E-Aruba-X371-Virtalaehde-250-Watt-80-Plus/3373450",
+      "external_id": "3373450",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E Virtalähde Kit Virtalähde - 3400 Watt - 80 Plus Platina sertifioitu",
+      "price_cents": 142135,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-E-Virtalaehde-Kit-Virtalaehde-3400-Watt-80-Plus-Platina-sertifioitu/2674470",
+      "external_id": "2674470",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP Ei muuta kuin E. Virtalähde - 250 Watt - 80 Plus",
+      "price_cents": 59874,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-Ei-muuta-kuin-E-Virtalaehde-250-Watt-80-Plus/2697712",
+      "external_id": "2697712",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP 250W DELTA Virtalähde Virtalähde - 250 Watt - 80 Plus",
+      "price_cents": 10986,
+      "url": "https://www.proshop.fi/Virtalaehde/QNAP-250W-DELTA-Virtalaehde-Virtalaehde-250-Watt-80-Plus/2854740",
+      "external_id": "2854740",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Netgear APS750W - Virtalähde - hot-plug / redundant - 750 Watt Virtalähde - 750 Watt - 80 Plus",
+      "price_cents": 61750,
+      "url": "https://www.proshop.fi/Virtalaehde/Netgear-APS750W-Virtalaehde-hot-plug-redundant-750-Watt-Virtalaehde-750-Watt-80-Plus/2829578",
+      "external_id": "2829578",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP Aruba Virtalähde - 2750 Watt - 80 Plus",
+      "price_cents": 355258,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-Aruba-Virtalaehde-2750-Watt-80-Plus/2587875",
+      "external_id": "2587875",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E Aruba Virtalähde - 3000 Watt - 80 Plus",
+      "price_cents": 490737,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-E-Aruba-Virtalaehde-3000-Watt-80-Plus/2938090",
+      "external_id": "2938090",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP FSP Virtalähde - 700 Watt - 80 Plus",
+      "price_cents": 50780,
+      "url": "https://www.proshop.fi/Virtalaehde/QNAP-FSP-Virtalaehde-700-Watt-80-Plus/2971569",
+      "external_id": "2971569",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 29,
+  "site_total_products": 1272,
+  "run_id": "0f04914d4b164b7ebb85a48a0b7048c4",
+  "item_count": 25
+}

@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Kotelot?pn=4",
+  "fetched_at": "2026-12-09T07:19:09+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/3e3c500ed27cbab23c2fea2a3d935afb85ade03b4de711a9583c5e51b3881ef6.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Jonsbo N6 m-ATX Black - Kotelot",
+      "price_cents": 13957,
+      "url": "https://www.proshop.fi/Kotelot/Jonsbo-N6-m-ATX-Black-Kotelot/3492027",
+      "external_id": "3492027",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li Dan B4 Black - Kotelot - Minitower - Musta",
+      "price_cents": 6856,
+      "url": "https://www.proshop.fi/Kotelot/Lian-Li-Dan-B4-Black-Case-Minitower-Black/3488058",
+      "external_id": "3488058",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool CH160 PLUS - Kotelot - Minitower - Valkoinen",
+      "price_cents": 6078,
+      "url": "https://www.proshop.fi/Kotelot/DeepCool-CH160-PLUS-Kotelot-Minitower-Valkoinen/3408164",
+      "external_id": "3408164",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Jonsbo Z20 Black/Orange - Kotelot - Minitower - Oranssi",
+      "price_cents": 9990,
+      "url": "https://www.proshop.fi/Kotelot/Jonsbo-Z20-BlackOrange-Kotelot-Minitower-Oranssi/3331032",
+      "external_id": "3331032",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design North XL TG Dark - Charcoal Black - Kotelot - Miditower - Musta",
+      "price_cents": 18990,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-North-XL-TG-Dark-Charcoal-Black-Kotelot-Miditower-Musta/3226165",
+      "external_id": "3226165",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Jonsbo D32 PRO Mesh - Kotelot - Miditower - Musta",
+      "price_cents": 8348,
+      "url": "https://www.proshop.fi/Kotelot/Jonsbo-D32-PRO-Mesh-Kotelot-Miditower-Musta/3383968",
+      "external_id": "3383968",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT H5 RGB+ (2026) White - Kotelot - Miditower - Valkoinen",
+      "price_cents": 14990,
+      "url": "https://www.proshop.fi/Kotelot/NZXT-H5-RGB-2026-White-Kotelot-Miditower-Valkoinen/3500135",
+      "external_id": "3500135",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Phanteks EX PLUS - Kotelot - Miditower - Musta",
+      "price_cents": 14995,
+      "url": "https://www.proshop.fi/Kotelot/Phanteks-EX-PLUS-Kotelot-Miditower-Musta/3510733",
+      "external_id": "3510733",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG Hyperion GR701 - Black - Kotelot - Fulltower - Musta",
+      "price_cents": 46299,
+      "url": "https://www.proshop.fi/Kotelot/ASUS-ROG-Hyperion-GR701-Black-Kotelot-Fulltower-Musta/3137054",
+      "external_id": "3137054",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT H9 Flow (2025) - All White - Kotelot - Miditower - Valkoinen",
+      "price_cents": 12490,
+      "url": "https://www.proshop.fi/Kotelot/NZXT-H9-Flow-2025-All-White-Kotelot-Miditower-Valkoinen/3348851",
+      "external_id": "3348851",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Havn HS 360 - Kotelot - Miditower - Valkoinen",
+      "price_cents": 18639,
+      "url": "https://www.proshop.fi/Kotelot/Havn-HS-360-Kotelot-Miditower-Valkoinen/3534612",
+      "external_id": "3534612",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool MACUBE 110 WH - Kotelot - Miditower - Valkoinen",
+      "price_cents": 4575,
+      "url": "https://www.proshop.fi/Kotelot/DeepCool-MACUBE-110-WH-Kotelot-Miditower-Valkoinen/2874355",
+      "external_id": "2874355",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HYTE Y70 Snow White - Kotelot - Miditower - Valkoinen",
+      "price_cents": 23154,
+      "url": "https://www.proshop.fi/Kotelot/HYTE-Y70-Snow-White-Kotelot-Miditower-Valkoinen/3247702",
+      "external_id": "3247702",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li Dan B4 White - Kotelot - Minitower - Valkoinen",
+      "price_cents": 7158,
+      "url": "https://www.proshop.fi/Kotelot/Lian-Li-Dan-B4-White-Case-Minitower-White/3488061",
+      "external_id": "3488061",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT H3 Flow (2025) - All Black - Kotelot - Miditower - Musta",
+      "price_cents": 7066,
+      "url": "https://www.proshop.fi/Kotelot/NZXT-H3-Flow-2025-All-Black-Kotelot-Miditower-Musta/3348921",
+      "external_id": "3348921",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11 Vision Compact White - Kotelot - Miditower - Valkoinen",
+      "price_cents": 14828,
+      "url": "https://www.proshop.fi/Kotelot/Lian-Li-O11-Vision-Compact-White-Kotelot-Miditower-Valkoinen/3308722",
+      "external_id": "3308722",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT H3 Flow (2025) - All White - Kotelot - Miditower - Valkoinen",
+      "price_cents": 5290,
+      "url": "https://www.proshop.fi/Kotelot/NZXT-H3-Flow-2025-All-White-Kotelot-Miditower-Valkoinen/3348914",
+      "external_id": "3348914",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11 Vision-M - Kotelot - Miditower - Valkoinen",
+      "price_cents": 7990,
+      "url": "https://www.proshop.fi/Kotelot/Lian-Li-O11-Vision-M-Kotelot-Miditower-Valkoinen/3475974",
+      "external_id": "3475974",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Pop 2 Vision Black - Kotelot - Miditower - Musta",
+      "price_cents": 9790,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-Pop-2-Vision-Black-Kotelot-Miditower-Musta/3433858",
+      "external_id": "3433858",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Define One Dark Solid - Kotelot - Miditower - Musta",
+      "price_cents": 18593,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-Define-One-Dark-Solid-Kotelot-Miditower-Musta/3479180",
+      "external_id": "3479180",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermaltake Core P8 karkaistu lasi - Kotelot - Tower - Musta",
+      "price_cents": 26564,
+      "url": "https://www.proshop.fi/Kotelot/Thermaltake-Core-P8-karkaistu-lasi-Kotelot-Tower-Musta/2876226",
+      "external_id": "2876226",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Havn HS 420 VGPU - Kotelot - Miditower - Valkoinen",
+      "price_cents": 26789,
+      "url": "https://www.proshop.fi/Kotelot/Havn-HS-420-VGPU-Kotelot-Miditower-Valkoinen/3305343",
+      "external_id": "3305343",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HYTE Y50 ARGB (Snow White) - Kotelot - Miditower - Valkoinen",
+      "price_cents": 11532,
+      "url": "https://www.proshop.fi/Kotelot/HYTE-Y50-ARGB-Snow-White-Kotelot-Miditower-Valkoinen/3511443",
+      "external_id": "3511443",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT H6 Flow Compact Dual Chamber with RGB - Matte Black - Kotelot - Miditower - Musta",
+      "price_cents": 13290,
+      "url": "https://www.proshop.fi/Kotelot/NZXT-H6-Flow-Compact-Dual-Chamber-with-RGB-Matte-Black-Kotelot-Miditower-Musta/3191923",
+      "external_id": "3191923",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Havn BF 360 Flow - Kotelot - Miditower - Musta",
+      "price_cents": 18491,
+      "url": "https://www.proshop.fi/Kotelot/Havn-BF-360-Flow-Kotelot-Miditower-Musta/3408498",
+      "external_id": "3408498",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 4,
+  "site_total_products": 1214,
+  "run_id": "af648a98efe5434a9df7189176c2407b",
+  "item_count": 25
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "motherboard",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/210921/x870-max-gaming-wifi7-w/asus-x870-max-gaming-wifi7-w-atx-emolevy",
+  "fetched_at": "2026-12-09T07:24:53+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/73f71b943f44dbb1808b53e9af1c137a21114e18a1dc4de1a49ebd72275bda57.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Asus X870 MAX GAMING WIFI7 W, ATX-emolevy",
+      "price_cents": 19990,
+      "url": "https://www.jimms.fi/fi/Product/Show/210921/x870-max-gaming-wifi7-w/asus-x870-max-gaming-wifi7-w-atx-emolevy",
+      "external_id": "210921",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "X870-MAX-GAMING-WIFI7-W",
+      "identity": {
+        "gtin": "04711636007856",
+        "manufacturer_part_number": "X870-MAX-GAMING-WIFI7-W",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4711636007856",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04711636007856",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "X870-MAX-GAMING-WIFI7-W",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "X870-MAX-GAMING-WIFI7-W",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "6c5b960109e141e9bca0dd8462292c58",
+  "item_count": 1
+}

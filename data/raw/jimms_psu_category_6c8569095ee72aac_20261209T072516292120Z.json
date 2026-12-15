@@ -1,0 +1,214 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00U/komponentit--virtalahteet?page=3",
+  "fetched_at": "2026-12-09T07:25:16+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/6c8569095ee72aac8d395c04348c472ed47c6c65738a6107c4592ea8d782feae.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Lian Li 1200W SX1200 Platinum, ATX 3.1-virtalähde, PCIe 5.1, 80 Plus Platinum, musta",
+      "price_cents": 15990,
+      "url": "https://www.jimms.fi/fi/Product/Show/214339/g9p-sx1200p-b000-eu/lian-li-1200w-sx1200-platinum-atx-3-1-virtalahde-pcie-5-1-80-plus-platinum-musta",
+      "external_id": "214339",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G9P.SX1200P.B000.EU",
+      "identity": null
+    },
+    {
+      "name": "be quiet! 1000W Power Zone 2, ATX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 18190,
+      "url": "https://www.jimms.fi/fi/Product/Show/209446/bp008eu/be-quiet-1000w-power-zone-2-atx-virtalahde-80-plus-platinum-musta",
+      "external_id": "209446",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BP008EU",
+      "identity": null
+    },
+    {
+      "name": "Corsair 1000W SF Series SF1000, SFX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 25190,
+      "url": "https://www.jimms.fi/fi/Product/Show/203261/cp-9020257-eu/corsair-1000w-sf-series-sf1000-sfx-virtalahde-80-plus-platinum-musta",
+      "external_id": "203261",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CP-9020257-EU",
+      "identity": null
+    },
+    {
+      "name": "Corsair 750W CX Series CX750, ATX-virtalähde, 80 Plus Bronze, musta",
+      "price_cents": 8290,
+      "url": "https://www.jimms.fi/fi/Product/Show/197569/cp-9020279-eu/corsair-750w-cx-series-cx750-atx-virtalahde-80-plus-bronze-musta",
+      "external_id": "197569",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CP-9020279-EU",
+      "identity": null
+    },
+    {
+      "name": "Chieftec 1000W VEGA M, ATX 3.1 virtalähde, PCIe 5.1, 80 Plus Gold, musta",
+      "price_cents": 11790,
+      "url": "https://www.jimms.fi/fi/Product/Show/214409/ppg-1000-c/chieftec-1000w-vega-m-atx-3-1-virtalahde-pcie-5-1-80-plus-gold-musta",
+      "external_id": "214409",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PPG-1000-C",
+      "identity": null
+    },
+    {
+      "name": "Corsair 750W SF Series SF750, SFX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 18990,
+      "url": "https://www.jimms.fi/fi/Product/Show/203259/cp-9020284-eu/corsair-750w-sf-series-sf750-sfx-virtalahde-80-plus-platinum-musta",
+      "external_id": "203259",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CP-9020284-EU",
+      "identity": null
+    },
+    {
+      "name": "Cooler Master 850W MWE Gold V3 850, ATX 3.1 virtalähde, PCIe 5.1, 80 Plus Gold, musta",
+      "price_cents": 12390,
+      "url": "https://www.jimms.fi/fi/Product/Show/210911/mpx-8503-afag-2ebeu/cooler-master-850w-mwe-gold-v3-850-atx-3-1-virtalahde-pcie-5-1-80-plus-gold-musta",
+      "external_id": "210911",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MPX-8503-AFAG-2EBEU",
+      "identity": null
+    },
+    {
+      "name": "Seasonic 1600W PRIME PX-1600 ATX 3.1 -virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 39990,
+      "url": "https://www.jimms.fi/fi/Product/Show/193175/prime-px-1600-atx30/seasonic-1600w-prime-px-1600-atx-3-1-virtalahde-80-plus-platinum-musta",
+      "external_id": "193175",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PRIME-PX-1600-ATX30",
+      "identity": null
+    },
+    {
+      "name": "Seasonic 850W FOCUS GX-850 White ATX 3 (2024), ATX-virtalähde, 80 Plus Gold, valkoinen",
+      "price_cents": 19390,
+      "url": "https://www.jimms.fi/fi/Product/Show/205867/focus-gx-850-v4-white/seasonic-850w-focus-gx-850-white-atx-3-2024-atx-virtalahde-80-plus-gold-valkoinen",
+      "external_id": "205867",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FOCUS-GX-850-V4-WHITE",
+      "identity": null
+    },
+    {
+      "name": "Seasonic 650W CORE GX-650 ATX 3 (2024), ATX-virtalähde, 80 Plus Gold, musta",
+      "price_cents": 13490,
+      "url": "https://www.jimms.fi/fi/Product/Show/207490/srp-cgx651-a5a32sf/seasonic-650w-core-gx-650-atx-3-2024-atx-virtalahde-80-plus-gold-musta",
+      "external_id": "207490",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SRP-CGX651-A5A32SF",
+      "identity": null
+    },
+    {
+      "name": "Seasonic 850W Core BC-850 ATX 3.1, ATX-virtalähde, 80 Plus Bronze, musta",
+      "price_cents": 7490,
+      "url": "https://www.jimms.fi/fi/Product/Show/212893/srp-cbc851-a5a51jf/seasonic-850w-core-bc-850-atx-3-1-atx-virtalahde-80-plus-bronze-musta",
+      "external_id": "212893",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SRP-CBC851-A5A51JF",
+      "identity": null
+    },
+    {
+      "name": "Seasonic 750W FOCUS GX-750 ATX 3 (2024), ATX-virtalähde, 80 Plus Gold, musta",
+      "price_cents": 14390,
+      "url": "https://www.jimms.fi/fi/Product/Show/205871/focus-gx-750-v4/seasonic-750w-focus-gx-750-atx-3-2024-atx-virtalahde-80-plus-gold-musta",
+      "external_id": "205871",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FOCUS-GX-750-V4",
+      "identity": null
+    },
+    {
+      "name": "Asus 1000W ROG THOR Platinum III, ATX 3.1 -virtalähde, PCIe 5.1, 80 Plus Platinum",
+      "price_cents": 29990,
+      "url": "https://www.jimms.fi/fi/Product/Show/211561/90ye00v3-b0na00/asus-1000w-rog-thor-platinum-iii-atx-3-1-virtalahde-pcie-5-1-80-plus-platinum",
+      "external_id": "211561",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90YE00V3-B0NA00",
+      "identity": null
+    },
+    {
+      "name": "SAMA 650W B650 Black, ATX 3.1 virtalähde, PCIe 5.1, 80 Plus Bronze, musta",
+      "price_cents": 5490,
+      "url": "https://www.jimms.fi/fi/Product/Show/215870/b0650-bkbfwa31-eu/sama-650w-b650-black-atx-3-1-virtalahde-pcie-5-1-80-plus-bronze-musta",
+      "external_id": "215870",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "B0650-BKBFWA31-EU",
+      "identity": null
+    },
+    {
+      "name": "Seasonic 750W FOCUS GX-750 White ATX 3 (2024), ATX-virtalähde, 80 Plus Gold, valkoinen",
+      "price_cents": 11990,
+      "url": "https://www.jimms.fi/fi/Product/Show/205868/focus-gx-750-v4-white/seasonic-750w-focus-gx-750-white-atx-3-2024-atx-virtalahde-80-plus-gold-valkoinen",
+      "external_id": "205868",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FOCUS-GX-750-V4-WHITE",
+      "identity": null
+    },
+    {
+      "name": "Seasonic 650W Core BC-650 ATX 3.1, ATX-virtalähde, 80 Plus Bronze, musta",
+      "price_cents": 7090,
+      "url": "https://www.jimms.fi/fi/Product/Show/212895/srp-cbc651-a5a51jf/seasonic-650w-core-bc-650-atx-3-1-atx-virtalahde-80-plus-bronze-musta",
+      "external_id": "212895",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SRP-CBC651-A5A51JF",
+      "identity": null
+    },
+    {
+      "name": "Corsair 1200W HX1200i (2025), ATX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 43490,
+      "url": "https://www.jimms.fi/fi/Product/Show/210642/cp-9020307-eu/corsair-1200w-hx1200i-2025-atx-virtalahde-80-plus-platinum-musta",
+      "external_id": "210642",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CP-9020307-EU",
+      "identity": null
+    },
+    {
+      "name": "Lian Li 1000W SP1000P, modulaarinen SFX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 18290,
+      "url": "https://www.jimms.fi/fi/Product/Show/214357/g9p-sp1000p-b000-eu/lian-li-1000w-sp1000p-modulaarinen-sfx-virtalahde-80-plus-platinum-musta",
+      "external_id": "214357",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G9P.SP1000P.B000.EU",
+      "identity": null
+    },
+    {
+      "name": "Asus 850W ROG STRIX Platinum, ATX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 22490,
+      "url": "https://www.jimms.fi/fi/Product/Show/206476/rog-strix-850p-gaming/asus-850w-rog-strix-platinum-atx-virtalahde-80-plus-platinum-musta",
+      "external_id": "206476",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ROG-STRIX-850P-GAMING",
+      "identity": null
+    },
+    {
+      "name": "Seasonic 1000W FOCUS GX-1000 ATX 3 (2024), ATX-virtalähde, 80 Plus Gold, musta",
+      "price_cents": 20990,
+      "url": "https://www.jimms.fi/fi/Product/Show/205869/focus-gx-1000-v4/seasonic-1000w-focus-gx-1000-atx-3-2024-atx-virtalahde-80-plus-gold-musta",
+      "external_id": "205869",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FOCUS-GX-1000-V4",
+      "identity": null
+    },
+    {
+      "name": "Corsair 1500W HX1500i (2025), ATX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 40090,
+      "url": "https://www.jimms.fi/fi/Product/Show/210656/cp-9020309-eu/corsair-1500w-hx1500i-2025-atx-virtalahde-80-plus-platinum-musta",
+      "external_id": "210656",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CP-9020309-EU",
+      "identity": null
+    },
+    {
+      "name": "ASRock 750W Phantom Gaming ATX-virtalähde, 80 Plus Gold, musta",
+      "price_cents": 15090,
+      "url": "https://www.jimms.fi/fi/Product/Show/209946/pg-750g/asrock-750w-phantom-gaming-atx-virtalahde-80-plus-gold-musta",
+      "external_id": "209946",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PG-750G",
+      "identity": null
+    }
+  ],
+  "page": 3,
+  "site_total_products": null,
+  "run_id": "a9a25ae6494b4482b447a1e6d89ab299",
+  "item_count": 22
+}

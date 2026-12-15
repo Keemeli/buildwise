@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Virtalaehde?pn=20",
+  "fetched_at": "2026-12-09T07:29:11+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/47f8681d99bca47f5a3c29fee042b1ebfaf6e33836cf0c462fe535aef6d31d05.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Goal Zero Yeti X 230W PSU Wall Charger Virtalähde - 230 Watt - 80 Plus",
+      "price_cents": 9181,
+      "url": "https://www.proshop.fi/Virtalaehde/Goal-Zero-Yeti-X-230W-PSU-Wall-Charger-Virtalaehde-230-Watt-80-Plus/2908911",
+      "external_id": "2908911",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ENDORFY Supremo FM6 Gold 750 W Virtalähde - 750 Watt - 80 Plus Kulta sertifioitu",
+      "price_cents": 8524,
+      "url": "https://www.proshop.fi/Virtalaehde/ENDORFY-Supremo-FM6-Gold-750-W-Virtalaehde-750-Watt-80-Plus-Kulta-sertifioitu/3422622",
+      "external_id": "3422622",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Poly - power adapter for CCX 500/505/600/700 - with power cord Virtalähde - 80 Plus",
+      "price_cents": 3474,
+      "url": "https://www.proshop.fi/Virtalaehde/Poly-power-adapter-for-CCX-500505600700-with-power-cord-Virtalaehde-80-Plus/3210852",
+      "external_id": "3210852",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech ASPOWER U2A-B20500-S Virtalähde - 500 Watt - 80 mm - 80 Plus",
+      "price_cents": 13684,
+      "url": "https://www.proshop.fi/Virtalaehde/Inter-Tech-ASPOWER-U2A-B20500-S-Virtalaehde-500-Watt-80-mm-80-Plus/2733338",
+      "external_id": "2733338",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Sharkoon Rebel P20 SFX Virtalähde - 750 Watt - 92 mm - 80 Plus Not certified",
+      "price_cents": 18100,
+      "url": "https://www.proshop.fi/Virtalaehde/Sharkoon-Rebel-P20-SFX-Virtalaehde-750-Watt-92-mm-80-Plus-Not-certified/3479642",
+      "external_id": "3479642",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Datalogic - handheld battery - 4850 mAh Virtalähde - 80 Plus",
+      "price_cents": 6909,
+      "url": "https://www.proshop.fi/Virtalaehde/Datalogic-handheld-battery-4850-mAh-Virtalaehde-80-Plus/3456867",
+      "external_id": "3456867",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech ASPOWER R2A-DV0550-N Virtalähde - 550 Watt - 40 mm - 80 Plus Kulta sertifioitu",
+      "price_cents": 33266,
+      "url": "https://www.proshop.fi/Virtalaehde/Inter-Tech-ASPOWER-R2A-DV0550-N-Virtalaehde-550-Watt-40-mm-80-Plus-Kulta-sertifioitu/2733335",
+      "external_id": "2733335",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Honeywell - barcode reader battery - replacement - Li-Ion - 4775 mAh - 18.47 Wh Virtalähde - 80 Plus",
+      "price_cents": 11782,
+      "url": "https://www.proshop.fi/Virtalaehde/Honeywell-barcode-reader-battery-replacement-Li-Ion-4775-mAh-1847-Wh-Virtalaehde-80-Plus/3416002",
+      "external_id": "3416002",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Datalogic RBP-PM96 - viivakoodinlukijan akku Virtalähde - 80 Plus",
+      "price_cents": 6096,
+      "url": "https://www.proshop.fi/Virtalaehde/Datalogic-RBP-PM96-viivakoodinlukijan-akku-Virtalaehde-80-Plus/3114692",
+      "external_id": "3114692",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "FSP Hyper 80+ Pro H3-450 Virtalähde - 450 Watt - 120 mm - ATX 2.52 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 5396,
+      "url": "https://www.proshop.fi/Virtalaehde/FSP-Hyper-80-Pro-H3-450-Virtalaehde-450-Watt-120-mm-ATX-252-80-Plus-Pronssi-sertifioitu/3518660",
+      "external_id": "3518660",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "APC IT Teho Distribution Module Virtalähde - 80 Plus",
+      "price_cents": 74775,
+      "url": "https://www.proshop.fi/Virtalaehde/APC-IT-Teho-Distribution-Module-Virtalaehde-80-Plus/2422941",
+      "external_id": "2422941",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT C-Series C850 (2024) White Virtalähde - 850 Watt - 135 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 15404,
+      "url": "https://www.proshop.fi/Virtalaehde/NZXT-C-Series-C850-2024-White-Virtalaehde-850-Watt-135-mm-ATX-31-80-Plus-Kulta-sertifioitu/3292360",
+      "external_id": "3292360",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP virtalähde - pikaliitin/varajärjestelmä Virtalähde - 650 Watt - 80 Plus",
+      "price_cents": 86200,
+      "url": "https://www.proshop.fi/Virtalaehde/HP-virtalaehde-pikaliitinvarajaerjestelmae-Virtalaehde-650-Watt-80-Plus/2295760",
+      "external_id": "2295760",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Antec Cuprum isku CSK550 Virtalähde - 550 Watt - 120 mm - ATX 2.31 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 6257,
+      "url": "https://www.proshop.fi/Virtalaehde/Antec-Cuprum-isku-CSK550-Virtalaehde-550-Watt-120-mm-ATX-231-80-Plus-Pronssi-sertifioitu/3101681",
+      "external_id": "3101681",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "LC Power Integrator Series LC700SIV 2.31 Virtalähde - 700 Watt - 140 mm - ATX 2.31 - 80 Plus Valkoinen sertifioitu",
+      "price_cents": 4973,
+      "url": "https://www.proshop.fi/Virtalaehde/LC-Power-Integrator-Series-LC700SIV-231-Virtalaehde-700-Watt-140-mm-ATX-231-80-Plus-Valkoinen-sertifioitu/3467532",
+      "external_id": "3467532",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP PWR-PSU-250W-DT04 - power supply - 250 Watt Virtalähde - 250 Watt - 80 Plus",
+      "price_cents": 18734,
+      "url": "https://www.proshop.fi/Virtalaehde/QNAP-PWR-PSU-250W-DT04-power-supply-250-Watt-Virtalaehde-250-Watt-80-Plus/3410823",
+      "external_id": "3410823",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Ubiquiti EdgePoint Virtalähde - 150 Watt - 80 Plus",
+      "price_cents": 8624,
+      "url": "https://www.proshop.fi/Virtalaehde/Ubiquiti-EdgePoint-Virtalaehde-150-Watt-80-Plus/2637463",
+      "external_id": "2637463",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo ThinkSystem - Virtalähde - hot-plug / redundant - 750 Watt Virtalähde - 750 Watt - 80 Plus Titaani sertifioitu",
+      "price_cents": 44904,
+      "url": "https://www.proshop.fi/Virtalaehde/Lenovo-ThinkSystem-Virtalaehde-hot-plug-redundant-750-Watt-Virtalaehde-750-Watt-80-Plus-Titaani-sertifioitu/3136139",
+      "external_id": "3136139",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Poly - power supply Virtalähde - 80 Plus",
+      "price_cents": 11004,
+      "url": "https://www.proshop.fi/Virtalaehde/Poly-power-supply-Virtalaehde-80-Plus/3210843",
+      "external_id": "3210843",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Honeywell CT37-BTEC - handheld battery - DRH - Li-Ion - 5550 mAh - 21.37 Wh Virtalähde - 80 Plus",
+      "price_cents": 13562,
+      "url": "https://www.proshop.fi/Virtalaehde/Honeywell-CT37-BTEC-handheld-battery-DRH-Li-Ion-5550-mAh-2137-Wh-Virtalaehde-80-Plus/3385823",
+      "external_id": "3385823",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Ubiquiti SunMAX Solarswitch SM-SW-40 - 24V 7A MPPT-lataussäädin - 4-port 24V PoE 10/100Mbps switch Virtalähde - 80 Plus",
+      "price_cents": 30020,
+      "url": "https://www.proshop.fi/Virtalaehde/Ubiquiti-SunMAX-Solarswitch-SM-SW-40-24V-7A-MPPT-lataussaeaedin-4-port-24V-PoE-10100Mbps-switch-Virtalaehde-80-Plus/2812003",
+      "external_id": "2812003",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Chieftec ELEMENT Series Virtalähde - 600 Watt - 120 mm - ATX 2.3 - 80 Plus Pronssi sertifioitu",
+      "price_cents": 6685,
+      "url": "https://www.proshop.fi/Virtalaehde/Chieftec-ELEMENT-Series-Virtalaehde-600-Watt-120-mm-ATX-23-80-Plus-Pronssi-sertifioitu/2991733",
+      "external_id": "2991733",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li Edge Gold 1200W White Virtalähde - 1200 Watt - 120 mm - ATX 3.1 - 80 Plus Kulta sertifioitu",
+      "price_cents": 21260,
+      "url": "https://www.proshop.fi/Virtalaehde/Lian-Li-Edge-Gold-1200W-White-Virtalaehde-1200-Watt-120-mm-ATX-31-80-Plus-Kulta-sertifioitu/3333932",
+      "external_id": "3333932",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inter-Tech ASPOWER R1A-KH0400 Virtalähde - 400 Watt - 40 mm - 80 Plus Hopea sertifioitu",
+      "price_cents": 32262,
+      "url": "https://www.proshop.fi/Virtalaehde/Inter-Tech-ASPOWER-R1A-KH0400-Virtalaehde-400-Watt-40-mm-80-Plus-Hopea-sertifioitu/3069063",
+      "external_id": "3069063",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "TRENDnet TEG-102S - Version v1.0R - PoE splitter - with USB-C power - TAA Compliant Virtalähde - 80 Plus",
+      "price_cents": 2306,
+      "url": "https://www.proshop.fi/Virtalaehde/TRENDnet-TEG-102S-Version-v10R-PoE-splitter-with-USB-C-power-TAA-Compliant-Virtalaehde-80-Plus/3525154",
+      "external_id": "3525154",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 20,
+  "site_total_products": 1272,
+  "run_id": "0f04914d4b164b7ebb85a48a0b7048c4",
+  "item_count": 25
+}

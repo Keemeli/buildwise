@@ -1,0 +1,223 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "gpu",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00P/komponentit--naytonohjaimet?page=8",
+  "fetched_at": "2026-12-09T07:14:31+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/69edb5ec265579e87d9b82121df84458f1866e44a074163f52effd8e29f9d7a9.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "PNY NVIDIA RTX PRO 4000 Blackwell SFF Edition -näytönohjain, 24GB GDDR7",
+      "price_cents": 453590,
+      "url": "https://www.jimms.fi/fi/Product/Show/215187/vcnrtxpro4000lp-pb/pny-nvidia-rtx-pro-4000-blackwell-sff-edition-naytonohjain-24gb-gddr7",
+      "external_id": "215187",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTXPRO4000LP-PB",
+      "identity": null
+    },
+    {
+      "name": "PNY NVIDIA RTX 5000 Ada Generation -näytönohjain, 32GB GDDR6",
+      "price_cents": 683590,
+      "url": "https://www.jimms.fi/fi/Product/Show/195794/vcnrtx5000ada-pb/pny-nvidia-rtx-5000-ada-generation-naytonohjain-32gb-gddr6",
+      "external_id": "195794",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTX5000ADA-PB",
+      "identity": null
+    },
+    {
+      "name": "PNY NVIDIA RTX PRO 4000 Blackwell SFF Edition - OEM Version -näytönohjain, 24GB GDDR7",
+      "price_cents": 426290,
+      "url": "https://www.jimms.fi/fi/Product/Show/215188/vcnrtxpro4000lp-sb/pny-nvidia-rtx-pro-4000-blackwell-sff-edition-oem-version-naytonohjain-24gb-gddr7",
+      "external_id": "215188",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTXPRO4000LP-SB",
+      "identity": null
+    },
+    {
+      "name": "PNY NVIDIA RTX A400 Low Profile -näytönohjain, 4GB GDDR6",
+      "price_cents": 33690,
+      "url": "https://www.jimms.fi/fi/Product/Show/216019/vcnrtxa400-pb/pny-nvidia-rtx-a400-low-profile-naytonohjain-4gb-gddr6",
+      "external_id": "216019",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTXA400-PB",
+      "identity": null
+    },
+    {
+      "name": "PNY RTX A4500 -näytönohjain, 20GB GDDR6, 4x DP",
+      "price_cents": 226290,
+      "url": "https://www.jimms.fi/fi/Product/Show/181766/vcnrtxa4500-pb/pny-rtx-a4500-naytonohjain-20gb-gddr6-4x-dp",
+      "external_id": "181766",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTXA4500-PB",
+      "identity": null
+    },
+    {
+      "name": "AMD Radeon PRO W7600 -näytönohjain, 8GB GDDR6",
+      "price_cents": 78090,
+      "url": "https://www.jimms.fi/fi/Product/Show/195845/100-300000077/amd-radeon-pro-w7600-naytonohjain-8gb-gddr6",
+      "external_id": "195845",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-300000077",
+      "identity": null
+    },
+    {
+      "name": "AMD Radeon PRO W7700 -näytönohjain, 16GB GDDR6",
+      "price_cents": 130790,
+      "url": "https://www.jimms.fi/fi/Product/Show/197592/100-300000006/amd-radeon-pro-w7700-naytonohjain-16gb-gddr6",
+      "external_id": "197592",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-300000006",
+      "identity": null
+    },
+    {
+      "name": "PNY NVIDIA RTX 4000 SFF Ada Generation -näytönohjain, 20GB GDDR6",
+      "price_cents": 216390,
+      "url": "https://www.jimms.fi/fi/Product/Show/196165/vcnrtx4000adalp-pb/pny-nvidia-rtx-4000-sff-ada-generation-naytonohjain-20gb-gddr6",
+      "external_id": "196165",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTX4000ADALP-PB",
+      "identity": null
+    },
+    {
+      "name": "NVIDIA RTX PRO 5000 Blackwell -näytönohjain, 48GB GDDR7, Bulk",
+      "price_cents": 1130990,
+      "url": "https://www.jimms.fi/fi/Product/Show/216371/900-5g153-2250-000/nvidia-rtx-pro-5000-blackwell-naytonohjain-48gb-gddr7-bulk",
+      "external_id": "216371",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "900-5G153-2250-000",
+      "identity": null
+    },
+    {
+      "name": "Zotac GeForce RTX 5070 Twin Edge -näytönohjain, 12GB GDDR7",
+      "price_cents": 140590,
+      "url": "https://www.jimms.fi/fi/Product/Show/213903/zt-b50700e-10p/zotac-geforce-rtx-5070-twin-edge-naytonohjain-12gb-gddr7",
+      "external_id": "213903",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ZT-B50700E-10P",
+      "identity": null
+    },
+    {
+      "name": "PNY NVIDIA RTX PRO 5000 Blackwell -näytönohjain, 72GB GDDR7",
+      "price_cents": 1336690,
+      "url": "https://www.jimms.fi/fi/Product/Show/215198/vcnrtxpro5000-72-pb/pny-nvidia-rtx-pro-5000-blackwell-naytonohjain-72gb-gddr7",
+      "external_id": "215198",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTXPRO5000-72-PB",
+      "identity": null
+    },
+    {
+      "name": "PNY NVIDIA RTX 4500 Ada Generation -näytönohjain, 24GB GDDR6",
+      "price_cents": 375290,
+      "url": "https://www.jimms.fi/fi/Product/Show/196665/vcnrtx4500ada-pb/pny-nvidia-rtx-4500-ada-generation-naytonohjain-24gb-gddr6",
+      "external_id": "196665",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTX4500ADA-PB",
+      "identity": null
+    },
+    {
+      "name": "PNY NVIDIA RTX PRO 2000 Blackwell - OEM Version -näytönohjain, 16GB GDDR7",
+      "price_cents": 215390,
+      "url": "https://www.jimms.fi/fi/Product/Show/215186/vcnrtxpro2000-sb/pny-nvidia-rtx-pro-2000-blackwell-oem-version-naytonohjain-16gb-gddr7",
+      "external_id": "215186",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTXPRO2000-SB",
+      "identity": null
+    },
+    {
+      "name": "NVIDIA RTX PRO 5000 Blackwell -näytönohjain, 48GB GDDR7",
+      "price_cents": 1148290,
+      "url": "https://www.jimms.fi/fi/Product/Show/216370/900-5g153-2550-000/nvidia-rtx-pro-5000-blackwell-naytonohjain-48gb-gddr7",
+      "external_id": "216370",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "900-5G153-2550-000",
+      "identity": null
+    },
+    {
+      "name": "PNY NVIDIA RTX PRO 4500 Blackwell -näytönohjain, 32GB GDDR7",
+      "price_cents": 657490,
+      "url": "https://www.jimms.fi/fi/Product/Show/215192/vcnrtxpro4500-pb/pny-nvidia-rtx-pro-4500-blackwell-naytonohjain-32gb-gddr7",
+      "external_id": "215192",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTXPRO4500-PB",
+      "identity": null
+    },
+    {
+      "name": "PNY NVIDIA RTX PRO 5000 Blackwell -näytönohjain, 48GB GDDR7",
+      "price_cents": 1203390,
+      "url": "https://www.jimms.fi/fi/Product/Show/215194/vcnrtxpro5000-pb/pny-nvidia-rtx-pro-5000-blackwell-naytonohjain-48gb-gddr7",
+      "external_id": "215194",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTXPRO5000-PB",
+      "identity": null
+    },
+    {
+      "name": "NVIDIA RTX PRO 4500 Blackwell -näytönohjain, 32GB GDDR7, Retail",
+      "price_cents": 664890,
+      "url": "https://www.jimms.fi/fi/Product/Show/216369/900-5g147-2550-000/nvidia-rtx-pro-4500-blackwell-naytonohjain-32gb-gddr7-retail",
+      "external_id": "216369",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "900-5G147-2550-000",
+      "identity": null
+    },
+    {
+      "name": "PNY NVIDIA RTX PRO 4500 Blackwell - OEM Version -näytönohjain, 32GB GDDR7",
+      "price_cents": 705090,
+      "url": "https://www.jimms.fi/fi/Product/Show/215193/vcnrtxpro4500-sb/pny-nvidia-rtx-pro-4500-blackwell-oem-version-naytonohjain-32gb-gddr7",
+      "external_id": "215193",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTXPRO4500-SB",
+      "identity": null
+    },
+    {
+      "name": "NVIDIA RTX PRO 4500 Blackwell -näytönohjain, 32GB GDDR7, Bulk",
+      "price_cents": 657490,
+      "url": "https://www.jimms.fi/fi/Product/Show/212742/900-5g147-2250-000/nvidia-rtx-pro-4500-blackwell-naytonohjain-32gb-gddr7-bulk",
+      "external_id": "212742",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "900-5G147-2250-000",
+      "identity": null
+    },
+    {
+      "name": "NVIDIA RTX PRO 5000 Blackwell -näytönohjain, 72GB GDDR7, Bulk",
+      "price_cents": 1136090,
+      "url": "https://www.jimms.fi/fi/Product/Show/216373/900-5g153-2270-000/nvidia-rtx-pro-5000-blackwell-naytonohjain-72gb-gddr7-bulk",
+      "external_id": "216373",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "900-5G153-2270-000",
+      "identity": null
+    },
+    {
+      "name": "PNY NVIDIA RTX PRO 4000 Blackwell -näytönohjain, 24GB GDDR7",
+      "price_cents": 413390,
+      "url": "https://www.jimms.fi/fi/Product/Show/215189/vcnrtxpro4000-pb/pny-nvidia-rtx-pro-4000-blackwell-naytonohjain-24gb-gddr7",
+      "external_id": "215189",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTXPRO4000-PB",
+      "identity": null
+    },
+    {
+      "name": "PNY RTX A5500 -näytönohjain, 24GB GDDR6, 4x DP",
+      "price_cents": 578090,
+      "url": "https://www.jimms.fi/fi/Product/Show/181757/vcnrtxa5500-pb/pny-rtx-a5500-naytonohjain-24gb-gddr6-4x-dp",
+      "external_id": "181757",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTXA5500-PB",
+      "identity": null
+    },
+    {
+      "name": "PNY NVIDIA RTX A1000 - Low Profile -näytönohjain, 8GB GDDR6",
+      "price_cents": 83690,
+      "url": "https://www.jimms.fi/fi/Product/Show/219150/vcnrtxa1000-pb/pny-nvidia-rtx-a1000-low-profile-naytonohjain-8gb-gddr6",
+      "external_id": "219150",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "VCNRTXA1000-PB",
+      "identity": null
+    }
+  ],
+  "page": 8,
+  "site_total_products": null,
+  "run_id": "630a0b88dd544bde9d59f550e36c1998",
+  "item_count": 23
+}

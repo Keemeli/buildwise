@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "case",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/217371/s50-bkaga4x1-gl/sama-s50-black-ikkunallinen-miditornikotelo-musta",
+  "fetched_at": "2026-12-09T07:25:57+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/17189f94df766db5e2fd8269490ad9ba1273fb7ac4905d031682a7e50c782753.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "SAMA S50 Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 6390,
+      "url": "https://www.jimms.fi/fi/Product/Show/217371/s50-bkaga4x1-gl/sama-s50-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "217371",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "S50-BKAGA4X1-GL",
+      "identity": {
+        "gtin": "06930788452125",
+        "manufacturer_part_number": "S50-BKAGA4X1-GL",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "6930788452125",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "06930788452125",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "S50-BKAGA4X1-GL",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "S50-BKAGA4X1-GL",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "3e2d8ec4660b4ecbb6e8ce0011f91a90",
+  "item_count": 1
+}

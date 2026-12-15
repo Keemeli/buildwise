@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "psu",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/215869/b0750-bkbfwa31-eu/sama-750w-b750-black-atx-3-1-virtalahde-pcie-5-1-80-plus-bronze-musta",
+  "fetched_at": "2026-12-09T07:25:34+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/3ebb9b0950d11c70bb728fed58bdc1055a2d2cb5804607b0d637ee82d5a63242.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "SAMA 750W B750 Black, ATX 3.1 virtalähde, PCIe 5.1, 80 Plus Bronze, musta",
+      "price_cents": 4890,
+      "url": "https://www.jimms.fi/fi/Product/Show/215869/b0750-bkbfwa31-eu/sama-750w-b750-black-atx-3-1-virtalahde-pcie-5-1-80-plus-bronze-musta",
+      "external_id": "215869",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "B0750-BKBFWA31-EU",
+      "identity": {
+        "gtin": "06930788404872",
+        "manufacturer_part_number": "B0750-BKBFWA31-EU",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "6930788404872",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "06930788404872",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "B0750-BKBFWA31-EU",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "B0750-BKBFWA31-EU",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "a9a25ae6494b4482b447a1e6d89ab299",
+  "item_count": 1
+}

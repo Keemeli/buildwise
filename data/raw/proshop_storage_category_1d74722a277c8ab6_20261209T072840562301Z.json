@@ -1,0 +1,187 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=22",
+  "fetched_at": "2026-12-09T07:28:40+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/1d74722a277c8ab69c20dc930e3ada01ddac1fde347c074ee02042af87f874f7.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "MSI SPATIUM M470 PRO SSD - 500GB - M.2 2280 - PCIe 4.0",
+      "price_cents": 12799,
+      "url": "https://www.proshop.fi/SSD/MSI-SPATIUM-M470-PRO-SSD-500GB-M2-2280-PCIe-40/3539170",
+      "external_id": "3539170",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fujitsu - kiintolevy (SSD) - 1,92 teratavua - SATA 6 Gb/s",
+      "price_cents": 481982,
+      "url": "https://www.proshop.fi/SSD/Fujitsu-kiintolevy-SSD-192-teratavua-SATA-6-Gbs/2913597",
+      "external_id": "2913597",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fujitsu - SSD - Read Intensive.Enterprise - 960 GB - SATA 6Gb/s",
+      "price_cents": 265542,
+      "url": "https://www.proshop.fi/SSD/Fujitsu-SSD-Read-IntensiveEnterprise-960-GB-SATA-6Gbs/3332004",
+      "external_id": "3332004",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend 370S",
+      "price_cents": 58669,
+      "url": "https://www.proshop.fi/SSD/Transcend-370S/2870115",
+      "external_id": "2870115",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend SSD230S 2,5 tuuman SSD - 4TB",
+      "price_cents": 272411,
+      "url": "https://www.proshop.fi/SSD/Transcend-SSD230S-25-tuuman-SSD-4TB/3135884",
+      "external_id": "3135884",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend MTS600 M.2 2260 SSD - 32GB",
+      "price_cents": 26797,
+      "url": "https://www.proshop.fi/SSD/Transcend-MTS600-M2-2260-SSD-32GB/2452641",
+      "external_id": "2452641",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend PSD330 SSD - 32GB - ATA-100 - 2.5\"",
+      "price_cents": 32837,
+      "url": "https://www.proshop.fi/SSD/Transcend-PSD330-SSD-32GB-ATA-100-25/2412823",
+      "external_id": "2412823",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia KCD8X Series - SSD - 12800 GB - U.2 PCIe 4.0 x4 (NVMe)",
+      "price_cents": 881707,
+      "url": "https://www.proshop.fi/SSD/Kioxia-KCD8X-Series-SSD-12800-GB-U2-PCIe-40-x4-NVMe/3210650",
+      "external_id": "3210650",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot SSD 128GB 430/450 P210 SA3 PAT",
+      "price_cents": 3495,
+      "url": "https://www.proshop.fi/SSD/Patriot-SSD-128GB-430450-P210-SA3-PAT/2870023",
+      "external_id": "2870023",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Silicon Power DS72 - Musta",
+      "price_cents": 18385,
+      "url": "https://www.proshop.fi/SSD/Silicon-Power-DS72-Musta/3312313",
+      "external_id": "3312313",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Säilytä ja siirrä",
+      "price_cents": 22470,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Saeilytae-ja-siirrae/3078409",
+      "external_id": "3078409",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Solidigm D3 Series D3-S4520",
+      "price_cents": 677145,
+      "url": "https://www.proshop.fi/SSD/Solidigm-D3-Series-D3-S4520/3287951",
+      "external_id": "3287951",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DJI Zenmuse X5R SSD 512GB Osa 2",
+      "price_cents": 6061,
+      "url": "https://www.proshop.fi/SSD/DJI-Zenmuse-X5R-SSD-512GB-Osa-2/2794002",
+      "external_id": "2794002",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Pocket SSD - 512GB - USB 3.2 Gen 2 - Musta / Sininen",
+      "price_cents": 12767,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Pocket-SSD-512GB-USB-32-Gen-2-Musta-Sininen/3444732",
+      "external_id": "3444732",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung PM9D3a MZWL63T8HFLT - SSD - 3.84 TB - PCI Express 5.0 x4 (NVMe)",
+      "price_cents": 250507,
+      "url": "https://www.proshop.fi/SSD/Samsung-PM9D3a-MZWL63T8HFLT-SSD-384-TB-PCI-Express-50-x4-NVMe/3383686",
+      "external_id": "3383686",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E - SSD - 3.84 TB - SATA 6Gb/s",
+      "price_cents": 392840,
+      "url": "https://www.proshop.fi/SSD/HP-E-SSD-384-TB-SATA-6Gbs/3387982",
+      "external_id": "3387982",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston Data Center DC3000ME SSD - 7.68TB - PCIe 5.0 - U.2",
+      "price_cents": 458038,
+      "url": "https://www.proshop.fi/SSD/Kingston-Data-Center-DC3000ME-SSD-768TB-PCIe-50-U2/3346024",
+      "external_id": "3346024",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair MP600 MINI SSD - 2TB - PCIe 4.0 - M.2 2230",
+      "price_cents": 101140,
+      "url": "https://www.proshop.fi/SSD/Corsair-MP600-MINI-SSD-2TB-PCIe-40-M2-2230/3262565",
+      "external_id": "3262565",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung PM1653 2.5\" SAS-4 - 15.36TB",
+      "price_cents": 970399,
+      "url": "https://www.proshop.fi/SSD/Samsung-PM1653-25-SAS-4-1536TB/3196335",
+      "external_id": "3196335",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 22,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 19
+}

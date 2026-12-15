@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00J/komponentit--kotelot?page=2",
+  "fetched_at": "2026-12-09T07:18:20+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/a5d357fdaef5bad98e7233987f420302c0c863f68a1d3dcfa89f12dbaaf7810d.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Chieftec Pro mini AZ-01B-OP, mATX-kotelo, musta",
+      "price_cents": 3590,
+      "url": "https://www.jimms.fi/fi/Product/Show/209922/az-01b-op/chieftec-pro-mini-az-01b-op-matx-kotelo-musta",
+      "external_id": "209922",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AZ-01B-OP",
+      "identity": null
+    },
+    {
+      "name": "Kolink Inspire K9, ikkunallinen miditornikotelo, musta",
+      "price_cents": 3990,
+      "url": "https://www.jimms.fi/fi/Product/Show/170641/inspire-k9/kolink-inspire-k9-ikkunallinen-miditornikotelo-musta",
+      "external_id": "170641",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "INSPIRE-K9",
+      "identity": null
+    },
+    {
+      "name": "Asus Prime AP201, mATX-kotelo, valkoinen",
+      "price_cents": 5990,
+      "url": "https://www.jimms.fi/fi/Product/Show/184066/90dc00g3-b39000/asus-prime-ap201-matx-kotelo-valkoinen",
+      "external_id": "184066",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00G3-B39000",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo N4 Black, NAS-kotelo, musta",
+      "price_cents": 10490,
+      "url": "https://www.jimms.fi/fi/Product/Show/203986/n4-black/jonsbo-n4-black-nas-kotelo-musta",
+      "external_id": "203986",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "N4-BLACK",
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11D EVO RGB, ikkunallinen tornikotelo, musta",
+      "price_cents": 17790,
+      "url": "https://www.jimms.fi/fi/Product/Show/197808/o11dergbx/lian-li-o11d-evo-rgb-ikkunallinen-tornikotelo-musta",
+      "external_id": "197808",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "O11DERGBX",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design North XL - Charcoal Black, miditornikotelo, musta",
+      "price_cents": 17990,
+      "url": "https://www.jimms.fi/fi/Product/Show/201054/fd-c-nor1x-01/fractal-design-north-xl-charcoal-black-miditornikotelo-musta",
+      "external_id": "201054",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-NOR1X-01",
+      "identity": null
+    },
+    {
+      "name": "Chieftec Mesh Series Pro Cube, mATX-kotelo, musta",
+      "price_cents": 4890,
+      "url": "https://www.jimms.fi/fi/Product/Show/209924/ci-02b-op/chieftec-mesh-series-pro-cube-matx-kotelo-musta",
+      "external_id": "209924",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CI-02B-OP",
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11D EVO RGB, ikkunallinen tornikotelo, valkoinen",
+      "price_cents": 18690,
+      "url": "https://www.jimms.fi/fi/Product/Show/197810/o11dergbw/lian-li-o11d-evo-rgb-ikkunallinen-tornikotelo-valkoinen",
+      "external_id": "197810",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "O11DERGBW",
+      "identity": null
+    },
+    {
+      "name": "SilverStone FLP01, retro HTPC-kotelo, valkoinen",
+      "price_cents": 9790,
+      "url": "https://www.jimms.fi/fi/Product/Show/210255/sst-flp01w/silverstone-flp01-retro-htpc-kotelo-valkoinen",
+      "external_id": "210255",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-FLP01W",
+      "identity": null
+    },
+    {
+      "name": "Phanteks XT View - Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 6990,
+      "url": "https://www.jimms.fi/fi/Product/Show/198352/ph-xt523v1_dbk01/phanteks-xt-view-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "198352",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-XT523V1_DBK01",
+      "identity": null
+    },
+    {
+      "name": "HAVN HS 420, ikkunallinen miditornikotelo, musta",
+      "price_cents": 21990,
+      "url": "https://www.jimms.fi/fi/Product/Show/206905/hvn-ca-hs420-06/havn-hs-420-ikkunallinen-miditornikotelo-musta",
+      "external_id": "206905",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "HVN-CA-HS420-06",
+      "identity": null
+    },
+    {
+      "name": "Lian Li A3-mATX - Glass Edition, ikkunallinen mATX-kotelo, musta",
+      "price_cents": 9690,
+      "url": "https://www.jimms.fi/fi/Product/Show/217828/a3-matx-wdg-black/lian-li-a3-matx-glass-edition-ikkunallinen-matx-kotelo-musta",
+      "external_id": "217828",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "A3-MATX-WDG-BLACK",
+      "identity": null
+    },
+    {
+      "name": "Asus Prime AP201 Tempered Glass, ikkunallinen mATX-kotelo, musta",
+      "price_cents": 6090,
+      "url": "https://www.jimms.fi/fi/Product/Show/192426/90dc00g0-b39010/asus-prime-ap201-tempered-glass-ikkunallinen-matx-kotelo-musta",
+      "external_id": "192426",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00G0-B39010",
+      "identity": null
+    },
+    {
+      "name": "HAVN HS 420 VGPU, ikkunallinen miditornikotelo, musta",
+      "price_cents": 27590,
+      "url": "https://www.jimms.fi/fi/Product/Show/206907/hvn-ca-hs420-08/havn-hs-420-vgpu-ikkunallinen-miditornikotelo-musta",
+      "external_id": "206907",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "HVN-CA-HS420-08",
+      "identity": null
+    },
+    {
+      "name": "Phanteks XT Pro Ultra - White, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 9490,
+      "url": "https://www.jimms.fi/fi/Product/Show/198351/ph-xt523p1_dwt01/phanteks-xt-pro-ultra-white-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "198351",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-XT523P1_DWT01",
+      "identity": null
+    },
+    {
+      "name": "Hyte X50, ikkunallinen miditornikotelo, Strawberry Milk",
+      "price_cents": 12990,
+      "url": "https://www.jimms.fi/fi/Product/Show/214317/cs-hyte-x50g-sm/hyte-x50-ikkunallinen-miditornikotelo-strawberry-milk",
+      "external_id": "214317",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CS-HYTE-X50G-SM",
+      "identity": null
+    },
+    {
+      "name": "Lian Li Dan Cases B4 Wood, mATX-kotelo, musta",
+      "price_cents": 8490,
+      "url": "https://www.jimms.fi/fi/Product/Show/217809/g99-b4x-wd-00/lian-li-dan-cases-b4-wood-matx-kotelo-musta",
+      "external_id": "217809",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G99.B4X-WD.00",
+      "identity": null
+    },
+    {
+      "name": "Lian Li A3-mATX - Wood Edition, mATX-kotelo, valkoinen",
+      "price_cents": 9490,
+      "url": "https://www.jimms.fi/fi/Product/Show/208384/a3-matx-wd-white/lian-li-a3-matx-wood-edition-matx-kotelo-valkoinen",
+      "external_id": "208384",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "A3-MATX-WD-WHITE",
+      "identity": null
+    },
+    {
+      "name": "Lian Li LANCOOL III, ikkunallinen miditornikotelo, musta",
+      "price_cents": 15990,
+      "url": "https://www.jimms.fi/fi/Product/Show/183503/lancool-iii-black/lian-li-lancool-iii-ikkunallinen-miditornikotelo-musta",
+      "external_id": "183503",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "LANCOOL-III-BLACK",
+      "identity": null
+    },
+    {
+      "name": "Lian Li O11 Dynamic Mini V2 Flow, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 11890,
+      "url": "https://www.jimms.fi/fi/Product/Show/212575/o11dmiv2fw/lian-li-o11-dynamic-mini-v2-flow-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "212575",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "O11DMIV2FW",
+      "identity": null
+    },
+    {
+      "name": "NZXT H6 Flow RGB, ikkunallinen miditornikotelo, musta",
+      "price_cents": 11090,
+      "url": "https://www.jimms.fi/fi/Product/Show/197138/cc-h61fb-r1/nzxt-h6-flow-rgb-ikkunallinen-miditornikotelo-musta",
+      "external_id": "197138",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CC-H61FB-R1",
+      "identity": null
+    },
+    {
+      "name": "HAVN HS 420 VGPU, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 27990,
+      "url": "https://www.jimms.fi/fi/Product/Show/206906/hvn-ca-hs420-07/havn-hs-420-vgpu-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "206906",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "HVN-CA-HS420-07",
+      "identity": null
+    },
+    {
+      "name": "Chieftec Pro Midi Q -miditornikotelo, musta",
+      "price_cents": 4290,
+      "url": "https://www.jimms.fi/fi/Product/Show/214673/as-02b-op/chieftec-pro-midi-q-miditornikotelo-musta",
+      "external_id": "214673",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AS-02B-OP",
+      "identity": null
+    },
+    {
+      "name": "Chieftec The Cube, mATX-kotelo, musta",
+      "price_cents": 5990,
+      "url": "https://www.jimms.fi/fi/Product/Show/214677/ci-03b-op/chieftec-the-cube-matx-kotelo-musta",
+      "external_id": "214677",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CI-03B-OP",
+      "identity": null
+    },
+    {
+      "name": "Phanteks NV5 MKII, ikkunallinen miditornikotelo, Satin Black",
+      "price_cents": 8790,
+      "url": "https://www.jimms.fi/fi/Product/Show/204004/ph-nv523tg_dbk02/phanteks-nv5-mkii-ikkunallinen-miditornikotelo-satin-black",
+      "external_id": "204004",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-NV523TG_DBK02",
+      "identity": null
+    }
+  ],
+  "page": 2,
+  "site_total_products": null,
+  "run_id": "3e2d8ec4660b4ecbb6e8ce0011f91a90",
+  "item_count": 25
+}

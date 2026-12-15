@@ -1,0 +1,205 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00U/komponentit--virtalahteet?page=2",
+  "fetched_at": "2026-12-09T07:18:15+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/43ace2bad253bb7473dd8bf428250146983d01426ed3b80156a36592e5c956d1.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Asus 1000W ROG STRIX Platinum (ROG Equalizer), ATX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 18290,
+      "url": "https://www.jimms.fi/fi/Product/Show/218715/90ye00w7-b0na00/asus-1000w-rog-strix-platinum-rog-equalizer-atx-virtalahde-80-plus-platinum-musta",
+      "external_id": "218715",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90YE00W7-B0NA00",
+      "identity": null
+    },
+    {
+      "name": "Lian Li 1200W EDGE EG1200, 80 PLUS Gold virtalähde + USB HUB, PCIe 5.1, ATX 3.1, musta",
+      "price_cents": 15490,
+      "url": "https://www.jimms.fi/fi/Product/Show/209461/eg1200g-black/lian-li-1200w-edge-eg1200-80-plus-gold-virtalahde-usb-hub-pcie-5-1-atx-3-1-musta",
+      "external_id": "209461",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "EG1200G-BLACK",
+      "identity": null
+    },
+    {
+      "name": "Chieftec 650W Vita, ATX-virtalähde, 80 Plus Bronze, musta",
+      "price_cents": 5790,
+      "url": "https://www.jimms.fi/fi/Product/Show/214675/bpx-650-s/chieftec-650w-vita-atx-virtalahde-80-plus-bronze-musta",
+      "external_id": "214675",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BPX-650-S",
+      "identity": null
+    },
+    {
+      "name": "Chieftec 750W VEGA M, ATX 3.1 virtalähde, PCIe 5.1, 80 Plus Gold, musta",
+      "price_cents": 9290,
+      "url": "https://www.jimms.fi/fi/Product/Show/212101/ppg-750-c/chieftec-750w-vega-m-atx-3-1-virtalahde-pcie-5-1-80-plus-gold-musta",
+      "external_id": "212101",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PPG-750-C",
+      "identity": null
+    },
+    {
+      "name": "Asus 1200W TUF Gaming Gold EVO, ATX-virtalähde, 80 Plus Gold, musta",
+      "price_cents": 17990,
+      "url": "https://www.jimms.fi/fi/Product/Show/218416/90ye00sd-b0na00/asus-1200w-tuf-gaming-gold-evo-atx-virtalahde-80-plus-gold-musta",
+      "external_id": "218416",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90YE00SD-B0NA00",
+      "identity": null
+    },
+    {
+      "name": "Chieftec 750W, Vita, ATX-virtalähde, 80 Plus Bronze, musta",
+      "price_cents": 4790,
+      "url": "https://www.jimms.fi/fi/Product/Show/211770/bpx-750-s/chieftec-750w-vita-atx-virtalahde-80-plus-bronze-musta",
+      "external_id": "211770",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BPX-750-S",
+      "identity": null
+    },
+    {
+      "name": "Asus 1000W ROG Loki Platinum, modulaarinen SFX-L -virtalähde, PCIe 5.0, musta/hopea",
+      "price_cents": 18290,
+      "url": "https://www.jimms.fi/fi/Product/Show/185384/rog-loki-1000p-sfx-l-gaming/asus-1000w-rog-loki-platinum-modulaarinen-sfx-l-virtalahde-pcie-5-0-musta-hopea",
+      "external_id": "185384",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ROG-LOKI-1000P-SFX-L-GAMING",
+      "identity": null
+    },
+    {
+      "name": "Corsair 550W CX Series CX550, ATX-virtalähde, 80 Plus Bronze, musta",
+      "price_cents": 6490,
+      "url": "https://www.jimms.fi/fi/Product/Show/197567/cp-9020277-eu/corsair-550w-cx-series-cx550-atx-virtalahde-80-plus-bronze-musta",
+      "external_id": "197567",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CP-9020277-EU",
+      "identity": null
+    },
+    {
+      "name": "Corsair 1000W RM1000e (2025), ATX 3.1 virtalähde, PCIe 5.1, 80 Plus Gold, musta",
+      "price_cents": 19890,
+      "url": "https://www.jimms.fi/fi/Product/Show/208888/cp-9020297-eu/corsair-1000w-rm1000e-2025-atx-3-1-virtalahde-pcie-5-1-80-plus-gold-musta",
+      "external_id": "208888",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CP-9020297-EU",
+      "identity": null
+    },
+    {
+      "name": "Corsair 750W RM750x (2024), ATX-virtalähde, 80 Plus Gold, musta",
+      "price_cents": 15590,
+      "url": "https://www.jimms.fi/fi/Product/Show/206366/cp-9020285-eu/corsair-750w-rm750x-2024-atx-virtalahde-80-plus-gold-musta",
+      "external_id": "206366",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CP-9020285-EU",
+      "identity": null
+    },
+    {
+      "name": "Seasonic 850W CORE GX-850 ATX 3 (2024), ATX-virtalähde, 80 Plus Gold, musta",
+      "price_cents": 13090,
+      "url": "https://www.jimms.fi/fi/Product/Show/207492/srp-cgx851-a5a32sf/seasonic-850w-core-gx-850-atx-3-2024-atx-virtalahde-80-plus-gold-musta",
+      "external_id": "207492",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SRP-CGX851-A5A32SF",
+      "identity": null
+    },
+    {
+      "name": "Asus 1200W ROG STRIX Platinum (ROG Equalizer), ATX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 19990,
+      "url": "https://www.jimms.fi/fi/Product/Show/218718/90ye00w6-b0na00/asus-1200w-rog-strix-platinum-rog-equalizer-atx-virtalahde-80-plus-platinum-musta",
+      "external_id": "218718",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90YE00W6-B0NA00",
+      "identity": null
+    },
+    {
+      "name": "Asus 1000W ROG STRIX Platinum, ATX-virtalähde, 80 Plus Platinum, musta",
+      "price_cents": 18490,
+      "url": "https://www.jimms.fi/fi/Product/Show/206475/rog-strix-1000p-gaming/asus-1000w-rog-strix-platinum-atx-virtalahde-80-plus-platinum-musta",
+      "external_id": "206475",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ROG-STRIX-1000P-GAMING",
+      "identity": null
+    },
+    {
+      "name": "MSI 1000W MPG A1000G PCIE5, ATX-virtalähde, PCIe 5.1, 80 Plus Gold, musta/hopea",
+      "price_cents": 14390,
+      "url": "https://www.jimms.fi/fi/Product/Show/187085/mpg-a1000g-pcie5/msi-1000w-mpg-a1000g-pcie5-atx-virtalahde-pcie-5-1-80-plus-gold-musta-hopea",
+      "external_id": "187085",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MPG-A1000G-PCIE5",
+      "identity": null
+    },
+    {
+      "name": "SAMA 500W H500 Black, ATX virtalähde, 80 Plus White, musta",
+      "price_cents": 4290,
+      "url": "https://www.jimms.fi/fi/Product/Show/215875/h0500-bkshw001-eu/sama-500w-h500-black-atx-virtalahde-80-plus-white-musta",
+      "external_id": "215875",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "H0500-BKSHW001-EU",
+      "identity": null
+    },
+    {
+      "name": "Asus 750W TUF Gaming Gold, ATX-virtalähde, 80 Plus Gold, musta",
+      "price_cents": 11990,
+      "url": "https://www.jimms.fi/fi/Product/Show/191517/90ye00s3-b0na00/asus-750w-tuf-gaming-gold-atx-virtalahde-80-plus-gold-musta",
+      "external_id": "191517",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90YE00S3-B0NA00",
+      "identity": null
+    },
+    {
+      "name": "Corsair 850W RM850e (2025), ATX 3.1 virtalähde, PCIe 5.1, 80 Plus Gold, musta",
+      "price_cents": 15790,
+      "url": "https://www.jimms.fi/fi/Product/Show/208886/cp-9020296-eu/corsair-850w-rm850e-2025-atx-3-1-virtalahde-pcie-5-1-80-plus-gold-musta",
+      "external_id": "208886",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CP-9020296-EU",
+      "identity": null
+    },
+    {
+      "name": "Lian Li 850W SP850 V2, modulaarinen SFX-virtalähde, 80 Plus Gold, musta",
+      "price_cents": 15290,
+      "url": "https://www.jimms.fi/fi/Product/Show/213671/g9p-sp0850g-b000-eu/lian-li-850w-sp850-v2-modulaarinen-sfx-virtalahde-80-plus-gold-musta",
+      "external_id": "213671",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G9P.SP0850G.B000.EU",
+      "identity": null
+    },
+    {
+      "name": "SAMA 700W H700 Black, ATX virtalähde, 80 Plus White, musta",
+      "price_cents": 4990,
+      "url": "https://www.jimms.fi/fi/Product/Show/215877/h0700-bkshw001-eu/sama-700w-h700-black-atx-virtalahde-80-plus-white-musta",
+      "external_id": "215877",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "H0700-BKSHW001-EU",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte 750W UD750GM PG5 V2 ICE, ATX-virtalähde, PCIe 5.1, 80 Plus Gold, valkoinen",
+      "price_cents": 10190,
+      "url": "https://www.jimms.fi/fi/Product/Show/219454/gp-ud750gm-pg5-ice/gigabyte-750w-ud750gm-pg5-v2-ice-atx-virtalahde-pcie-5-1-80-plus-gold-valkoinen",
+      "external_id": "219454",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GP-UD750GM-PG5-ICE",
+      "identity": null
+    },
+    {
+      "name": "Gigabyte 1000W UD1000GM PG5 V2 ICE, ATX-virtalähde, PCIe 5.1, 80 Plus Gold, valkoinen",
+      "price_cents": 14690,
+      "url": "https://www.jimms.fi/fi/Product/Show/219455/gp-ud1000gm-pg5-ice/gigabyte-1000w-ud1000gm-pg5-v2-ice-atx-virtalahde-pcie-5-1-80-plus-gold-valkoinen",
+      "external_id": "219455",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "GP-UD1000GM-PG5-ICE",
+      "identity": null
+    }
+  ],
+  "page": 2,
+  "site_total_products": null,
+  "run_id": "a9a25ae6494b4482b447a1e6d89ab299",
+  "item_count": 21
+}

@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "cooler",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-059/jaahdytys-ja-erikoistuotteet--jaahdytyssiilit--prosessori?page=6",
+  "fetched_at": "2026-12-15T19:56:13+00:00",
+  "raw_html": "raw/html/jimms/2026-12-15/8dec910742a56569436a50605d60e7765f3d32abbfe3e53ef5916aa4d468d998.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Cooler Master MasterAir MA824 Stealth -prosessorijäähdytin",
+      "price_cents": 12990,
+      "url": "https://www.jimms.fi/fi/Product/Show/194180/mam-d8pn-318pk-r1/cooler-master-masterair-ma824-stealth-prosessorijaahdytin",
+      "external_id": "194180",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MAM-D8PN-318PK-R1",
+      "identity": null
+    },
+    {
+      "name": "Akasa Matalaprofiilinen prosessorijäähdytin, 28mm, sivupuhallin, Intel, musta",
+      "price_cents": 6190,
+      "url": "https://www.jimms.fi/fi/Product/Show/206397/ak-cc7406bp01/akasa-matalaprofiilinen-prosessorijaahdytin-28mm-sivupuhallin-intel-musta",
+      "external_id": "206397",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CC7406BP01",
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-L9a-AM5 chromax.black -prosessorijäähdytin",
+      "price_cents": 6390,
+      "url": "https://www.jimms.fi/fi/Product/Show/189505/nh-l9a-am5-chromax-black/noctua-nh-l9a-am5-chromax-black-prosessorijaahdytin",
+      "external_id": "189505",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-L9A-AM5-CHROMAX.BLACK",
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-U12S DX-4677 -prosessorijäähdytin",
+      "price_cents": 14990,
+      "url": "https://www.jimms.fi/fi/Product/Show/190441/nh-u12s-dx-4677/noctua-nh-u12s-dx-4677-prosessorijaahdytin",
+      "external_id": "190441",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-U12S-DX-4677",
+      "identity": null
+    },
+    {
+      "name": "Noctua (Outlet) NH-D15 G2 chromax.black -prosessorijäähdytin",
+      "price_cents": 14390,
+      "url": "https://www.jimms.fi/fi/Product/Show/220726/nh-d15-g2-chromax-black-bst1/noctua-outlet-nh-d15-g2-chromax-black-prosessorijaahdytin",
+      "external_id": "220726",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-D15-G2-CHROMAX.BLACK-BST1",
+      "identity": null
+    },
+    {
+      "name": "ARCTIC Alpine 17 -prosessorijäähdytin",
+      "price_cents": 1290,
+      "url": "https://www.jimms.fi/fi/Product/Show/179834/acalp00040a/arctic-alpine-17-prosessorijaahdytin",
+      "external_id": "179834",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ACALP00040A",
+      "identity": null
+    },
+    {
+      "name": "Thermalright Assassin X 120 Refined SE WHITE -prosessorijäähdytin",
+      "price_cents": 2290,
+      "url": "https://www.jimms.fi/fi/Product/Show/206058/ax120-refined-se-white/thermalright-assassin-x-120-refined-se-white-prosessorijaahdytin",
+      "external_id": "206058",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AX120-REFINED-SE-WHITE",
+      "identity": null
+    },
+    {
+      "name": "SilverStone AR12 RGB -prosessorijäähdytin",
+      "price_cents": 2990,
+      "url": "https://www.jimms.fi/fi/Product/Show/161406/sst-ar12-rgb/silverstone-ar12-rgb-prosessorijaahdytin",
+      "external_id": "161406",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-AR12-RGB",
+      "identity": null
+    },
+    {
+      "name": "Jonsbo CR-1400 -prosessorijäähdytin",
+      "price_cents": 2190,
+      "url": "https://www.jimms.fi/fi/Product/Show/162183/cr-1400/jonsbo-cr-1400-prosessorijaahdytin",
+      "external_id": "162183",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CR-1400",
+      "identity": null
+    },
+    {
+      "name": "SilverStone Nitrogon Series NT09-115X -prosessorijäähdytin",
+      "price_cents": 1990,
+      "url": "https://www.jimms.fi/fi/Product/Show/122933/sst-nt09-115x/silverstone-nitrogon-series-nt09-115x-prosessorijaahdytin",
+      "external_id": "122933",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-NT09-115X",
+      "identity": null
+    },
+    {
+      "name": "SilverStone NT06-PRO-V2 Nitrogon 120mm PWM -prosessorijäähdytin",
+      "price_cents": 7600,
+      "url": "https://www.jimms.fi/fi/Product/Show/130710/sst-nt06-pro-v2/silverstone-nt06-pro-v2-nitrogon-120mm-pwm-prosessorijaahdytin",
+      "external_id": "130710",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-NT06-PRO-V2",
+      "identity": null
+    },
+    {
+      "name": "Akasa Prosessorijäähdytin, 64,5mm, 95mm tuuletin, Intel, ruuvikiinnitys, musta/hopea",
+      "price_cents": 1800,
+      "url": "https://www.jimms.fi/fi/Product/Show/187319/ak-cc6607ep01/akasa-prosessorijaahdytin-64-5mm-95mm-tuuletin-intel-ruuvikiinnitys-musta-hopea",
+      "external_id": "187319",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CC6607EP01",
+      "identity": null
+    },
+    {
+      "name": "Akasa Matalaprofiilinen prosessorijäähdytin, 42,5mm, Intel, musta/hopea",
+      "price_cents": 6890,
+      "url": "https://www.jimms.fi/fi/Product/Show/187325/ak-cc7402bt01/akasa-matalaprofiilinen-prosessorijaahdytin-42-5mm-intel-musta-hopea",
+      "external_id": "187325",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CC7402BT01",
+      "identity": null
+    },
+    {
+      "name": "SilverStone XE02-AM5B -prosessorijäähdytin, 2U",
+      "price_cents": 9490,
+      "url": "https://www.jimms.fi/fi/Product/Show/219193/sst-xe02-am5b/silverstone-xe02-am5b-prosessorijaahdytin-2u",
+      "external_id": "219193",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-XE02-AM5B",
+      "identity": null
+    },
+    {
+      "name": "Noctua (Outlet) Prosessorijäähdytin NH-L9i, LGA115x",
+      "price_cents": 5090,
+      "url": "https://www.jimms.fi/fi/Product/Show/157521/nh-l9i-bst1/noctua-outlet-prosessorijaahdytin-nh-l9i-lga115x",
+      "external_id": "157521",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "NH-L9I-BST1",
+      "identity": null
+    },
+    {
+      "name": "ARCTIC Freezer 4U-M Rev. 2 -prosessorijäähdytin",
+      "price_cents": 5690,
+      "url": "https://www.jimms.fi/fi/Product/Show/213683/acfre00133b/arctic-freezer-4u-m-rev-2-prosessorijaahdytin",
+      "external_id": "213683",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ACFRE00133B",
+      "identity": null
+    },
+    {
+      "name": "Thermalright Royal Pretor 130 Ultra WHITE -prosessorijäähdytin",
+      "price_cents": 6590,
+      "url": "https://www.jimms.fi/fi/Product/Show/214653/rp130uw/thermalright-royal-pretor-130-ultra-white-prosessorijaahdytin",
+      "external_id": "214653",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "RP130UW",
+      "identity": null
+    },
+    {
+      "name": "SilverStone Argon SST-AR06 Low-Profile CPU-jäähdytin 92mm tuulettimella",
+      "price_cents": 4490,
+      "url": "https://www.jimms.fi/fi/Product/Show/107573/sst-ar06/silverstone-argon-sst-ar06-low-profile-cpu-jaahdytin-92mm-tuulettimella",
+      "external_id": "107573",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-AR06",
+      "identity": null
+    },
+    {
+      "name": "be quiet! Shadow Rock Slim 2 -prosessorijäähdytin",
+      "price_cents": 5490,
+      "url": "https://www.jimms.fi/fi/Product/Show/175395/bk032/be-quiet-shadow-rock-slim-2-prosessorijaahdytin",
+      "external_id": "175395",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BK032",
+      "identity": null
+    },
+    {
+      "name": "Akasa KS12, matalaprofiilinen prosessorijäähdytin, 31,8mm, Intel, musta, v2",
+      "price_cents": 1290,
+      "url": "https://www.jimms.fi/fi/Product/Show/219955/ak-cc6308ep02/akasa-ks12-matalaprofiilinen-prosessorijaahdytin-31-8mm-intel-musta-v2",
+      "external_id": "219955",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CC6308EP02",
+      "identity": null
+    },
+    {
+      "name": "Thermalright Royal Pretor 130 WHITE -prosessorijäähdytin",
+      "price_cents": 5990,
+      "url": "https://www.jimms.fi/fi/Product/Show/214651/rp130w/thermalright-royal-pretor-130-white-prosessorijaahdytin",
+      "external_id": "214651",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "RP130W",
+      "identity": null
+    },
+    {
+      "name": "Akasa Prosessorijäähdytin, 63,2mm, 90mm tuuletin, Intel, ruuvikiinnitys, musta",
+      "price_cents": 3190,
+      "url": "https://www.jimms.fi/fi/Product/Show/187320/ak-cc6608bp01/akasa-prosessorijaahdytin-63-2mm-90mm-tuuletin-intel-ruuvikiinnitys-musta",
+      "external_id": "187320",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AK-CC6608BP01",
+      "identity": null
+    },
+    {
+      "name": "Corsair A115 -prosessorijäähdytin",
+      "price_cents": 13490,
+      "url": "https://www.jimms.fi/fi/Product/Show/199424/ct-9010011-ww/corsair-a115-prosessorijaahdytin",
+      "external_id": "199424",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CT-9010011-WW",
+      "identity": null
+    },
+    {
+      "name": "Cooler Master Hyper 612 Apex White -prosessorijäähdytin, valkoinen",
+      "price_cents": 7990,
+      "url": "https://www.jimms.fi/fi/Product/Show/215937/map-t6pn-225pw-cw/cooler-master-hyper-612-apex-white-prosessorijaahdytin-valkoinen",
+      "external_id": "215937",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MAP-T6PN-225PW-CW",
+      "identity": null
+    },
+    {
+      "name": "SilverStone Hydrogon D120 ARGB -prosessorijäähdytin",
+      "price_cents": 5690,
+      "url": "https://www.jimms.fi/fi/Product/Show/182077/sst-hyd120-argb-v2/silverstone-hydrogon-d120-argb-prosessorijaahdytin",
+      "external_id": "182077",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-HYD120-ARGB-V2",
+      "identity": null
+    }
+  ],
+  "page": 6,
+  "site_total_products": null,
+  "run_id": "6dc06e69fb384504b58a8e0430d9dcb6",
+  "item_count": 25
+}

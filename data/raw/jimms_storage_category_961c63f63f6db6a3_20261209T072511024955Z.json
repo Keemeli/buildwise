@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00K/komponentit--ssd-levyt-kiintolevyt?page=3",
+  "fetched_at": "2026-12-09T07:25:10+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/961c63f63f6db6a30bc9cc4af54d79369c070953bcb21aca1b831708aced6420.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Samsung 1TB 870 EVO, 2.5\" SSD-levy, SATA III, 560/530 MB/s",
+      "price_cents": 32900,
+      "url": "https://www.jimms.fi/fi/Product/Show/169157/mz-77e1t0b-eu/samsung-1tb-870-evo-2-5-ssd-levy-sata-iii-560-530-mb-s",
+      "external_id": "169157",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MZ-77E1T0B/EU",
+      "identity": null
+    },
+    {
+      "name": "Crucial 2TB P310 PCIe Gen4 NVMe SSD-levy, M.2 2280, 7100/6000 MB/s",
+      "price_cents": 35900,
+      "url": "https://www.jimms.fi/fi/Product/Show/209876/ct2000p310ssd8/crucial-2tb-p310-pcie-gen4-nvme-ssd-levy-m-2-2280-7100-6000-mb-s",
+      "external_id": "209876",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CT2000P310SSD8",
+      "identity": null
+    },
+    {
+      "name": "Western Digital 2TB WD Blue, sisäinen 3.5\" kiintolevy, SATA III, 7200 rpm, 256MB",
+      "price_cents": 18490,
+      "url": "https://www.jimms.fi/fi/Product/Show/179707/wd20ezbx/western-digital-2tb-wd-blue-sisainen-3-5-kiintolevy-sata-iii-7200-rpm-256mb",
+      "external_id": "179707",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WD20EZBX",
+      "identity": null
+    },
+    {
+      "name": "Verbatim 512GB Vi3000, NVMe SSD -levy, M.2 2280, PCIe 3.0 x4, 3100/2100 MB/s",
+      "price_cents": 11490,
+      "url": "https://www.jimms.fi/fi/Product/Show/212380/v49374/verbatim-512gb-vi3000-nvme-ssd-levy-m-2-2280-pcie-3-0-x4-3100-2100-mb-s",
+      "external_id": "212380",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "V49374",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 4TB WD_BLACK SN7100 NVMe SSD -levy, M.2 2280, PCIe 4.0 x4, 7000/6700 MB/s",
+      "price_cents": 66900,
+      "url": "https://www.jimms.fi/fi/Product/Show/212684/wds400t4x0e-00cja0/sandisk-4tb-wd_black-sn7100-nvme-ssd-levy-m-2-2280-pcie-4-0-x4-7000-6700-mb-s",
+      "external_id": "212684",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS400T4X0E-00CJA0",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 1TB WD_BLACK SN8100 NVMe SSD -levy, M.2 2280, PCIe 5.0 x4, 14 900/11 000 MB/s",
+      "price_cents": 28090,
+      "url": "https://www.jimms.fi/fi/Product/Show/211373/wds100t1x0m-00cmt0/sandisk-1tb-wd_black-sn8100-nvme-ssd-levy-m-2-2280-pcie-5-0-x4-14-900-11-000-mb-s",
+      "external_id": "211373",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS100T1X0M-00CMT0",
+      "identity": null
+    },
+    {
+      "name": "Samsung 4TB 9100 PRO SSD-levy, PCIe 5.0 x4, NVMe 2.0, 14 800 / 13 400 MB/s",
+      "price_cents": 105900,
+      "url": "https://www.jimms.fi/fi/Product/Show/210301/mz-vap4t0bw/samsung-4tb-9100-pro-ssd-levy-pcie-5-0-x4-nvme-2-0-14-800-13-400-mb-s",
+      "external_id": "210301",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MZ-VAP4T0BW",
+      "identity": null
+    },
+    {
+      "name": "Seagate 8TB IronWolf, 3.5\" sisäinen NAS-kiintolevy, SATA III, 7200 rpm, 256MB",
+      "price_cents": 40190,
+      "url": "https://www.jimms.fi/fi/Product/Show/158509/st8000vn004/seagate-8tb-ironwolf-3-5-sisainen-nas-kiintolevy-sata-iii-7200-rpm-256mb",
+      "external_id": "158509",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ST8000VN004",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 2TB WD Green SN3000 NVMe SSD -levy, M.2 2280, PCIe 4.0 x4, 5000/4200 MB/s",
+      "price_cents": 28900,
+      "url": "https://www.jimms.fi/fi/Product/Show/208543/wds200t4g0e-00cps0/sandisk-2tb-wd-green-sn3000-nvme-ssd-levy-m-2-2280-pcie-4-0-x4-5000-4200-mb-s",
+      "external_id": "208543",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS200T4G0E-00CPS0",
+      "identity": null
+    },
+    {
+      "name": "Samsung 4TB 990 EVO Plus SSD-levy, PCIe 5.0 x2, NVMe 2.0, M.2 2280, 7250/6300 MB/s",
+      "price_cents": 69900,
+      "url": "https://www.jimms.fi/fi/Product/Show/206793/mz-v9s4t0bw/samsung-4tb-990-evo-plus-ssd-levy-pcie-5-0-x2-nvme-2-0-m-2-2280-7250-6300-mb-s",
+      "external_id": "206793",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MZ-V9S4T0BW",
+      "identity": null
+    },
+    {
+      "name": "Seagate 4TB IronWolf Pro, sisäinen 3.5\" kiintolevy, SATA III, 7200 rpm, 256 MB",
+      "price_cents": 28490,
+      "url": "https://www.jimms.fi/fi/Product/Show/184947/st4000nt001/seagate-4tb-ironwolf-pro-sisainen-3-5-kiintolevy-sata-iii-7200-rpm-256-mb",
+      "external_id": "184947",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ST4000NT001",
+      "identity": null
+    },
+    {
+      "name": "Kingston 500GB NV3 PCIe 4.0 NVMe SSD-levy, M.2 2230, 5000/3000 MB/s",
+      "price_cents": 17690,
+      "url": "https://www.jimms.fi/fi/Product/Show/212041/snv3sm3-500g/kingston-500gb-nv3-pcie-4-0-nvme-ssd-levy-m-2-2230-5000-3000-mb-s",
+      "external_id": "212041",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SNV3SM3/500G",
+      "identity": null
+    },
+    {
+      "name": "Kingston 256GB KC600, 2.5\" SSD-levy, SATA III, 3D TLC, 550/500 MB/s, Stand-alone",
+      "price_cents": 11090,
+      "url": "https://www.jimms.fi/fi/Product/Show/155124/skc600-256g/kingston-256gb-kc600-2-5-ssd-levy-sata-iii-3d-tlc-550-500-mb-s-stand-alone",
+      "external_id": "155124",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SKC600/256G",
+      "identity": null
+    },
+    {
+      "name": "Crucial 2TB T710 PCIe Gen5 NVMe SSD, M.2 2280, 14 500/13 800 MB/s",
+      "price_cents": 42990,
+      "url": "https://www.jimms.fi/fi/Product/Show/211972/ct2000t710ssd8/crucial-2tb-t710-pcie-gen5-nvme-ssd-m-2-2280-14-500-13-800-mb-s",
+      "external_id": "211972",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CT2000T710SSD8",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 8TB WD_BLACK SN850X NVMe SSD-levy, M.2 2280, PCIe 4.0 x4, 7200/6600 MB/s",
+      "price_cents": 206900,
+      "url": "https://www.jimms.fi/fi/Product/Show/205912/wds800t2x0e/sandisk-8tb-wd_black-sn850x-nvme-ssd-levy-m-2-2280-pcie-4-0-x4-7200-6600-mb-s",
+      "external_id": "205912",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS800T2X0E",
+      "identity": null
+    },
+    {
+      "name": "Western Digital 6TB WD Purple, sisäinen 3.5\" kiintolevy, SATA III, 5400 rpm, 256MB",
+      "price_cents": 35990,
+      "url": "https://www.jimms.fi/fi/Product/Show/210892/wd64purz/western-digital-6tb-wd-purple-sisainen-3-5-kiintolevy-sata-iii-5400-rpm-256mb",
+      "external_id": "210892",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WD64PURZ",
+      "identity": null
+    },
+    {
+      "name": "Western Digital 4TB WD Red Plus, sisäinen 3.5\" kiintolevy, SATA III, 5400 rpm, 256MB",
+      "price_cents": 26190,
+      "url": "https://www.jimms.fi/fi/Product/Show/197128/wd40efpx/western-digital-4tb-wd-red-plus-sisainen-3-5-kiintolevy-sata-iii-5400-rpm-256mb",
+      "external_id": "197128",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WD40EFPX",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 2TB WD_BLACK SN8100 NVMe SSD -levy, M.2 2280, PCIe 5.0 x4, 14 900/14 000 MB/s",
+      "price_cents": 62900,
+      "url": "https://www.jimms.fi/fi/Product/Show/211375/wds200t1x0m-00cmt0/sandisk-2tb-wd_black-sn8100-nvme-ssd-levy-m-2-2280-pcie-5-0-x4-14-900-14-000-mb-s",
+      "external_id": "211375",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS200T1X0M-00CMT0",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 1TB Optimus 5100 NVMe SSD -levy, M.2 2280, PCIe 4.0 x4, 7100/6700 MB/s",
+      "price_cents": 22690,
+      "url": "https://www.jimms.fi/fi/Product/Show/218867/sdsp51100tan-000e0/sandisk-1tb-optimus-5100-nvme-ssd-levy-m-2-2280-pcie-4-0-x4-7100-6700-mb-s",
+      "external_id": "218867",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SDSP51100TAN-000E0",
+      "identity": null
+    },
+    {
+      "name": "Samsung 2TB 9100 PRO with Heatsink SSD-levy, PCIe 5.0 x4, NVMe 2.0, 14 700 / 13 400 MB/s",
+      "price_cents": 48590,
+      "url": "https://www.jimms.fi/fi/Product/Show/210303/mz-vap2t0cw/samsung-2tb-9100-pro-with-heatsink-ssd-levy-pcie-5-0-x4-nvme-2-0-14-700-13-400-mb-s",
+      "external_id": "210303",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MZ-VAP2T0CW",
+      "identity": null
+    },
+    {
+      "name": "Seagate 12TB IronWolf Pro, sisäinen 3.5\" kiintolevy, SATA III, 7200 rpm, 256 MB",
+      "price_cents": 70890,
+      "url": "https://www.jimms.fi/fi/Product/Show/184951/st12000nt001/seagate-12tb-ironwolf-pro-sisainen-3-5-kiintolevy-sata-iii-7200-rpm-256-mb",
+      "external_id": "184951",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ST12000NT001",
+      "identity": null
+    },
+    {
+      "name": "Samsung 2TB 870 EVO, 2.5\" SSD-levy, SATA III, 560/530 MB/s",
+      "price_cents": 65900,
+      "url": "https://www.jimms.fi/fi/Product/Show/169158/mz-77e2t0b-eu/samsung-2tb-870-evo-2-5-ssd-levy-sata-iii-560-530-mb-s",
+      "external_id": "169158",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MZ-77E2T0B/EU",
+      "identity": null
+    },
+    {
+      "name": "Seagate 2TB SkyHawk, 3.5\" sisäinen kiintolevy, SATA III, 256MB",
+      "price_cents": 18890,
+      "url": "https://www.jimms.fi/fi/Product/Show/196408/st2000vx017/seagate-2tb-skyhawk-3-5-sisainen-kiintolevy-sata-iii-256mb",
+      "external_id": "196408",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ST2000VX017",
+      "identity": null
+    },
+    {
+      "name": "Western Digital 2TB WD Red Plus, sisäinen 3.5\" kiintolevy, SATA III, 5400 rpm, 64MB",
+      "price_cents": 19090,
+      "url": "https://www.jimms.fi/fi/Product/Show/201716/wd20efpx/western-digital-2tb-wd-red-plus-sisainen-3-5-kiintolevy-sata-iii-5400-rpm-64mb",
+      "external_id": "201716",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WD20EFPX",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 1TB WD_BLACK SN850X NVMe SSD With Heatsink, M.2 2280, PCIe Gen4 x4, 7300/6300 MB/s",
+      "price_cents": 35900,
+      "url": "https://www.jimms.fi/fi/Product/Show/190524/wds100t2xhe/sandisk-1tb-wd_black-sn850x-nvme-ssd-with-heatsink-m-2-2280-pcie-gen4-x4-7300-6300-mb-s",
+      "external_id": "190524",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS100T2XHE",
+      "identity": null
+    }
+  ],
+  "page": 3,
+  "site_total_products": null,
+  "run_id": "5e8e4fce82a34d0c9d29ee942acf84b6",
+  "item_count": 25
+}

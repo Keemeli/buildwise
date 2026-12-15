@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "cooler",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/CPU-jaeaehdytys?pn=5",
+  "fetched_at": "2026-12-15T19:56:33+00:00",
+  "raw_html": "raw/html/proshop/2026-12-15/227af20ca20d6b89a6133118af35c4701155d231c46db1c9b01312226643c3a6.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "DeepCool ASSASSIN VC ELITE - CPU-ilmajäähdytin - Max 30 dBA",
+      "price_cents": 11999,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/DeepCool-ASSASSIN-VC-ELITE-CPU-ilmajaeaehdytin-Max-30-dBA/3409365",
+      "external_id": "3409365",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! Pure Rock Slim 3 - CPU-ilmajäähdytin - Max 25 dBA",
+      "price_cents": 2994,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/be-quiet-Pure-Rock-Slim-3-CPU-ilmajaeaehdytin-Max-25-dBA/3414954",
+      "external_id": "3414954",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright Peerless Assassin 140 White - CPU-ilmajäähdytin - Max 26 dBA",
+      "price_cents": 5096,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermalright-Peerless-Assassin-140-White-CPU-ilmajaeaehdytin-Max-26-dBA/3351767",
+      "external_id": "3351767",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool AK620 G2 DIGITAL NYX - CPU-ilmajäähdytin",
+      "price_cents": 7204,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/DeepCool-AK620-G2-DIGITAL-NYX-CPU-ilmajaeaehdytin/3455678",
+      "external_id": "3455678",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Enermax LIQMAXFLO Series 420mm - CPU Vesijäähdytys - Max 24 dBA",
+      "price_cents": 5507,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Enermax-LIQMAXFLO-Series-420mm-CPU-Vesijaeaehdytys-Max-24-dBA/3232075",
+      "external_id": "3232075",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool AK620 DIGITAL PRO - Black - CPU-ilmajäähdytin - 50 dBA tai enempi",
+      "price_cents": 8093,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/DeepCool-AK620-DIGITAL-PRO-Black-CPU-ilmajaeaehdytin-50-dBA-tai-enempi/3338926",
+      "external_id": "3338926",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li HydroShift II LCD-S 360TL Flex Black - CPU Vesijäähdytys - Max 33 dBA",
+      "price_cents": 23200,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Lian-Li-HydroShift-II-LCD-S-360TL-Flex-Black-CPU-Vesijaeaehdytys-Max-33-dBA/3524196",
+      "external_id": "3524196",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NL-LC1-42 - CPU Vesijäähdytys - Max 23 dBA",
+      "price_cents": 31990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NL-LC1-42-CPU-Vesijaeaehdytys-Max-23-dBA/3480980",
+      "external_id": "3480980",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Montech Hyper Flow ARGB 360 - White - CPU Vesijäähdytys - Max 29 dBA",
+      "price_cents": 10990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Montech-Hyper-Flow-ARGB-360-White-CPU-Vesijaeaehdytys-Max-29-dBA/3268311",
+      "external_id": "3268311",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ID-Cooling FX360 INF WHITE - CPU Vesijäähdytys - Max 27 dBA",
+      "price_cents": 7190,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ID-Cooling-FX360-INF-WHITE-CPU-Vesijaeaehdytys-Max-27-dBA/3293280",
+      "external_id": "3293280",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG RYUO IV SLC 360 ARGB WHITE - CPU Vesijäähdytys",
+      "price_cents": 38967,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ASUS-ROG-RYUO-IV-SLC-360-ARGB-WHITE-CPU-Vesijaeaehdytys/3404680",
+      "external_id": "3404680",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ID-Cooling FX240 PRO WHITE - CPU Vesijäähdytys - Max 25 dBA",
+      "price_cents": 5690,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ID-Cooling-FX240-PRO-WHITE-CPU-Vesijaeaehdytys-Max-25-dBA/3326495",
+      "external_id": "3326495",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Enermax LIQMAX IV Series 360 - CPU Vesijäähdytys",
+      "price_cents": 6901,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Enermax-LIQMAX-IV-Series-360-CPU-Vesijaeaehdytys/3372296",
+      "external_id": "3372296",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! Dark Rock Pro 6 - CPU-ilmajäähdytin - Max 32 dBA",
+      "price_cents": 11399,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/be-quiet-Dark-Rock-Pro-6-CPU-ilmajaeaehdytin-Max-32-dBA/3470011",
+      "external_id": "3470011",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG STRIX LC IV 360 ARGB LCD - CPU Vesijäähdytys",
+      "price_cents": 21846,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ASUS-ROG-STRIX-LC-IV-360-ARGB-LCD-CPU-Vesijaeaehdytys/3497934",
+      "external_id": "3497934",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool AG400 BK ARGB V2 - CPU-ilmajäähdytin - Max 32 dBA",
+      "price_cents": 2820,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/DeepCool-AG400-BK-ARGB-V2-CPU-ilmajaeaehdytin-Max-32-dBA/3369376",
+      "external_id": "3369376",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair iCUE LINK TITAN II 360 RX LCD - CPU Vesijäähdytys - Max 32 dBA",
+      "price_cents": 26867,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Corsair-iCUE-LINK-TITAN-II-360-RX-LCD-CPU-Vesijaeaehdytys-Max-32-dBA/3509150",
+      "external_id": "3509150",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li HydroShift II OLED Curved 360P28 - CPU Vesijäähdytys - Max 36 dBA",
+      "price_cents": 36392,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Lian-Li-HydroShift-II-OLED-Curved-360P28-CPU-Vesijaeaehdytys-Max-36-dBA/3476456",
+      "external_id": "3476456",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ID-Cooling Frozn A410 TD ARGB - CPU-ilmajäähdytin - Max 30 dBA",
+      "price_cents": 3590,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ID-Cooling-Frozn-A410-TD-ARGB-CPU-ilmajaeaehdytin-Max-30-dBA/3434311",
+      "external_id": "3434311",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ID-Cooling IS-55 BLACK - CPU-ilmajäähdytin - Max 32 dBA",
+      "price_cents": 3690,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ID-Cooling-IS-55-BLACK-CPU-ilmajaeaehdytin-Max-32-dBA/3293300",
+      "external_id": "3293300",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic Liquid Freezer III Pro 360 A-RGB - CPU Vesijäähdytys",
+      "price_cents": 8926,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-Liquid-Freezer-III-Pro-360-A-RGB-CPU-Vesijaeaehdytys/3358408",
+      "external_id": "3358408",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! PURE ROCK PRO 3 Black - CPU-ilmajäähdytin - Korkeintaan 35 dBA",
+      "price_cents": 5615,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/be-quiet-PURE-ROCK-PRO-3-Black-CPU-ilmajaeaehdytin-Korkeintaan-35-dBA/3348114",
+      "external_id": "3348114",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Enermax LIQMAX IV 240mm Black LCD - CPU Vesijäähdytys",
+      "price_cents": 7401,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Enermax-LIQMAX-IV-240mm-Black-LCD-CPU-Vesijaeaehdytys/3372293",
+      "external_id": "3372293",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly Putty Pro 100g - Lämpölevy",
+      "price_cents": 8868,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-Putty-Pro-100g-Laempoelevy/3409455",
+      "external_id": "3409455",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly KryoSheet thermal pad - 33 x 33 mm - Lämpölevy",
+      "price_cents": 2757,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-KryoSheet-thermal-pad-33-x-33-mm-Laempoelevy/3172074",
+      "external_id": "3172074",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 5,
+  "site_total_products": 1005,
+  "run_id": "0caf047edbff4c41b2a3ea57b520bb94",
+  "item_count": 25
+}

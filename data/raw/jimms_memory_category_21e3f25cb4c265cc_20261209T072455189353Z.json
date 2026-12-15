@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00N/komponentit--muistit?page=3",
+  "fetched_at": "2026-12-09T07:24:55+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/21e3f25cb4c265cc24d7a4a92b0f81f96b346b378e4c66a4065e26fa5f7e0bae.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Kingston 64GB (2 x 32GB) FURY Beast DDR5, 5600MHz, CL36, 1.25V, musta",
+      "price_cents": 159890,
+      "url": "https://www.jimms.fi/fi/Product/Show/188535/kf556c36bbek2-64/kingston-64gb-2-x-32gb-fury-beast-ddr5-5600mhz-cl36-1-25v-musta",
+      "external_id": "188535",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "KF556C36BBEK2-64",
+      "identity": null
+    },
+    {
+      "name": "Kingston 32GB (2 x 16GB) FURY Beast, DDR4 3200MHz, CL16, 1.35V, musta",
+      "price_cents": 34990,
+      "url": "https://www.jimms.fi/fi/Product/Show/173812/kf432c16bb1k2-32/kingston-32gb-2-x-16gb-fury-beast-ddr4-3200mhz-cl16-1-35v-musta",
+      "external_id": "173812",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "KF432C16BB1K2/32",
+      "identity": null
+    },
+    {
+      "name": "Kingston 32GB (1 x 32GB), DDR5 5600MHz, SO-DIMM, CL46, 1.10V",
+      "price_cents": 82090,
+      "url": "https://www.jimms.fi/fi/Product/Show/205872/kcp556sd8-32/kingston-32gb-1-x-32gb-ddr5-5600mhz-so-dimm-cl46-1-10v",
+      "external_id": "205872",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "KCP556SD8-32",
+      "identity": null
+    },
+    {
+      "name": "Kingston 32GB (2 x 16GB) FURY Beast White RGB, DDR5 6000MHz, CL36, 1.35V, valkoinen",
+      "price_cents": 70900,
+      "url": "https://www.jimms.fi/fi/Product/Show/207443/kf560c36bwe2ak2-32/kingston-32gb-2-x-16gb-fury-beast-white-rgb-ddr5-6000mhz-cl36-1-35v-valkoinen",
+      "external_id": "207443",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "KF560C36BWE2AK2-32",
+      "identity": null
+    },
+    {
+      "name": "Patriot 64GB (2 x 32GB) Viper VENOM, DDR5 5600MHz, CL40, 1.35V, musta",
+      "price_cents": 121900,
+      "url": "https://www.jimms.fi/fi/Product/Show/218429/pvv564g560c40k/patriot-64gb-2-x-32gb-viper-venom-ddr5-5600mhz-cl40-1-35v-musta",
+      "external_id": "218429",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PVV564G560C40K",
+      "identity": null
+    },
+    {
+      "name": "Corsair 32GB (2 x 16GB) Vengeance LPX, DDR4 3200MHz, CL16, 1.35V, musta",
+      "price_cents": 34900,
+      "url": "https://www.jimms.fi/fi/Product/Show/153107/cmk32gx4m2e3200c16/corsair-32gb-2-x-16gb-vengeance-lpx-ddr4-3200mhz-cl16-1-35v-musta",
+      "external_id": "153107",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CMK32GX4M2E3200C16",
+      "identity": null
+    },
+    {
+      "name": "Kingston 32GB (2 x 16GB) Fury Beast DDR5, 6000MHz, CL36, 1,35V, musta",
+      "price_cents": 84900,
+      "url": "https://www.jimms.fi/fi/Product/Show/206660/kf560c36bbe2k2-32/kingston-32gb-2-x-16gb-fury-beast-ddr5-6000mhz-cl36-1-35v-musta",
+      "external_id": "206660",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "KF560C36BBE2K2-32",
+      "identity": null
+    },
+    {
+      "name": "ADATA 16GB (2 x 8GB) XPG LANCER BLADE RGB, DDR5 5600MHz, CL46, 1.1V, musta",
+      "price_cents": 32400,
+      "url": "https://www.jimms.fi/fi/Product/Show/218347/ax5u5600c468g-dtlabrbk/adata-16gb-2-x-8gb-xpg-lancer-blade-rgb-ddr5-5600mhz-cl46-1-1v-musta",
+      "external_id": "218347",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "AX5U5600C468G-DTLABRBK",
+      "identity": null
+    },
+    {
+      "name": "G.Skill 32GB (2 x 16GB) Trident Z Neo DDR4 3600MHz, CL18, 1.35V, musta/hopea",
+      "price_cents": 33900,
+      "url": "https://www.jimms.fi/fi/Product/Show/152674/f4-3600c18d-32gtzn/g-skill-32gb-2-x-16gb-trident-z-neo-ddr4-3600mhz-cl18-1-35v-musta-hopea",
+      "external_id": "152674",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "F4-3600C18D-32GTZN",
+      "identity": null
+    },
+    {
+      "name": "KLEVV 32GB (2 x 16GB) CRAS V RGB, DDR5 6000MHz, CL28, 1.4V, musta",
+      "price_cents": 65900,
+      "url": "https://www.jimms.fi/fi/Product/Show/220330/kd5agu880-60b280g/klevv-32gb-2-x-16gb-cras-v-rgb-ddr5-6000mhz-cl28-1-4v-musta",
+      "external_id": "220330",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "KD5AGU880-60B280G",
+      "identity": null
+    },
+    {
+      "name": "Kingston 8GB (1 x 8GB) DDR5 5600MHz, CL46, 1.10V",
+      "price_cents": 22390,
+      "url": "https://www.jimms.fi/fi/Product/Show/190895/kcp556us6-8/kingston-8gb-1-x-8gb-ddr5-5600mhz-cl46-1-10v",
+      "external_id": "190895",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "KCP556US6-8",
+      "identity": null
+    },
+    {
+      "name": "Kingston 16GB (1 x 16GB) DDR4 3200MHz, SO-DIMM, CL22, 1.20V",
+      "price_cents": 26390,
+      "url": "https://www.jimms.fi/fi/Product/Show/181942/kcp432sd8-16/kingston-16gb-1-x-16gb-ddr4-3200mhz-so-dimm-cl22-1-20v",
+      "external_id": "181942",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "KCP432SD8/16",
+      "identity": null
+    },
+    {
+      "name": "Corsair 16GB (1 x 16GB) Value Select, DDR4 2666MHz, CL18, 1.2V",
+      "price_cents": 19290,
+      "url": "https://www.jimms.fi/fi/Product/Show/133873/cmv16gx4m1a2666c18/corsair-16gb-1-x-16gb-value-select-ddr4-2666mhz-cl18-1-2v",
+      "external_id": "133873",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CMV16GX4M1A2666C18",
+      "identity": null
+    },
+    {
+      "name": "G.Skill 32GB (2 x 16GB) Trident Z5 Neo RGB, DDR5 6000MHz, CL30, 1.35V, musta",
+      "price_cents": 78900,
+      "url": "https://www.jimms.fi/fi/Product/Show/185181/f5-6000j3038f16gx2-tz5nr/g-skill-32gb-2-x-16gb-trident-z5-neo-rgb-ddr5-6000mhz-cl30-1-35v-musta",
+      "external_id": "185181",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "F5-6000J3038F16GX2-TZ5NR",
+      "identity": null
+    },
+    {
+      "name": "Corsair 16GB (2 x 8GB) Vengeance LPX, DDR4 3200MHz, CL16, 1.35V, musta",
+      "price_cents": 22290,
+      "url": "https://www.jimms.fi/fi/Product/Show/153100/cmk16gx4m2e3200c16/corsair-16gb-2-x-8gb-vengeance-lpx-ddr4-3200mhz-cl16-1-35v-musta",
+      "external_id": "153100",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CMK16GX4M2E3200C16",
+      "identity": null
+    },
+    {
+      "name": "G.Skill 32GB (2 x 16GB) Flare X5, DDR5 6000MHz, CL36, 1.35V, musta",
+      "price_cents": 64900,
+      "url": "https://www.jimms.fi/fi/Product/Show/185188/f5-6000j3636f16gx2-fx5/g-skill-32gb-2-x-16gb-flare-x5-ddr5-6000mhz-cl36-1-35v-musta",
+      "external_id": "185188",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "F5-6000J3636F16GX2-FX5",
+      "identity": null
+    },
+    {
+      "name": "Crucial 32GB (2 x 16GB) DDR5 5600MHz, SO-DIMM, CL46, 1.10V",
+      "price_cents": 85790,
+      "url": "https://www.jimms.fi/fi/Product/Show/202419/ct2k16g56c46s5/crucial-32gb-2-x-16gb-ddr5-5600mhz-so-dimm-cl46-1-10v",
+      "external_id": "202419",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CT2K16G56C46S5",
+      "identity": null
+    },
+    {
+      "name": "v-color 32GB (2 x 16GB) Manta XSky RGB, DDR5 6400MHz, CL32, 1.4V, musta",
+      "price_cents": 59900,
+      "url": "https://www.jimms.fi/fi/Product/Show/219554/tmxsal1664832kwk/v-color-32gb-2-x-16gb-manta-xsky-rgb-ddr5-6400mhz-cl32-1-4v-musta",
+      "external_id": "219554",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "TMXSAL1664832KWK",
+      "identity": null
+    },
+    {
+      "name": "Kingston 32GB (2 x 16GB) Fury Beast DDR5 RGB, 5600MHz, CL36, 1,25V, musta",
+      "price_cents": 80900,
+      "url": "https://www.jimms.fi/fi/Product/Show/184853/kf556c36bbeak2-32/kingston-32gb-2-x-16gb-fury-beast-ddr5-rgb-5600mhz-cl36-1-25v-musta",
+      "external_id": "184853",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "KF556C36BBEAK2-32",
+      "identity": null
+    },
+    {
+      "name": "G.Skill 32GB (2 x 16GB) Flare X5, DDR5 6000MHz, CL32, 1.35V, musta",
+      "price_cents": 81290,
+      "url": "https://www.jimms.fi/fi/Product/Show/185186/f5-6000j3238f16gx2-fx5/g-skill-32gb-2-x-16gb-flare-x5-ddr5-6000mhz-cl32-1-35v-musta",
+      "external_id": "185186",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "F5-6000J3238F16GX2-FX5",
+      "identity": null
+    },
+    {
+      "name": "Kingston 8GB (1 x 8GB) FURY Impact, DDR4 3200MHz, SO-DIMM, CL20, 1.20V, musta",
+      "price_cents": 13790,
+      "url": "https://www.jimms.fi/fi/Product/Show/173986/kf432s20ib-8/kingston-8gb-1-x-8gb-fury-impact-ddr4-3200mhz-so-dimm-cl20-1-20v-musta",
+      "external_id": "173986",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "KF432S20IB/8",
+      "identity": null
+    },
+    {
+      "name": "Kingston 32GB (2 x 16GB) FURY Beast White RGB, DDR5 6000MHz, CL30, 1.4V, valkoinen",
+      "price_cents": 91900,
+      "url": "https://www.jimms.fi/fi/Product/Show/202073/kf560c30bweak2-32/kingston-32gb-2-x-16gb-fury-beast-white-rgb-ddr5-6000mhz-cl30-1-4v-valkoinen",
+      "external_id": "202073",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "KF560C30BWEAK2-32",
+      "identity": null
+    },
+    {
+      "name": "G.Skill 32GB (2 x 16GB) Trident Z RGB, DDR4 3200MHz, CL16, 1.35V",
+      "price_cents": 32900,
+      "url": "https://www.jimms.fi/fi/Product/Show/145740/f4-3200c16d-32gtzr/g-skill-32gb-2-x-16gb-trident-z-rgb-ddr4-3200mhz-cl16-1-35v",
+      "external_id": "145740",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "F4-3200C16D-32GTZR",
+      "identity": null
+    },
+    {
+      "name": "Kingston 16GB (1 x 16GB) Fury Beast DDR5, 5600MHz, CL36, 1,25V, musta",
+      "price_cents": 40390,
+      "url": "https://www.jimms.fi/fi/Product/Show/184846/kf556c36bbe-16/kingston-16gb-1-x-16gb-fury-beast-ddr5-5600mhz-cl36-1-25v-musta",
+      "external_id": "184846",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "KF556C36BBE-16",
+      "identity": null
+    },
+    {
+      "name": "v-color 2TB (8 x 256GB) R-DIMM - STANDARD, DDR5 5600MHz, ECC, CL52, 1.10V, musta",
+      "price_cents": 8027900,
+      "url": "https://www.jimms.fi/fi/Product/Show/218634/tr5256g56o452o/v-color-2tb-8-x-256gb-r-dimm-standard-ddr5-5600mhz-ecc-cl52-1-10v-musta",
+      "external_id": "218634",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "TR5256G56O452O",
+      "identity": null
+    }
+  ],
+  "page": 3,
+  "site_total_products": null,
+  "run_id": "4af585ab8122496db7af7cc8778bda18",
+  "item_count": 25
+}

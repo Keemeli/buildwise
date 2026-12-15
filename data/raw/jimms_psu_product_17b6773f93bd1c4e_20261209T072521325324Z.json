@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "psu",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/219719/90ye00u2-b0na00/asus-850w-prime-gold-atx-virtalahde-80-plus-gold-musta",
+  "fetched_at": "2026-12-09T07:25:21+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/17b6773f93bd1c4e87ea3f3bed18484685a2be8178d5cbaa89b00bb30e95f2f1.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Asus 850W Prime Gold, ATX-virtalähde, 80 Plus Gold, musta",
+      "price_cents": 8690,
+      "url": "https://www.jimms.fi/fi/Product/Show/219719/90ye00u2-b0na00/asus-850w-prime-gold-atx-virtalahde-80-plus-gold-musta",
+      "external_id": "219719",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "90YE00U2-B0NA00",
+      "identity": {
+        "gtin": "04711636288194",
+        "manufacturer_part_number": "90YE00U2-B0NA00",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4711636288194",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04711636288194",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "90YE00U2-B0NA00",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "90YE00U2-B0NA00",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "a9a25ae6494b4482b447a1e6d89ab299",
+  "item_count": 1
+}

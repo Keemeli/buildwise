@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "memory",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/218731/pvvr516g600c36k/patriot-16gb-2-x-8gb-viper-rgb-venom-ddr5-6000mhz-cl36-1-35v-musta",
+  "fetched_at": "2026-12-09T07:25:08+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/a4903dff0293bd9cf35845000adae6bada01366d81401544ae75cfb7ed13be6a.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Patriot 16GB (2 x 8GB) Viper RGB VENOM, DDR5 6000MHz, CL36, 1.35V, musta",
+      "price_cents": 29900,
+      "url": "https://www.jimms.fi/fi/Product/Show/218731/pvvr516g600c36k/patriot-16gb-2-x-8gb-viper-rgb-venom-ddr5-6000mhz-cl36-1-35v-musta",
+      "external_id": "218731",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "PVVR516G600C36K",
+      "identity": {
+        "gtin": "04711378432077",
+        "manufacturer_part_number": "PVVR516G600C36K",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4711378432077",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04711378432077",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "PVVR516G600C36K",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "PVVR516G600C36K",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "4af585ab8122496db7af7cc8778bda18",
+  "item_count": 1
+}

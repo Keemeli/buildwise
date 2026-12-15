@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/RAM?pn=57",
+  "fetched_at": "2026-12-09T07:28:10+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/fee56f61fb465ae2435bb1990c1a1e4e3fcf04b8dbb9d8288f6c488a1f810330.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Transcend JetRAM",
+      "price_cents": 14670,
+      "url": "https://www.proshop.fi/RAM/Transcend-JetRAM/2914568",
+      "external_id": "2914568",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kyocera - DDR3 - module - 1 GB - DIMM 144-pin",
+      "price_cents": 20895,
+      "url": "https://www.proshop.fi/RAM/Kyocera-DDR3-module-1-GB-DIMM-144-pin/3233959",
+      "external_id": "3233959",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance DDR5-6200 - 32GB - CL36 - Dual Channel (2 pcs) - Intel XMP - Musta",
+      "price_cents": 85757,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-DDR5-6200-32GB-CL36-Dual-Channel-2-pcs-Intel-XMP-Musta/3093859",
+      "external_id": "3093859",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 RGB DDR5-6000 - 32GB - CL32 - Dual Channel (2 pcs) - Intel XMP - Hopea, RGB",
+      "price_cents": 112890,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-RGB-DDR5-6000-32GB-CL32-Dual-Channel-2-pcs-Intel-XMP-Hopea-RGB/3102536",
+      "external_id": "3102536",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend JetRAM",
+      "price_cents": 27121,
+      "url": "https://www.proshop.fi/RAM/Transcend-JetRAM/2870724",
+      "external_id": "2870724",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston Server Premier SODIMM DDR5-5600 Puskuroimaton/ECC - 16GB - CL46 - Single Channel (1 pcs)",
+      "price_cents": 90854,
+      "url": "https://www.proshop.fi/RAM/Kingston-Server-Premier-SODIMM-DDR5-5600-PuskuroimatonECC-16GB-CL46-Single-Channel-1-pcs/3183195",
+      "external_id": "3183195",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend JetRAM",
+      "price_cents": 7371,
+      "url": "https://www.proshop.fi/RAM/Transcend-JetRAM/2684899",
+      "external_id": "2684899",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot Signature Premium Line - DDR4 - module - 32 GB - DIMM 288-pin / PC4-25600 - unbuffered",
+      "price_cents": 30600,
+      "url": "https://www.proshop.fi/RAM/Patriot-Signature-Premium-Line-DDR4-module-32-GB-DIMM-288-pin-PC4-25600-unbuffered/3548337",
+      "external_id": "3548337",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB DDR5-5200 - 32GB - CL40 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Harmaa RGB:lla",
+      "price_cents": 66199,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-DDR5-5200-32GB-CL40-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Harmaa-RGBlla/3112956",
+      "external_id": "3112956",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Arvo DDR4-2400 C17 SC - 4GB",
+      "price_cents": 8101,
+      "url": "https://www.proshop.fi/RAM/GSkill-Arvo-DDR4-2400-C17-SC-4GB/2610523",
+      "external_id": "2610523",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "CoreParts Muisti hukommelse - 2 GB - DIMM",
+      "price_cents": 3274,
+      "url": "https://www.proshop.fi/RAM/CoreParts-Muisti-hukommelse-2-GB-DIMM/2269222",
+      "external_id": "2269222",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "CoreParts Muisti hukommelse",
+      "price_cents": 3237,
+      "url": "https://www.proshop.fi/RAM/CoreParts-Muisti-hukommelse/2411427",
+      "external_id": "2411427",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "CoreParts - DDR4 - module - 16 GB - DIMM 288-pin - 2400 MHz / PC4-19200 - registered",
+      "price_cents": 23561,
+      "url": "https://www.proshop.fi/RAM/CoreParts-DDR4-module-16-GB-DIMM-288-pin-2400-MHz-PC4-19200-registered/3456043",
+      "external_id": "3456043",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Ripjaws M5 RGB DDR5-5200 - 32GB - CL40 - Dual Channel (2 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 70200,
+      "url": "https://www.proshop.fi/RAM/GSkill-Ripjaws-M5-RGB-DDR5-5200-32GB-CL40-Dual-Channel-2-pcs-Intel-XMP-Musta-RGB/3274049",
+      "external_id": "3274049",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "CoreParts Muisti - DDR2 - 4 GB - FB-DIMM 240-pin - Fully Puskuroitu",
+      "price_cents": 4157,
+      "url": "https://www.proshop.fi/RAM/CoreParts-Muisti-DDR2-4-GB-FB-DIMM-240-pin-Fully-Puskuroitu/2780884",
+      "external_id": "2780884",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "CoreParts - DDR4 - module - 16 GB - DIMM 288-pin - 2400 MHz / PC4-19200 - registered",
+      "price_cents": 23444,
+      "url": "https://www.proshop.fi/RAM/CoreParts-DDR4-module-16-GB-DIMM-288-pin-2400-MHz-PC4-19200-registered/3456042",
+      "external_id": "3456042",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston HP Specific DDR5-5600 - Puskuroimaton/ECC - 32GB - CL46 - Single Channel (1 pcs) - Vihreä",
+      "price_cents": 161925,
+      "url": "https://www.proshop.fi/RAM/Kingston-HP-Specific-DDR5-5600-PuskuroimatonECC-32GB-CL46-Single-Channel-1-pcs-Vihreae/3401668",
+      "external_id": "3401668",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance DDR5-6400 - 32GB - CL32 - Dual Channel (2 pcs) - Intel XMP - Musta",
+      "price_cents": 78938,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-DDR5-6400-32GB-CL32-Dual-Channel-2-pcs-Intel-XMP-Musta/3128868",
+      "external_id": "3128868",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston ValueRAM DDR4-3200 - 32GB - CL22 - Single Channel (1 pcs) - Vihreä",
+      "price_cents": 42383,
+      "url": "https://www.proshop.fi/RAM/Kingston-ValueRAM/2843604",
+      "external_id": "2843604",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "CoreParts Muisti - DDR3 - 8 GB - DIMM 240-pin - Rekisteröity",
+      "price_cents": 6386,
+      "url": "https://www.proshop.fi/RAM/CoreParts-Muisti-DDR3-8-GB-DIMM-240-pin-Rekisteroeity/2781043",
+      "external_id": "2781043",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP RAM-4GDR3LA0-SO-1600",
+      "price_cents": 28675,
+      "url": "https://www.proshop.fi/RAM/QNAP-RAM-4GDR3LA0-SO-1600/2971553",
+      "external_id": "2971553",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E SmartMemory",
+      "price_cents": 70200,
+      "url": "https://www.proshop.fi/RAM/HP-E-SmartMemory/2945732",
+      "external_id": "2945732",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston ValueRAM Clocked (CUDIMM) DDR5-6400 - 32GB - CUDIMM - CL52 - Single Channel (1 pcs) - Vihreä",
+      "price_cents": 70800,
+      "url": "https://www.proshop.fi/RAM/Kingston-ValueRAM-Clocked-CUDIMM-DDR5-6400-32GB-CUDIMM-CL52-Single-Channel-1-pcs-Vihreae/3341024",
+      "external_id": "3341024",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "CoreParts - DDR4 - module - 16 GB - DIMM 288-pin - 2666 MHz / PC4-21300 - unbuffered",
+      "price_cents": 20496,
+      "url": "https://www.proshop.fi/RAM/CoreParts-DDR4-module-16-GB-DIMM-288-pin-2666-MHz-PC4-21300-unbuffered/3456044",
+      "external_id": "3456044",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung - DDR4 - module - 32 GB - DIMM 288-pin - Rekisteröity",
+      "price_cents": 73445,
+      "url": "https://www.proshop.fi/RAM/Samsung-DDR4-module-32-GB-DIMM-288-pin-Rekisteroeity/2917519",
+      "external_id": "2917519",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 57,
+  "site_total_products": 1728,
+  "run_id": "04361316d01649c3817657d1692e3369",
+  "item_count": 25
+}

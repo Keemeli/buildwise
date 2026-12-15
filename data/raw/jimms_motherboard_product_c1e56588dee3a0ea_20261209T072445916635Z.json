@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "motherboard",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/178045/tuf-gaming-b550-plus-wifi-ii/asus-tuf-gaming-b550-plus-wifi-ii-atx-emolevy",
+  "fetched_at": "2026-12-09T07:24:45+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/c1e56588dee3a0eab94270178e4108540956f895ee3649bdb11936c5f469d1c3.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Asus TUF GAMING B550-PLUS WIFI II, ATX-emolevy",
+      "price_cents": 12990,
+      "url": "https://www.jimms.fi/fi/Product/Show/178045/tuf-gaming-b550-plus-wifi-ii/asus-tuf-gaming-b550-plus-wifi-ii-atx-emolevy",
+      "external_id": "178045",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "TUF-GAMING-B550-PLUS-WIFI-II",
+      "identity": {
+        "gtin": "04711081338413",
+        "manufacturer_part_number": "TUF-GAMING-B550-PLUS-WIFI-II",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "4711081338413",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "04711081338413",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "TUF-GAMING-B550-PLUS-WIFI-II",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "TUF-GAMING-B550-PLUS-WIFI-II",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "6c5b960109e141e9bca0dd8462292c58",
+  "item_count": 1
+}

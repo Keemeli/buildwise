@@ -1,0 +1,214 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/RAM?pn=41",
+  "fetched_at": "2026-12-09T07:27:51+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/ec9e54c61f179b8ee12532339f2ec5e597717829d0c395aedd3b0421a332d0ea.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Lenovo TruDDR5 - DDR5 - module - 64 GB - DIMM 288-pin - 3200 MHz - registered",
+      "price_cents": 568869,
+      "url": "https://www.proshop.fi/RAM/Lenovo-TruDDR5-DDR5-module-64-GB-DIMM-288-pin-3200-MHz-registered/3436251",
+      "external_id": "3436251",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP 8 gigatavua",
+      "price_cents": 17758,
+      "url": "https://www.proshop.fi/RAM/HP-8-gigatavua/2460039",
+      "external_id": "2460039",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP muisti",
+      "price_cents": 69679,
+      "url": "https://www.proshop.fi/RAM/HP-muisti/2424667",
+      "external_id": "2424667",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM RIVAL Radiant DDR4-3200 - 16GB - CL16 - Dual Channel (2 pcs) - Punainen",
+      "price_cents": 22100,
+      "url": "https://www.proshop.fi/RAM/GOODRAM-RIVAL-Radiant-DDR4-3200-16GB-CL16-Dual-Channel-2-pcs-Punainen/3530222",
+      "external_id": "3530222",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "QNAP - DDR4 - module - 4 GB - SO-DIMM 260-pin / PC4-21328",
+      "price_cents": 15157,
+      "url": "https://www.proshop.fi/RAM/QNAP-DDR4-module-4-GB-SO-DIMM-260-pin-PC4-21328/3424956",
+      "external_id": "3424956",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Hewlett Packard Enterprise HPE SmartMemory - DDR4 - module - 8 GB - DIMM 288-pin - 3200 MHz / PC4-25600 - registered",
+      "price_cents": 57667,
+      "url": "https://www.proshop.fi/RAM/Hewlett-Packard-Enterprise-HPE-SmartMemory-DDR4-module-8-GB-DIMM-288-pin-3200-MHz-PC4-25600-registered/3200449",
+      "external_id": "3200449",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance RGB DDR5-6600 - 64GB - CL30 - Quad Channel (4 pcs) - Intel XMP - Musta RGB",
+      "price_cents": 184737,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-RGB-DDR5-6600-64GB-CL30-Quad-Channel-4-pcs-Intel-XMP-Musta-RGB/3141462",
+      "external_id": "3141462",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance DDR5-5600 - 64GB - CL40 - Dual Channel (2 pcs) - Intel XMP - Musta",
+      "price_cents": 142087,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-DDR5-5600-64GB-CL40-Dual-Channel-2-pcs-Intel-XMP-Musta/3036158",
+      "external_id": "3036158",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Vengeance DDR5-7000 BK C34 DC - 32 Gt",
+      "price_cents": 93827,
+      "url": "https://www.proshop.fi/RAM/Corsair-Vengeance-DDR5-7000-BK-C34-DC-32-Gt/3119006",
+      "external_id": "3119006",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM RIVAL Radiant DDR4-3200 - 16GB - CL16 - Single Channel (1 pcs) - Vihreä",
+      "price_cents": 16024,
+      "url": "https://www.proshop.fi/RAM/GOODRAM-RIVAL-Radiant-DDR4-3200-16GB-CL16-Single-Channel-1-pcs-Vihreae/3530151",
+      "external_id": "3530151",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Standard SO DDR3L-1600 SC - 4GB",
+      "price_cents": 4721,
+      "url": "https://www.proshop.fi/RAM/GSkill-Standard-SO-DDR3L-1600-SC-4GB/2496567",
+      "external_id": "2496567",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill AEGIS DDR3-1600 C11 SC - 4GB",
+      "price_cents": 2784,
+      "url": "https://www.proshop.fi/RAM/GSkill-AEGIS-DDR3-1600-C11-SC-4GB/2496490",
+      "external_id": "2496490",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "CoreParts 32GB Memory Module  DDR5",
+      "price_cents": 244077,
+      "url": "https://www.proshop.fi/RAM/CoreParts-32GB-Memory-Module-DDR5/3456072",
+      "external_id": "3456072",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM RIVAL DDR5-6400 - 64GB - CL32 - Dual Channel (2 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 139328,
+      "url": "https://www.proshop.fi/RAM/GOODRAM-RIVAL-DDR5-6400-64GB-CL32-Dual-Channel-2-pcs-AMD-EXPO-Intel-XMP-Musta/3528494",
+      "external_id": "3528494",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Flare X5 DDR5-5200 - 24GB - CL40 - Single Channel (1 pcs) - AMD EXPO & Intel XMP - Musta",
+      "price_cents": 50978,
+      "url": "https://www.proshop.fi/RAM/GSkill-Flare-X5-DDR5-5200-24GB-CL40-Single-Channel-1-pcs-AMD-EXPO-Intel-XMP-Musta/3431865",
+      "external_id": "3431865",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 Neo RGB DDR5-5600 - 32GB - CL46 - Single Channel (1 pcs)",
+      "price_cents": 72230,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-Neo-RGB-DDR5-5600-32GB-CL46-Single-Channel-1-pcs/3447361",
+      "external_id": "3447361",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GOODRAM - DDR4 - moduuli - 8 GB - DIMM 288-nastainen - 3200 MHz / PC4-25600",
+      "price_cents": 29200,
+      "url": "https://www.proshop.fi/RAM/GOODRAM-DDR4-moduuli-8-GB-DIMM-288-nastainen-3200-MHz-PC4-25600/3420134",
+      "external_id": "3420134",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Flare X5 DDR5-6000 - 256GB - CL36 - Quad Channel (4 pcs) - AMD EXPO - Musta",
+      "price_cents": 1065770,
+      "url": "https://www.proshop.fi/RAM/GSkill-Flare-X5-DDR5-6000-256GB-CL36-Quad-Channel-4-pcs-AMD-EXPO-Musta/3388239",
+      "external_id": "3388239",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill G5 Neo DDR5-6800 - 256GB - CL34 - Octa Channel (8 pcs) - AMD EXPO - Musta",
+      "price_cents": 1543950,
+      "url": "https://www.proshop.fi/RAM/GSkill-G5-Neo-DDR5-6800-256GB-CL34-Octa-Channel-8-pcs-AMD-EXPO-Musta/3363064",
+      "external_id": "3363064",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill Trident Z5 Royal Neo RGB DDR5-6000 - 48GB - CL26 - Dual Channel (2 pcs) - AMD EXPO - Hopea, RGB",
+      "price_cents": 162430,
+      "url": "https://www.proshop.fi/RAM/GSkill-Trident-Z5-Royal-Neo-RGB-DDR5-6000-48GB-CL26-Dual-Channel-2-pcs-AMD-EXPO-Silver-with-RGB/3359333",
+      "external_id": "3359333",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "G.Skill G5 Neo DDR5-6400 - 384GB - CL32 - Octa Channel (8 pcs) - AMD EXPO - Musta",
+      "price_cents": 1482090,
+      "url": "https://www.proshop.fi/RAM/GSkill-G5-Neo-DDR5-6400-384GB-CL32-Octa-Channel-8-pcs-AMD-EXPO-Musta/3363072",
+      "external_id": "3363072",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Dominator Titanium DDR5-6000 - 64GB - CL36 - Quad Channel (4 pcs) - Intel XMP - Valkoinen RGB",
+      "price_cents": 189727,
+      "url": "https://www.proshop.fi/RAM/Corsair-Dominator-Titanium-DDR5-6000-64GB-CL36-Quad-Channel-4-pcs-Intel-XMP-Valkoinen-RGB/3198593",
+      "external_id": "3198593",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 41,
+  "site_total_products": 1728,
+  "run_id": "04361316d01649c3817657d1692e3369",
+  "item_count": 22
+}

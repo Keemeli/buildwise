@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00K/komponentit--ssd-levyt-kiintolevyt?page=1",
+  "fetched_at": "2026-12-09T07:16:29+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/d29e297e1d2dd94e762f7e1ca19ed9f3f293c05759fcd8e4bc2b5a48100ecac0.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "Kingston 1TB NV3 PCIe 4.0 NVMe SSD-levy, M.2 2280, 6000/4000 MB/s",
+      "price_cents": 16200,
+      "url": "https://www.jimms.fi/fi/Product/Show/205468/snv3s-1000g/kingston-1tb-nv3-pcie-4-0-nvme-ssd-levy-m-2-2280-6000-4000-mb-s",
+      "external_id": "205468",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SNV3S/1000G",
+      "identity": null
+    },
+    {
+      "name": "Kingston 2TB NV3 PCIe 4.0 NVMe SSD-levy, M.2 2280, 6000/5000 MB/s",
+      "price_cents": 31900,
+      "url": "https://www.jimms.fi/fi/Product/Show/205467/snv3s-2000g/kingston-2tb-nv3-pcie-4-0-nvme-ssd-levy-m-2-2280-6000-5000-mb-s",
+      "external_id": "205467",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SNV3S/2000G",
+      "identity": null
+    },
+    {
+      "name": "Patriot 1TB P410 PCIe 4.0 NVMe SSD -levy, M.2 2280, 5000/4500 MB/s",
+      "price_cents": 15900,
+      "url": "https://www.jimms.fi/fi/Product/Show/219091/p410p1tbm28h/patriot-1tb-p410-pcie-4-0-nvme-ssd-levy-m-2-2280-5000-4500-mb-s",
+      "external_id": "219091",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "P410P1TBM28H",
+      "identity": null
+    },
+    {
+      "name": "Patriot 2TB P410 PCIe 4.0 NVMe SSD -levy, M.2 2280, 5000/4500 MB/s",
+      "price_cents": 27900,
+      "url": "https://www.jimms.fi/fi/Product/Show/219439/p410p2tbm28h/patriot-2tb-p410-pcie-4-0-nvme-ssd-levy-m-2-2280-5000-4500-mb-s",
+      "external_id": "219439",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "P410P2TBM28H",
+      "identity": null
+    },
+    {
+      "name": "Kingston 500GB NV3 PCIe 4.0 NVMe SSD-levy, M.2 2280, 5000/3000 MB/s",
+      "price_cents": 12690,
+      "url": "https://www.jimms.fi/fi/Product/Show/205469/snv3s-500g/kingston-500gb-nv3-pcie-4-0-nvme-ssd-levy-m-2-2280-5000-3000-mb-s",
+      "external_id": "205469",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SNV3S/500G",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 1TB WD_BLACK SN7100 NVMe SSD -levy, M.2 2280, PCIe 4.0 x4, 7250/6900 MB/s",
+      "price_cents": 22990,
+      "url": "https://www.jimms.fi/fi/Product/Show/208163/wds100t4x0e-00cja0/sandisk-1tb-wd_black-sn7100-nvme-ssd-levy-m-2-2280-pcie-4-0-x4-7250-6900-mb-s",
+      "external_id": "208163",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS100T4X0E-00CJA0",
+      "identity": null
+    },
+    {
+      "name": "Kingston 480GB A400 SSD-levy, 2,5\", SATA III, 500/450MB/s, Stand-alone",
+      "price_cents": 9990,
+      "url": "https://www.jimms.fi/fi/Product/Show/129419/sa400s37-480g/kingston-480gb-a400-ssd-levy-2-5-sata-iii-500-450mb-s-stand-alone",
+      "external_id": "129419",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SA400S37/480G",
+      "identity": null
+    },
+    {
+      "name": "Kingston 1TB FURY Renegade G5 SSD-levy, M.2 2280, PCIe 5.0 x4 NVMe, 3D TLC, 14,200/11,000 MB/s",
+      "price_cents": 25900,
+      "url": "https://www.jimms.fi/fi/Product/Show/210754/sfyr2s-1t0/kingston-1tb-fury-renegade-g5-ssd-levy-m-2-2280-pcie-5-0-x4-nvme-3d-tlc-14-200-11-000-mb-s",
+      "external_id": "210754",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SFYR2S/1T0",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 2TB WD_BLACK SN7100 NVMe SSD -levy, M.2 2280, PCIe 4.0 x4, 7250/6900 MB/s",
+      "price_cents": 42500,
+      "url": "https://www.jimms.fi/fi/Product/Show/208164/wds200t4x0e-00cja0/sandisk-2tb-wd_black-sn7100-nvme-ssd-levy-m-2-2280-pcie-4-0-x4-7250-6900-mb-s",
+      "external_id": "208164",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS200T4X0E-00CJA0",
+      "identity": null
+    },
+    {
+      "name": "Verbatim 1TB Vi550 S3, sisäinen 2.5\" SSD-levy, SATA III, 520/500 MB/s",
+      "price_cents": 15990,
+      "url": "https://www.jimms.fi/fi/Product/Show/212370/v49353/verbatim-1tb-vi550-s3-sisainen-2-5-ssd-levy-sata-iii-520-500-mb-s",
+      "external_id": "212370",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "V49353",
+      "identity": null
+    },
+    {
+      "name": "Verbatim 256GB Vi550 S3, sisäinen 2.5\" SSD-levy, SATA III, 520/460 MB/s",
+      "price_cents": 5490,
+      "url": "https://www.jimms.fi/fi/Product/Show/212372/v49351/verbatim-256gb-vi550-s3-sisainen-2-5-ssd-levy-sata-iii-520-460-mb-s",
+      "external_id": "212372",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "V49351",
+      "identity": null
+    },
+    {
+      "name": "PNY 1TB CS900, 2.5\" SSD-levy, TLC, SATA III, 535/515 MB/s",
+      "price_cents": 15490,
+      "url": "https://www.jimms.fi/fi/Product/Show/182677/ssd7cs900-1tb-rb/pny-1tb-cs900-2-5-ssd-levy-tlc-sata-iii-535-515-mb-s",
+      "external_id": "182677",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SSD7CS900-1TB-RB",
+      "identity": null
+    },
+    {
+      "name": "Kingston 4TB FURY Renegade G5 SSD-levy, M.2 2280, PCIe 5.0 x4 NVMe, 3D TLC, 14,800/14,000 MB/s",
+      "price_cents": 89900,
+      "url": "https://www.jimms.fi/fi/Product/Show/210757/sfyr2s-4t0/kingston-4tb-fury-renegade-g5-ssd-levy-m-2-2280-pcie-5-0-x4-nvme-3d-tlc-14-800-14-000-mb-s",
+      "external_id": "210757",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SFYR2S/4T0",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 2TB Optimus GX 7100 NVMe SSD -levy, M.2 2280, PCIe 4.0 x4, 7250/6900 MB/s",
+      "price_cents": 38900,
+      "url": "https://www.jimms.fi/fi/Product/Show/218872/sdsp71200tan-000e0/sandisk-2tb-optimus-gx-7100-nvme-ssd-levy-m-2-2280-pcie-4-0-x4-7250-6900-mb-s",
+      "external_id": "218872",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SDSP71200TAN-000E0",
+      "identity": null
+    },
+    {
+      "name": "Samsung 1TB 990 SSD-levy, PCIe 4.0 x4, NVMe, 7150 / 6450 MB/s",
+      "price_cents": 19690,
+      "url": "https://www.jimms.fi/fi/Product/Show/218949/mz-v9v1t0bw/samsung-1tb-990-ssd-levy-pcie-4-0-x4-nvme-7150-6450-mb-s",
+      "external_id": "218949",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MZ-V9V1T0BW",
+      "identity": null
+    },
+    {
+      "name": "Kingston 4TB NV3 PCIe 4.0 NVMe SSD-levy, M.2 2280, 6000/5000 MB/s",
+      "price_cents": 58900,
+      "url": "https://www.jimms.fi/fi/Product/Show/206803/snv3s-4000g/kingston-4tb-nv3-pcie-4-0-nvme-ssd-levy-m-2-2280-6000-5000-mb-s",
+      "external_id": "206803",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SNV3S/4000G",
+      "identity": null
+    },
+    {
+      "name": "Verbatim 512GB Vi550 S3, sisäinen 2.5\" SSD-levy, SATA III, 520/500 MB/s",
+      "price_cents": 9990,
+      "url": "https://www.jimms.fi/fi/Product/Show/212371/v49352/verbatim-512gb-vi550-s3-sisainen-2-5-ssd-levy-sata-iii-520-500-mb-s",
+      "external_id": "212371",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "V49352",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 1TB Optimus GX 7100 NVMe SSD -levy, M.2 2280, PCIe 4.0 x4, 7250/6900 MB/s",
+      "price_cents": 21900,
+      "url": "https://www.jimms.fi/fi/Product/Show/218871/sdsp71100tan-000e0/sandisk-1tb-optimus-gx-7100-nvme-ssd-levy-m-2-2280-pcie-4-0-x4-7250-6900-mb-s",
+      "external_id": "218871",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SDSP71100TAN-000E0",
+      "identity": null
+    },
+    {
+      "name": "Crucial 1TB P310 PCIe Gen4 NVMe with heatsink SSD-levy, M.2 2280, 7100/6000 MB/s",
+      "price_cents": 21900,
+      "url": "https://www.jimms.fi/fi/Product/Show/209877/ct1000p310ssd5/crucial-1tb-p310-pcie-gen4-nvme-with-heatsink-ssd-levy-m-2-2280-7100-6000-mb-s",
+      "external_id": "209877",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CT1000P310SSD5",
+      "identity": null
+    },
+    {
+      "name": "Seagate 2TB BarraCuda, sisäinen 3.5\" kiintolevy, SATA III, 7200rpm, 256MB",
+      "price_cents": 15990,
+      "url": "https://www.jimms.fi/fi/Product/Show/147751/st2000dm008/seagate-2tb-barracuda-sisainen-3-5-kiintolevy-sata-iii-7200rpm-256mb",
+      "external_id": "147751",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ST2000DM008",
+      "identity": null
+    },
+    {
+      "name": "Samsung 1TB 990 PRO, PCIe 4.0 NVMe M.2 2280 SSD-levy, 7450/6900 MB/s",
+      "price_cents": 26990,
+      "url": "https://www.jimms.fi/fi/Product/Show/186305/mz-v9p1t0bw/samsung-1tb-990-pro-pcie-4-0-nvme-m-2-2280-ssd-levy-7450-6900-mb-s",
+      "external_id": "186305",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MZ-V9P1T0BW",
+      "identity": null
+    },
+    {
+      "name": "Kingston 2TB KC3000 PCIe 4.0 NVMe SSD-levy, M.2 2280, 3D TLC, 7000/7000 MB/s",
+      "price_cents": 44490,
+      "url": "https://www.jimms.fi/fi/Product/Show/176625/skc3000d-2048g/kingston-2tb-kc3000-pcie-4-0-nvme-ssd-levy-m-2-2280-3d-tlc-7000-7000-mb-s",
+      "external_id": "176625",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SKC3000D/2048G",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 500GB Optimus 5100 NVMe SSD -levy, M.2 2280, PCIe 4.0 x4, 6600/5600 MB/s",
+      "price_cents": 11900,
+      "url": "https://www.jimms.fi/fi/Product/Show/218866/sdsp51500gan-000e0/sandisk-500gb-optimus-5100-nvme-ssd-levy-m-2-2280-pcie-4-0-x4-6600-5600-mb-s",
+      "external_id": "218866",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SDSP51500GAN-000E0",
+      "identity": null
+    },
+    {
+      "name": "Sandisk 500GB WD Green SN3000 NVMe SSD -levy, M.2 2280, PCIe 4.0 x4, 5000/4100 MB/s",
+      "price_cents": 11490,
+      "url": "https://www.jimms.fi/fi/Product/Show/208541/wds500g4g0e-00cps0/sandisk-500gb-wd-green-sn3000-nvme-ssd-levy-m-2-2280-pcie-4-0-x4-5000-4100-mb-s",
+      "external_id": "208541",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "WDS500G4G0E-00CPS0",
+      "identity": null
+    },
+    {
+      "name": "Kingston 960GB A400 SSD-levy, 2,5\", SATA III, 500/450MB/s, Stand-alone",
+      "price_cents": 15990,
+      "url": "https://www.jimms.fi/fi/Product/Show/149057/sa400s37-960g/kingston-960gb-a400-ssd-levy-2-5-sata-iii-500-450mb-s-stand-alone",
+      "external_id": "149057",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SA400S37/960G",
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": null,
+  "run_id": "5e8e4fce82a34d0c9d29ee942acf84b6",
+  "item_count": 25
+}

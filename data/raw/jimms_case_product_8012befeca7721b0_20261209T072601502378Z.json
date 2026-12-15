@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "case",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/217372/s50-whaga4x1-gl/sama-s50-white-ikkunallinen-miditornikotelo-valkoinen",
+  "fetched_at": "2026-12-09T07:26:01+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/8012befeca7721b09a1a713ce25ca3087e7ce0e2cc0526849e0bcbde57b5f6cc.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "SAMA S50 White, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 6890,
+      "url": "https://www.jimms.fi/fi/Product/Show/217372/s50-whaga4x1-gl/sama-s50-white-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "217372",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "S50-WHAGA4X1-GL",
+      "identity": {
+        "gtin": "06930788452132",
+        "manufacturer_part_number": "S50-WHAGA4X1-GL",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "6930788452132",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "06930788452132",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "S50-WHAGA4X1-GL",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "S50-WHAGA4X1-GL",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "3e2d8ec4660b4ecbb6e8ce0011f91a90",
+  "item_count": 1
+}

@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00J/komponentit--kotelot?page=11",
+  "fetched_at": "2026-12-09T07:25:46+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/011032e7d23b3ef8acbb0685c2374f5ada0f2158e207ddc28aa64a8a44e3efc2.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Fractal Design Meshify 3 - Black RGB TG Light Tint, ikkunallinen miditornikotelo, musta",
+      "price_cents": 17990,
+      "url": "https://www.jimms.fi/fi/Product/Show/211327/fd-c-mes3a-06/fractal-design-meshify-3-black-rgb-tg-light-tint-ikkunallinen-miditornikotelo-musta",
+      "external_id": "211327",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-MES3A-06",
+      "identity": null
+    },
+    {
+      "name": "Corsair FRAME 4000D miditornikotelo, valkoinen",
+      "price_cents": 8990,
+      "url": "https://www.jimms.fi/fi/Product/Show/208896/cc-9011291-ww/corsair-frame-4000d-miditornikotelo-valkoinen",
+      "external_id": "208896",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CC-9011291-WW",
+      "identity": null
+    },
+    {
+      "name": "Asus ROG Hyperion GR701 - BTF Edition, ikkunallinen tornikotelo, musta",
+      "price_cents": 54390,
+      "url": "https://www.jimms.fi/fi/Product/Show/199157/rog-hyperion-gr701-btf-edition/asus-rog-hyperion-gr701-btf-edition-ikkunallinen-tornikotelo-musta",
+      "external_id": "199157",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ROG-HYPERION-GR701-BTF-EDITION",
+      "identity": null
+    },
+    {
+      "name": "Phanteks XT View LED Matrix, ikkunallinen miditornikotelo, Charcoal Black",
+      "price_cents": 11990,
+      "url": "https://www.jimms.fi/fi/Product/Show/214948/ph-xt523vm1_dbk01/phanteks-xt-view-led-matrix-ikkunallinen-miditornikotelo-charcoal-black",
+      "external_id": "214948",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PH-XT523VM1_DBK01",
+      "identity": null
+    },
+    {
+      "name": "Asus (Outlet) A21 Case, ikkunallinen mATX-kotelo, valkoinen",
+      "price_cents": 7090,
+      "url": "https://www.jimms.fi/fi/Product/Show/203675/90dc00h3-b09010-bst2/asus-outlet-a21-case-ikkunallinen-matx-kotelo-valkoinen",
+      "external_id": "203675",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00H3-B09010-BST2",
+      "identity": null
+    },
+    {
+      "name": "Ssupd Xhuttle, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 14490,
+      "url": "https://www.jimms.fi/fi/Product/Show/210170/g99-xtaw-00/ssupd-xhuttle-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "210170",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G99.XTAW.00",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Pop 2 Air Black TG RGB, ikkunallinen miditornikotelo, musta",
+      "price_cents": 12090,
+      "url": "https://www.jimms.fi/fi/Product/Show/215166/fd-c-poa2a-03/fractal-design-pop-2-air-black-tg-rgb-ikkunallinen-miditornikotelo-musta",
+      "external_id": "215166",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-POA2A-03",
+      "identity": null
+    },
+    {
+      "name": "SilverStone RVZ03-ARGB Raven, Mini-ITX -kotelo, valkoinen",
+      "price_cents": 16990,
+      "url": "https://www.jimms.fi/fi/Product/Show/151584/sst-rvz03w-argb/silverstone-rvz03-argb-raven-mini-itx-kotelo-valkoinen",
+      "external_id": "151584",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-RVZ03W-ARGB",
+      "identity": null
+    },
+    {
+      "name": "NZXT H9 Flow RGB (2025), ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 21690,
+      "url": "https://www.jimms.fi/fi/Product/Show/211454/cm-h92fw-r1/nzxt-h9-flow-rgb-2025-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "211454",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CM-H92FW-R1",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Era 2 - Charcoal Gray, Mini-ITX -kotelo, hiilenharmaa",
+      "price_cents": 22990,
+      "url": "https://www.jimms.fi/fi/Product/Show/206554/fd-c-era2n-02/fractal-design-era-2-charcoal-gray-mini-itx-kotelo-hiilenharmaa",
+      "external_id": "206554",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-ERA2N-02",
+      "identity": null
+    },
+    {
+      "name": "Asus TUF Gaming GT502 PLUS, ikkunallinen miditornikotelo, valkoinen",
+      "price_cents": 20390,
+      "url": "https://www.jimms.fi/fi/Product/Show/203601/90dc0093-b19000/asus-tuf-gaming-gt502-plus-ikkunallinen-miditornikotelo-valkoinen",
+      "external_id": "203601",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC0093-B19000",
+      "identity": null
+    },
+    {
+      "name": "Aerocool D520A Black, ikkunallinen miditornikotelo, musta",
+      "price_cents": 11590,
+      "url": "https://www.jimms.fi/fi/Product/Show/212115/accm-ds05143-11/aerocool-d520a-black-ikkunallinen-miditornikotelo-musta",
+      "external_id": "212115",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "ACCM-DS05143.11",
+      "identity": null
+    },
+    {
+      "name": "Lian Li (Outlet) LANCOOL 217 INF, ikkunallinen miditornikotelo, musta",
+      "price_cents": 9990,
+      "url": "https://www.jimms.fi/fi/Product/Show/220352/g99-lan217infx-00-bst1/lian-li-outlet-lancool-217-inf-ikkunallinen-miditornikotelo-musta",
+      "external_id": "220352",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "G99.LAN217INFX.00-BST1",
+      "identity": null
+    },
+    {
+      "name": "Cooler Master MasterFrame 360 Stage LCD, ikkunallinen showcase-kotelo, musta",
+      "price_cents": 45390,
+      "url": "https://www.jimms.fi/fi/Product/Show/218189/mf360-khnn-s02/cooler-master-masterframe-360-stage-lcd-ikkunallinen-showcase-kotelo-musta",
+      "external_id": "218189",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "MF360-KHNN-S02",
+      "identity": null
+    },
+    {
+      "name": "NZXT H3 Flow (2025), ikkunallinen mATX-kotelo, musta",
+      "price_cents": 8390,
+      "url": "https://www.jimms.fi/fi/Product/Show/211465/cc-h31fb-01/nzxt-h3-flow-2025-ikkunallinen-matx-kotelo-musta",
+      "external_id": "211465",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CC-H31FB-01",
+      "identity": null
+    },
+    {
+      "name": "Hyte X50 Air -miditornikotelo, Snow White",
+      "price_cents": 13290,
+      "url": "https://www.jimms.fi/fi/Product/Show/214313/cs-hyte-x50a-ww/hyte-x50-air-miditornikotelo-snow-white",
+      "external_id": "214313",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CS-HYTE-X50A-WW",
+      "identity": null
+    },
+    {
+      "name": "Lian Li LANCOOL 206, ikkunallinen miditornikotelo, musta",
+      "price_cents": 11190,
+      "url": "https://www.jimms.fi/fi/Product/Show/201392/lancool-206rx/lian-li-lancool-206-ikkunallinen-miditornikotelo-musta",
+      "external_id": "201392",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "LANCOOL-206RX",
+      "identity": null
+    },
+    {
+      "name": "NZXT H9 Flow RGB (2025), ikkunallinen miditornikotelo, musta",
+      "price_cents": 21690,
+      "url": "https://www.jimms.fi/fi/Product/Show/211455/cm-h92fb-r1/nzxt-h9-flow-rgb-2025-ikkunallinen-miditornikotelo-musta",
+      "external_id": "211455",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CM-H92FB-R1",
+      "identity": null
+    },
+    {
+      "name": "Asus ProArt PA401 - Mesh Panel -miditornikotelo, musta",
+      "price_cents": 10490,
+      "url": "https://www.jimms.fi/fi/Product/Show/215504/90dc00m0-b39050/asus-proart-pa401-mesh-panel-miditornikotelo-musta",
+      "external_id": "215504",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "90DC00M0-B39050",
+      "identity": null
+    },
+    {
+      "name": "HAVN HS 420 Mercedes-AMG Petronas F1 Team Edition, ikkunallinen miditornikotelo, musta",
+      "price_cents": 29990,
+      "url": "https://www.jimms.fi/fi/Product/Show/219395/hvn-ca-hs420-mapf1/havn-hs-420-mercedes-amg-petronas-f1-team-edition-ikkunallinen-miditornikotelo-musta",
+      "external_id": "219395",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "HVN-CA-HS420-MAPF1",
+      "identity": null
+    },
+    {
+      "name": "SilverStone ALTA F2, ikkunallinen tornikotelo, musta",
+      "price_cents": 119990,
+      "url": "https://www.jimms.fi/fi/Product/Show/192488/sst-alf2b-g/silverstone-alta-f2-ikkunallinen-tornikotelo-musta",
+      "external_id": "192488",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "SST-ALF2B-G",
+      "identity": null
+    },
+    {
+      "name": "Cooler Master Q300L V2, ikkunallinen mATX-kotelo, musta",
+      "price_cents": 9690,
+      "url": "https://www.jimms.fi/fi/Product/Show/195699/q300lv2-kgnn-s00/cooler-master-q300l-v2-ikkunallinen-matx-kotelo-musta",
+      "external_id": "195699",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "Q300LV2-KGNN-S00",
+      "identity": null
+    },
+    {
+      "name": "HAVN HS 360, ikkunallinen miditornikotelo, musta",
+      "price_cents": 19990,
+      "url": "https://www.jimms.fi/fi/Product/Show/219635/hvn-ca-hs360-02/havn-hs-360-ikkunallinen-miditornikotelo-musta",
+      "external_id": "219635",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "HVN-CA-HS360-02",
+      "identity": null
+    },
+    {
+      "name": "Hyte X50 Air -miditornikotelo, Pitch Black",
+      "price_cents": 13290,
+      "url": "https://www.jimms.fi/fi/Product/Show/214311/cs-hyte-x50a-bb/hyte-x50-air-miditornikotelo-pitch-black",
+      "external_id": "214311",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CS-HYTE-X50A-BB",
+      "identity": null
+    },
+    {
+      "name": "Fractal Design Era 2 - Midnight Blue, Mini-ITX -kotelo, keskiyön sininen",
+      "price_cents": 22990,
+      "url": "https://www.jimms.fi/fi/Product/Show/206555/fd-c-era2n-03/fractal-design-era-2-midnight-blue-mini-itx-kotelo-keskiyon-sininen",
+      "external_id": "206555",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "FD-C-ERA2N-03",
+      "identity": null
+    }
+  ],
+  "page": 11,
+  "site_total_products": null,
+  "run_id": "3e2d8ec4660b4ecbb6e8ce0011f91a90",
+  "item_count": 25
+}

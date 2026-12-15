@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Kotelot",
+  "fetched_at": "2026-12-09T07:15:26+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/829d101ff375b6fff5eb25ad6309649186b489c47c587c41bbc23f155420c00f.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "APNX V1 Black - Kotelot - Miditower - Musta",
+      "price_cents": 4490,
+      "url": "https://www.proshop.fi/Kotelot/APNX-V1-Black-Kotelot-Miditower-Musta/3360711",
+      "external_id": "3360711",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design North Momentum Edition - Kotelot - Miditower - Musta",
+      "price_cents": 12990,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-North-Momentum-Edition-Kotelot-Miditower-Musta/3411188",
+      "external_id": "3411188",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "APNX V1 White - Kotelot - Miditower - Valkoinen",
+      "price_cents": 4490,
+      "url": "https://www.proshop.fi/Kotelot/APNX-V1-White-Kotelot-Miditower-Valkoinen/3360744",
+      "external_id": "3360744",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT S5 RGB (2026) All Black - Kotelot - Miditower - Musta",
+      "price_cents": 6490,
+      "url": "https://www.proshop.fi/Kotelot/NZXT-S5-RGB-2026-All-Black-Kotelot-Miditower-Musta/3500136",
+      "external_id": "3500136",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT H5 RGB+ (2026) Black - Kotelot - Miditower - Musta",
+      "price_cents": 13990,
+      "url": "https://www.proshop.fi/Kotelot/NZXT-H5-RGB-2026-Black-Kotelot-Miditower-Musta/3500133",
+      "external_id": "3500133",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fractal Design North XL Momentum Edition - Kotelot - Miditower - Musta",
+      "price_cents": 15990,
+      "url": "https://www.proshop.fi/Kotelot/Fractal-Design-North-XL-Momentum-Edition-Kotelot-Miditower-Musta/3411189",
+      "external_id": "3411189",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DUTZO C540 PWM ARGB - Kotelot - Miditower - Musta",
+      "price_cents": 4190,
+      "url": "https://www.proshop.fi/Kotelot/DUTZO-C540-PWM-ARGB-Kotelot-Miditower-Musta/3488245",
+      "external_id": "3488245",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT H7 RGB+ (2026) Black - Kotelot - Miditower - Musta",
+      "price_cents": 23490,
+      "url": "https://www.proshop.fi/Kotelot/NZXT-H7-RGB-2026-Black-Kotelot-Miditower-Musta/3500141",
+      "external_id": "3500141",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "APNX V1 Black/White - Kotelot - Miditower - Valkoinen",
+      "price_cents": 4490,
+      "url": "https://www.proshop.fi/Kotelot/APNX-V1-BlackWhite-Kotelot-Miditower-Valkoinen/3360731",
+      "external_id": "3360731",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DUTZO C331 PWM ARGB - Kotelot - Miditower - Musta",
+      "price_cents": 5490,
+      "url": "https://www.proshop.fi/Kotelot/DUTZO-C331-PWM-ARGB-Kotelot-Miditower-Musta/3403123",
+      "external_id": "3403123",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DUTZO C740 Airflow Wood - Kotelot - Miditower - Musta",
+      "price_cents": 7990,
+      "url": "https://www.proshop.fi/Kotelot/DUTZO-C740-Airflow-Wood-Kotelot-Miditower-Musta/3395526",
+      "external_id": "3395526",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DUTZO C322 PWM Mesh - Kotelot - Miditower - Musta",
+      "price_cents": 4290,
+      "url": "https://www.proshop.fi/Kotelot/DUTZO-C322-PWM-Mesh-Kotelot-Miditower-Musta/3473463",
+      "external_id": "3473463",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! PURE BASE 501 Airflow Black - Kotelot - Miditower - Musta",
+      "price_cents": 8896,
+      "url": "https://www.proshop.fi/Kotelot/be-quiet-PURE-BASE-501-Airflow-Black-Kotelot-Miditower-Musta/3317135",
+      "external_id": "3317135",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DUTZO C240 Airflow Wood - Kotelot - Minitower - Musta",
+      "price_cents": 4790,
+      "url": "https://www.proshop.fi/Kotelot/DUTZO-C240-Airflow-Wood-Kotelot-Minitower-Musta/3418559",
+      "external_id": "3418559",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool CH160 PLUS - Kotelot - Minitower - Musta",
+      "price_cents": 6078,
+      "url": "https://www.proshop.fi/Kotelot/DeepCool-CH160-PLUS-Kotelot-Minitower-Musta/3408165",
+      "external_id": "3408165",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT H2 Flow - Kotelot - Minitower - Musta",
+      "price_cents": 15329,
+      "url": "https://www.proshop.fi/Kotelot/NZXT-H2-Flow-Kotelot-Minitower-Musta/3419392",
+      "external_id": "3419392",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DUTZO C250 Panorama ARGB - Kotelot - Musta",
+      "price_cents": 5490,
+      "url": "https://www.proshop.fi/Kotelot/DUTZO-C250-Panorama-ARGB-Kotelot-Musta/3441673",
+      "external_id": "3441673",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DUTZO C322 Mesh ARGB - Kotelot - Miditower - Musta",
+      "price_cents": 4490,
+      "url": "https://www.proshop.fi/Kotelot/DUTZO-C322-Mesh-ARGB-Kotelot-Miditower-Musta/3441530",
+      "external_id": "3441530",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Jonsplus Z20 Mesh - Kotelot - Minitower - Musta",
+      "price_cents": 7903,
+      "url": "https://www.proshop.fi/Kotelot/Jonsplus-Z20-Mesh-Kotelot-Minitower-Musta/3407427",
+      "external_id": "3407427",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT H9 Flow RGB+ (2025) - All White - Controller incl - Kotelot - Miditower - Valkoinen",
+      "price_cents": 23090,
+      "url": "https://www.proshop.fi/Kotelot/NZXT-H9-Flow-RGB-2025-All-White-Controller-incl-Kotelot-Miditower-Valkoinen/3348895",
+      "external_id": "3348895",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT H6 Flow Compact Dual Chamber - Matte Black - Kotelot - Miditower - Musta",
+      "price_cents": 9490,
+      "url": "https://www.proshop.fi/Kotelot/NZXT-H6-Flow-Compact-Dual-Chamber-Matte-Black-Kotelot-Miditower-Musta/3191921",
+      "external_id": "3191921",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DUTZO C331 PWM ARGB - Kotelot - Miditower - Valkoinen",
+      "price_cents": 5790,
+      "url": "https://www.proshop.fi/Kotelot/DUTZO-C331-PWM-ARGB-Kotelot-Miditower-Valkoinen/3403121",
+      "external_id": "3403121",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool CG530 - Black - Kotelot - Desktop - Musta",
+      "price_cents": 4791,
+      "url": "https://www.proshop.fi/Kotelot/DeepCool-CG530-Black-Kotelot-Desktop-Musta/3338774",
+      "external_id": "3338774",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DUTZO C321 Mesh TG ARGB - Kotelot - Miditower - Valkoinen",
+      "price_cents": 4490,
+      "url": "https://www.proshop.fi/Kotelot/DUTZO-C321-Mesh-TG-ARGB-Kotelot-Miditower-Valkoinen/3308815",
+      "external_id": "3308815",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": 1214,
+  "run_id": "af648a98efe5434a9df7189176c2407b",
+  "item_count": 24
+}

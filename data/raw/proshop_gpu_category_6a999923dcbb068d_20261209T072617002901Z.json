@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "gpu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/Naeytoenohjaimet?pn=13",
+  "fetched_at": "2026-12-09T07:26:16+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/6a999923dcbb068dafc912884325025b4c972467ea4223835ddf9c5997f3142a.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "BIOSTAR GeForce GTX 1050 Ti - 4GB GDDR5 RAM - Näytönohjaimet",
+      "price_cents": 25000,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/BIOSTAR-GeForce-GTX-1050-Ti-4GB-GDDR5-RAM-Naeytoenohjaimet/3443934",
+      "external_id": "3443934",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5060 Twin X2 OC White - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 70192,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5060-Twin-X2-OC-White-8GB-GDDR7-RAM-Naeytoenohjaimet/3365827",
+      "external_id": "3365827",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ZOTAC GeForce RTX 5070 Solid OC - 12GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 106958,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ZOTAC-GeForce-RTX-5070-Solid-OC-12GB-GDDR7-RAM-Naeytoenohjaimet/3341483",
+      "external_id": "3341483",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Radeon PRO W7800 - 32GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 257900,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/AMD-Radeon-PRO-W7800-32GB-GDDR6-RAM-Naeytoenohjaimet/3171104",
+      "external_id": "3171104",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Gainward GeForce RTX 5080 - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 282314,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Gainward-GeForce-RTX-5080-16GB-GDDR7-RAM-Naeytoenohjaimet/3395511",
+      "external_id": "3395511",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASRock Arc Pro B65 Creator - 32GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 177500,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASRock-Arc-Pro-B65-Creator-32GB-GDDR6-RAM-Naeytoenohjaimet/3542432",
+      "external_id": "3542432",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Palit GeForce RTX 5080 - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 212309,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Palit-GeForce-RTX-5080-16GB-GDDR7-RAM-Naeytoenohjaimet/3538943",
+      "external_id": "3538943",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI GeForce RTX 3050 VENTUS 2X E OC - 6GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 37500,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/MSI-GeForce-RTX-3050-VENTUS-2X-E-OC-6GB-GDDR6-RAM-Naeytoenohjaimet/3313819",
+      "external_id": "3313819",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY GeForce RTX 5070 Ti Triple Fan OC - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 170973,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-GeForce-RTX-5070-Ti-Triple-Fan-OC-16GB-GDDR7-RAM-Naeytoenohjaimet/3338124",
+      "external_id": "3338124",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NVIDIA RTX PRO 4500 Blackwell Server Edition - 32GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 485200,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/NVIDIA-RTX-PRO-4500-Blackwell-Server-Edition-32GB-GDDR7-RAM-Naeytoenohjaimet/3454228",
+      "external_id": "3454228",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASRock Arc Pro B70 Creator - 32GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 215452,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/ASRock-Arc-Pro-B70-Creator-32GB-GDDR6-RAM-Naeytoenohjaimet/3542433",
+      "external_id": "3542433",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Palit GeForce RTX 3050 StormX - 6GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 34347,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Palit-GeForce-RTX-3050-StormX-6GB-GDDR6-RAM-Naeytoenohjaimet/3484707",
+      "external_id": "3484707",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY GeForce RTX 5060 Ti Dual Fan OC - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 94990,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-GeForce-RTX-5060-Ti-Dual-Fan-OC-16GB-GDDR7-RAM-Naeytoenohjaimet/3365822",
+      "external_id": "3365822",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "MSI GeForce RTX 5060 VENTUS 2X OC - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 66891,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/MSI-GeForce-RTX-5060-VENTUS-2X-OC-8GB-GDDR7-RAM-Naeytoenohjaimet/3365519",
+      "external_id": "3365519",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5060 Twin X2 OC - 8GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 67259,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5060-Twin-X2-OC-8GB-GDDR7-RAM-Naeytoenohjaimet/3365826",
+      "external_id": "3365826",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "GIGABYTE Radeon RX 9070 GAMING OC - 16GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 109240,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/GIGABYTE-Radeon-RX-9070-GAMING-OC-16GB-GDDR6-RAM-Naeytoenohjaimet/3331579",
+      "external_id": "3331579",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY RTX 5000 Ada Retail - 32GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 522900,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/PNY-RTX-5000-Ada-Retail-32GB-GDDR6-RAM-Naeytoenohjaimet/3193977",
+      "external_id": "3193977",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Palit GeForce RTX 5080 - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 225832,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Palit-GeForce-RTX-5080-16GB-GDDR7-RAM-Naeytoenohjaimet/3539406",
+      "external_id": "3539406",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "XFX Radeon AI Pro R9700 - 32GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 255472,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/XFX-Radeon-AI-Pro-R9700-32GB-GDDR6-RAM-Naeytoenohjaimet/3419631",
+      "external_id": "3419631",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 3050 Twin X2 V2 - 6GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 32595,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-3050-Twin-X2-V2-6GB-GDDR6-RAM-Naeytoenohjaimet/3455285",
+      "external_id": "3455285",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "XFX Radeon RX 7600 Speedster SWFT 210 Core - 8GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 51264,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/XFX-Radeon-RX-7600-Speedster-SWFT-210-Core-8GB-GDDR6-RAM-Naeytoenohjaimet/3171558",
+      "external_id": "3171558",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "BIOSTAR GeForce RTX 3060 - 12GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 55397,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/BIOSTAR-GeForce-RTX-3060-12GB-GDDR6-RAM-Naeytoenohjaimet/3532295",
+      "external_id": "3532295",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5080 X3 OC White - 16GB GDDR7 RAM - Näytönohjaimet",
+      "price_cents": 244253,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Inno3D-GeForce-RTX-5080-X3-OC-White-16GB-GDDR7-RAM-Naeytoenohjaimet/3331275",
+      "external_id": "3331275",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Sparkle Arc A310 OMNI View - 4GB GDDR6 RAM - Näytönohjaimet",
+      "price_cents": 30300,
+      "url": "https://www.proshop.fi/Naeytoenohjaimet/Sparkle-Arc-A310-OMNI-View-4GB-GDDR6-RAM-Naeytoenohjaimet/3376174",
+      "external_id": "3376174",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 13,
+  "site_total_products": 482,
+  "run_id": "8416a6d849d04aa8900c08b47c7b071c",
+  "item_count": 24
+}

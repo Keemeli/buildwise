@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=10",
+  "fetched_at": "2026-12-09T07:28:26+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/69365d721a013de9230e96cc0450480f09479a31382b2cb33a18875caeb7cafc.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "A-Data Legend 860 SSD - 1TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 17399,
+      "url": "https://www.proshop.fi/SSD/A-Data-Legend-860-SSD-1TB-PCIe-40-M2-2280/3356950",
+      "external_id": "3356950",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Silicon Power P34A60",
+      "price_cents": 4523,
+      "url": "https://www.proshop.fi/SSD/Silicon-Power-P34A60/3488344",
+      "external_id": "3488344",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia - SSD - 2 TB - PCIe 4.0 x4 (NVMe)",
+      "price_cents": 30599,
+      "url": "https://www.proshop.fi/SSD/Kioxia-SSD-2-TB-PCIe-40-x4-NVMe/3546468",
+      "external_id": "3546468",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot P410 SSD - 2TB - M.2 2280 - PCIe 4.0",
+      "price_cents": 33108,
+      "url": "https://www.proshop.fi/SSD/Patriot-P410-SSD-2TB-M2-2280-PCIe-40/3449865",
+      "external_id": "3449865",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "KLEVV CRAS C715 SSD - 512GB - PCIe 3.0 - M.2 2280",
+      "price_cents": 10784,
+      "url": "https://www.proshop.fi/SSD/KLEVV-CRAS-C715-SSD-512GB-PCIe-30-M2-2280/3536308",
+      "external_id": "3536308",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston Dual Portable SSD - 512GB - Ulkoinen SSD - Musta - USB 3.2 Gen 2",
+      "price_cents": 16338,
+      "url": "https://www.proshop.fi/SSD/Kingston-Dual-Portable-SSD-512GB-Ulkoinen-SSD-Musta-USB-32-Gen-2/3419402",
+      "external_id": "3419402",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "A-Data Ultimate SU630 SSD - 240GB - SATA-600 - 2.5\"",
+      "price_cents": 4452,
+      "url": "https://www.proshop.fi/SSD/A-Data-Ultimate-SU630-SSD-240GB-SATA-600-25/2695582",
+      "external_id": "2695582",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY CS2230 SSD - 500GB - M.2 2280 - PCIe 3.0",
+      "price_cents": 9333,
+      "url": "https://www.proshop.fi/SSD/PNY-CS2230-SSD-500GB-M2-2280-PCIe-30/3173132",
+      "external_id": "3173132",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Team Group MP33 SSD - 2TB - M.2 2280 (80mm) PCIe 3.0",
+      "price_cents": 25783,
+      "url": "https://www.proshop.fi/SSD/Team-Group-MP33-SSD-2TB-M2-2280-80mm-PCIe-30/2963794",
+      "external_id": "2963794",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Optimus GX 7100 SSD - 1TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 22567,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Optimus-GX-7100-SSD-1TB-PCIe-40-M2-2280/3435298",
+      "external_id": "3435298",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC Envoy Pro FX Thunderbolt 3 / USB-C Portable NVMe SSD 240GB",
+      "price_cents": 22936,
+      "url": "https://www.proshop.fi/SSD/OWC-Envoy-Pro-FX-Thunderbolt-3-USB-C-Portable-NVMe-SSD-240GB/3201989",
+      "external_id": "3201989",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP E - SSD - Read Intensive High Performance - 7.68 TB - U.3 PCIe 4.0 x4 (NVMe)",
+      "price_cents": 9237006,
+      "url": "https://www.proshop.fi/SSD/HP-E-SSD-Read-Intensive-High-Performance-768-TB-U3-PCIe-40-x4-NVMe/3456119",
+      "external_id": "3456119",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend ESD310 SSD - 256GB - Musta - Ulkoinen SSD - USB 3.2 Gen 2x1",
+      "price_cents": 12546,
+      "url": "https://www.proshop.fi/SSD/Transcend-ESD310-SSD-256GB-Musta-Ulkoinen-SSD-USB-32-Gen-2x1/3176158",
+      "external_id": "3176158",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Optimus GX 7100 SSD - 500GB - PCIe 4.0 - M.2 2280",
+      "price_cents": 14510,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Optimus-GX-7100-SSD-500GB-PCIe-40-M2-2280/3435297",
+      "external_id": "3435297",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim SnapBack SSD - 1TB - Sininen - Ulkoinen - USB 3.2 Gen 2x2",
+      "price_cents": 20699,
+      "url": "https://www.proshop.fi/SSD/Verbatim-SnapBack-SSD-1TB-Sininen-Ulkoinen-USB-32-Gen-2x2/3530451",
+      "external_id": "3530451",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC Envoy Ultra SSD - 2TB - Ulkoinen SSD - Musta - Thunderbolt 5",
+      "price_cents": 92510,
+      "url": "https://www.proshop.fi/SSD/OWC-Envoy-Ultra-SSD-2TB-Ulkoinen-SSD-Musta-Thunderbolt-5/3324434",
+      "external_id": "3324434",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Optimus GX 7100 SSD - 2TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 39567,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Optimus-GX-7100-SSD-2TB-PCIe-40-M2-2280/3435299",
+      "external_id": "3435299",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Seagate Game Drive PlayStation SSD - 2TB - External - USB 3.2",
+      "price_cents": 32435,
+      "url": "https://www.proshop.fi/SSD/Seagate-Game-Drive-PlayStation-SSD-2TB-External-USB-32/3316348",
+      "external_id": "3316348",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Phone SSD (MagSafe) - 1TB - Sininen - Ulkoinen SSD - USB 3.2 Gen 2",
+      "price_cents": 23677,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Phone-SSD-MagSafe-1TB-Sininen-Ulkoinen-SSD-USB-32-Gen-2/3449358",
+      "external_id": "3449358",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Optimus GX PRO 850P for PlayStation SSD - 4TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 155472,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Optimus-GX-PRO-850P-for-PlayStation-SSD-4TB-PCIe-40-M2-2280/3499132",
+      "external_id": "3499132",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Corsair Force MP600 CORE XT SSD - 4TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 81382,
+      "url": "https://www.proshop.fi/SSD/Corsair-Force-MP600-CORE-XT-SSD-4TB-PCIe-40-M2-2280/3150683",
+      "external_id": "3150683",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK WD_BLACK SN850X NVMe SSD WDBB9G0020BNC - SSD - 2 TB - PCIe 4.0 (NVMe)",
+      "price_cents": 47271,
+      "url": "https://www.proshop.fi/SSD/SANDISK-WD_BLACK-SN850X-NVMe-SSD-WDBB9G0020BNC-SSD-2-TB-PCIe-40-NVMe/3526561",
+      "external_id": "3526561",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot P300 SSD - 1TB - M.2 2280 - PCIe 3.0",
+      "price_cents": 16388,
+      "url": "https://www.proshop.fi/SSD/Patriot-P300-SSD-1TB-M2-2280-PCIe-30/2859077",
+      "external_id": "2859077",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Team Group MP33 SSD - 1TB - M.2 2280 (80mm) PCIe 3.0",
+      "price_cents": 15304,
+      "url": "https://www.proshop.fi/SSD/Team-Group-MP33-SSD-1TB-M2-2280-80mm-PCIe-30/2924411",
+      "external_id": "2924411",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "A-Data Legend 900 Pro SSD - 1TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 22445,
+      "url": "https://www.proshop.fi/SSD/A-Data-Legend-900-Pro-SSD-1TB-PCIe-40-M2-2280/3388042",
+      "external_id": "3388042",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 10,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 25
+}

@@ -1,0 +1,178 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "cpu",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/CPU?pn=30",
+  "fetched_at": "2026-12-09T07:26:51+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/1e606b965c2601512e850ca12615da55e6d05e10f6a2c712a6f509d3728eb916.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Intel Xeon 6737P / 2.9 GHz processor - OEM CPU - 32 ydintä - 2.9 GHz - Intel LGA4710 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 551927,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-6737P-29-GHz-processor-OEM-CPU-32-ydintae-29-GHz-Intel-LGA4710-Bulk-Ilman-jaeaehdytintae/3361146",
+      "external_id": "3361146",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon 6337P / 3.5 GHz processor - OEM CPU - 6 ydintä - 3.5 GHz - Intel LGA1700 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 58407,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-6337P-35-GHz-processor-OEM-CPU-6-ydintae-35-GHz-Intel-LGA1700-Bulk-Ilman-jaeaehdytintae/3380227",
+      "external_id": "3380227",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP AMD EPYC 9745 / 2.4 GHz processor CPU - 128 ydintä - 2.4 GHz",
+      "price_cents": 4024160,
+      "url": "https://www.proshop.fi/CPU/HP-AMD-EPYC-9745-24-GHz-processor-CPU-128-ydintae-24-GHz/3456129",
+      "external_id": "3456129",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo AMD EPYC 9124 / 3 GHz processor CPU - 16 ydintä - 3 GHz",
+      "price_cents": 350632,
+      "url": "https://www.proshop.fi/CPU/Lenovo-AMD-EPYC-9124-3-GHz-processor-CPU-16-ydintae-3-GHz/3211997",
+      "external_id": "3211997",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9655P / 2.6 GHz processor - OEM CPU - 96 ydintä - 2.6 GHz - AMD SP5 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 734100,
+      "url": "https://www.proshop.fi/CPU/AMD-EPYC-9655P-26-GHz-processor-OEM-CPU-96-ydintae-26-GHz-AMD-SP5-Bulk-Ilman-jaeaehdytintae/3314440",
+      "external_id": "3314440",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon Gold 6530 / 2.1 GHz processor - Box CPU - 32 ydintä - 2.1 GHz - Intel FCLGA4677 - Intel Boxed (jäähdyttimen kanssa)",
+      "price_cents": 259870,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Gold-6530-21-GHz-processor-Box-CPU-32-ydintae-21-GHz-Intel-FCLGA4677-Intel-Boxed-jaeaehdyttimen-kanssa/3238251",
+      "external_id": "3238251",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon Gold 5520+ / 2.2 GHz processor - Box CPU - 28 ydintä - 2.2 GHz - Intel FCLGA4677 - Intel Boxed (jäähdyttimen kanssa)",
+      "price_cents": 214680,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Gold-5520-22-GHz-processor-Box-CPU-28-ydintae-22-GHz-Intel-FCLGA4677-Intel-Boxed-jaeaehdyttimen-kanssa/3238250",
+      "external_id": "3238250",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon Gold 5220T / 1.9 GHz processor - OEM CPU - 18 ydintä - 1.9 GHz - Intel LGA3647 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 282840,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Gold-5220T-19-GHz-processor-OEM-CPU-18-ydintae-19-GHz-Intel-LGA3647-Bulk-Ilman-jaeaehdytintae/3168115",
+      "external_id": "3168115",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "HP Intel Xeon Hopea 4210 / 2.2 GHz processor CPU - 10 ydintä - 2.2 GHz - Intel LGA3647",
+      "price_cents": 126553,
+      "url": "https://www.proshop.fi/CPU/HP-Intel-Xeon-Hopea-4210-22-GHz-processor-CPU-10-ydintae-22-GHz-Intel-LGA3647/2744753",
+      "external_id": "2744753",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo Intel Xeon Hopea 4215 / 2.5 GHz processor CPU - 8 ydintä - 2.5 GHz",
+      "price_cents": 226470,
+      "url": "https://www.proshop.fi/CPU/Lenovo-Intel-Xeon-Hopea-4215-25-GHz-processor-CPU-8-ydintae-25-GHz/2802129",
+      "external_id": "2802129",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon 696X / 2.4 GHz processor - OEM CPU - 64 ydintä - 2.4 GHz - Intel LGA4710 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 885170,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-696X-24-GHz-processor-OEM-CPU-64-ydintae-24-GHz-Intel-LGA4710-Bulk-Ilman-jaeaehdytintae/3467482",
+      "external_id": "3467482",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen 7 PRO 9755 (Tray) CPU - 8 ydintä - 3.8 GHz - AMD AM5 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 66310,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-7-PRO-9755-Tray-CPU-8-ydintae-38-GHz-AMD-AM5-Bulk-Ilman-jaeaehdytintae/3487167",
+      "external_id": "3487167",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9174F / 4.1 GHz -prosessori - OEM CPU - 16 ydintä - 4.1 GHz - AMD SP5 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 200392,
+      "url": "https://www.proshop.fi/CPU/AMD-EPYC-9174F-41-GHz-prosessori-OEM-CPU-16-ydintae-41-GHz-AMD-SP5-Bulk-Ilman-jaeaehdytintae/3137638",
+      "external_id": "3137638",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD Ryzen Threadripper PRO 5995WX - Tarjotin CPU - 64 ydintä - 2.7 GHz - AMD sWRX8 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 632754,
+      "url": "https://www.proshop.fi/CPU/AMD-Ryzen-Threadripper-PRO-5995WX-Tarjotin-CPU-64-ydintae-27-GHz-AMD-sWRX8-Bulk-Ilman-jaeaehdytintae/3091027",
+      "external_id": "3091027",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fujitsu Intel Xeon Gold 5415+ / 2.9 GHz processor CPU - 8 ydintä - 2.9 GHz",
+      "price_cents": 265700,
+      "url": "https://www.proshop.fi/CPU/Fujitsu-Intel-Xeon-Gold-5415-29-GHz-processor-CPU-8-ydintae-29-GHz/3186037",
+      "external_id": "3186037",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9684X / 2.55 GHz processor - OEM CPU - 96 ydintä - 2.55 GHz - AMD SP5 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 1113839,
+      "url": "https://www.proshop.fi/CPU/AMD-EPYC-9684X-255-GHz-processor-OEM-CPU-96-ydintae-255-GHz-AMD-SP5-Bulk-Ilman-jaeaehdytintae/3189444",
+      "external_id": "3189444",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4584PX - Tray CPU - 16 ydintä - 4.2 GHz - AMD AM5 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 68853,
+      "url": "https://www.proshop.fi/CPU/AMD-EPYC-4584PX-Tray-CPU-16-ydintae-42-GHz-AMD-AM5-Bulk-Ilman-jaeaehdytintae/3282547",
+      "external_id": "3282547",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon Gold 6421N / 1.8 GHz processor - OEM CPU - 32 ydintä - 1.8 GHz - Intel FCLGA4677 - Bulk (Ilman jäähdytintä)",
+      "price_cents": 355660,
+      "url": "https://www.proshop.fi/CPU/Intel-Xeon-Gold-6421N-18-GHz-processor-OEM-CPU-32-ydintae-18-GHz-Intel-FCLGA4677-Bulk-Ilman-jaeaehdytintae/3169780",
+      "external_id": "3169780",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 30,
+  "site_total_products": 784,
+  "run_id": "9aba40fb163047c69666f9416da7cb08",
+  "item_count": 18
+}

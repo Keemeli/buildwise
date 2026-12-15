@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "cooler",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/CPU-jaeaehdytys?pn=2",
+  "fetched_at": "2026-12-15T19:56:30+00:00",
+  "raw_html": "raw/html/proshop/2026-12-15/c3b703f42b0d3cbbdbe6adc4cd74a73f83f2e0b2fe292d8ef507ad38d79f3266.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Corsair NAUTILUS II 360 RS LCD - CPU Vesijäähdytys - Max 36 dBA",
+      "price_cents": 14990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Corsair-NAUTILUS-II-360-RS-LCD-CPU-Vesijaeaehdytys-Max-36-dBA/3519414",
+      "external_id": "3519414",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright Peerless Assassin 120 Mini - Musta - CPU-ilmajäähdytin - Max 26 dBA",
+      "price_cents": 3991,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermalright-Peerless-Assassin-120-Mini-Musta-CPU-ilmajaeaehdytin-Max-26-dBA/3226763",
+      "external_id": "3226763",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly Kryonaut - 1 g (Bulk) - Lämpötahna",
+      "price_cents": 1399,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-Kryonaut-1g-Bulk-Laempoetahna/3277721",
+      "external_id": "3277721",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Montech NX400 ARGB - Black - CPU-ilmajäähdytin - Korkeintaan 35 dBA",
+      "price_cents": 1637,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Montech-NX400-ARGB-Black-CPU-ilmajaeaehdytin-Korkeintaan-35-dBA/3387494",
+      "external_id": "3387494",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright Peerless Assassin 120 SE - Black - CPU-ilmajäähdytin - Max 26 dBA",
+      "price_cents": 3990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermalright-Peerless-Assassin-120-SE-Black-CPU-ilmajaeaehdytin-Max-26-dBA/3179162",
+      "external_id": "3179162",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic Liquid Freezer III 280 A-RGB - White - CPU Vesijäähdytys - Max 23 dBA",
+      "price_cents": 6822,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-Liquid-Freezer-III-280-A-RGB-White-CPU-Vesijaeaehdytys-Max-23-dBA/3235745",
+      "external_id": "3235745",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ID-Cooling FX240 LCD - CPU Vesijäähdytys - Max 25 dBA",
+      "price_cents": 6490,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ID-Cooling-FX240-LCD-CPU-Vesijaeaehdytys-Max-25-dBA/3403197",
+      "external_id": "3403197",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li Hydroshift II LCD-S 360CL Wireless - CPU Vesijäähdytys - Max 31 dBA",
+      "price_cents": 17489,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Lian-Li-Hydroshift-II-LCD-S-360CL-Wireless-CPU-Vesijaeaehdytys-Max-31-dBA/3422404",
+      "external_id": "3422404",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT Kraken Plus 240 (Black) - CPU Vesijäähdytys - Max 32 dBA",
+      "price_cents": 13990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/NZXT-Kraken-Plus-240-Black-CPU-Vesijaeaehdytys-Max-32-dBA/3369976",
+      "external_id": "3369976",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermalright AXP120 X67 - CPU-ilmajäähdytin - Max 26 dBA",
+      "price_cents": 4450,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermalright-AXP120-X67-CPU-ilmajaeaehdytin-Max-26-dBA/3221785",
+      "external_id": "3221785",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic Freezer 36 Black - CPU-ilmajäähdytin",
+      "price_cents": 2850,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-Freezer-36-Black-CPU-ilmajaeaehdytin/3238363",
+      "external_id": "3238363",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "NZXT Kraken Elite RGB V2 360 (2024)",
+      "price_cents": 24990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/NZXT-Kraken-Elite-RGB-V2-360-2024/3301182",
+      "external_id": "3301182",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly AM5 High Performance Heatspreader - Modaus",
+      "price_cents": 4630,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-AM5-High-Performance-Heatspreader-Modaus/3222074",
+      "external_id": "3222074",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic TP-3 - thermal pad - Lämpölevy",
+      "price_cents": 1097,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-TP-3-thermal-pad-Laempoelevy/3422145",
+      "external_id": "3422145",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "DeepCool LM360 - CPU Vesijäähdytys - Max 36 dBA",
+      "price_cents": 9300,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/DeepCool-LM360-CPU-Vesijaeaehdytys-Max-36-dBA/3409397",
+      "external_id": "3409397",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-U9S - CPU-ilmajäähdytin - Max 22 dBA",
+      "price_cents": 7491,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NH-U9S-CPU-ilmajaeaehdytin-Max-22-dBA/2519508",
+      "external_id": "2519508",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lian Li HydroShift II OLED Curved 360TL - CPU Vesijäähdytys - Max 33 dBA",
+      "price_cents": 42963,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Lian-Li-HydroShift-II-OLED-Curved-360TL-CPU-Vesijaeaehdytys-Max-33-dBA/3476454",
+      "external_id": "3476454",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ASUS ROG STRIX LC IV 360 ARGB LCD - CPU Vesijäähdytys",
+      "price_cents": 21423,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ASUS-ROG-STRIX-LC-IV-360-ARGB-LCD-CPU-Vesijaeaehdytys/3497933",
+      "external_id": "3497933",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ID-Cooling FX240 INF WHITE - CPU Vesijäähdytys - Max 27 dBA",
+      "price_cents": 5990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ID-Cooling-FX240-INF-WHITE-CPU-Vesijaeaehdytys-Max-27-dBA/3293284",
+      "external_id": "3293284",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "be quiet! PURE LOOP 3 - CPU Vesijäähdytys",
+      "price_cents": 9990,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/be-quiet-PURE-LOOP-3-CPU-Vesijaeaehdytys/3404307",
+      "external_id": "3404307",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Noctua NH-D15 G2 chromax.black - CPU-ilmajäähdytin",
+      "price_cents": 16457,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Noctua-NH-D15-G2-chromaxblack-CPU-ilmajaeaehdytin/3422906",
+      "external_id": "3422906",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Arctic Freezer 4U-M Rev. 2 - CPU-ilmajäähdytin",
+      "price_cents": 5229,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Arctic-Freezer-4U-M-Rev-2-CPU-ilmajaeaehdytin/3398408",
+      "external_id": "3398408",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly PhaseSheet PTM - 50 x 40",
+      "price_cents": 1564,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-PhaseSheet-PTM-50-x-40/3301020",
+      "external_id": "3301020",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "ID-Cooling FX240 INF Black - CPU Vesijäähdytys - Max 25 dBA",
+      "price_cents": 6490,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/ID-Cooling-FX240-INF-Black-CPU-Vesijaeaehdytys-Max-25-dBA/3293282",
+      "external_id": "3293282",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Thermal Grizzly Putty Pro 30 g - Lämpötahna",
+      "price_cents": 4544,
+      "url": "https://www.proshop.fi/CPU-jaeaehdytys/Thermal-Grizzly-Putty-Pro-30g-Laempoetahna/3352500",
+      "external_id": "3352500",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 2,
+  "site_total_products": 1005,
+  "run_id": "0caf047edbff4c41b2a3ea57b520bb94",
+  "item_count": 25
+}

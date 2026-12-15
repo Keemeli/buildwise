@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "cooler",
+  "source_type": "product",
+  "source_url": "https://www.jimms.fi/fi/Product/Show/214459/a40-xxwayxox-g/sama-a40l-prosessorijaahdytin-hopea-musta",
+  "fetched_at": "2026-12-15T19:56:23+00:00",
+  "raw_html": "raw/html/jimms/2026-12-15/7333b427a05034deabbc179035be0f9d6599f3255293f81a162d1c75d298c70c.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "SAMA A40L -prosessorijäähdytin, hopea/musta",
+      "price_cents": 1790,
+      "url": "https://www.jimms.fi/fi/Product/Show/214459/a40-xxwayxox-g/sama-a40l-prosessorijaahdytin-hopea-musta",
+      "external_id": "214459",
+      "extraction": "meta[property=\"product:price:amount\"]",
+      "retailer_sku": "A40-XXWAYXOX-G",
+      "identity": {
+        "gtin": "06930788486847",
+        "manufacturer_part_number": "A40-XXWAYXOX-G",
+        "brand": null,
+        "evidence": [
+          {
+            "field": "gtin",
+            "raw_value": "6930788486847",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=gtin13]",
+            "value": "06930788486847",
+            "error": null
+          },
+          {
+            "field": "manufacturer_part_number",
+            "raw_value": "A40-XXWAYXOX-G",
+            "source": "jim-product-sku-ean-warranty-info [itemprop=mpn]",
+            "value": "A40-XXWAYXOX-G",
+            "error": null
+          }
+        ],
+        "issues": []
+      }
+    }
+  ],
+  "page": null,
+  "site_total_products": null,
+  "run_id": "6dc06e69fb384504b58a8e0430d9dcb6",
+  "item_count": 1
+}

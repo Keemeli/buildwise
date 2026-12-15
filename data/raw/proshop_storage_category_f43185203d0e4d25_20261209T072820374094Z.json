@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=4",
+  "fetched_at": "2026-12-09T07:18:54+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/f43185203d0e4d255334ca5836692e9db04c19ad2db139ab201e8962339b00eb.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "SANDISK WD Black SN7100 SSD - 2TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 43568,
+      "url": "https://www.proshop.fi/SSD/SANDISK-WD-Black-SN7100-SSD-2TB-PCIe-40-M2-2280/3321013",
+      "external_id": "3321013",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung Portable SSD P7 - 1TB - Ulkoinen SSD - USB4",
+      "price_cents": 27567,
+      "url": "https://www.proshop.fi/SSD/Samsung-Portable-SSD-P7-1TB-Ulkoinen-SSD-USB4/3506630",
+      "external_id": "3506630",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Optimus 5100 SSD - 500GB - PCIe 4.0 - M.2 2280",
+      "price_cents": 12868,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Optimus-5100-SSD-500GB-PCIe-40-M2-2280/3435293",
+      "external_id": "3435293",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PNY CS1030 SSD - 2TB - PCIe 3.0 - M.2 2280",
+      "price_cents": 29617,
+      "url": "https://www.proshop.fi/SSD/PNY-CS1030-SSD-2TB-PCIe-30-M2-2280/3115956",
+      "external_id": "3115956",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar NM620 SSD - 2TB - M.2 2280 - PCIe 3.0",
+      "price_cents": 31668,
+      "url": "https://www.proshop.fi/SSD/Lexar-NM620-SSD-2TB-M2-2280-PCIe-30/3025888",
+      "external_id": "3025888",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intenso SSD SATA III TOP - 512GB - SATA-600 - 2.5\"",
+      "price_cents": 8357,
+      "url": "https://www.proshop.fi/SSD/Intenso-SSD-SATA-III-TOP-512GB-SATA-600-25/2537252",
+      "external_id": "2537252",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Säilytä ja siirrä",
+      "price_cents": 7038,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Saeilytae-ja-siirrae/3078429",
+      "external_id": "3078429",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar NM620 SSD - 256GB - M.2 2280 - PCIe 3.0",
+      "price_cents": 7416,
+      "url": "https://www.proshop.fi/SSD/Lexar-NM620-SSD-256GB-M2-2280-PCIe-30/3012061",
+      "external_id": "3012061",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "AXAGON USB-A 10 Gbps M.2 -sovitin NVMe- ja SATA SSD:lle",
+      "price_cents": 2616,
+      "url": "https://www.proshop.fi/SSD/AXAGON-USB-A-10-Gbps-M2-sovitin-NVMe-ja-SATA-SSDlle/3416325",
+      "external_id": "3416325",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "A-Data Legend 860 SSD - 2TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 32202,
+      "url": "https://www.proshop.fi/SSD/A-Data-Legend-860-SSD-2TB-PCIe-40-M2-2280/3356952",
+      "external_id": "3356952",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung Portable SSD T7 - 4TB - Harmaa - Ulkoinen SSD - USB 3.2 Gen 2",
+      "price_cents": 78758,
+      "url": "https://www.proshop.fi/SSD/Samsung-Portable-SSD-T7-4TB-Harmaa-Ulkoinen-SSD-USB-32-Gen-2/3266458",
+      "external_id": "3266458",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK WD Black SN8100 SSD - 2TB - M.2 2280 - PCIe 5.0 - Ilman jäähdytyssiiliä",
+      "price_cents": 51067,
+      "url": "https://www.proshop.fi/SSD/SANDISK-WD-Black-SN8100-SSD-2TB-M2-2280-PCIe-50-Ilman-jaeaehdytyssiiliae/3368910",
+      "external_id": "3368910",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung 870 EVO SSD - 250GB - 2.5\" - SATA-600",
+      "price_cents": 12584,
+      "url": "https://www.proshop.fi/SSD/Samsung-870-EVO-SSD-250GB-25-SATA-600/2914939",
+      "external_id": "2914939",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Extreme Portable v2 SSD - 1TB - Harmaa - Ulkoinen SSD - USB 3.2 Gen 2",
+      "price_cents": 22593,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Extreme-Portable-v2-SSD-1TB-Harmaa-Ulkoinen-SSD-USB-32-Gen-2/2879236",
+      "external_id": "2879236",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kingston KC3000 SSD - 1TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 24740,
+      "url": "https://www.proshop.fi/SSD/Kingston-KC3000-SSD-1TB-PCIe-40-M2-2280/3009841",
+      "external_id": "3009841",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung 9100 PRO SSD - 8TB - Jäähdytyssiilillä - M.2 2280 - PCIe 5.0",
+      "price_cents": 211701,
+      "url": "https://www.proshop.fi/SSD/Samsung-9100-PRO-SSD-8TB-Jaeaehdytyssiilillae-M2-2280-PCIe-50/3347709",
+      "external_id": "3347709",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Intenso Premium M.2 SSD - 500GB - PCIe 3.0 - M.2 2280",
+      "price_cents": 9551,
+      "url": "https://www.proshop.fi/SSD/Intenso-Premium-M2-SSD-500GB-PCIe-30-M2-2280/3072739",
+      "external_id": "3072739",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung Portable SSD T9 - 4TB - Ulkoinen SSD - USB 3.2 Gen 2x2",
+      "price_cents": 88183,
+      "url": "https://www.proshop.fi/SSD/Samsung-Portable-SSD-T9-4TB-Ulkoinen-SSD-USB-32-Gen-2x2/3198806",
+      "external_id": "3198806",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar NM990 SSD - 4TB - M.2 2280 - PCIe 5.0",
+      "price_cents": 68099,
+      "url": "https://www.proshop.fi/SSD/Lexar-NM990-SSD-4TB-M2-2280-PCIe-50/3397119",
+      "external_id": "3397119",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung 9100 PRO SSD - 4TB - Jäähdytyssiilillä - M.2 2280 - PCIe 5.0",
+      "price_cents": 103498,
+      "url": "https://www.proshop.fi/SSD/Samsung-9100-PRO-SSD-4TB-Jaeaehdytyssiilillae-M2-2280-PCIe-50/3347708",
+      "external_id": "3347708",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lexar NM790 SSD - 2TB - M.2 2280 - PCIe 4.0 - Ilman jäähdytyssiiliä",
+      "price_cents": 42876,
+      "url": "https://www.proshop.fi/SSD/Lexar-NM790-SSD-2TB-M2-2280-PCIe-40-Ilman-jaeaehdytyssiiliae/3191302",
+      "external_id": "3191302",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung 990 Pro SSD - 2TB - Jäähdytyssiilillä - M.2 2280 - PCIe 4.0",
+      "price_cents": 58467,
+      "url": "https://www.proshop.fi/SSD/Samsung-990-Pro-SSD-2TB-Jaeaehdytyssiilillae-M2-2280-PCIe-40/3173145",
+      "external_id": "3173145",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Vi550 S3 SSD - 1TB - SATA-600 - 2.5\"",
+      "price_cents": 14117,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Vi550-S3-SSD-1TB-SATA-600-25/3081330",
+      "external_id": "3081330",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Samsung 990 SSD - 2TB - M.2 2280 - PCIe 4.0",
+      "price_cents": 41990,
+      "url": "https://www.proshop.fi/SSD/Samsung-990-SSD-2TB-M2-2280-PCIe-40/3480257",
+      "external_id": "3480257",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Vx500 SSD - 120GB - Harmaa - Ulkoinen - USB 3.1 Gen 2",
+      "price_cents": 4302,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Vx500-SSD-120GB-Harmaa-Ulkoinen-USB-31-Gen-2/3078426",
+      "external_id": "3078426",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 4,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 25
+}

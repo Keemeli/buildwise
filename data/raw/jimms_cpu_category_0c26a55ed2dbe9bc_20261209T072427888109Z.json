@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Jimms",
+  "category": "cpu",
+  "source_type": "category",
+  "source_url": "https://www.jimms.fi/fi/Product/List/000-00R/komponentit--prosessorit?page=7",
+  "fetched_at": "2026-12-09T07:24:27+00:00",
+  "raw_html": "raw/html/jimms/2026-12-09/0c26a55ed2dbe9bc673c737388b1e09f0dcfe1acf5ed5772b22a05f65f57aa6d.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Intel Xeon W-3345, LGA4189, 3.00GHz, 36MB, Tray",
+      "price_cents": 360990,
+      "url": "https://www.jimms.fi/fi/Product/Show/192032/cd8068904691101/intel-xeon-w-3345-lga4189-3-00ghz-36mb-tray",
+      "external_id": "192032",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CD8068904691101",
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon w7-2495X, LGA4677, 2.50GHz, 45MB, Boxed",
+      "price_cents": 287390,
+      "url": "https://www.jimms.fi/fi/Product/Show/191498/bx807132495x/intel-xeon-w7-2495x-lga4677-2-50ghz-45mb-boxed",
+      "external_id": "191498",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX807132495X",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9554, SP5, 3.10 GHz, 64-core, Tray",
+      "price_cents": 374090,
+      "url": "https://www.jimms.fi/fi/Product/Show/187556/100-000000790/amd-epyc-9554-sp5-3-10-ghz-64-core-tray",
+      "external_id": "187556",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000000790",
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon w7-2475X, LGA4677, 2.60GHz, 37.5MB, Boxed",
+      "price_cents": 244090,
+      "url": "https://www.jimms.fi/fi/Product/Show/191496/bx807132475x/intel-xeon-w7-2475x-lga4677-2-60ghz-37-5mb-boxed",
+      "external_id": "191496",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "BX807132475X",
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon W-3323, LGA4189, 3.50GHz, 21MB, Tray",
+      "price_cents": 136990,
+      "url": "https://www.jimms.fi/fi/Product/Show/192033/cd8068904708502/intel-xeon-w-3323-lga4189-3-50ghz-21mb-tray",
+      "external_id": "192033",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CD8068904708502",
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon w5-3435X, LGA4677, 3.10GHz, 45MB, Tray",
+      "price_cents": 219790,
+      "url": "https://www.jimms.fi/fi/Product/Show/192038/pk8071305082000/intel-xeon-w5-3435x-lga4677-3-10ghz-45mb-tray",
+      "external_id": "192038",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PK8071305082000",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 8635P, SP6, 1.60 GHz, 84-core, Tray",
+      "price_cents": 604390,
+      "url": "https://www.jimms.fi/fi/Product/Show/217950/100-000002157/amd-epyc-8635p-sp6-1-60-ghz-84-core-tray",
+      "external_id": "217950",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000002157",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9274F, SP5, 4.05 GHz, 24-core, Tray",
+      "price_cents": 261490,
+      "url": "https://www.jimms.fi/fi/Product/Show/187566/100-000000794/amd-epyc-9274f-sp5-4-05-ghz-24-core-tray",
+      "external_id": "187566",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000000794",
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon W-3365, LGA4189, 2.70GHz, 48MB, Tray",
+      "price_cents": 505390,
+      "url": "https://www.jimms.fi/fi/Product/Show/192031/cd8068904691303/intel-xeon-w-3365-lga4189-2-70ghz-48mb-tray",
+      "external_id": "192031",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "CD8068904691303",
+      "identity": null
+    },
+    {
+      "name": "Intel Xeon w5-3425, LGA4677, 3.20GHz, 30MB, Tray",
+      "price_cents": 160190,
+      "url": "https://www.jimms.fi/fi/Product/Show/192037/pk8071305082100/intel-xeon-w5-3425-lga4677-3-20ghz-30mb-tray",
+      "external_id": "192037",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "PK8071305082100",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4344P, AM5, 3.8 GHz, 8-core, WOF",
+      "price_cents": 34990,
+      "url": "https://www.jimms.fi/fi/Product/Show/203229/100-100001479wof/amd-epyc-4344p-am5-3-8-ghz-8-core-wof",
+      "external_id": "203229",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001479WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9575F, SP5, 3.30 GHz, 64-core, Tray",
+      "price_cents": 909590,
+      "url": "https://www.jimms.fi/fi/Product/Show/217918/100-000001554/amd-epyc-9575f-sp5-3-30-ghz-64-core-tray",
+      "external_id": "217918",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001554",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9555P, SP5, 3.20 GHz, 64-core, Tray",
+      "price_cents": 534690,
+      "url": "https://www.jimms.fi/fi/Product/Show/217920/100-000001523/amd-epyc-9555p-sp5-3-20-ghz-64-core-tray",
+      "external_id": "217920",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001523",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9375F, SP5, 3.80 GHz, 32-core, Tray",
+      "price_cents": 609690,
+      "url": "https://www.jimms.fi/fi/Product/Show/217927/100-000001197/amd-epyc-9375f-sp5-3-80-ghz-32-core-tray",
+      "external_id": "217927",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001197",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4465P, AM5, 3.40 GHz, 12-core, Tray",
+      "price_cents": 46890,
+      "url": "https://www.jimms.fi/fi/Product/Show/217942/100-000001558/amd-epyc-4465p-am5-3-40-ghz-12-core-tray",
+      "external_id": "217942",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001558",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 8324P, SP6, 2.65 GHz, 32-core, Tray",
+      "price_cents": 262990,
+      "url": "https://www.jimms.fi/fi/Product/Show/196453/100-000001133/amd-epyc-8324p-sp6-2-65-ghz-32-core-tray",
+      "external_id": "196453",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001133",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4364P, AM5, 4.5 GHz, 8-core, WOF",
+      "price_cents": 41590,
+      "url": "https://www.jimms.fi/fi/Product/Show/203231/100-100001477wof/amd-epyc-4364p-am5-4-5-ghz-8-core-wof",
+      "external_id": "203231",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-100001477WOF",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4484PX, AM5, 4.4 GHz, 12-core, Tray",
+      "price_cents": 82190,
+      "url": "https://www.jimms.fi/fi/Product/Show/203236/100-000001482/amd-epyc-4484px-am5-4-4-ghz-12-core-tray",
+      "external_id": "203236",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001482",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9184X, SP5, 3.55 GHz, 16-core, Tray",
+      "price_cents": 531590,
+      "url": "https://www.jimms.fi/fi/Product/Show/217937/100-000001255/amd-epyc-9184x-sp5-3-55-ghz-16-core-tray",
+      "external_id": "217937",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001255",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 4565P, AM5, 4.30 GHz, 16-core, Tray",
+      "price_cents": 71190,
+      "url": "https://www.jimms.fi/fi/Product/Show/217940/100-000001559/amd-epyc-4565p-am5-4-30-ghz-16-core-tray",
+      "external_id": "217940",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001559",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 8124P, SP6, 2.45 GHz, 16-core, Tray",
+      "price_cents": 89190,
+      "url": "https://www.jimms.fi/fi/Product/Show/217947/100-000001135/amd-epyc-8124p-sp6-2-45-ghz-16-core-tray",
+      "external_id": "217947",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001135",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9374F, SP5, 3.85 GHz, 32-core, Tray",
+      "price_cents": 307790,
+      "url": "https://www.jimms.fi/fi/Product/Show/187562/100-000000792/amd-epyc-9374f-sp5-3-85-ghz-32-core-tray",
+      "external_id": "187562",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000000792",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 8534PN, SP6, 2.00 GHz, 64-core, Tray",
+      "price_cents": 569290,
+      "url": "https://www.jimms.fi/fi/Product/Show/196452/100-000001172/amd-epyc-8534pn-sp6-2-00-ghz-64-core-tray",
+      "external_id": "196452",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001172",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9475F, SP5, 3.65 GHz, 48-core, Tray",
+      "price_cents": 662690,
+      "url": "https://www.jimms.fi/fi/Product/Show/217922/100-000001143/amd-epyc-9475f-sp5-3-65-ghz-48-core-tray",
+      "external_id": "217922",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000001143",
+      "identity": null
+    },
+    {
+      "name": "AMD EPYC 9255, SP5, 3.20 GHz, 24-core, Tray",
+      "price_cents": 294990,
+      "url": "https://www.jimms.fi/fi/Product/Show/217929/100-000000694/amd-epyc-9255-sp5-3-20-ghz-24-core-tray",
+      "external_id": "217929",
+      "extraction": "category:.price__amount",
+      "retailer_sku": "100-000000694",
+      "identity": null
+    }
+  ],
+  "page": 7,
+  "site_total_products": null,
+  "run_id": "79e94f0e37e84480aa89bfd2a1c38911",
+  "item_count": 25
+}

@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "shop": "Proshop",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://www.proshop.fi/SSD?pn=27",
+  "fetched_at": "2026-12-09T07:28:46+00:00",
+  "raw_html": "raw/html/proshop/2026-12-09/2e27586c05abcecc65b2690500e1410a85ec7fff233c6e21ebcb4f9c7ea4a6fa.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Kioxia XD8 Series - SSD - Data Center Enterprise - 1920 GB - PCI Express 5.0 x4 (NVMe)",
+      "price_cents": 375474,
+      "url": "https://www.proshop.fi/SSD/Kioxia-XD8-Series-SSD-Data-Center-Enterprise-1920-GB-PCI-Express-50-x4-NVMe/3521369",
+      "external_id": "3521369",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Optimus GX PRO 8100 SSD - 4TB - M.2 2280 - PCIe 5.0 - Jäähdytyssiilillä",
+      "price_cents": 118865,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Optimus-GX-PRO-8100-SSD-4TB-M2-2280-PCIe-50-Jaeaehdytyssiilillae/3435309",
+      "external_id": "3435309",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Kioxia EXCERIA PLUS G2 - SSD - 500 GB - USB 3.2 Gen 2",
+      "price_cents": 15400,
+      "url": "https://www.proshop.fi/SSD/Kioxia-EXCERIA-PLUS-G2-SSD-500-GB-USB-32-Gen-2/3380398",
+      "external_id": "3380398",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK WD Elements SE - 2TB - Harmaa - Ulkoinen SSD",
+      "price_cents": 34467,
+      "url": "https://www.proshop.fi/SSD/SANDISK-WD-Elements-SE-2TB-Harmaa-Ulkoinen-SSD/2986300",
+      "external_id": "2986300",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Vi5000 PCI-E 4.0 SSD - 1TB",
+      "price_cents": 20681,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Vi5000-PCI-E-40-SSD-1TB/3205853",
+      "external_id": "3205853",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fujitsu - SSD - 480 GB - PCIe 4.0 (NVMe)",
+      "price_cents": 237627,
+      "url": "https://www.proshop.fi/SSD/Fujitsu-SSD-480-GB-PCIe-40-NVMe/3204683",
+      "external_id": "3204683",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo Micron 5400 PRO",
+      "price_cents": 267560,
+      "url": "https://www.proshop.fi/SSD/Lenovo-Micron-5400-PRO/3537683",
+      "external_id": "3537683",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo - SSD - 1 TB - PCIe 4.0 (NVMe)",
+      "price_cents": 59887,
+      "url": "https://www.proshop.fi/SSD/Lenovo-SSD-1-TB-PCIe-40-NVMe/3221261",
+      "external_id": "3221261",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK SSD PLUS - kiintolevy - 2 TB - SATA 6 Gb/s",
+      "price_cents": 39587,
+      "url": "https://www.proshop.fi/SSD/SANDISK-SSD-PLUS-kiintolevy-2-TB-SATA-6-Gbs/2821773",
+      "external_id": "2821773",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend ESD260C Portable SSD - 1TB",
+      "price_cents": 36167,
+      "url": "https://www.proshop.fi/SSD/Transcend-ESD260C-Portable-SSD-1TB/3138444",
+      "external_id": "3138444",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend ESD300 Portable SSD - Silver - 2TB",
+      "price_cents": 54990,
+      "url": "https://www.proshop.fi/SSD/Transcend-ESD300-Portable-SSD-Silver-2TB/3212975",
+      "external_id": "3212975",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Patriot P400 Lite SSD - 2TB - PCIe 4.0 - M.2 2280",
+      "price_cents": 36143,
+      "url": "https://www.proshop.fi/SSD/Patriot-P400-Lite-SSD-2TB-PCIe-40-M2-2280/3203242",
+      "external_id": "3203242",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Synology SNV3410 M.2 NVMe SSD - 400GB",
+      "price_cents": 56967,
+      "url": "https://www.proshop.fi/SSD/Synology-SNV3410-M2-NVMe-SSD-400GB/3027238",
+      "external_id": "3027238",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Epson - SSD - 960 GB",
+      "price_cents": 76087,
+      "url": "https://www.proshop.fi/SSD/Epson-SSD-960-GB/3226194",
+      "external_id": "3226194",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo - SSD - 512 GB - PCIe 4.0 (NVMe)",
+      "price_cents": 58637,
+      "url": "https://www.proshop.fi/SSD/Lenovo-SSD-512-GB-PCIe-40-NVMe/3395833",
+      "external_id": "3395833",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Crucial Micron 5400 PRO SSD - 7.6TB - SATA-600 - 2.5\"",
+      "price_cents": 1372637,
+      "url": "https://www.proshop.fi/SSD/Crucial-Micron-5400-PRO-SSD-76TB-SATA-600-25/3124913",
+      "external_id": "3124913",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC Envoy Pro Elektron USB-C 10Gb/s 240GB",
+      "price_cents": 12505,
+      "url": "https://www.proshop.fi/SSD/OWC-Envoy-Pro-Elektron-USB-C-10Gbs-240GB/3201948",
+      "external_id": "3201948",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Extreme PRO Portable SSD V3 - 2TB - External",
+      "price_cents": 63883,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Extreme-PRO-Portable-SSD-V3-2TB-External/3508310",
+      "external_id": "3508310",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Lenovo kiintolevy (SSD)",
+      "price_cents": 206253,
+      "url": "https://www.proshop.fi/SSD/Lenovo-kiintolevy-SSD/2464425",
+      "external_id": "2464425",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Verbatim Metal Pocket SSD - 1TB - Harmaa - Ulkoinen - USB 3.2 Gen 2",
+      "price_cents": 21647,
+      "url": "https://www.proshop.fi/SSD/Verbatim-Metal-Pocket-SSD-1TB-Harmaa-Ulkoinen-USB-32-Gen-2/3533113",
+      "external_id": "3533113",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Unify - SSD - 256 GB - M.2 Card",
+      "price_cents": 37878,
+      "url": "https://www.proshop.fi/SSD/Unify-SSD-256-GB-M2-Card/3523472",
+      "external_id": "3523472",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "OWC Aura 6G",
+      "price_cents": 13944,
+      "url": "https://www.proshop.fi/SSD/OWC-Aura-6G/3251200",
+      "external_id": "3251200",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Transcend SSD370S 2,5\" SSD Alu S - 128GB",
+      "price_cents": 69474,
+      "url": "https://www.proshop.fi/SSD/Transcend-SSD370S-25-SSD-Alu-S-128GB/2495494",
+      "external_id": "2495494",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK WD Blue SA510 SSD - 1TB - SATA-600 - 2.5\"",
+      "price_cents": 24867,
+      "url": "https://www.proshop.fi/SSD/SANDISK-WD-Blue-SA510-SSD-1TB-SATA-600-25/3458399",
+      "external_id": "3458399",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SANDISK Phone SSD (MagSafe) - 2TB - Sininen - Ulkoinen SSD - USB 3.2 Gen 2",
+      "price_cents": 49722,
+      "url": "https://www.proshop.fi/SSD/SANDISK-Phone-SSD-MagSafe-2TB-Sininen-Ulkoinen-SSD-USB-32-Gen-2/3475249",
+      "external_id": "3475249",
+      "extraction": "category:.priceContainer .site-currency-lg",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 27,
+  "site_total_products": 1048,
+  "run_id": "d42324cf3b214921a74f1892c46ffe03",
+  "item_count": 25
+}
