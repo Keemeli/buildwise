@@ -133,6 +133,10 @@ export function partLabel(part) {
       return motherboardLabel(s) || model || exactName(part);
     case "case":
       return caseLabel(part, s) || model || exactName(part);
+    case "cooler":
+      // Brand and model, plus the height when the data sheet publishes it — that is the number
+      // that decides whether the cooler fits the case.
+      return line(model || null, present(s.height_mm) ? `${Math.round(s.height_mm)} mm` : null) || exactName(part);
     default:
       return line(s.chipset, model) || exactName(part);
   }

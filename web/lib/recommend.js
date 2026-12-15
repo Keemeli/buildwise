@@ -181,6 +181,11 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
     (s) => (s.specs.kind === "nvme" || s.specs.nvme === true) && s.specs.capacity_gb >= MIN_STORAGE_GB,
   );
   const psus = inCategory("psu").filter((p) => p.specs.form_factor === "ATX" && known(p.specs.wattage_w)).sort(byPrice);
+  // Air coolers the engine can place: a socket list and a published height are both needed,
+  // because those are the two numbers the compatibility rules check.
+  const coolers = inCategory("cooler")
+    .filter((c) => Array.isArray(c.specs.sockets) && c.specs.sockets.length && known(c.specs.height_mm))
+    .sort(byPrice);
   const cases = inCategory("case")
     .filter(
       (c) =>
@@ -296,8 +301,20 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
     const pcCase = pin("case") ?? (skipped.has("case") ? null : caseFor(platform.board, gpu));
     if (!pcCase && !skipped.has("case")) return null;
 
+    // A tray CPU ships without a cooler, so the build buys the cheapest one that mounts and
+    // fits the case. An owned or pinned cooler wins; an included stock cooler needs nothing.
+    let cooler = pin("cooler");
+    if (!cooler && !skipped.has("cooler") && needsCooler(cpu)) {
+      const max = pcCase?.specs?.max_cooler_height_mm;
+      cooler =
+        coolers.find(
+          (c) => c.specs.sockets.includes(cpu?.specs?.socket) && (!known(max) || c.specs.height_mm <= max),
+        ) ?? null;
+    }
+
     const slots = {
       cpu,
+      cooler,
       motherboard: platform.board,
       memory: kit ?? platform.memory,
       gpu,
@@ -338,10 +355,17 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
     }
     return null;
   }
-  // No cooler is in the price, so say when the CPU being bought comes without one, or when the
-  // data sheet does not tell. An owned CPU needs no note.
-  function baseNotes({ cpu }) {
+  // A tray CPU ships without a cooler; a data sheet that does not say is unknown. Both mean
+  // the build must add one, which is what assemble does when a compatible cooler exists.
+  function needsCooler(cpu) {
+    if (!cpu) return false;
+    if (TRAY_NAME.test(cpu.name ?? "")) return true;
+    return cpu.specs.cooler_included === false;
+  }
+  // The note survives only when no compatible cooler could be placed in the build.
+  function baseNotes({ cpu, slots }) {
     if (!cpu || own.includes(cpu)) return [];
+    if (slots?.cooler) return [];
     const included = TRAY_NAME.test(cpu.name ?? "") ? false : cpu.specs.cooler_included;
     if (included === true) return [];
     return [{ code: included === false ? "noCooler" : "coolerUnknown", params: { cpu: cpuName(cpu) } }];

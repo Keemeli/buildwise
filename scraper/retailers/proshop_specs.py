@@ -3,7 +3,7 @@ import re
 from bs4 import BeautifulSoup
 
 from scraper.common.specifications import (
-    PARSERS, SpecificationFieldParser, parse_gb, parse_mm,
+    PARSERS, SpecificationFieldParser, parse_gb, parse_mm, parse_socket_list,
 )
 from scraper.retailers.contracts import UnsupportedCategoryError
 
@@ -24,6 +24,11 @@ FIELD_MAP = {
         'power_w': ['Muuta/Virran kulutus (toiminnassa)'],
         'slot_width': [],
         'power_connectors': [],
+    },
+    # Proshop publishes socket support as a comma list under the cooler's fan section.
+    'cooler': {
+        'height_mm': ['Muuta/Korkeus', 'Jäähdytyslevy & Tuuletin/Korkeus'],
+        'fan_size_mm': ['Jäähdytyslevy & Tuuletin/Tuulettimen halkaisija'],
     },
 }
 
@@ -94,4 +99,11 @@ class ProshopSpecParser(SpecificationFieldParser):
                 specs[field] = values[0]
             else:
                 unmapped.append(f'{field} (conflicting values)')
+        if category == 'cooler':
+            sockets = []
+            for label, value in features:
+                if 'yhteensopivuus' in label.casefold():
+                    sockets.extend(parse_socket_list(value))
+            if sockets:
+                specs['sockets'] = sorted(set(sockets))
         return specs, unmapped

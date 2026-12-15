@@ -334,6 +334,10 @@ export const strings = {
       fpsEstimate: "FPS-arvio",
       table: { part: "Osa", product: "Tuote", shop: "Kauppa", price: "Hinta" },
       why: "Miksi tämä kokoonpano",
+      // Issue #52: two inputs to this explanation are our judgement, and the page says so
+      // rather than presenting them as measured data.
+      judgementNote:
+        "Prosessoriluokittelu ja \"prosessori ensin\" -tavoitteet ovat oma arviomme julkisista pelitesteistä, eivät mitattua dataa.",
       noBuild: (p: Params) =>
         `Tällä budjetilla ei saa kokoonpanoa, joka yltää ${p.fps} fps:ään 1080p:llä. Halvin sellainen maksaa ${p.amount}.`,
       noBuildAtAll: (p: Params) =>
@@ -691,6 +695,10 @@ export const strings = {
       fpsEstimate: "FPS estimate",
       table: { part: "Part", product: "Product", shop: "Shop", price: "Price" },
       why: "Why this build",
+      // Issue #52: two inputs to this explanation are our judgement, and the page says so
+      // rather than presenting them as measured data.
+      judgementNote:
+        "The processor tier list and the \"processor first\" targets are our judgement from public gaming benchmarks, not measured data.",
       noBuild: (p: Params) =>
         `No build reaches ${p.fps} fps at 1080p on this budget. The cheapest one that does costs ${p.amount}.`,
       noBuildAtAll: (p: Params) =>

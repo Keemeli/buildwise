@@ -1,7 +1,7 @@
 """Jimms specification labels and conservative product-description extraction."""
 import re
 from bs4 import BeautifulSoup
-from scraper.common.specifications import SpecificationFieldParser
+from scraper.common.specifications import SpecificationFieldParser, parse_socket_list
 
 FIELD_MAP = {
     'gpu': {
@@ -32,6 +32,17 @@ FIELD_MAP = {
         'cooler_included': ['Jäähdytin sisältyy'],
         'lithography_nm': ['Valmistusprosessi'],
         'pcie_version': ['PCI Express -versio'],
+    },
+    # Case clearance figures, published as plain labels on Jimms case pages.
+    'case': {
+        'max_gpu_length_mm': ['Näytönohjaimen pituus', 'Näytönohjaimen maksimipituus'],
+        'max_cooler_height_mm': ['CPU-coolerin korkeus', 'Prosessorijäähdyttimen korkeus'],
+        'max_psu_length_mm': ['Virtalähteen pituus'],
+    },
+    # Air coolers. Sockets are merged from the separate Intel and AMD rows in parse_specs.
+    'cooler': {
+        'height_mm': ['Korkeus'],
+        'tdp_rating_w': ['Jäähdytysteho', 'TDP'],
     },
 }
 
@@ -92,6 +103,15 @@ class JimmsSpecParser(SpecificationFieldParser):
 
     def parse_specs(self, category, features):
         expanded = list(features)
+        if category == 'cooler':
+            # The heatsink block publishes its three axes; the fan blocks repeat the label
+            # with fan dimensions. Only the first block is the cooler's own height.
+            for label, value in features:
+                if label.strip() == 'Mitat (PxLxK)':
+                    match = re.fullmatch(r'(\d+(?:[.,]\d+)?)\s*[x×]\s*(\d+(?:[.,]\d+)?)\s*[x×]\s*(\d+(?:[.,]\d+)?)\s*mm', value, re.I)
+                    if match:
+                        expanded.append(('Korkeus', match.group(3).replace(',', '.') + ' mm'))
+                    break
         if category == 'gpu':
             for label, value in features:
                 if label in {'Muisti/Määrä', 'Muistin määrä', 'Näytönohjaimen muisti', 'Näyttömuisti'}:
@@ -115,4 +135,14 @@ class JimmsSpecParser(SpecificationFieldParser):
                 specs[field] = values[0]
             else:
                 unmapped.append(f'{field} (conflicting values)')
+        if category == 'cooler':
+            # Intel and AMD are separate rows; a cooler needs both to be comparable.
+            sockets = []
+            for label, value in features:
+                if label.strip().casefold() in {'intel', 'amd', 'yhteensopivuus', 'kanta'}:
+                    sockets.extend(parse_socket_list(value))
+            if sockets:
+                specs['sockets'] = sorted(set(sockets))
+            else:
+                unmapped.append('sockets (no socket list on page)')
         return specs, unmapped
