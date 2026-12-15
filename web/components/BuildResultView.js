@@ -135,7 +135,7 @@ export default function BuildResultView({ build, game, gameName, exclude, kept =
               <li key={n.code}>{text("notes", n)}</li>
             ))}
           </ul>
-          <p className="muted small">{t.result.judgementNote}</p>
+          {build.reasons.length > 0 && <p className="muted small">{t.result.reasonsBasis}</p>}
         </section>
       )}
 
