@@ -343,6 +343,8 @@ export const strings = {
         `Valitsemasi osat eivät mahdu tähän budjettiin: halvin kokonainen kokoonpano niiden kanssa maksaa ${p.amount}.`,
       showMinimum: (amount: string) => `Näytä halvin kokoonpano (${amount})`,
       reasons: {
+        boardForCpu: (p: Params) =>
+          `Emolevy (${p.board}) valittiin prosessorin mukaan: halvin kantaan sopiva olisi ollut alemman sarjan piirisarja, jonka väylä ja virransyöttö rajoittaisivat tätä prosessoria.`,
         cpuFirst: (p: Params) =>
           `${p.game} on prosessoripainotteinen peli, joten prosessori (${p.cpu}) valittiin ennen näytönohjainta. Näytönohjaimen arvio on ${p.fps} fps 1440p:llä (tavoite ${p.target}).`,
         fasterOverBudgetSameCpu: (p: Params) =>
@@ -701,6 +703,8 @@ export const strings = {
         `The parts you chose do not fit this budget: the cheapest complete build with them costs ${p.amount}.`,
       showMinimum: (amount: string) => `Show the cheapest build (${amount})`,
       reasons: {
+        boardForCpu: (p: Params) =>
+          `The motherboard (${p.board}) was chosen for the processor: the cheapest board in that socket would have been a lower-series chipset whose slot and power delivery would hold this processor back.`,
         cpuFirst: (p: Params) =>
           `${p.game} is a processor-heavy game, so the processor (${p.cpu}) was chosen before the graphics card. The card's estimate is ${p.fps} fps at 1440p (target ${p.target}).`,
         fasterOverBudgetSameCpu: (p: Params) =>
