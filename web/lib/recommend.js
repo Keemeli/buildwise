@@ -110,6 +110,25 @@ const cpuName = (cpu) => String(cpu?.name ?? "").split(/\s+suoritin\b/i)[0];
 // A tray part is sold without its cooler even when the data sheet of the boxed version says
 // one is included (seen on a Ryzen 5 7500F).
 // Names that say the box holds no cooler: tray/OEM packs and the Finnish "without a cooler".
+
+// Chipset tiers: how much board a chipset is, and which class of processor deserves it.
+const CHIPSET_TIERS = {
+  A320: 1, A520: 1, A620: 1, B450: 2, B550: 3, B650: 3, B650E: 4,
+  X470: 3, X570: 4, X670: 4, X670E: 5, X870: 5, X870E: 5, TRX40: 5, WRX80: 5,
+  H410: 1, H510: 1, H610: 1, H470: 2, B460: 2, H570: 3, B560: 3, H670: 3,
+  B660: 3, B760: 3, B860: 3, H770: 3, Z490: 4, Z590: 4, Z690: 4, Z790: 4, Z890: 5,
+  W480: 4, W580: 4, W680: 4, W790: 5,
+};
+function boardTier(chipset) {
+  if (!chipset) return null;
+  return CHIPSET_TIERS[String(chipset).toUpperCase().replace(/\s+/g, "")] ?? null;
+}
+function requiredBoardTier(tier) {
+  if (!tier) return 1;
+  if (tier >= 3) return 3;
+  return tier === 2 ? 2 : 1;
+}
+
 const TRAY_NAME = /konekasau|\btray\b|\bmpk\b|\blokero\b|ilman j.{1,2}hdint|without (a )?cooler|no cooler|oem/i;
 // Order of processors in a processor-heavy game: by tier, X3D first within a tier.
 const cpuFirstRank = (cpu) => cpuTier(cpu) + (isX3d(cpu) ? 0.5 : 0);
@@ -262,18 +281,28 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
 
   const platforms = new Map();
   function platformFor(cpu, totalGb = ramGb) {
-    const key = `${cpu?.id}|${totalGb}`;
+    // Components have no id; the socket and the board tier decide the platform, so those are
+    // the cache key.
+    const want = requiredBoardTier(cpu ? cpuTier(cpu) : 0);
+    const key = `${cpu?.specs?.socket ?? "none"}|${want}|${totalGb}`;
     if (platforms.has(key)) return platforms.get(key);
     let platform = null;
     // A board for an owned CPU of unknown model cannot be matched to its socket, so that
     // case has no platform unless the board is chosen too.
+    // A processor of a given class deserves a board of that class: the cheapest socket match is
+    // how an A520 ended up under a Ryzen 7 5800X3D. When nothing reaches the tier, the cheapest
+    // same-socket board is still offered rather than refusing to build at all.
+    const sameSocket = cpu ? boards.filter((b) => b.specs.socket === cpu.specs.socket) : [];
+    const tiered = sameSocket.filter((b) => (boardTier(b.specs.chipset) ?? 0) >= want);
+    const cheapestSame = cheapestOf(sameSocket);
     const board =
       pin("motherboard") ??
-      (skipped.has("motherboard") || !cpu ? null : cheapestOf(boards.filter((b) => b.specs.socket === cpu.specs.socket)));
+      (skipped.has("motherboard") || !cpu ? null : (cheapestOf(tiered) ?? cheapestSame));
     if (board || skipped.has("motherboard")) {
       const memory = pin("memory") ?? (skipped.has("memory") || !board ? null : memoryFor(board, totalGb));
       const storage = pinned.storage ? pinned.storage.map((p) => p.component) : skipped.has("storage") ? [] : [driveFor()];
-      if ((memory || skipped.has("memory")) && storage.every(Boolean)) platform = { board, memory, storage };
+      if ((memory || skipped.has("memory")) && storage.every(Boolean))
+        platform = { board, memory, storage, upgraded: board !== cheapestSame };
     }
     platforms.set(key, platform);
     return platform;
@@ -371,7 +400,18 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
       for (const component of parts) if (component) picks.push({ component, role: roleOf(component) });
     }
     const totalCents = picks.reduce((sum, p) => sum + (p.role === "owned" ? 0 : price(p.component)), 0);
-    return { picks, slots, totalCents, fps, cpu, gpu, totalGb, psuRank };
+    return {
+      picks,
+      slots,
+      totalCents,
+      fps,
+      cpu,
+      gpu,
+      totalGb,
+      psuRank,
+      board: slots.motherboard ?? null,
+      boardUpgraded: platform.upgraded === true,
+    };
   }
 
   // ---- 3. Every GPU model: its cheapest version and CPU platform that make a working build
@@ -456,6 +496,9 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
   const pct = (a, b) => Math.round((fpsOf(a) / fpsOf(b) - 1) * 100);
   if (fastest !== winner && fpsOf(winner) > 0) {
     reasons.push({ code: "closeButCheaper", params: { card: gpuName(fastest.gpu), pct: pct(fastest, winner), moreCents: fastest.totalCents - winner.totalCents } });
+  }
+  if (winner.board && winner.boardUpgraded) {
+    reasons.push({ code: "boardForCpu", params: { board: `${winner.board.brand} ${winner.board.model}`.trim() } });
   }
   // The cheapest build that would have been a real step up (5 % or more), over budget.
   const stepUp = pool
