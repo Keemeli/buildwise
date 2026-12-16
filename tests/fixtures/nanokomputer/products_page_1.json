@@ -1,0 +1,2569 @@
+{
+  "products": [
+    {
+      "id": 15413823570242,
+      "title": "AMD RYZEN 5 5600X3D Desktop Processor",
+      "handle": "amd-ryzen-5-5600x3d-desktop-processor",
+      "body_html": "<table>\n<tbody>\n<tr>\n<td class=\"label\">Model</td>\n<td class=\"value\">AMD Ryzen 5 5600X3D</td>\n</tr>\n<tr>\n<td class=\"label\">CPU Specifications</td>\n<td class=\"value\">- Family : Ryzen 5000 Series<br>- Architecture : Zen 3 (Vermeer)<br>- Cores / Threads : 6 Cores / 12 Threads<br>- Base Clock : 3.3 GHz<br>- Max Boost Clock : Up to 4.4 GHz<br>- L1 Cache : 384 KB<br>- L2 Cache : 3 MB<br>- L3 Cache : 96 MB (3D V-Cache)</td>\n</tr>\n<tr>\n<td class=\"label\">Socket &amp; Compatibility</td>\n<td class=\"value\">- CPU Socket : AM4<br>- Supporting Chipsets : X570 / X470 / B550 / B450 / A520</td>\n</tr>\n<tr>\n<td class=\"label\">Power &amp; Thermal Specs</td>\n<td class=\"value\">- Default TDP : 105W<br>- Thermal Solution (PIB) : Not Included<br>- Max Operating Temperature : 90°C</td>\n</tr>\n<tr>\n<td class=\"label\">Manufacturing &amp; Technology</td>\n<td class=\"value\">- CPU Core Process : TSMC 7nm FinFET<br>- I/O Die Process : 12nm (GlobalFoundries)<br>- CPU Boost Technology : Precision Boost 2</td>\n</tr>\n</tbody>\n</table>",
+      "published_at": "2026-10-07T15:01:08+07:00",
+      "created_at": "2026-10-07T15:01:07+07:00",
+      "updated_at": "2026-12-16T06:58:36+07:00",
+      "vendor": "AMD",
+      "product_type": "",
+      "tags": [
+        "6 Cores 12 Threads",
+        "Ryzen 5",
+        "Ryzen 5000 Series"
+      ],
+      "variants": [
+        {
+          "id": 67676205646146,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "730143314978",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "3969000.00",
+          "grams": 1000,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15413823570242,
+          "created_at": "2026-10-07T15:01:07+07:00",
+          "updated_at": "2026-12-16T06:58:36+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 54030329413954,
+          "created_at": "2026-10-12T17:34:25+07:00",
+          "position": 1,
+          "updated_at": "2026-10-13T15:17:17+07:00",
+          "product_id": 15413823570242,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-5600x3d-desktop-processor-nano-komputer-8919868.png?v=1791879437",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54030329381186,
+          "created_at": "2026-10-12T17:34:25+07:00",
+          "position": 2,
+          "updated_at": "2026-10-13T15:17:17+07:00",
+          "product_id": 15413823570242,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-5600x3d-desktop-processor-nano-komputer-7878897.png?v=1791879437",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54030329348418,
+          "created_at": "2026-10-12T17:34:25+07:00",
+          "position": 3,
+          "updated_at": "2026-10-13T15:17:17+07:00",
+          "product_id": 15413823570242,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-5600x3d-desktop-processor-nano-komputer-9149696.png?v=1791879437",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10522439713090,
+      "title": "INTEL Core Ultra 5 processor 250KF Plus",
+      "handle": "intel-core-ultra-5-processor-250kf-plus",
+      "body_html": "<table>\n<tbody>\n<tr>\n<td class=\"label\">Total Cores</td>\n<td class=\"value\">18</td>\n</tr>\n<tr>\n<td class=\"label\"># of Performance-cores</td>\n<td class=\"value\">6</td>\n</tr>\n<tr>\n<td class=\"label\"># of Efficient-cores</td>\n<td class=\"value\">12</td>\n</tr>\n<tr>\n<td class=\"label\"># of Low Power Efficient-cores</td>\n<td class=\"value\">0</td>\n</tr>\n<tr>\n<td class=\"label\">Total Threads</td>\n<td class=\"value\">18</td>\n</tr>\n<tr>\n<td class=\"label\">Max Turbo Frequency</td>\n<td class=\"value\">5.3 GHz</td>\n</tr>\n<tr>\n<td class=\"label\">Performance-core Max Turbo Frequency</td>\n<td class=\"value\">5.3 GHz</td>\n</tr>\n<tr>\n<td class=\"label\">Efficient-core Max Turbo Frequency</td>\n<td class=\"value\">4.6 GHz</td>\n</tr>\n<tr>\n<td class=\"label\">Performance-core Base Frequency</td>\n<td class=\"value\">4.2 GHz</td>\n</tr>\n<tr>\n<td class=\"label\">Efficient-core Base Frequency</td>\n<td class=\"value\">3.3 GHz</td>\n</tr>\n<tr>\n<td class=\"label\">Cache</td>\n<td class=\"value\">30 MB Intel Smart Cache</td>\n</tr>\n<tr>\n<td class=\"label\">Total L2 Cache</td>\n<td class=\"value\">30 MB</td>\n</tr>\n<tr>\n<td class=\"label\">Processor Base Power</td>\n<td class=\"value\">125 W</td>\n</tr>\n<tr>\n<td class=\"label\">Maximum Turbo Power</td>\n<td class=\"value\">159 W</td>\n</tr>\n<tr>\n<td class=\"label\">Intel Deep Learning Boost (Intel DL Boost) on CPU</td>\n<td class=\"value\">Yes</td>\n</tr>\n<tr>\n<td class=\"label\">AI Software Frameworks Supported by CPU</td>\n<td class=\"value\">OpenVINO, WindowsML, DirectML, ONNX RT, WebNN</td>\n</tr>\n<tr>\n<td class=\"label\">CPU Lithography</td>\n<td class=\"value\">TSMC N3B</td>\n</tr>\n<tr>\n<td class=\"label\">Max Memory Size (dependent on memory type)</td>\n<td class=\"value\">256 GB</td>\n</tr>\n<tr>\n<td class=\"label\">Memory Types</td>\n<td class=\"value\">Up To DDR5 7200 MT/s</td>\n</tr>\n<tr>\n<td class=\"label\">Max # of Memory Channels</td>\n<td class=\"value\">2</td>\n</tr>\n<tr>\n<td class=\"label\">ECC Memory Supported</td>\n<td class=\"value\">No</td>\n</tr>\n<tr>\n<td class=\"label\">Sockets Supported</td>\n<td class=\"value\">FCLGA1851</td>\n</tr>\n</tbody>\n</table>",
+      "published_at": "2026-09-09T14:04:20+07:00",
+      "created_at": "2026-09-09T14:04:19+07:00",
+      "updated_at": "2026-12-16T06:58:42+07:00",
+      "vendor": "Intel",
+      "product_type": "Processor",
+      "tags": [
+        "18 Cores 18 Threads",
+        "Intel Ultra Series 2",
+        "Ultra 5"
+      ],
+      "variants": [
+        {
+          "id": 56139082367298,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "735858553216",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 53653990506818,
+            "product_id": 10522439713090,
+            "position": 1,
+            "created_at": "2026-09-09T14:04:19+07:00",
+            "updated_at": "2026-09-10T09:42:08+07:00",
+            "alt": "INTEL Core Ultra 5 processor 250KF Plus-1-Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/intel-core-ultra-5-processor-250kf-plus-nano-komputer-6983593.jpg?v=1789008128",
+            "variant_ids": [
+              56139082367298
+            ]
+          },
+          "available": true,
+          "price": "4239000.00",
+          "grams": 800,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 10522439713090,
+          "created_at": "2026-09-09T14:04:19+07:00",
+          "updated_at": "2026-12-16T06:58:42+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 53653990506818,
+          "created_at": "2026-09-09T14:04:19+07:00",
+          "position": 1,
+          "updated_at": "2026-09-10T09:42:08+07:00",
+          "product_id": 10522439713090,
+          "variant_ids": [
+            56139082367298
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/intel-core-ultra-5-processor-250kf-plus-nano-komputer-6983593.jpg?v=1789008128",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 53653990539586,
+          "created_at": "2026-09-09T14:04:19+07:00",
+          "position": 2,
+          "updated_at": "2026-09-10T09:42:08+07:00",
+          "product_id": 10522439713090,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/intel-core-ultra-5-processor-250kf-plus-nano-komputer-9498162.jpg?v=1789008128",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 53653990572354,
+          "created_at": "2026-09-09T14:04:19+07:00",
+          "position": 3,
+          "updated_at": "2026-09-10T09:42:08+07:00",
+          "product_id": 10522439713090,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/intel-core-ultra-5-processor-250kf-plus-nano-komputer-5253043.jpg?v=1789008128",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15413819900226,
+      "title": "AMD RYZEN 5 5500F Desktop Processor",
+      "handle": "amd-ryzen-5-5500f-desktop-processor",
+      "body_html": "<table>\n<tbody>\n<tr>\n<td class=\"label\">Model</td>\n<td class=\"value\">AMD Ryzen 5 5500F</td>\n</tr>\n<tr>\n<td class=\"label\">CPU Specifications</td>\n<td class=\"value\">- Family : Ryzen 5000 Series<br>- Architecture : Zen 3 (Vermeer)<br>- Cores / Threads : 6 Cores / 12 Threads<br>- Base Clock : 3.0 GHz<br>- Max Boost Clock : Up to 4.4 GHz<br>- L2 Cache : 3 MB<br>- L3 Cache : 16 MB<br>- Unlocked : Yes</td>\n</tr>\n<tr>\n<td class=\"label\">Socket &amp; Compatibility</td>\n<td class=\"value\">- CPU Socket : AM4<br>- Supporting Chipsets : X570 / X470 / X370 / B550 / B450 / B350 / A520</td>\n</tr>\n<tr>\n<td class=\"label\">Power &amp; Thermal Specs</td>\n<td class=\"value\">- Default TDP : 65W<br>- Thermal Solution (PIB) : AMD Wraith Stealth<br>- Max Operating Temperature : 95°C</td>\n</tr>\n<tr>\n<td class=\"label\">Manufacturing &amp; Technology</td>\n<td class=\"value\">- CPU Core Process : TSMC 7nm FinFET<br>- I/O Die Process : 12nm (GlobalFoundries)<br>- CPU Boost Technology : Precision Boost 2</td>\n</tr>\n</tbody>\n</table>",
+      "published_at": "2026-10-07T14:49:27+07:00",
+      "created_at": "2026-10-07T14:49:27+07:00",
+      "updated_at": "2026-12-16T06:58:36+07:00",
+      "vendor": "AMD",
+      "product_type": "Processor",
+      "tags": [
+        "6 Cores 12 Threads",
+        "Ryzen 5",
+        "Ryzen 5000 Series"
+      ],
+      "variants": [
+        {
+          "id": 67676192964930,
+          "title": "BOX",
+          "option1": "BOX",
+          "option2": null,
+          "option3": null,
+          "sku": "0730143318501",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 53977204359490,
+            "product_id": 15413819900226,
+            "position": 4,
+            "created_at": "2026-10-07T14:49:27+07:00",
+            "updated_at": "2026-10-08T12:38:14+07:00",
+            "alt": "AMD RYZEN 5 5500F Desktop Processor-4-Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-5500f-desktop-processor-nano-komputer-1336864.jpg?v=1791437894",
+            "variant_ids": [
+              67676192964930
+            ]
+          },
+          "available": true,
+          "price": "1909000.00",
+          "grams": 1000,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15413819900226,
+          "created_at": "2026-10-07T14:49:27+07:00",
+          "updated_at": "2026-12-16T06:58:36+07:00"
+        },
+        {
+          "id": 67676192997698,
+          "title": "MPK",
+          "option1": "MPK",
+          "option2": null,
+          "option3": null,
+          "sku": "AMD-5-5500F-MPK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 53977204392258,
+            "product_id": 15413819900226,
+            "position": 5,
+            "created_at": "2026-10-07T14:49:27+07:00",
+            "updated_at": "2026-10-08T12:38:15+07:00",
+            "alt": "AMD RYZEN 5 5500F Desktop Processor-5-Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-5500f-desktop-processor-nano-komputer-7903273.jpg?v=1791437895",
+            "variant_ids": [
+              67676192997698
+            ]
+          },
+          "available": true,
+          "price": "1809000.00",
+          "grams": 1000,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 15413819900226,
+          "created_at": "2026-10-07T14:49:27+07:00",
+          "updated_at": "2026-12-16T06:58:36+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 53977204261186,
+          "created_at": "2026-10-07T14:49:27+07:00",
+          "position": 1,
+          "updated_at": "2026-10-08T12:38:14+07:00",
+          "product_id": 15413819900226,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-5500f-desktop-processor-nano-komputer-8134269.jpg?v=1791437894",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 53977204293954,
+          "created_at": "2026-10-07T14:49:27+07:00",
+          "position": 2,
+          "updated_at": "2026-10-08T12:38:15+07:00",
+          "product_id": 15413819900226,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-5500f-desktop-processor-nano-komputer-1777250.jpg?v=1791437895",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 53977204326722,
+          "created_at": "2026-10-07T14:49:27+07:00",
+          "position": 3,
+          "updated_at": "2026-10-08T12:38:15+07:00",
+          "product_id": 15413819900226,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-5500f-desktop-processor-nano-komputer-5917228.jpg?v=1791437895",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 53977204359490,
+          "created_at": "2026-10-07T14:49:27+07:00",
+          "position": 4,
+          "updated_at": "2026-10-08T12:38:14+07:00",
+          "product_id": 15413819900226,
+          "variant_ids": [
+            67676192964930
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-5500f-desktop-processor-nano-komputer-1336864.jpg?v=1791437894",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 53977204392258,
+          "created_at": "2026-10-07T14:49:27+07:00",
+          "position": 5,
+          "updated_at": "2026-10-08T12:38:15+07:00",
+          "product_id": 15413819900226,
+          "variant_ids": [
+            67676192997698
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-5500f-desktop-processor-nano-komputer-7903273.jpg?v=1791437895",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Packaging",
+          "position": 1,
+          "values": [
+            "BOX",
+            "MPK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15616349438274,
+      "title": "ASROCK Intel Arc Pro B70 Creator 32GB",
+      "handle": "asrock-intel-arc-pro-b70-creator-32gb",
+      "body_html": "<body>\n\n\n\n\n    <table>\n        <tr>\n            <td class=\"label\">Graphics Engine</td>\n            <td class=\"value\">- Intel Arc Pro B70 GPU</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Bus Standard</td>\n            <td class=\"value\">- PCI Express5.0 x16</td>\n        </tr>\n        <tr>\n            <td class=\"label\">DirectX</td>\n            <td class=\"value\">- 12 Ultimate</td>\n        </tr>\n        <tr>\n            <td class=\"label\">OpenGL</td>\n            <td class=\"value\">- 4.6</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Memory</td>\n            <td class=\"value\">- 32GB GDDR6</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Engine Clock</td>\n            <td class=\"value\">- GPU Clock: 2540 MHz</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Intel XMX Engines</td>\n            <td class=\"value\">- 256</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Compute Units</td>\n            <td class=\"value\">- 32</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Memory Speed</td>\n            <td class=\"value\">- 19 Gbps</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Memory Interface</td>\n            <td class=\"value\">- 256-bit</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Resolution</td>\n            <td class=\"value\">- Digital Max Resolution: 7680 x 4320</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Interface</td>\n            <td class=\"value\">- 1x DisplayPort 2.1 (Primary, up to UHBR13.5), 3x DisplayPort 2.1 (up to UHBR10)</td>\n        </tr>\n        <tr>\n            <td class=\"label\">HDCP</td>\n            <td class=\"value\">- Yes</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Multi-view</td>\n            <td class=\"value\">- 4</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Power Connector</td>\n            <td class=\"value\">- 1 x 12V-2x6-pin</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Accessories</td>\n            <td class=\"value\">- 1 x Quick Installation Guide, 1 x 12V-2x6 to 2 x 8-pin Power Cable</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Dimensions</td>\n            <td class=\"value\">- 271 x 112 x 39 mm, 2-slot</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Net Weight</td>\n            <td class=\"value\">- 1057 g</td>\n        </tr>\n    </table>\n\n\n</body>",
+      "published_at": "2026-12-07T10:52:34+07:00",
+      "created_at": "2026-12-07T10:41:08+07:00",
+      "updated_at": "2026-12-16T06:57:57+07:00",
+      "vendor": "ASROCK",
+      "product_type": "Graphic Card",
+      "tags": [
+        "256-bit",
+        "32GB GDDR6",
+        "Intel ARC B70",
+        "NVIDIA GeForce RTX  5060"
+      ],
+      "variants": [
+        {
+          "id": 68777026978114,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "4711581492363",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 55301278302530,
+            "product_id": 15616349438274,
+            "position": 2,
+            "created_at": "2026-12-07T10:41:09+07:00",
+            "updated_at": "2026-12-07T15:26:07+07:00",
+            "alt": "ASROCK Intel Arc Pro B70 Creator 32GB-2-Nano Komputer",
+            "width": 800,
+            "height": 800,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asrock-intel-arc-pro-b70-creator-32gb-nano-komputer-7695082.jpg?v=1796631967",
+            "variant_ids": [
+              68777026978114
+            ]
+          },
+          "available": true,
+          "price": "37689000.00",
+          "grams": 2500,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15616349438274,
+          "created_at": "2026-12-07T10:41:09+07:00",
+          "updated_at": "2026-12-16T06:57:57+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 55301278269762,
+          "created_at": "2026-12-07T10:41:09+07:00",
+          "position": 1,
+          "updated_at": "2026-12-07T15:26:07+07:00",
+          "product_id": 15616349438274,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asrock-intel-arc-pro-b70-creator-32gb-nano-komputer-4826633.jpg?v=1796631967",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "id": 55301278302530,
+          "created_at": "2026-12-07T10:41:09+07:00",
+          "position": 2,
+          "updated_at": "2026-12-07T15:26:07+07:00",
+          "product_id": 15616349438274,
+          "variant_ids": [
+            68777026978114
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asrock-intel-arc-pro-b70-creator-32gb-nano-komputer-7695082.jpg?v=1796631967",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "id": 55301278335298,
+          "created_at": "2026-12-07T10:41:09+07:00",
+          "position": 3,
+          "updated_at": "2026-12-07T15:26:07+07:00",
+          "product_id": 15616349438274,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asrock-intel-arc-pro-b70-creator-32gb-nano-komputer-8073072.jpg?v=1796631967",
+          "width": 800,
+          "height": 667
+        },
+        {
+          "id": 55301278368066,
+          "created_at": "2026-12-07T10:41:09+07:00",
+          "position": 4,
+          "updated_at": "2026-12-07T15:26:07+07:00",
+          "product_id": 15616349438274,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asrock-intel-arc-pro-b70-creator-32gb-nano-komputer-9268857.jpg?v=1796631967",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "id": 55301278400834,
+          "created_at": "2026-12-07T10:41:09+07:00",
+          "position": 5,
+          "updated_at": "2026-12-07T15:26:07+07:00",
+          "product_id": 15616349438274,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asrock-intel-arc-pro-b70-creator-32gb-nano-komputer-5752752.jpg?v=1796631967",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "id": 55301278433602,
+          "created_at": "2026-12-07T10:41:09+07:00",
+          "position": 6,
+          "updated_at": "2026-12-07T15:26:07+07:00",
+          "product_id": 15616349438274,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asrock-intel-arc-pro-b70-creator-32gb-nano-komputer-2501978.jpg?v=1796631967",
+          "width": 800,
+          "height": 800
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15540380238146,
+      "title": "GIGABYTE Radeon RX 9070 GRE GAMING OC 12G",
+      "handle": "gigabyte-radeon-rx-9070-gre-gaming-oc-12g",
+      "body_html": "\n<table>\n        <tr>\n            <td class=\"label\">Graphics Processing</td>\n            <td class=\"value\">- Radeon RX 9070 GRE</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Core Clock</td>\n            <td class=\"value\">\n                - Boost Clock* : up to 2920 MHz<br>\n                - Game Clock* : up to 2340 MHz\n            </td>\n        </tr>\n        <tr>\n            <td class=\"label\">Stream Processors</td>\n            <td class=\"value\">- 3072</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Memory Clock</td>\n            <td class=\"value\">- 18 Gbps</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Memory Size</td>\n            <td class=\"value\">- 12GB</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Memory Type</td>\n            <td class=\"value\">- GDDR6</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Memory Bus</td>\n            <td class=\"value\">- 192 bit</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Card Bus</td>\n            <td class=\"value\">- PCI-E 5.0</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Digital max resolution</td>\n            <td class=\"value\">- 7680 x 4320</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Multi-view</td>\n            <td class=\"value\">- 4</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Card size</td>\n            <td class=\"value\">- L=288 W=132 H=50 mm</td>\n        </tr>\n        <tr>\n            <td class=\"label\">PCB Form</td>\n            <td class=\"value\">- ATX</td>\n        </tr>\n        <tr>\n            <td class=\"label\">DirectX</td>\n            <td class=\"value\">- DirectX 12 API</td>\n        </tr>\n        <tr>\n            <td class=\"label\">OpenGL</td>\n            <td class=\"value\">- OpenGL 4.6</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Recommended PSU</td>\n            <td class=\"value\">- 750W</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Power Connectors</td>\n            <td class=\"value\">- 8 pin*2</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Output</td>\n            <td class=\"value\">\n                - DisplayPort 2.1a x2<br>\n                - HDMI 2.1b x2\n            </td>\n        </tr>\n        <tr>\n            <td class=\"label\">Accessories</td>\n            <td class=\"value\">- Quick guide</td>\n        </tr>\n    </table>\n\n",
+      "published_at": "2026-11-17T10:47:53+07:00",
+      "created_at": "2026-11-17T10:47:52+07:00",
+      "updated_at": "2026-12-16T06:58:00+07:00",
+      "vendor": "Gigabyte",
+      "product_type": "Graphic Card",
+      "tags": [
+        "12GB GDDR6",
+        "192-bit",
+        "AMD Radeon RX 9070 GRE"
+      ],
+      "variants": [
+        {
+          "id": 68227485925698,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "889523050064",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 54821656396098,
+            "product_id": 15540380238146,
+            "position": 1,
+            "created_at": "2026-11-17T10:47:52+07:00",
+            "updated_at": "2026-11-17T20:17:10+07:00",
+            "alt": "GIGABYTE Radeon RX 9070 GRE GAMING OC 12G-1-Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-nano-komputer-1999095.jpg?v=1794921430",
+            "variant_ids": [
+              68227485925698
+            ]
+          },
+          "available": true,
+          "price": "13619000.00",
+          "grams": 3300,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15540380238146,
+          "created_at": "2026-11-17T10:47:52+07:00",
+          "updated_at": "2026-12-16T06:58:00+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 54821656396098,
+          "created_at": "2026-11-17T10:47:52+07:00",
+          "position": 1,
+          "updated_at": "2026-11-17T20:17:10+07:00",
+          "product_id": 15540380238146,
+          "variant_ids": [
+            68227485925698
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-nano-komputer-1999095.jpg?v=1794921430",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54821656428866,
+          "created_at": "2026-11-17T10:47:52+07:00",
+          "position": 2,
+          "updated_at": "2026-11-17T20:17:10+07:00",
+          "product_id": 15540380238146,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-nano-komputer-4866579.jpg?v=1794921430",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54821656461634,
+          "created_at": "2026-11-17T10:47:52+07:00",
+          "position": 3,
+          "updated_at": "2026-11-17T20:17:10+07:00",
+          "product_id": 15540380238146,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-nano-komputer-6986958.jpg?v=1794921430",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54821656494402,
+          "created_at": "2026-11-17T10:47:52+07:00",
+          "position": 4,
+          "updated_at": "2026-11-17T20:17:10+07:00",
+          "product_id": 15540380238146,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-nano-komputer-9909994.jpg?v=1794921430",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54821656527170,
+          "created_at": "2026-11-17T10:47:52+07:00",
+          "position": 5,
+          "updated_at": "2026-11-17T20:17:10+07:00",
+          "product_id": 15540380238146,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-nano-komputer-6322713.jpg?v=1794921430",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54821656559938,
+          "created_at": "2026-11-17T10:47:52+07:00",
+          "position": 6,
+          "updated_at": "2026-11-17T20:17:10+07:00",
+          "product_id": 15540380238146,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-nano-komputer-1732155.jpg?v=1794921430",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54821656592706,
+          "created_at": "2026-11-17T10:47:52+07:00",
+          "position": 7,
+          "updated_at": "2026-11-17T20:17:10+07:00",
+          "product_id": 15540380238146,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-nano-komputer-9872847.jpg?v=1794921430",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15566157054274,
+      "title": "PNY GeForce RTX 5070 Ti OC 16GB GDDR7",
+      "handle": "pny-geforce-rtx-5070-ti-oc-16gb-gddr7",
+      "body_html": "<table style=\"width: 100.034%; height: 333.027px;\">\n<tbody>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">PNY Part Number</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- VCG5070T16TFXPB1-O</td>\n</tr>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">Architecture</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- Blackwell</td>\n</tr>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">CUDA Cores</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- 8,960</td>\n</tr>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">Clock Speed</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- 2.3 GHz</td>\n</tr>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">Memory Speed (Gbps)</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- 28</td>\n</tr>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">Memory Size</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- 16GB GDDR7</td>\n</tr>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">Memory Interface</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- 256-bit</td>\n</tr>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">Memory Bandwidth (GB/sec)</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- Up to 896</td>\n</tr>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">TDP</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- 300 W</td>\n</tr>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">NVLink</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- Not Supported</td>\n</tr>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">Outputs</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- DisplayPort 2.1b (x3), HDMI 2.1b</td>\n</tr>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">Multi-Screen</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- 4</td>\n</tr>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">Resolution</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- 4K at 480Hz or 8K at 165Hz with DSC3/</td>\n</tr>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">Power Input</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- 16-pin (One 16-pin to Three 8-pin)</td>\n</tr>\n<tr style=\"height: 19.5898px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 19.5898px;\">Bus Type</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 19.5898px;\">- PCI-Express 5.0 x16</td>\n</tr>\n<tr style=\"height: 39.1797px;\">\n<td class=\"label\" style=\"width: 40.394%; height: 39.1797px;\">Card Dimensions</td>\n<td class=\"value\" style=\"width: 57.3477%; height: 39.1797px;\">- 11.80\" x 4.73\" x2.35\"; 2.98 Slot<br>- 300x120x60mm</td>\n</tr>\n</tbody>\n</table>",
+      "published_at": "2026-12-01T16:02:12+07:00",
+      "created_at": "2026-11-25T18:01:53+07:00",
+      "updated_at": "2026-12-16T06:57:57+07:00",
+      "vendor": "PNY",
+      "product_type": "Graphic Card",
+      "tags": [
+        "16GB GDDR7",
+        "256-bit",
+        "NVIDIA GeForce RTX  5070 Ti"
+      ],
+      "variants": [
+        {
+          "id": 68335360409922,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "751492794594",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 54980561207618,
+            "product_id": 15566157054274,
+            "position": 2,
+            "created_at": "2026-11-25T18:01:53+07:00",
+            "updated_at": "2026-12-02T04:13:10+07:00",
+            "alt": "PNY GeForce RTX 5070 Ti OC 16GB GDDR7-1-Nano Komputer",
+            "width": 800,
+            "height": 800,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-nano-komputer-2609441.jpg?v=1796159590",
+            "variant_ids": [
+              68335360409922
+            ]
+          },
+          "available": true,
+          "price": "28549000.00",
+          "grams": 2700,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15566157054274,
+          "created_at": "2026-11-25T18:01:53+07:00",
+          "updated_at": "2026-12-16T06:57:57+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 55146199384386,
+          "created_at": "2026-12-03T13:26:51+07:00",
+          "position": 1,
+          "updated_at": "2026-12-04T05:15:15+07:00",
+          "product_id": 15566157054274,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-nano-komputer-4053835.png?v=1796336115",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54980561207618,
+          "created_at": "2026-11-25T18:01:53+07:00",
+          "position": 2,
+          "updated_at": "2026-12-02T04:13:10+07:00",
+          "product_id": 15566157054274,
+          "variant_ids": [
+            68335360409922
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-nano-komputer-2609441.jpg?v=1796159590",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "id": 54980561240386,
+          "created_at": "2026-11-25T18:01:53+07:00",
+          "position": 3,
+          "updated_at": "2026-12-02T04:13:10+07:00",
+          "product_id": 15566157054274,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-nano-komputer-6609495.jpg?v=1796159590",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54980561273154,
+          "created_at": "2026-11-25T18:01:53+07:00",
+          "position": 4,
+          "updated_at": "2026-12-02T04:13:10+07:00",
+          "product_id": 15566157054274,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-nano-komputer-9783411.jpg?v=1796159590",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54980561305922,
+          "created_at": "2026-11-25T18:01:53+07:00",
+          "position": 5,
+          "updated_at": "2026-12-02T04:13:10+07:00",
+          "product_id": 15566157054274,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-nano-komputer-8303831.jpg?v=1796159590",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54980561338690,
+          "created_at": "2026-11-25T18:01:53+07:00",
+          "position": 6,
+          "updated_at": "2026-12-02T04:13:10+07:00",
+          "product_id": 15566157054274,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-nano-komputer-5985862.jpg?v=1796159590",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54980561371458,
+          "created_at": "2026-11-25T18:01:53+07:00",
+          "position": 7,
+          "updated_at": "2026-12-02T04:13:10+07:00",
+          "product_id": 15566157054274,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-nano-komputer-3005457.jpg?v=1796159590",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54980561404226,
+          "created_at": "2026-11-25T18:01:53+07:00",
+          "position": 8,
+          "updated_at": "2026-12-02T04:13:10+07:00",
+          "product_id": 15566157054274,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/pny-geforce-rtx-5070-ti-oc-16gb-gddr7-nano-komputer-9879281.jpg?v=1796159590",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15438009368898,
+      "title": "GIGABYTE Radeon AI PRO R9700 AI TOP 32G",
+      "handle": "gigabyte-radeon-ai-pro-r9700-ai-top-32g",
+      "body_html": "<body>    \n\n    <table>\n        <tr>\n            <td>Specifications :</td>\n        </tr>\n        <tr>\n            <td>\n                GRAPHICS PROCESSING<br>\n                - Radeon AI PRO R9700 (Rev 1.1)\n            </td>\n        </tr>\n        <tr>\n            <td>\n                CLOCK SPEEDS<br>\n                - Boost Frequency: 2920 MHz<br>\n                - Game Frequency: 2350 MHz\n            </td>\n        </tr>\n        <tr>\n            <td>\n                PROCESSORS &amp; ACCELERATORS<br>\n                - Stream Processors: 4096<br>\n                - Computing Units: 64<br>\n                - AI Accelerators: 128<br>\n                - Ray Accelerators: 64<br>\n                - ROPs: 128\n            </td>\n        </tr>\n        <tr>\n            <td>\n                COMPUTING PERFORMANCE<br>\n                - Peak Single Precision Matrix (FP32): 47.8 TFLOPS<br>\n                - Peak Half Precision (FP16): 95.7 TFLOPS<br>\n                - Peak INT8 Performance: 766 TOPS<br>\n                - Peak INT4 Performance: 1531 TOPS\n            </td>\n        </tr>\n        <tr>\n            <td>\n                MEMORY SPECIFICATIONS<br>\n                - Memory Size: 32 GB<br>\n                - Memory Type: GDDR6<br>\n                - Memory Clock: 20000 MHz<br>\n                - Memory Bus: 256-bit<br>\n                - Memory Bandwidth: 640 GB/s\n            </td>\n        </tr>\n        <tr>\n            <td>\n                CARD BUS &amp; DIMENSIONS<br>\n                - Card Bus: PCI-E 5.0 x16<br>\n                - Card Size: H=40, L=267, W=111 mm (Dual Slot)<br>\n                - PCB Form: ATX\n            </td>\n        </tr>\n        <tr>\n            <td>\n                DISPLAY &amp; OUTPUTS<br>\n                - Digital Max Resolution: 7680 x 4320<br>\n                - Multi-view: 4 displays<br>\n                - Output Ports: DisplayPort 2.1a x3, HDMI 2.1b x1\n            </td>\n        </tr>\n        <tr>\n            <td>\n                POWER &amp; CONNECTORS<br>\n                - Recommended PSU: 750W<br>\n                - Power Connectors: 16-pin x1\n            </td>\n        </tr>\n        <tr>\n            <td>\n                TECHNOLOGY &amp; API SUPPORT<br>\n                - DirectX: DirectX 12 API<br>\n                - OpenGL: OpenGL 4.6<br>\n                - Decode / Encode Technology: 4K H.264, H.265 / HEVC, AV1 (Decode/Encode)\n            </td>\n        </tr>\n        <tr>\n            <td>\n                ACCESSORIES<br>\n                - VGA Manual<br>\n                - 1x 12V-2x6 to 2x PCIe 8-pin adapter\n            </td>\n        </tr>\n    </table>\n\n</body>",
+      "published_at": "2026-10-16T17:36:59+07:00",
+      "created_at": "2026-10-16T17:36:58+07:00",
+      "updated_at": "2026-12-16T06:58:29+07:00",
+      "vendor": "Gigabyte",
+      "product_type": "Graphic Card",
+      "tags": [
+        "256-bit",
+        "32GB GDDR6",
+        "AMD Radeon AI PRO R9700"
+      ],
+      "variants": [
+        {
+          "id": 67772843360578,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "889523052266",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 54125597753666,
+            "product_id": 15438009368898,
+            "position": 1,
+            "created_at": "2026-10-16T17:36:58+07:00",
+            "updated_at": "2026-10-16T18:38:22+07:00",
+            "alt": "GIGABYTE Radeon AI PRO R9700 AI TOP 32G-1-Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-ai-pro-r9700-ai-top-32g-nano-komputer-5716492.jpg?v=1792150702",
+            "variant_ids": [
+              67772843360578
+            ]
+          },
+          "available": true,
+          "price": "54649000.00",
+          "grams": 3000,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15438009368898,
+          "created_at": "2026-10-16T17:36:58+07:00",
+          "updated_at": "2026-12-16T06:58:29+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 54125597753666,
+          "created_at": "2026-10-16T17:36:58+07:00",
+          "position": 1,
+          "updated_at": "2026-10-16T18:38:22+07:00",
+          "product_id": 15438009368898,
+          "variant_ids": [
+            67772843360578
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-ai-pro-r9700-ai-top-32g-nano-komputer-5716492.jpg?v=1792150702",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54125597786434,
+          "created_at": "2026-10-16T17:36:58+07:00",
+          "position": 2,
+          "updated_at": "2026-10-16T18:38:22+07:00",
+          "product_id": 15438009368898,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-ai-pro-r9700-ai-top-32g-nano-komputer-6095448.jpg?v=1792150702",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54125597819202,
+          "created_at": "2026-10-16T17:36:58+07:00",
+          "position": 3,
+          "updated_at": "2026-10-16T18:38:22+07:00",
+          "product_id": 15438009368898,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-ai-pro-r9700-ai-top-32g-nano-komputer-2043132.jpg?v=1792150702",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54125597851970,
+          "created_at": "2026-10-16T17:36:58+07:00",
+          "position": 4,
+          "updated_at": "2026-10-16T18:38:22+07:00",
+          "product_id": 15438009368898,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-ai-pro-r9700-ai-top-32g-nano-komputer-8138125.jpg?v=1792150702",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54125597884738,
+          "created_at": "2026-10-16T17:36:58+07:00",
+          "position": 5,
+          "updated_at": "2026-10-16T18:38:22+07:00",
+          "product_id": 15438009368898,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-ai-pro-r9700-ai-top-32g-nano-komputer-8209321.jpg?v=1792150702",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54125597917506,
+          "created_at": "2026-10-16T17:36:58+07:00",
+          "position": 6,
+          "updated_at": "2026-10-16T18:38:22+07:00",
+          "product_id": 15438009368898,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/gigabyte-radeon-ai-pro-r9700-ai-top-32g-nano-komputer-3324049.jpg?v=1792150702",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15641982042434,
+      "title": "KLEVV KD5AGUA80-64A320I BOLT V 32GB (2x16GB) DDR5 DRAM 6400MHz CL32 Kit - Pure White",
+      "handle": "klevv-kd5agua80-64a320i-bolt-v-32gb-2x16gb-ddr5-dram-6400mhz-cl32-kit-pure-white",
+      "body_html": "<table style=\"width: 100.01%;\">\n<tbody>\n<tr>\n<td class=\"label\" style=\"width: 26.91%;\">Format</td>\n<td class=\"value\" style=\"width: 72.14%;\">288 Pin DDR5 Unbuffered DIMM</td>\n</tr>\n<tr>\n<td class=\"label\" style=\"width: 26.91%;\">Color</td>\n<td class=\"value\" style=\"width: 72.14%;\">Pure White</td>\n</tr>\n<tr>\n<td class=\"label\" style=\"width: 26.91%;\">Tested Speed</td>\n<td class=\"value\" style=\"width: 72.14%;\">6400MT/s</td>\n</tr>\n<tr>\n<td class=\"label\" style=\"width: 26.91%;\">Capacity</td>\n<td class=\"value\" style=\"width: 72.14%;\">16GBx2</td>\n</tr>\n<tr>\n<td class=\"label\" style=\"width: 26.91%;\">Tested Timing</td>\n<td class=\"value\" style=\"width: 72.14%;\">32-38-38-78</td>\n</tr>\n<tr>\n<td class=\"label\" style=\"width: 26.91%;\">Tested Voltage</td>\n<td class=\"value\" style=\"width: 72.14%;\">1.4V, 1.35V</td>\n</tr>\n<tr>\n<td class=\"label\" style=\"width: 26.91%;\">Profile Support</td>\n<td class=\"value\" style=\"width: 72.14%;\">Intel XMP 3.0, AMD EXPO</td>\n</tr>\n<tr>\n<td class=\"label\" style=\"width: 26.91%;\">Dimension</td>\n<td class=\"value\" style=\"width: 72.14%;\">137.8(L) x 34(W) x 8(H) mm</td>\n</tr>\n<tr>\n<td class=\"label\" style=\"width: 26.91%;\">Warranty</td>\n<td class=\"value\" style=\"width: 72.14%;\">Limited Lifetime Warranty</td>\n</tr>\n</tbody>\n</table>",
+      "published_at": "2026-12-12T10:33:14+07:00",
+      "created_at": "2026-12-11T16:56:29+07:00",
+      "updated_at": "2026-12-16T06:57:57+07:00",
+      "vendor": "KLEVV",
+      "product_type": "Memory",
+      "tags": [
+        "32GB (2x16GB)",
+        "6400 CL 32",
+        "AMD EXPO Profile Ready",
+        "Intel XMP 3.0 Ready",
+        "PC5-51200 (DDR5-6400)"
+      ],
+      "variants": [
+        {
+          "id": 68896540328258,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "4895194968573",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 55447400251714,
+            "product_id": 15641982042434,
+            "position": 1,
+            "created_at": "2026-12-11T16:56:29+07:00",
+            "updated_at": "2026-12-11T16:56:30+07:00",
+            "alt": null,
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/5435dcc8095749a68547ff69d973785a_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796982990",
+            "variant_ids": [
+              68896540328258
+            ]
+          },
+          "available": false,
+          "price": "9939000.00",
+          "grams": 500,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15641982042434,
+          "created_at": "2026-12-11T16:56:29+07:00",
+          "updated_at": "2026-12-16T06:57:57+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 55447400251714,
+          "created_at": "2026-12-11T16:56:29+07:00",
+          "position": 1,
+          "updated_at": "2026-12-11T16:56:30+07:00",
+          "product_id": 15641982042434,
+          "variant_ids": [
+            68896540328258
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/5435dcc8095749a68547ff69d973785a_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796982990",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55447400284482,
+          "created_at": "2026-12-11T16:56:29+07:00",
+          "position": 2,
+          "updated_at": "2026-12-11T16:56:30+07:00",
+          "product_id": 15641982042434,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/51b1adbf1f06451bb2b6345e58071499_tplv-aphluv4xwc-origin-jpeg.jpg?v=1796982990",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15563030495554,
+      "title": "MSI MAG B850M MORTAR MAX WIFI",
+      "handle": "msi-mag-b850m-mortar-max-wifi",
+      "body_html": "<meta charset=\"UTF-8\">\n<style>\n        body {\n            margin: 0;\n            padding: 0;\n            font-family: Arial, sans-serif;\n        }\n        table {\n            width: 100%;\n            border-collapse: collapse;\n            background-color: transparent;\n            margin: 0;\n            padding: 0;\n        }\n        td {\n            margin: 0;\n            padding: 8px 12px;\n            border-bottom: 1px solid #e0e0e0;\n            font-weight: normal;\n            vertical-align: top;\n        }\n        td.label {\n            width: 40%;\n        }\n        td.value {\n            width: 60%;\n        }\n    </style>\n<table style=\"width: 100%; height: 685.781px;\">\n<tbody>\n<tr style=\"height: 19.5938px;\">\n<td class=\"label\" style=\"width: 36.4372%; height: 19.5938px;\">Chipset</td>\n<td class=\"value\" style=\"width: 56.41%; height: 19.5938px;\">- AMD B850</td>\n</tr>\n<tr style=\"height: 39.1875px;\">\n<td class=\"label\" style=\"width: 36.4372%; height: 39.1875px;\">CPU</td>\n<td class=\"value\" style=\"width: 56.41%; height: 39.1875px;\">- Supports AMD Ryzen 9000/ 8000/ 7000 Series Desktop Processors, Socket AM5</td>\n</tr>\n<tr style=\"height: 156.75px;\">\n<td class=\"label\" style=\"width: 36.4372%; height: 156.75px;\">Memory</td>\n<td class=\"value\" style=\"width: 56.41%; height: 156.75px;\">- 4x DDR5 UDIMM, Maximum Memory Capacity 256GB<br>- Memory Support DDR5 8400 - 5600 (OC) MT/s / 5600 - 4800 (JEDEC) MT/s<br>- Ryzen 9000 Series Processors max. overclocking frequency:<br>- 1DPC 1R Max speed up to 8400+ MT/s<br>- 1DPC 2R Max speed up to 6400+ MT/s<br>- 2DPC 1R Max speed up to 6400+ MT/s<br>- 2DPC 2R Max speed up to 6400+ MT/s</td>\n</tr>\n<tr style=\"height: 19.5938px;\">\n<td class=\"label\" style=\"width: 36.4372%; height: 19.5938px;\">Onboard Graphics</td>\n<td class=\"value\" style=\"width: 56.41%; height: 19.5938px;\">- 1x HDMI</td>\n</tr>\n<tr style=\"height: 19.5938px;\">\n<td class=\"label\" style=\"width: 36.4372%; height: 19.5938px;\">Slot</td>\n<td class=\"value\" style=\"width: 56.41%; height: 19.5938px;\">- 1x PCI-E x16 slot</td>\n</tr>\n<tr style=\"height: 176.344px;\">\n<td class=\"label\" style=\"width: 36.4372%; height: 176.344px;\">Storage</td>\n<td class=\"value\" style=\"width: 56.41%; height: 176.344px;\">- 4x M.2<br>- M.2_1 Source (From CPU) supports up to PCIe 5.0 x4 , supports 2280/2260 devices<br>- M.2_2 Source (From CPU) supports up to PCIe 5.0 x4 , supports 2280/2260 devices<br>- M.2_3 Source (From Chipset) supports up to PCIe 4.0 x4 , supports 2280/2260 devices<br>- M.2_4 Source (From Chipset) supports up to PCIe 4.0 x4 , supports 2280 devices</td>\n</tr>\n<tr style=\"height: 117.562px;\">\n<td class=\"label\" style=\"width: 36.4372%; height: 117.562px;\">USB</td>\n<td class=\"value\" style=\"width: 56.41%; height: 117.562px;\">- 4x USB 2.0 (Front)<br>- 4x USB 5Gbps Type A (Rear)<br>- 2x USB 5Gbps Type A (Front)<br>- 4x USB 10Gbps Type A (Rear)<br>- 3x USB 10Gbps Type C (Rear)<br>- 1x USB 20Gbps Type C (Front)</td>\n</tr>\n<tr style=\"height: 19.5938px;\">\n<td class=\"label\" style=\"width: 36.4372%; height: 19.5938px;\">LAN</td>\n<td class=\"value\" style=\"width: 56.41%; height: 19.5938px;\">- 1x 5G LAN</td>\n</tr>\n<tr style=\"height: 39.1875px;\">\n<td class=\"label\" style=\"width: 36.4372%; height: 39.1875px;\">WIRELESS LAN &amp; BLUETOOTH</td>\n<td class=\"value\" style=\"width: 56.41%; height: 39.1875px;\">- Wi-Fi 7<br>- Supports Bluetooth 5.4**, MLO, 4KQAM</td>\n</tr>\n<tr style=\"height: 39.1875px;\">\n<td class=\"label\" style=\"width: 36.4372%; height: 39.1875px;\">LED FEATURE</td>\n<td class=\"value\" style=\"width: 56.41%; height: 39.1875px;\">- 4x EZ Debug LED<br>- 1x EZ Memory Detection LED</td>\n</tr>\n<tr style=\"height: 39.1875px;\">\n<td class=\"label\" style=\"width: 36.4372%; height: 39.1875px;\">PCB Info</td>\n<td class=\"value\" style=\"width: 56.41%; height: 39.1875px;\">- mATX<br>- 243.84mmx243.84mm</td>\n</tr>\n</tbody>\n</table>",
+      "published_at": "2026-12-04T13:57:52+07:00",
+      "created_at": "2026-11-24T13:25:26+07:00",
+      "updated_at": "2026-12-16T06:57:57+07:00",
+      "vendor": "MSi",
+      "product_type": "Motherboard",
+      "tags": [
+        "4x DDR5 DIMM",
+        "AMD B850 Chipset",
+        "DDR5",
+        "Micro ATX",
+        "WiFi 7"
+      ],
+      "variants": [
+        {
+          "id": 68318603313474,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "824142458990",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 54960034349378,
+            "product_id": 15563030495554,
+            "position": 1,
+            "created_at": "2026-11-24T13:25:26+07:00",
+            "updated_at": "2026-12-05T08:31:10+07:00",
+            "alt": "MSI MAG B850M MORTAR MAX WIFI-1-Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/msi-mag-b850m-mortar-max-wifi-nano-komputer-9059404.jpg?v=1796434270",
+            "variant_ids": [
+              68318603313474
+            ]
+          },
+          "available": true,
+          "price": "4429000.00",
+          "grams": 2500,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15563030495554,
+          "created_at": "2026-11-24T13:25:26+07:00",
+          "updated_at": "2026-12-16T06:57:57+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 54960034349378,
+          "created_at": "2026-11-24T13:25:26+07:00",
+          "position": 1,
+          "updated_at": "2026-12-05T08:31:10+07:00",
+          "product_id": 15563030495554,
+          "variant_ids": [
+            68318603313474
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/msi-mag-b850m-mortar-max-wifi-nano-komputer-9059404.jpg?v=1796434270",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54960034382146,
+          "created_at": "2026-11-24T13:25:26+07:00",
+          "position": 2,
+          "updated_at": "2026-12-05T08:31:11+07:00",
+          "product_id": 15563030495554,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/msi-mag-b850m-mortar-max-wifi-nano-komputer-1249701.jpg?v=1796434271",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54960034414914,
+          "created_at": "2026-11-24T13:25:26+07:00",
+          "position": 3,
+          "updated_at": "2026-12-05T08:31:11+07:00",
+          "product_id": 15563030495554,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/msi-mag-b850m-mortar-max-wifi-nano-komputer-5600128.jpg?v=1796434271",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54960034447682,
+          "created_at": "2026-11-24T13:25:26+07:00",
+          "position": 4,
+          "updated_at": "2026-12-05T08:31:11+07:00",
+          "product_id": 15563030495554,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/msi-mag-b850m-mortar-max-wifi-nano-komputer-5014550.jpg?v=1796434271",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54960034480450,
+          "created_at": "2026-11-24T13:25:26+07:00",
+          "position": 5,
+          "updated_at": "2026-12-05T08:31:11+07:00",
+          "product_id": 15563030495554,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/msi-mag-b850m-mortar-max-wifi-nano-komputer-9671532.jpg?v=1796434271",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15592421261634,
+      "title": "TEAM T-FORCE GE PRO 2TB M.2 PCIe Gen5x4 NVMe SSD with Dark Airflow Cooler (TM8FG3002T0C133)",
+      "handle": "team-t-force-ge-pro-2tb-m-2-pcie-gen5x4-nvme-ssd-with-dark-airflow-cooler-tm8fg3002t0c133",
+      "body_html": "<table>\n<tbody>\n<tr>\n<td class=\"label\">Product Number</td>\n<td class=\"value\">TM8FG3002T0C133</td>\n</tr>\n<tr>\n<td class=\"label\">Model</td>\n<td class=\"value\">GE PRO M.2 PCIe 5.0 SSD</td>\n</tr>\n<tr>\n<td class=\"label\">Capacity</td>\n<td class=\"value\">2TB</td>\n</tr>\n<tr>\n<td class=\"label\">Sequntial Read</td>\n<td class=\"value\">up to 14,000 MB/s</td>\n</tr>\n<tr>\n<td class=\"label\">Sequntial Write</td>\n<td class=\"value\">up to 11,800 MB/s</td>\n</tr>\n<tr>\n<td class=\"label\">TBW</td>\n<td class=\"value\">1200TBW</td>\n</tr>\n<tr>\n<td class=\"label\">Dram Cache</td>\n<td class=\"value\">Yes</td>\n</tr>\n<tr>\n<td class=\"label\">Interface</td>\n<td class=\"value\">PCIe Gen5x4 with NVMe</td>\n</tr>\n<tr>\n<td class=\"label\">Voltage</td>\n<td class=\"value\">DC +3.3V</td>\n</tr>\n<tr>\n<td class=\"label\">Operation Temperature</td>\n<td class=\"value\">0˚C ~ 70˚C</td>\n</tr>\n<tr>\n<td class=\"label\">Storage Temperature</td>\n<td class=\"value\">-40˚C ~ 85˚C</td>\n</tr>\n<tr>\n<td class=\"label\">Dimensions</td>\n<td class=\"value\">- 80.0(L) x 22.0(W) x 3.9(H)mm with Graphene heat sink<br>- 77.0(L) x 24.7(W) x 62.3(H) mm with AirFlow I heat sink</td>\n</tr>\n<tr>\n<td class=\"label\">Vibration</td>\n<td class=\"value\">80Hz~2,000Hz/20G</td>\n</tr>\n<tr>\n<td class=\"label\">Shock</td>\n<td class=\"value\">1,500G/0.5ms</td>\n</tr>\n<tr>\n<td class=\"label\">MTBF</td>\n<td class=\"value\">1,700,000 Hours</td>\n</tr>\n<tr>\n<td class=\"label\">Operating System</td>\n<td class=\"value\">- Windows 11 / 10 / 8.1 / 8 / 7 / Vista<br>- MAC OS 10.4 or later<br>- Linux 2.6.33 or later</td>\n</tr>\n</tbody>\n</table>",
+      "published_at": "2026-12-03T16:12:51+07:00",
+      "created_at": "2026-12-03T16:12:16+07:00",
+      "updated_at": "2026-12-16T06:57:57+07:00",
+      "vendor": "TEAMGROUP",
+      "product_type": "Storage",
+      "tags": [
+        "2TB",
+        "M.2 2280",
+        "With Heatsink"
+      ],
+      "variants": [
+        {
+          "id": 68696667193666,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "4711430801822",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 55149565378882,
+            "product_id": 15592421261634,
+            "position": 1,
+            "created_at": "2026-12-03T16:12:16+07:00",
+            "updated_at": "2026-12-04T05:15:15+07:00",
+            "alt": "TEAM T-FORCE GE PRO 2TB M.2 PCIe Gen5x4 NVMe SSD with Dark Airflow Cooler (TM8FG3002T0C133)-1-Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/team-t-force-ge-pro-2tb-m2-pcie-gen5x4-nvme-ssd-with-dark-airflow-cooler-tm8fg3002t0c133-nano-komputer-7178780.jpg?v=1796336115",
+            "variant_ids": [
+              68696667193666
+            ]
+          },
+          "available": true,
+          "price": "5899000.00",
+          "grams": 700,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15592421261634,
+          "created_at": "2026-12-03T16:12:16+07:00",
+          "updated_at": "2026-12-16T06:57:57+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 55149565378882,
+          "created_at": "2026-12-03T16:12:16+07:00",
+          "position": 1,
+          "updated_at": "2026-12-04T05:15:15+07:00",
+          "product_id": 15592421261634,
+          "variant_ids": [
+            68696667193666
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/team-t-force-ge-pro-2tb-m2-pcie-gen5x4-nvme-ssd-with-dark-airflow-cooler-tm8fg3002t0c133-nano-komputer-7178780.jpg?v=1796336115",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55149565411650,
+          "created_at": "2026-12-03T16:12:16+07:00",
+          "position": 2,
+          "updated_at": "2026-12-04T05:15:15+07:00",
+          "product_id": 15592421261634,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/team-t-force-ge-pro-2tb-m2-pcie-gen5x4-nvme-ssd-with-dark-airflow-cooler-tm8fg3002t0c133-nano-komputer-2662701.jpg?v=1796336115",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55149565444418,
+          "created_at": "2026-12-03T16:12:16+07:00",
+          "position": 3,
+          "updated_at": "2026-12-04T05:15:15+07:00",
+          "product_id": 15592421261634,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/team-t-force-ge-pro-2tb-m2-pcie-gen5x4-nvme-ssd-with-dark-airflow-cooler-tm8fg3002t0c133-nano-komputer-7047985.jpg?v=1796336115",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55149565477186,
+          "created_at": "2026-12-03T16:12:16+07:00",
+          "position": 4,
+          "updated_at": "2026-12-04T05:15:15+07:00",
+          "product_id": 15592421261634,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/team-t-force-ge-pro-2tb-m2-pcie-gen5x4-nvme-ssd-with-dark-airflow-cooler-tm8fg3002t0c133-nano-komputer-6618849.jpg?v=1796336115",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15505835327810,
+      "title": "SAMSUNG Portable SSD T9 USB 3.2 Gen 2x2 1TB",
+      "handle": "samsung-portable-ssd-t9-usb-3-2-gen-2x2-1tb",
+      "body_html": "<table style=\"width: 99.9763%; height: 274.491px;\">\n<tbody>\n<tr style=\"height: 19.6065px;\">\n<td class=\"label\" style=\"width: 23.0972%; height: 19.6065px;\">Interface</td>\n<td class=\"value\" style=\"width: 75.0983%; height: 19.6065px;\">USB 3.2 Gen 2x2 (20 Gbps)</td>\n</tr>\n<tr style=\"height: 19.6065px;\">\n<td class=\"label\" style=\"width: 23.0972%; height: 19.6065px;\">Capacity</td>\n<td class=\"value\" style=\"width: 75.0983%; height: 19.6065px;\">1TB</td>\n</tr>\n<tr style=\"height: 19.6065px;\">\n<td class=\"label\" style=\"width: 23.0972%; height: 19.6065px;\">Sequential Read</td>\n<td class=\"value\" style=\"width: 75.0983%; height: 19.6065px;\">Up to 2,000 MB/s</td>\n</tr>\n<tr style=\"height: 19.6065px;\">\n<td class=\"label\" style=\"width: 23.0972%; height: 19.6065px;\">Sequential Write</td>\n<td class=\"value\" style=\"width: 75.0983%; height: 19.6065px;\">Up to 2,000 MB/s</td>\n</tr>\n<tr style=\"height: 39.213px;\">\n<td class=\"label\" style=\"width: 23.0972%; height: 39.213px;\">Transfer Speed</td>\n<td class=\"value\" style=\"width: 75.0983%; height: 39.213px;\">- Up to 2,000MB/s (Sequential Read)<br>- Up to 1,950MB/s (Sequential Write)</td>\n</tr>\n<tr style=\"height: 19.6065px;\">\n<td class=\"label\" style=\"width: 23.0972%; height: 19.6065px;\">Dimension</td>\n<td class=\"value\" style=\"width: 75.0983%; height: 19.6065px;\">88 x 60 x 14 mm</td>\n</tr>\n<tr style=\"height: 19.6065px;\">\n<td class=\"label\" style=\"width: 23.0972%; height: 19.6065px;\">Durability</td>\n<td class=\"value\" style=\"width: 75.0983%; height: 19.6065px;\">Drop resistant up to 3 meters</td>\n</tr>\n<tr style=\"height: 19.6065px;\">\n<td class=\"label\" style=\"width: 23.0972%; height: 19.6065px;\">Encryption</td>\n<td class=\"value\" style=\"width: 75.0983%; height: 19.6065px;\">AES 256-bit hardware encryption</td>\n</tr>\n<tr style=\"height: 19.6065px;\">\n<td class=\"label\" style=\"width: 23.0972%; height: 19.6065px;\">UASP Mode</td>\n<td class=\"value\" style=\"width: 75.0983%; height: 19.6065px;\">Supported</td>\n</tr>\n<tr style=\"height: 19.6065px;\">\n<td class=\"label\" style=\"width: 23.0972%; height: 19.6065px;\">Management SW5)</td>\n<td class=\"value\" style=\"width: 75.0983%; height: 19.6065px;\">Samsung Magician Software</td>\n</tr>\n<tr style=\"height: 19.6065px;\">\n<td class=\"label\" style=\"width: 23.0972%; height: 19.6065px;\">Certification</td>\n<td class=\"value\" style=\"width: 75.0983%; height: 19.6065px;\">CE, BSMI, KC, VCCI, RCM, FCC, IC, UL, TUV, CB, EAC, UKCA, BIS</td>\n</tr>\n<tr style=\"height: 19.6065px;\">\n<td class=\"label\" style=\"width: 23.0972%; height: 19.6065px;\">RoHS Compliance</td>\n<td class=\"value\" style=\"width: 75.0983%; height: 19.6065px;\">RoHS 2</td>\n</tr>\n<tr style=\"height: 19.6065px;\">\n<td class=\"label\" style=\"width: 23.0972%; height: 19.6065px;\">Warranty6)</td>\n<td class=\"value\" style=\"width: 75.0983%; height: 19.6065px;\">Five (5) year limited warranty</td>\n</tr>\n</tbody>\n</table>",
+      "published_at": "2026-11-07T13:18:56+07:00",
+      "created_at": "2026-11-07T13:18:55+07:00",
+      "updated_at": "2026-12-16T06:58:00+07:00",
+      "vendor": "SAMSUNG",
+      "product_type": "Storage",
+      "tags": [
+        "1TB",
+        "SSDBOOST"
+      ],
+      "variants": [
+        {
+          "id": 68070198149442,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "8806094489125",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "3919000.00",
+          "grams": 500,
+          "compare_at_price": "4799000.00",
+          "position": 1,
+          "product_id": 15505835327810,
+          "created_at": "2026-11-07T13:18:55+07:00",
+          "updated_at": "2026-12-16T06:58:00+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 54562007253314,
+          "created_at": "2026-11-07T13:18:55+07:00",
+          "position": 1,
+          "updated_at": "2026-11-08T01:31:14+07:00",
+          "product_id": 15505835327810,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/samsung-portable-ssd-t9-usb-32-gen-2x2-1tb-nano-komputer-5362560.png?v=1794076274",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54562007286082,
+          "created_at": "2026-11-07T13:18:55+07:00",
+          "position": 2,
+          "updated_at": "2026-11-08T01:31:14+07:00",
+          "product_id": 15505835327810,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/samsung-portable-ssd-t9-usb-32-gen-2x2-1tb-nano-komputer-4232238.png?v=1794076274",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54562007318850,
+          "created_at": "2026-11-07T13:18:55+07:00",
+          "position": 3,
+          "updated_at": "2026-11-08T01:31:14+07:00",
+          "product_id": 15505835327810,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/samsung-portable-ssd-t9-usb-32-gen-2x2-1tb-nano-komputer-5375993.png?v=1794076274",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54562007351618,
+          "created_at": "2026-11-07T13:18:55+07:00",
+          "position": 4,
+          "updated_at": "2026-11-08T01:31:14+07:00",
+          "product_id": 15505835327810,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/samsung-portable-ssd-t9-usb-32-gen-2x2-1tb-nano-komputer-1157807.png?v=1794076274",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 54562007384386,
+          "created_at": "2026-11-07T13:18:55+07:00",
+          "position": 5,
+          "updated_at": "2026-11-08T01:31:14+07:00",
+          "product_id": 15505835327810,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/samsung-portable-ssd-t9-usb-32-gen-2x2-1tb-nano-komputer-1803497.png?v=1794076274",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15565221757250,
+      "title": "FSP VIC BD 650W",
+      "handle": "fsp-vic-bd-650w",
+      "body_html": "<body>\n\n\n\n\n    <table>\n        <tr>\n            <td class=\"label\">Model</td>\n            <td class=\"value\">- VIC-650BD</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Rated Output Power</td>\n            <td class=\"value\">- 650W</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Form Factor</td>\n            <td class=\"value\">- ATX12V V3.1</td>\n        </tr>\n        <tr>\n            <td class=\"label\">80 PLUS Certification</td>\n            <td class=\"value\">- 230V EU Bronze</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Input Voltage</td>\n            <td class=\"value\">- 200-240V</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Input Current</td>\n            <td class=\"value\">- 6-3A</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Input Frequency</td>\n            <td class=\"value\">- 50-60Hz</td>\n        </tr>\n        <tr>\n            <td class=\"label\">PFC</td>\n            <td class=\"value\">- Active ≥ 0.9</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Efficiency (at typical load)</td>\n            <td class=\"value\">- ≥ 88% at typical load</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Fan Type</td>\n            <td class=\"value\">- 120mm, HDB Bearing</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Dimensions (L x W x H)</td>\n            <td class=\"value\">- 140 × 150 × 86 mm</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Operation Temp.</td>\n            <td class=\"value\">- 25°C</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Protection</td>\n            <td class=\"value\">- OCP, OVP, SCP, OPP, UVP, OTP, SIP, NLO</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Warranty</td>\n            <td class=\"value\">- 3 Years</td>\n        </tr>\n    </table>\n\n\n</body>",
+      "published_at": "2026-12-01T16:03:07+07:00",
+      "created_at": "2026-11-25T12:43:05+07:00",
+      "updated_at": "2026-12-16T06:57:57+07:00",
+      "vendor": "FSP",
+      "product_type": "PSU",
+      "tags": [
+        "200-240VAC",
+        "80 Plus Bronze",
+        "ATX"
+      ],
+      "variants": [
+        {
+          "id": 68330481975618,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "4711498482679",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 54974008590658,
+            "product_id": 15565221757250,
+            "position": 1,
+            "created_at": "2026-11-25T12:43:05+07:00",
+            "updated_at": "2026-12-02T04:13:09+07:00",
+            "alt": "FSP VIC BD 650W-1-Nano Komputer",
+            "width": 800,
+            "height": 800,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/fsp-vic-bd-650w-nano-komputer-4922424.jpg?v=1796159589",
+            "variant_ids": [
+              68330481975618
+            ]
+          },
+          "available": false,
+          "price": "729000.00",
+          "grams": 2000,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15565221757250,
+          "created_at": "2026-11-25T12:43:05+07:00",
+          "updated_at": "2026-12-16T06:57:57+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 54974008590658,
+          "created_at": "2026-11-25T12:43:05+07:00",
+          "position": 1,
+          "updated_at": "2026-12-02T04:13:09+07:00",
+          "product_id": 15565221757250,
+          "variant_ids": [
+            68330481975618
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/fsp-vic-bd-650w-nano-komputer-4922424.jpg?v=1796159589",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "id": 54974008623426,
+          "created_at": "2026-11-25T12:43:05+07:00",
+          "position": 2,
+          "updated_at": "2026-12-02T04:13:09+07:00",
+          "product_id": 15565221757250,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/fsp-vic-bd-650w-nano-komputer-6135727.jpg?v=1796159589",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "id": 54974008656194,
+          "created_at": "2026-11-25T12:43:05+07:00",
+          "position": 3,
+          "updated_at": "2026-12-02T04:13:09+07:00",
+          "product_id": 15565221757250,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/fsp-vic-bd-650w-nano-komputer-2850416.jpg?v=1796159589",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "id": 54974008688962,
+          "created_at": "2026-11-25T12:43:05+07:00",
+          "position": 4,
+          "updated_at": "2026-12-02T04:13:09+07:00",
+          "product_id": 15565221757250,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/fsp-vic-bd-650w-nano-komputer-5626200.jpg?v=1796159589",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "id": 54974008721730,
+          "created_at": "2026-11-25T12:43:05+07:00",
+          "position": 5,
+          "updated_at": "2026-12-02T04:13:09+07:00",
+          "product_id": 15565221757250,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/fsp-vic-bd-650w-nano-komputer-1639646.jpg?v=1796159589",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "id": 54974008754498,
+          "created_at": "2026-11-25T12:43:05+07:00",
+          "position": 6,
+          "updated_at": "2026-12-02T04:13:09+07:00",
+          "product_id": 15565221757250,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/fsp-vic-bd-650w-nano-komputer-2809732.jpg?v=1796159589",
+          "width": 800,
+          "height": 800
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15635355271490,
+      "title": "THERMALTAKE Retro 360 TG Mid Tower Chassis",
+      "handle": "thermaltake-retro-360-tg-mid-tower-chassis",
+      "body_html": "<body>\n\n\n\n\n    <table>\n        <tr>\n            <td class=\"label\">P/N</td>\n            <td class=\"value\">- CA-11Q-00MQWN-00</td>\n        </tr>\n        <tr>\n            <td class=\"label\">CASE TYPE</td>\n            <td class=\"value\">- Mid Tower</td>\n        </tr>\n        <tr>\n            <td class=\"label\">DIMENSIONS</td>\n            <td class=\"value\">- 493 x 235 x 467 mm<br>- (19.4x 9.25 x 18.4 inch)</td>\n        </tr>\n        <tr>\n            <td class=\"label\">SIDE PANEL</td>\n            <td class=\"value\">- 4mm Tempered Glass x</td>\n        </tr>\n        <tr>\n            <td class=\"label\">COLOR</td>\n            <td class=\"value\">- Beige</td>\n        </tr>\n        <tr>\n            <td class=\"label\">MATERIAL</td>\n            <td class=\"value\">- SPCC</td>\n        </tr>\n        <tr>\n            <td class=\"label\">COOLING SYSTEM</td>\n            <td class=\"value\">- Front Side (intake) : 120 x 120 x 25 mm Standard Fan (1400rpm, 23.2 dBA) x 1<br>- Rear (exhaust) : 120 x 120 x 25 mm Standard Fan (1400rpm, 23.2 dBA) x 1</td>\n        </tr>\n        <tr>\n            <td class=\"label\">DRIVE BAYS</td>\n            <td class=\"value\">- 1 x 3.5\"+1 x 2.5\" or 2 x 2.5\"</td>\n        </tr>\n        <tr>\n            <td class=\"label\">EXPANSION SLOTS</td>\n            <td class=\"value\">- 7 (Rotatable Patented Design)</td>\n        </tr>\n        <tr>\n            <td class=\"label\">MOTHERBOARD</td>\n            <td class=\"value\">- 6.7\" x 6.7\" (Mini ITX), 9.6\" x 9.6\" (Micro ATX), 12\" x 9.6\" (ATX)</td>\n        </tr>\n        <tr>\n            <td class=\"label\">HIDDEN-CONNECTOR MOTHERBOARD</td>\n            <td class=\"value\">- 9.6\" x 9.6\" (Micro ATX), 12\" x 9.6\" (ATX)</td>\n        </tr>\n        <tr>\n            <td class=\"label\">I/O PORT</td>\n            <td class=\"value\">- USB 3.2 (Gen 2) Type-C x 1, USB 3.0 x 1, HD Audio x 1</td>\n        </tr>\n        <tr>\n            <td class=\"label\">PSU</td>\n            <td class=\"value\">- Standard PS2 PSU (optional)</td>\n        </tr>\n        <tr>\n            <td class=\"label\">FAN SUPPORT</td>\n            <td class=\"value\">- Front : 2 x 120mm, 1 x 120mm, 2 x 140mm, 1 x 140mm<br>- Top : 3 x 120mm, 2 x 120mm, 1 x 120mm, 2 x 140mm, 1 x 140mm<br>- MB Side : 3 x 120mm, 2 x 120mm, 1 x 120mm<br>- Rear : 1 x 120mm<br>- Power Cover : 3 x 120mm, 2 x 120mm, 1 x 120mm</td>\n        </tr>\n        <tr>\n            <td class=\"label\">RADIATOR SUPPORT</td>\n            <td class=\"value\">- Top: 1 x 360mm, 1 x 240mm, 1 x 120mm, 1 x 280mm, 1 x 140mm<br>- MB Side: 1x 360mm, 1 x 240mm, 1 x 120mm<br>- Rear: 1 x 120mm</td>\n        </tr>\n        <tr>\n            <td class=\"label\">CLEARANCE</td>\n            <td class=\"value\">- CPU cooler height limitation: 170mm<br>- VGA length limitation: 400mm<br>- PSU length limitation: 275mm</td>\n        </tr>\n    </table>\n\n\n</body>",
+      "published_at": "2026-12-10T15:31:17+07:00",
+      "created_at": "2026-12-10T14:14:16+07:00",
+      "updated_at": "2026-12-16T06:57:57+07:00",
+      "vendor": "Thermaltake",
+      "product_type": "Computer Case",
+      "tags": [
+        "CPU Height Clearance up to 170mm",
+        "MB Support up to ATX",
+        "PSU Support ATX"
+      ],
+      "variants": [
+        {
+          "id": 68861125787970,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "840480308032",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 55409228742978,
+            "product_id": 15635355271490,
+            "position": 1,
+            "created_at": "2026-12-10T14:14:16+07:00",
+            "updated_at": "2026-12-11T14:37:06+07:00",
+            "alt": "THERMALTAKE Retro 360 TG Mid Tower Chassis-1-Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/thermaltake-retro-360-tg-mid-tower-chassis-nano-komputer-2867581.jpg?v=1796974626",
+            "variant_ids": [
+              68861125787970
+            ]
+          },
+          "available": false,
+          "price": "1379000.00",
+          "grams": 25000,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15635355271490,
+          "created_at": "2026-12-10T14:14:16+07:00",
+          "updated_at": "2026-12-16T06:57:57+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 55409228742978,
+          "created_at": "2026-12-10T14:14:16+07:00",
+          "position": 1,
+          "updated_at": "2026-12-11T14:37:06+07:00",
+          "product_id": 15635355271490,
+          "variant_ids": [
+            68861125787970
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/thermaltake-retro-360-tg-mid-tower-chassis-nano-komputer-2867581.jpg?v=1796974626",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55409228775746,
+          "created_at": "2026-12-10T14:14:16+07:00",
+          "position": 2,
+          "updated_at": "2026-12-11T14:37:06+07:00",
+          "product_id": 15635355271490,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/thermaltake-retro-360-tg-mid-tower-chassis-nano-komputer-3343342.jpg?v=1796974626",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55409228808514,
+          "created_at": "2026-12-10T14:14:16+07:00",
+          "position": 3,
+          "updated_at": "2026-12-11T14:37:06+07:00",
+          "product_id": 15635355271490,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/thermaltake-retro-360-tg-mid-tower-chassis-nano-komputer-6868234.jpg?v=1796974626",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55409228841282,
+          "created_at": "2026-12-10T14:14:16+07:00",
+          "position": 4,
+          "updated_at": "2026-12-11T14:37:06+07:00",
+          "product_id": 15635355271490,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/thermaltake-retro-360-tg-mid-tower-chassis-nano-komputer-7875180.jpg?v=1796974626",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55409228874050,
+          "created_at": "2026-12-10T14:14:16+07:00",
+          "position": 5,
+          "updated_at": "2026-12-11T14:37:06+07:00",
+          "product_id": 15635355271490,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/thermaltake-retro-360-tg-mid-tower-chassis-nano-komputer-9369008.jpg?v=1796974626",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10543698673986,
+      "title": "MSI PCI-E 4.0 X16 RISER CABLE 180mm",
+      "handle": "msi-pci-e-4-0-x16-riser-cable-180mm",
+      "body_html": "<table style=\"width: 100.057%; height: 60.7814px;\">\n<tbody>\n<tr style=\"height: 19.5938px;\">\n<td class=\"label\" style=\"width: 36.0657%; height: 19.5938px;\">MANUFACTURER NUMBER</td>\n<td class=\"value\" style=\"width: 61.4673%; height: 19.5938px;\">MPG PCI-E 4.0 X16 RISER CABLE</td>\n</tr>\n<tr style=\"height: 21.5938px;\">\n<td class=\"label\" style=\"width: 36.0657%; height: 21.5938px;\">INTERFACE TYPE</td>\n<td class=\"value\" style=\"width: 61.4673%; height: 21.5938px;\">Interface PCI-E 4.0</td>\n</tr>\n<tr style=\"height: 19.5938px;\">\n<td class=\"label\" style=\"width: 36.0657%; height: 19.5938px;\">DIMENSIONS</td>\n<td class=\"value\" style=\"width: 61.4673%; height: 19.5938px;\">10.4\" (included both end connectors) x 6.06\"</td>\n</tr>\n</tbody>\n</table>",
+      "published_at": "2026-09-21T16:52:38+07:00",
+      "created_at": "2026-09-21T16:52:37+07:00",
+      "updated_at": "2026-12-16T06:58:39+07:00",
+      "vendor": "MSi",
+      "product_type": "Computer Case",
+      "tags": [],
+      "variants": [
+        {
+          "id": 56221574103362,
+          "title": "Black",
+          "option1": "Black",
+          "option2": null,
+          "option3": null,
+          "sku": "824142338407",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 53800473166146,
+            "product_id": 10543698673986,
+            "position": 6,
+            "created_at": "2026-09-21T17:10:26+07:00",
+            "updated_at": "2026-09-23T00:23:09+07:00",
+            "alt": "MSI PCI-E 4.0 X16 RISER CABLE 180mm-6-Nano Komputer",
+            "width": 700,
+            "height": 700,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/msi-pci-e-40-x16-riser-cable-180mm-nano-komputer-3899411.jpg?v=1790097789",
+            "variant_ids": [
+              56221574103362
+            ]
+          },
+          "available": false,
+          "price": "729000.00",
+          "grams": 500,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 10543698673986,
+          "created_at": "2026-09-21T16:52:37+07:00",
+          "updated_at": "2026-12-16T06:58:39+07:00"
+        },
+        {
+          "id": 56221574070594,
+          "title": "White",
+          "option1": "White",
+          "option2": null,
+          "option3": null,
+          "sku": "824142338414",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 53800136933698,
+            "product_id": 10543698673986,
+            "position": 5,
+            "created_at": "2026-09-21T16:52:37+07:00",
+            "updated_at": "2026-09-23T00:23:09+07:00",
+            "alt": "MSI PCI-E 4.0 X16 RISER CABLE 180mm-5-Nano Komputer",
+            "width": 700,
+            "height": 700,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/msi-pci-e-40-x16-riser-cable-180mm-nano-komputer-2707729.jpg?v=1790097789",
+            "variant_ids": [
+              56221574070594
+            ]
+          },
+          "available": true,
+          "price": "769000.00",
+          "grams": 1200,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 10543698673986,
+          "created_at": "2026-09-21T16:52:37+07:00",
+          "updated_at": "2026-12-16T06:58:39+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 53800136802626,
+          "created_at": "2026-09-21T16:52:37+07:00",
+          "position": 1,
+          "updated_at": "2026-09-23T00:23:10+07:00",
+          "product_id": 10543698673986,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/msi-pci-e-40-x16-riser-cable-180mm-nano-komputer-6083706.jpg?v=1790097790",
+          "width": 700,
+          "height": 700
+        },
+        {
+          "id": 53800136835394,
+          "created_at": "2026-09-21T16:52:37+07:00",
+          "position": 2,
+          "updated_at": "2026-09-23T00:23:10+07:00",
+          "product_id": 10543698673986,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/msi-pci-e-40-x16-riser-cable-180mm-nano-komputer-7180489.jpg?v=1790097790",
+          "width": 700,
+          "height": 700
+        },
+        {
+          "id": 53800136868162,
+          "created_at": "2026-09-21T16:52:37+07:00",
+          "position": 3,
+          "updated_at": "2026-09-23T00:23:09+07:00",
+          "product_id": 10543698673986,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/msi-pci-e-40-x16-riser-cable-180mm-nano-komputer-7227308.jpg?v=1790097789",
+          "width": 700,
+          "height": 700
+        },
+        {
+          "id": 53800136900930,
+          "created_at": "2026-09-21T16:52:37+07:00",
+          "position": 4,
+          "updated_at": "2026-09-23T00:23:10+07:00",
+          "product_id": 10543698673986,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/msi-pci-e-40-x16-riser-cable-180mm-nano-komputer-2783043.jpg?v=1790097790",
+          "width": 700,
+          "height": 700
+        },
+        {
+          "id": 53800136933698,
+          "created_at": "2026-09-21T16:52:37+07:00",
+          "position": 5,
+          "updated_at": "2026-09-23T00:23:09+07:00",
+          "product_id": 10543698673986,
+          "variant_ids": [
+            56221574070594
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/msi-pci-e-40-x16-riser-cable-180mm-nano-komputer-2707729.jpg?v=1790097789",
+          "width": 700,
+          "height": 700
+        },
+        {
+          "id": 53800473166146,
+          "created_at": "2026-09-21T17:10:26+07:00",
+          "position": 6,
+          "updated_at": "2026-09-23T00:23:09+07:00",
+          "product_id": 10543698673986,
+          "variant_ids": [
+            56221574103362
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/msi-pci-e-40-x16-riser-cable-180mm-nano-komputer-3899411.jpg?v=1790097789",
+          "width": 700,
+          "height": 700
+        }
+      ],
+      "options": [
+        {
+          "name": "Warna",
+          "position": 1,
+          "values": [
+            "Black",
+            "White"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15634854936898,
+      "title": "ARCTIC Freezer 36-S",
+      "handle": "arctic-freezer-36-s",
+      "body_html": "<body>\n\n\n\n\n    <table>\n        <tr>\n            <td class=\"label\">General Specifications</td>\n            <td class=\"value\">\n                - Warranty : 6 Years<br>\n                - Operating Ambient Temperature : 0-40 °C<br>\n                - Dimensions : 126 (L) x 88 (W) x 156 (H) mm<br>\n                - Weight : 685 g\n            </td>\n        </tr>\n        <tr>\n            <td class=\"label\">Fan Specifications</td>\n            <td class=\"value\">\n                - Fan Speed : 600-3000 rpm<br>\n                - 0dB below : 5 %<br>\n                - Bearing : Fluid Dynamic Bearing<br>\n                - Current | Voltage : 0.33 A | 12 V DC<br>\n                - Cable Length : 200 mm<br>\n                - Connector : 4-Pin PWM-Connector\n            </td>\n        </tr>\n        <tr>\n            <td class=\"label\">CPU Specifications</td>\n            <td class=\"value\">\n                - Intel Socket : 1851, 1700<br>\n                - AMD Socket : AM5, AM4<br>\n                - RAM Clearance : 0 mm\n            </td>\n        </tr>\n        <tr>\n            <td class=\"label\">Heatsink Specifications</td>\n            <td class=\"value\">\n                - Heatpipe Diameter : 6 mm<br>\n                - Heatpipe Material : Copper<br>\n                - Fin Amount : 54<br>\n                - Fin Thickness : 0.4 mm<br>\n                - Heatsink Material : Aluminium\n            </td>\n        </tr>\n    </table>\n\n\n</body>",
+      "published_at": "2026-12-10T15:31:39+07:00",
+      "created_at": "2026-12-10T12:06:23+07:00",
+      "updated_at": "2026-12-16T06:57:57+07:00",
+      "vendor": "ARCTIC",
+      "product_type": "Cooler",
+      "tags": [
+        "157 mm Height",
+        "Single Tower",
+        "W/out LCD"
+      ],
+      "variants": [
+        {
+          "id": 68858404208962,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "840033403658",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 55405795410242,
+            "product_id": 15634854936898,
+            "position": 1,
+            "created_at": "2026-12-10T12:06:23+07:00",
+            "updated_at": "2026-12-11T14:37:07+07:00",
+            "alt": "ARCTIC Freezer 36-S-1-Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/arctic-freezer-36-s-nano-komputer-4655359.jpg?v=1796974627",
+            "variant_ids": [
+              68858404208962
+            ]
+          },
+          "available": true,
+          "price": "389000.00",
+          "grams": 1500,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15634854936898,
+          "created_at": "2026-12-10T12:06:24+07:00",
+          "updated_at": "2026-12-16T06:57:57+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 55405795410242,
+          "created_at": "2026-12-10T12:06:23+07:00",
+          "position": 1,
+          "updated_at": "2026-12-11T14:37:07+07:00",
+          "product_id": 15634854936898,
+          "variant_ids": [
+            68858404208962
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/arctic-freezer-36-s-nano-komputer-4655359.jpg?v=1796974627",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55405795443010,
+          "created_at": "2026-12-10T12:06:23+07:00",
+          "position": 2,
+          "updated_at": "2026-12-11T14:37:07+07:00",
+          "product_id": 15634854936898,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/arctic-freezer-36-s-nano-komputer-7183130.jpg?v=1796974627",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55405795475778,
+          "created_at": "2026-12-10T12:06:23+07:00",
+          "position": 3,
+          "updated_at": "2026-12-11T14:37:07+07:00",
+          "product_id": 15634854936898,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/arctic-freezer-36-s-nano-komputer-6034546.jpg?v=1796974627",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55405795508546,
+          "created_at": "2026-12-10T12:06:23+07:00",
+          "position": 4,
+          "updated_at": "2026-12-11T14:37:07+07:00",
+          "product_id": 15634854936898,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/arctic-freezer-36-s-nano-komputer-3804853.jpg?v=1796974627",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55405795541314,
+          "created_at": "2026-12-10T12:06:23+07:00",
+          "position": 5,
+          "updated_at": "2026-12-11T14:37:07+07:00",
+          "product_id": 15634854936898,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/arctic-freezer-36-s-nano-komputer-9509809.jpg?v=1796974627",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55405795574082,
+          "created_at": "2026-12-10T12:06:23+07:00",
+          "position": 6,
+          "updated_at": "2026-12-11T14:37:07+07:00",
+          "product_id": 15634854936898,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/arctic-freezer-36-s-nano-komputer-1857339.jpg?v=1796974627",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15641981321538,
+      "title": "NK GM Casual A40 Gaming PC NB04 : AMD Ryzen 7 8700F, GeForce RTX 5060, 32GB, 500GB",
+      "handle": "nk-gm-casual-a40-gaming-pc-nb04-amd-ryzen-7-8700f-geforce-rtx-5060-32gb-500gb",
+      "body_html": "",
+      "published_at": "2026-12-11T16:53:48+07:00",
+      "created_at": "2026-12-11T16:56:09+07:00",
+      "updated_at": "2026-12-16T06:57:57+07:00",
+      "vendor": "Nano Komputer",
+      "product_type": "PC Ready",
+      "tags": [
+        "32GB (2x16GB)",
+        "500GB",
+        "NVIDIA GeForce RTX  5060",
+        "Ryzen 7"
+      ],
+      "variants": [
+        {
+          "id": 68896536854850,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "NK_GM_CASUAL_A20_NB04",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "27347300.00",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15641981321538,
+          "created_at": "2026-12-11T16:56:09+07:00",
+          "updated_at": "2026-12-16T06:57:57+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 55459567665474,
+          "created_at": "2026-12-12T00:18:36+07:00",
+          "position": 1,
+          "updated_at": "2026-12-12T15:05:15+07:00",
+          "product_id": 15641981321538,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/nk-gm-casual-a40-gaming-pc-nb04-amd-ryzen-7-8700f-geforce-rtx-5060-32gb-500gb-nano-komputer-4386757.png?v=1797062715",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55459567632706,
+          "created_at": "2026-12-12T00:18:36+07:00",
+          "position": 2,
+          "updated_at": "2026-12-12T15:05:15+07:00",
+          "product_id": 15641981321538,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/nk-gm-casual-a40-gaming-pc-nb04-amd-ryzen-7-8700f-geforce-rtx-5060-32gb-500gb-nano-komputer-7349111.png?v=1797062715",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15609233932610,
+      "title": "NK GM Serious A40 Gaming PC NB07 : AMD Ryzen 7 9800X3D, GeForce RTX 5080, 32GB, 1TB",
+      "handle": "nk-gm-serious-a40-gaming-pc-nb07-amd-ryzen-7-9800x3d-geforce-rtx-5080-32gb-1tb",
+      "body_html": "<table style=\"width: 99.9505%; height: 176.368px;\">\n<tbody>\n<tr style=\"height: 19.5964px;\">\n<td class=\"label\" style=\"width: 21.4288%; height: 19.5964px;\">Processor</td>\n<td class=\"value\" style=\"width: 76.6379%; height: 19.5964px;\">AMD Ryzen 7 9800X3D Desktop Processor</td>\n</tr>\n<tr style=\"height: 19.5964px;\">\n<td class=\"label\" style=\"width: 21.4288%; height: 19.5964px;\">Motherboard</td>\n<td class=\"value\" style=\"width: 76.6379%; height: 19.5964px;\">GIGABYTE X870E AERO X3D WOOD</td>\n</tr>\n<tr style=\"height: 19.5964px;\">\n<td class=\"label\" style=\"width: 21.4288%; height: 19.5964px;\">Graphics Card</td>\n<td class=\"value\" style=\"width: 76.6379%; height: 19.5964px;\">GIGABYTE AORUS GeForce RTX 5080 INFINITY WOOD 16G</td>\n</tr>\n<tr style=\"height: 19.5964px;\">\n<td class=\"label\" style=\"width: 21.4288%; height: 19.5964px;\">Memory</td>\n<td class=\"value\" style=\"width: 76.6379%; height: 19.5964px;\">PREDATOR Vesta II RGB 32GB (2x16GB) DDR5 6000 MT/s CL30 Silver</td>\n</tr>\n<tr style=\"height: 19.5964px;\">\n<td class=\"label\" style=\"width: 21.4288%; height: 19.5964px;\">Storage</td>\n<td class=\"value\" style=\"width: 76.6379%; height: 19.5964px;\">CRUCIAL P510 1TB PCIe Gen5 NVMe M.2 SSD</td>\n</tr>\n<tr style=\"height: 19.5964px;\">\n<td class=\"label\" style=\"width: 21.4288%; height: 19.5964px;\">Cooling</td>\n<td class=\"value\" style=\"width: 76.6379%; height: 19.5964px;\">GIGABYTE AORUS WATERFORCE X II 360 ICE</td>\n</tr>\n<tr style=\"height: 19.5964px;\">\n<td class=\"label\" style=\"width: 21.4288%; height: 19.5964px;\">Power Supplies</td>\n<td class=\"value\" style=\"width: 76.6379%; height: 19.5964px;\">LIAN LI RS1200G White</td>\n</tr>\n<tr style=\"height: 19.5964px;\">\n<td class=\"label\" style=\"width: 21.4288%; height: 19.5964px;\">Chases</td>\n<td class=\"value\" style=\"width: 76.6379%; height: 19.5964px;\">LIAN LI LANCOOL 217 White</td>\n</tr>\n\n</tbody>\n</table>",
+      "published_at": "2026-12-05T14:46:01+07:00",
+      "created_at": "2026-12-05T14:52:55+07:00",
+      "updated_at": "2026-12-16T06:57:57+07:00",
+      "vendor": "Nano Komputer",
+      "product_type": "PC Ready",
+      "tags": [
+        "1TB",
+        "32GB (2x16GB)",
+        "NVIDIA GeForce RTX  5080",
+        "Ryzen 7",
+        "SSD"
+      ],
+      "variants": [
+        {
+          "id": 68743011107138,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "NK_GM_SERIOUS_A40_NB07",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "95202000.00",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15609233932610,
+          "created_at": "2026-12-05T14:52:55+07:00",
+          "updated_at": "2026-12-16T06:57:57+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 55385507529026,
+          "created_at": "2026-12-09T23:22:55+07:00",
+          "position": 1,
+          "updated_at": "2026-12-10T14:00:13+07:00",
+          "product_id": 15609233932610,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/nk-gm-serious-a40-gaming-pc-nb07-amd-ryzen-7-9800x3d-geforce-rtx-5080-32gb-1tb-nano-komputer-2270895.png?v=1796886013",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55385515753794,
+          "created_at": "2026-12-09T23:23:34+07:00",
+          "position": 2,
+          "updated_at": "2026-12-10T14:00:13+07:00",
+          "product_id": 15609233932610,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/nk-gm-serious-a40-gaming-pc-nb07-amd-ryzen-7-9800x3d-geforce-rtx-5080-32gb-1tb-nano-komputer-7813255.png?v=1796886013",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15591266091330,
+      "title": "ASUS VY249HG2 Gaming Monitor",
+      "handle": "asus-vy249hg2-gaming-monitor",
+      "body_html": "<body>\n\n\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Spesifikasi Produk</title>\n    <style>\n        *, *::before, *::after {\n            box-sizing: border-box;\n        }\n        body {\n            margin: 0;\n            padding: 0;\n            font-family: Arial, sans-serif;\n            font-size: 14px;\n            line-height: 1.5;\n            color: #222222;\n            background-color: transparent;\n        }\n        table {\n            width: 100%;\n            border-collapse: collapse;\n            background-color: transparent;\n            margin: 0;\n            padding: 0;\n        }\n        td {\n            margin: 0;\n            padding: 8px 12px;\n            border-bottom: 1px solid #e0e0e0;\n            font-weight: normal;\n            vertical-align: top;\n            word-break: break-word;\n        }\n        td.label {\n            width: 40%;\n        }\n        td.value {\n            width: 60%;\n        }\n        @media (max-width: 480px) {\n            body {\n                font-size: 13px;\n            }\n            td {\n                padding: 7px 10px;\n            }\n            td.label {\n                width: 42%;\n            }\n            td.value {\n                width: 58%;\n            }\n        }\n    </style>\n\n\n\n    <table>\n        <tr>\n            <td class=\"label\">Model</td>\n            <td class=\"value\">- VY249HG2</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Display</td>\n            <td class=\"value\">\n                - Panel Size (inch) : 23.8<br>\n                - Aspect Ratio : 16:9<br>\n                - Display Viewing Area (H x V) : 527.04 x 296.46 mm<br>\n                - Display Surface : Anti-Glare<br>\n                - Backlight Type : LED<br>\n                - Panel Type : IPS<br>\n                - Viewing Angle (CR≧10, H/V) : 178°/ 178°<br>\n                - Pixel Pitch : 0.2745mm<br>\n                - Resolution : 1920x1080<br>\n                - Brightness (Typ.) : 300cd/㎡<br>\n                - Contrast Ratio (Typ.) : 1500:1<br>\n                - Display Colors : 16.7M<br>\n                - Response Time : 1ms MPRT<br>\n                - Refresh Rate (Max) : 144Hz<br>\n                - Flicker-free : Yes\n            </td>\n        </tr>\n        <tr>\n            <td class=\"label\">Features</td>\n            <td class=\"value\">\n                - Trace Free Technology : Yes<br>\n                - SPLENDID Technology : Yes<br>\n                - Color Temp. Selection : Yes (4 modes)<br>\n                - GamePlus : Yes<br>\n                - QuickFit : Yes<br>\n                - HDCP : Yes, 1.4<br>\n                - VRR Technology : FreeSync<br>\n                - Motion Sync : Yes<br>\n                - Low Blue Light : Yes<br>\n                - Eye Care+ Technology : Yes<br>\n                - ASUS Power Sync : Yes\n            </td>\n        </tr>\n        <tr>\n            <td class=\"label\">Audio</td>\n            <td class=\"value\">- Speaker : No</td>\n        </tr>\n        <tr>\n            <td class=\"label\">I/O Ports</td>\n            <td class=\"value\">\n                - HDMI(v1.4) x 1<br>\n                - VGA x 1<br>\n                - Earphone Jack : Yes<br>\n                - Signal Frequency<br>\n                - Digital Signal Frequency : HDMI: 31~166 KHz (H) / 48~144 Hz (V)<br>\n                - Analog Signal Frequency : 31~84 KHz (H) / 59 ~ 75 Hz (V)<br>\n                - Power Consumption<br>\n                - Power Consumption : - Power Saving Mode : - Power Off Mode : - Voltage : 100-240V, 50/60Hz\n            </td>\n        </tr>\n        <tr>\n            <td class=\"label\">Mechanical Design</td>\n            <td class=\"value\">\n                - Tilt : Yes (+22° ~ -5°)<br>\n                - Height Adjustment : No<br>\n                - VESA Wall Mounting : 100x100mm<br>\n                - Kensington Lock : Yes<br>\n                - Antibacterial treatment : Yes\n            </td>\n        </tr>\n    </table>\n\n\n</body>",
+      "published_at": "2026-12-03T10:57:24+07:00",
+      "created_at": "2026-12-03T10:15:25+07:00",
+      "updated_at": "2026-12-16T06:57:57+07:00",
+      "vendor": "ASUS",
+      "product_type": "Monitor",
+      "tags": [
+        "144Hz",
+        "1920x1080",
+        "23.8 Inch",
+        "IPS"
+      ],
+      "variants": [
+        {
+          "id": 68690357387586,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "199291516625",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 55144109277506,
+            "product_id": 15591266091330,
+            "position": 1,
+            "created_at": "2026-12-03T10:15:25+07:00",
+            "updated_at": "2026-12-04T05:15:16+07:00",
+            "alt": "ASUS VY249HG2 Gaming Monitor-1-Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-vy249hg2-gaming-monitor-nano-komputer-4600120.jpg?v=1796336116",
+            "variant_ids": [
+              68690357387586
+            ]
+          },
+          "available": true,
+          "price": "1629000.00",
+          "grams": 9000,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15591266091330,
+          "created_at": "2026-12-03T10:15:25+07:00",
+          "updated_at": "2026-12-16T06:57:57+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 55144109277506,
+          "created_at": "2026-12-03T10:15:25+07:00",
+          "position": 1,
+          "updated_at": "2026-12-04T05:15:16+07:00",
+          "product_id": 15591266091330,
+          "variant_ids": [
+            68690357387586
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-vy249hg2-gaming-monitor-nano-komputer-4600120.jpg?v=1796336116",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55144109310274,
+          "created_at": "2026-12-03T10:15:25+07:00",
+          "position": 2,
+          "updated_at": "2026-12-04T05:15:17+07:00",
+          "product_id": 15591266091330,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-vy249hg2-gaming-monitor-nano-komputer-3022234.jpg?v=1796336117",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55144109343042,
+          "created_at": "2026-12-03T10:15:25+07:00",
+          "position": 3,
+          "updated_at": "2026-12-04T05:15:17+07:00",
+          "product_id": 15591266091330,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-vy249hg2-gaming-monitor-nano-komputer-5089033.jpg?v=1796336117",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55144109375810,
+          "created_at": "2026-12-03T10:15:25+07:00",
+          "position": 4,
+          "updated_at": "2026-12-04T05:15:17+07:00",
+          "product_id": 15591266091330,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-vy249hg2-gaming-monitor-nano-komputer-5292992.jpg?v=1796336117",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55144109408578,
+          "created_at": "2026-12-03T10:15:25+07:00",
+          "position": 5,
+          "updated_at": "2026-12-04T05:15:17+07:00",
+          "product_id": 15591266091330,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-vy249hg2-gaming-monitor-nano-komputer-2513228.jpg?v=1796336117",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15636488520002,
+      "title": "ASUS ROG Cetra Open Wireless Gaming Earbuds",
+      "handle": "asus-rog-cetra-open-wireless-gaming-earbuds",
+      "body_html": "<body>\n\n\n\n\n    <table>\n        <tr>\n            <td class=\"label\">Usage Scenario</td>\n            <td class=\"value\">- Gaming</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Interface</td>\n            <td class=\"value\">- Wireless</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Connector</td>\n            <td class=\"value\">- 2.4Ghz<br>- BT</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Support Platform</td>\n            <td class=\"value\">- PC<br>- MAC<br>- PlayStation 4<br>- PlayStation 5<br>- Nintendo Switch<br>- iOS<br>- Android<br>- Bluetooth device</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Software</td>\n            <td class=\"value\">- Gear Link<br>- Gear Link Mobile</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Driver Material</td>\n            <td class=\"value\">- Diamond-Like Carbon Coated Diaphragm Drivers</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Driver Size</td>\n            <td class=\"value\">- 14mm</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Headphones Impedance</td>\n            <td class=\"value\">- 16ohms</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Frequency Response</td>\n            <td class=\"value\">- 20Hz – 20kHz</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Microphone Pick-up Pattern</td>\n            <td class=\"value\">- Omnidirectional</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Microphone Sensitivity</td>\n            <td class=\"value\">- -38dB</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Microphone Frequency Response</td>\n            <td class=\"value\">- 100Hz – 8kHz</td>\n        </tr>\n        <tr>\n            <td class=\"label\">AI Noise Cancelling Microphone</td>\n            <td class=\"value\">- Yes</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Channel</td>\n            <td class=\"value\">- Stereo</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Lighting</td>\n            <td class=\"value\">- RGB</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Weight</td>\n            <td class=\"value\">- 11g/116g</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Color</td>\n            <td class=\"value\">- Black</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Cable</td>\n            <td class=\"value\">- 0.6m USB-C to USB-A charging cable</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Accessories</td>\n            <td class=\"value\">- ROG Cetra Open Wireless Open-Ear Headphones<br>- Wireless 2.4 GHz USB-C dongle<br>- Neck Strap<br>- USB-C to USB-A charging cable<br>- Quick start guide<br>- Warranty booklet</td>\n        </tr>\n        <tr>\n            <td class=\"label\">Adapter Min to Max</td>\n            <td class=\"value\">- Min: 0.9 W<br>- Max: 4.5 W</td>\n        </tr>\n    </table>\n\n\n</body>",
+      "published_at": "2026-12-10T18:11:40+07:00",
+      "created_at": "2026-12-10T17:09:10+07:00",
+      "updated_at": "2026-12-16T06:57:57+07:00",
+      "vendor": "Nano Komputer",
+      "product_type": "Gaming Gear",
+      "tags": [],
+      "variants": [
+        {
+          "id": 68866789179714,
+          "title": "Black",
+          "option1": "Black",
+          "option2": null,
+          "option3": null,
+          "sku": "199291232747",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 55416200790338,
+            "product_id": 15636488520002,
+            "position": 10,
+            "created_at": "2026-12-10T17:09:10+07:00",
+            "updated_at": "2026-12-11T14:37:09+07:00",
+            "alt": "ASUS ROG Cetra Open Wireless Gaming Earbuds-10-Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-rog-cetra-open-wireless-gaming-earbuds-nano-komputer-2709643.jpg?v=1796974629",
+            "variant_ids": [
+              68866789179714
+            ]
+          },
+          "available": true,
+          "price": "3709000.00",
+          "grams": 800,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15636488520002,
+          "created_at": "2026-12-10T17:09:10+07:00",
+          "updated_at": "2026-12-16T06:57:57+07:00"
+        },
+        {
+          "id": 68866789212482,
+          "title": "Pink",
+          "option1": "Pink",
+          "option2": null,
+          "option3": null,
+          "sku": "199291232889",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 55416200823106,
+            "product_id": 15636488520002,
+            "position": 11,
+            "created_at": "2026-12-10T17:09:10+07:00",
+            "updated_at": "2026-12-11T14:38:05+07:00",
+            "alt": "ASUS ROG Cetra Open Wireless Gaming Earbuds-11-Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-rog-cetra-open-wireless-gaming-earbuds-nano-komputer-2738553.jpg?v=1796974685",
+            "variant_ids": [
+              68866789212482
+            ]
+          },
+          "available": false,
+          "price": "3709000.00",
+          "grams": 800,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 15636488520002,
+          "created_at": "2026-12-10T17:09:10+07:00",
+          "updated_at": "2026-12-16T06:57:57+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 55416200495426,
+          "created_at": "2026-12-10T17:09:10+07:00",
+          "position": 1,
+          "updated_at": "2026-12-11T14:37:08+07:00",
+          "product_id": 15636488520002,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-rog-cetra-open-wireless-gaming-earbuds-nano-komputer-8039369.jpg?v=1796974628",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55416200528194,
+          "created_at": "2026-12-10T17:09:10+07:00",
+          "position": 2,
+          "updated_at": "2026-12-11T14:37:08+07:00",
+          "product_id": 15636488520002,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-rog-cetra-open-wireless-gaming-earbuds-nano-komputer-7484741.jpg?v=1796974628",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55416200560962,
+          "created_at": "2026-12-10T17:09:10+07:00",
+          "position": 3,
+          "updated_at": "2026-12-11T14:37:08+07:00",
+          "product_id": 15636488520002,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-rog-cetra-open-wireless-gaming-earbuds-nano-komputer-5726049.jpg?v=1796974628",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55416200593730,
+          "created_at": "2026-12-10T17:09:10+07:00",
+          "position": 4,
+          "updated_at": "2026-12-11T14:37:08+07:00",
+          "product_id": 15636488520002,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-rog-cetra-open-wireless-gaming-earbuds-nano-komputer-9640148.jpg?v=1796974628",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55416200626498,
+          "created_at": "2026-12-10T17:09:10+07:00",
+          "position": 5,
+          "updated_at": "2026-12-11T14:37:08+07:00",
+          "product_id": 15636488520002,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-rog-cetra-open-wireless-gaming-earbuds-nano-komputer-4323968.jpg?v=1796974628",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55416200659266,
+          "created_at": "2026-12-10T17:09:10+07:00",
+          "position": 6,
+          "updated_at": "2026-12-11T14:37:09+07:00",
+          "product_id": 15636488520002,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-rog-cetra-open-wireless-gaming-earbuds-nano-komputer-6341643.jpg?v=1796974629",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55416200692034,
+          "created_at": "2026-12-10T17:09:10+07:00",
+          "position": 7,
+          "updated_at": "2026-12-11T14:37:09+07:00",
+          "product_id": 15636488520002,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-rog-cetra-open-wireless-gaming-earbuds-nano-komputer-9352858.jpg?v=1796974629",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55416200724802,
+          "created_at": "2026-12-10T17:09:10+07:00",
+          "position": 8,
+          "updated_at": "2026-12-11T14:37:09+07:00",
+          "product_id": 15636488520002,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-rog-cetra-open-wireless-gaming-earbuds-nano-komputer-4019861.jpg?v=1796974629",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55416200757570,
+          "created_at": "2026-12-10T17:09:10+07:00",
+          "position": 9,
+          "updated_at": "2026-12-11T14:37:09+07:00",
+          "product_id": 15636488520002,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-rog-cetra-open-wireless-gaming-earbuds-nano-komputer-8417912.jpg?v=1796974629",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55416200790338,
+          "created_at": "2026-12-10T17:09:10+07:00",
+          "position": 10,
+          "updated_at": "2026-12-11T14:37:09+07:00",
+          "product_id": 15636488520002,
+          "variant_ids": [
+            68866789179714
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-rog-cetra-open-wireless-gaming-earbuds-nano-komputer-2709643.jpg?v=1796974629",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55416200823106,
+          "created_at": "2026-12-10T17:09:10+07:00",
+          "position": 11,
+          "updated_at": "2026-12-11T14:38:05+07:00",
+          "product_id": 15636488520002,
+          "variant_ids": [
+            68866789212482
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-rog-cetra-open-wireless-gaming-earbuds-nano-komputer-2738553.jpg?v=1796974685",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Warna",
+          "position": 1,
+          "values": [
+            "Black",
+            "Pink"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15587199648066,
+      "title": "ASUS ZenWiFi BN12 White 2 Pack",
+      "handle": "asus-zenwifi-bn12-white-2-pack",
+      "body_html": "<table>\n<tbody>\n<tr>\n<td class=\"label\">Model</td>\n<td class=\"value\">ASUS ZenWiFi BN12</td>\n</tr>\n<tr>\n<td class=\"label\">Model Name</td>\n<td class=\"value\">BN12(W-2-PK)</td>\n</tr>\n<tr>\n<td class=\"label\">Network Standard</td>\n<td class=\"value\">- IPv6<br>- IPv4<br>- WiFi 8 (802.11bn)<br>- WiFi 7 (802.11be)<br>- WiFi 6E (802.11ax)<br>- WiFi 6 (802.11ax)<br>- WiFi 5 (802.11ac)<br>- WiFi 4 (802.11n)<br>- IEEE 802.11g<br>- IEEE 802.11b<br>- IEEE 802.11a</td>\n</tr>\n<tr>\n<td class=\"label\">Product Segment</td>\n<td class=\"value\">BN19000 ultimate BN performance : 1376+5764+11529 Mbps</td>\n</tr>\n<tr>\n<td class=\"label\">WiFi Data Rate</td>\n<td class=\"value\">- WiFi 8 (802.11bn) (6GHz): up to 11529 Mbps<br>- WiFi 8 (802.11bn) (5GHz): up to 5764 Mbps<br>- WiFi 8 (802.11bn) (2.4GHz): up to 1376 Mbps</td>\n</tr>\n<tr>\n<td class=\"label\">Antenna</td>\n<td class=\"value\">Internal antennas x 8</td>\n</tr>\n<tr>\n<td class=\"label\">Transmit / Receive</td>\n<td class=\"value\">- 6GHz 4x4<br>- 5GHz 4x4<br>- 2.4GHz 4x4</td>\n</tr>\n<tr>\n<td class=\"label\">Processor</td>\n<td class=\"value\">2.6GHz quad-core processor</td>\n</tr>\n<tr>\n<td class=\"label\">Memory</td>\n<td class=\"value\">256 MB Flash and 2 GB RAM</td>\n</tr>\n<tr>\n<td class=\"label\">Boosts Speed</td>\n<td class=\"value\">- OFDMA (Orthogonal Frequency Division Multiple Access)<br>- 4096-QAM high data rate<br>- 20/40/80/160/240/320 MHz bandwidth<br>- The 240MHz bandwidth may be unavailable in the 5GHz band in some regions / countries due to regulatory restrictions.</td>\n</tr>\n<tr>\n<td class=\"label\">Operating Frequency</td>\n<td class=\"value\">- 6 GHz<br>- 5 GHz<br>- 2.4 GHz</td>\n</tr>\n<tr>\n<td class=\"label\">Operating Mode</td>\n<td class=\"value\">- Access Point Mode<br>- AiMesh Node Mode<br>- Wireless Router Mode</td>\n</tr>\n<tr>\n<td class=\"label\">I/O Ports</td>\n<td class=\"value\">- 1 x 10Gbps for WAN/LAN<br>- 1 x 2.5Gbps for WAN/LAN<br>- 1 x 10Gbps for LAN<br>- 2 x 2.5Gbps for LAN<br>- 1 x USB 3.2 Gen1</td>\n</tr>\n<tr>\n<td class=\"label\">Buttons</td>\n<td class=\"value\">- WPS Button<br>- Reset Button<br>- Power Switch</td>\n</tr>\n<tr>\n<td class=\"label\">LED Indicator</td>\n<td class=\"value\">Power x 1</td>\n</tr>\n<tr>\n<td class=\"label\">Power Supply</td>\n<td class=\"value\">- AC Input: 110V~240V(50~60Hz)<br>- DC Output: 12V with max. 5A current</td>\n</tr>\n<tr>\n<td class=\"label\">Package Content</td>\n<td class=\"value\">- ZenWiFi BN12<br>- RJ45 cable<br>- Power adapter<br>- Warranty card<br>- Quick start guide</td>\n</tr>\n<tr>\n<td class=\"label\">Product Dimensions</td>\n<td class=\"value\">173 x 88 x 218 mm</td>\n</tr>\n</tbody>\n</table>",
+      "published_at": "2026-12-02T14:38:47+07:00",
+      "created_at": "2026-12-02T14:34:39+07:00",
+      "updated_at": "2026-12-16T06:57:57+07:00",
+      "vendor": "ASUS",
+      "product_type": "Networking",
+      "tags": [],
+      "variants": [
+        {
+          "id": 68670532976962,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "199291432338",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 55119207596354,
+            "product_id": 15587199648066,
+            "position": 1,
+            "created_at": "2026-12-02T14:34:39+07:00",
+            "updated_at": "2026-12-03T04:34:08+07:00",
+            "alt": "ASUS ZenWiFi BN12 White 2 Pack-1-Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-zenwifi-bn12-white-2-pack-nano-komputer-9922313.jpg?v=1796247248",
+            "variant_ids": [
+              68670532976962
+            ]
+          },
+          "available": true,
+          "price": "18899000.00",
+          "grams": 5500,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15587199648066,
+          "created_at": "2026-12-02T14:34:39+07:00",
+          "updated_at": "2026-12-16T06:57:57+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 55119207596354,
+          "created_at": "2026-12-02T14:34:39+07:00",
+          "position": 1,
+          "updated_at": "2026-12-03T04:34:08+07:00",
+          "product_id": 15587199648066,
+          "variant_ids": [
+            68670532976962
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-zenwifi-bn12-white-2-pack-nano-komputer-9922313.jpg?v=1796247248",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55119207629122,
+          "created_at": "2026-12-02T14:34:39+07:00",
+          "position": 2,
+          "updated_at": "2026-12-03T04:34:08+07:00",
+          "product_id": 15587199648066,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-zenwifi-bn12-white-2-pack-nano-komputer-4193603.jpg?v=1796247248",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55119207661890,
+          "created_at": "2026-12-02T14:34:39+07:00",
+          "position": 3,
+          "updated_at": "2026-12-03T04:34:09+07:00",
+          "product_id": 15587199648066,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-zenwifi-bn12-white-2-pack-nano-komputer-8161433.jpg?v=1796247249",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55119207694658,
+          "created_at": "2026-12-02T14:34:39+07:00",
+          "position": 4,
+          "updated_at": "2026-12-03T04:34:08+07:00",
+          "product_id": 15587199648066,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-zenwifi-bn12-white-2-pack-nano-komputer-7604406.jpg?v=1796247248",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 55119207727426,
+          "created_at": "2026-12-02T14:34:39+07:00",
+          "position": 5,
+          "updated_at": "2026-12-03T04:34:09+07:00",
+          "product_id": 15587199648066,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/asus-zenwifi-bn12-white-2-pack-nano-komputer-3427397.jpg?v=1796247249",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10243809542466,
+      "title": "AMD Ryzen 5 7500X3D Desktop Processor",
+      "handle": "amd-ryzen-5-7500x3d-desktop-processor",
+      "body_html": "<body>    \n\n\n\n    <table>\n        <tr>\n            <td class=\"label-cell\">Name</td>\n            <td>AMD Ryzen 5 7500X3D</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Family</td>\n            <td>Ryzen</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Series</td>\n            <td>Ryzen 7000 Series</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Form Factor</td>\n            <td>Desktops, Boxed Processor</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Market Segment</td>\n            <td>Enthusiast Desktop</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">AMD PRO Technologies</td>\n            <td>No</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Regional Availability</td>\n            <td>NA , EMEA</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Former Codename</td>\n            <td>Raphael AM5</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Processor Architecture</td>\n            <td>Zen 4</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\"># of CPU Cores</td>\n            <td>6</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Multithreading (SMT)</td>\n            <td>Yes</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\"># of Threads</td>\n            <td>12</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Max. Boost Clock</td>\n            <td>Up to 4.5 GHz</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Base Clock</td>\n            <td>4 GHz</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">L1 Cache</td>\n            <td>384 KB</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">L2 Cache</td>\n            <td>6 MB</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">L3 Cache</td>\n            <td>96 MB</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Default TDP</td>\n            <td>65W</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Processor Technology for CPU Cores</td>\n            <td>TSMC 5nm FinFET</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Processor Technology for I/O Die</td>\n            <td>TSMC 6nm FinFET</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">CPU Compute Die (CCD) Size</td>\n            <td>71mm²</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">I/O Die (IOD) Size</td>\n            <td>122mm²</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Package Die Count</td>\n            <td>2</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">AMD EXPO Memory Overclocking Technology</td>\n            <td>Yes</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Precision Boost Overdrive</td>\n            <td>Yes</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Curve Optimizer Voltage Offsets</td>\n            <td>Yes</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">AMD Ryzen Master Support</td>\n            <td>Yes</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">CPU Socket</td>\n            <td>AM5</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Supporting Chipsets</td>\n            <td>A620 , X670E , X670 , B650E , B650 , X870E , X870 , B840 , B850</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">CPU Boost Technology</td>\n            <td>Precision Boost 2</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Instruction Set</td>\n            <td>x86-64</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Supported Extensions</td>\n            <td>AES , AMD-V , AVX , AVX2 , AVX512 , FMA3 , MMX-plus , SHA , SSE , SSE2 , SSE3 , SSE4.1 , SSE4.2 , SSE4A , SSSE3 , x86-64</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Thermal Solution (PIB)</td>\n            <td>Not Included</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Recommended Cooler</td>\n            <td>Liquid cooler recommended for optimal performance</td>\n        </tr>\n        <tr>\n            <td class=\"label-cell\">Max. Operating Temperature (Tjmax)</td>\n            <td>89°C</td>\n        </tr>\n    </table>\n\n\n</body>",
+      "published_at": "2026-02-21T18:04:59+07:00",
+      "created_at": "2026-02-21T18:04:58+07:00",
+      "updated_at": "2026-12-16T06:59:09+07:00",
+      "vendor": "AMD",
+      "product_type": "Processor",
+      "tags": [
+        "6 Cores 12 Threads",
+        "Ryzen 5",
+        "Ryzen 7000 Series"
+      ],
+      "variants": [
+        {
+          "id": 52078806204738,
+          "title": "Tray",
+          "option1": "Tray",
+          "option2": null,
+          "option3": null,
+          "sku": "AMD-5-7500X3D-TRAY",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 52175224570178,
+            "product_id": 10243809542466,
+            "position": 4,
+            "created_at": "2026-05-04T16:28:33+07:00",
+            "updated_at": "2026-05-05T14:53:20+07:00",
+            "alt": "AMD Ryzen 5 7500X3D Desktop Processor - 4 - Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-7500x3d-desktop-processor-nano-komputer-1629020.png?v=1777967600",
+            "variant_ids": [
+              52078806204738
+            ]
+          },
+          "available": true,
+          "price": "4279000.00",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 10243809542466,
+          "created_at": "2026-02-21T18:04:58+07:00",
+          "updated_at": "2026-12-16T06:59:09+07:00"
+        },
+        {
+          "id": 52078806171970,
+          "title": "Box",
+          "option1": "Box",
+          "option2": null,
+          "option3": null,
+          "sku": "7500X3D-BOX",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 52175224537410,
+            "product_id": 10243809542466,
+            "position": 3,
+            "created_at": "2026-05-04T16:28:21+07:00",
+            "updated_at": "2026-05-05T14:53:20+07:00",
+            "alt": "AMD Ryzen 5 7500X3D Desktop Processor - 3 - Nano Komputer",
+            "width": 1000,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-7500x3d-desktop-processor-nano-komputer-3062794.png?v=1777967600",
+            "variant_ids": [
+              52078806171970
+            ]
+          },
+          "available": false,
+          "price": "4700000.00",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 10243809542466,
+          "created_at": "2026-02-21T18:04:58+07:00",
+          "updated_at": "2026-12-16T06:59:09+07:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 52175224111426,
+          "created_at": "2026-05-04T16:27:50+07:00",
+          "position": 1,
+          "updated_at": "2026-05-05T14:53:19+07:00",
+          "product_id": 10243809542466,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-7500x3d-desktop-processor-nano-komputer-9935651.png?v=1777967599",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 52175224078658,
+          "created_at": "2026-05-04T16:27:50+07:00",
+          "position": 2,
+          "updated_at": "2026-05-05T14:53:20+07:00",
+          "product_id": 10243809542466,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-7500x3d-desktop-processor-nano-komputer-6872915.png?v=1777967600",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 52175224537410,
+          "created_at": "2026-05-04T16:28:21+07:00",
+          "position": 3,
+          "updated_at": "2026-05-05T14:53:20+07:00",
+          "product_id": 10243809542466,
+          "variant_ids": [
+            52078806171970
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-7500x3d-desktop-processor-nano-komputer-3062794.png?v=1777967600",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 52175224570178,
+          "created_at": "2026-05-04T16:28:33+07:00",
+          "position": 4,
+          "updated_at": "2026-05-05T14:53:20+07:00",
+          "product_id": 10243809542466,
+          "variant_ids": [
+            52078806204738
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/0962/7172/8962/files/amd-ryzen-5-7500x3d-desktop-processor-nano-komputer-1629020.png?v=1777967600",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Package",
+          "position": 1,
+          "values": [
+            "Tray",
+            "Box"
+          ]
+        }
+      ]
+    }
+  ]
+}
