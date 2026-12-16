@@ -1,16 +1,23 @@
-# Normalisation report — 2026-12-15
+# Normalisation report — 2026-12-16
 
-Scanned 12544 raw products from `data/raw/`, produced **11352 unique components** (818 duplicate rows merged).
+Scanned 12716 raw products from `data/raw/`, produced **11502 unique components** (837 duplicate rows merged).
 
 Missing values are reported, not filled. A `null` spec means the shop's product name does not contain that information.
+
+## Market tagging
+
+Every listing declares the market it was observed in and the currency its price is quoted in, so the app can show one country at a time from this single catalogue.
+
+- `fi/EUR`: 11390 listings
+- `id/IDR`: 150 listings
 
 ## Product identity grouping
 
 Cross-retailer groups require every pair to match validated identifiers. Titles alone do not merge listings. See `identity_matches.json` for source evidence, contradictions and ambiguous groups.
 
 - conflict: 114 components
-- review: 1113 components
-- unresolved: 10087 components
+- review: 1149 components
+- unresolved: 10201 components
 - verified: 38 components
 - Conflicting product-page fields retained as null: 6; values and source URLs remain in each component’s `spec_conflicts`.
 
@@ -22,50 +29,50 @@ Cross-retailer groups require every pair to match validated identifiers. Titles 
 
 | Category | Components | Field | Parsed | Coverage |
 |---|---|---|---|---|
-| gpu | 1020 | `chipset` | 790 | 77% |
-| gpu | 1020 | `vram_gb` | 996 | 98% |
-| gpu | 1020 | `memory_type` | 998 | 98% |
-| gpu | 1020 | `gpu_vendor` | 1012 | 99% |
-| cpu | 1076 | `family` | 368 | 34% |
-| cpu | 1076 | `socket` | 405 | 38% |
-| cpu | 1076 | `base_clock_ghz` | 1015 | 94% |
-| cpu | 1076 | `cache_mb` | 163 | 15% |
-| cooler | 361 | `sockets` | 190 | 53% |
-| cooler | 361 | `height_mm` | 58 | 16% |
-| motherboard | 1430 | `chipset` | 1396 | 98% |
-| motherboard | 1430 | `socket` | 741 | 52% |
-| motherboard | 1430 | `form_factor` | 1381 | 97% |
-| motherboard | 1430 | `memory_type` | 1260 | 88% |
-| memory | 2594 | `memory_type` | 2525 | 97% |
-| memory | 2594 | `capacity_gb` | 2561 | 99% |
-| memory | 2594 | `modules` | 1114 | 43% |
-| memory | 2594 | `speed_mhz` | 2386 | 92% |
-| memory | 2594 | `cas_latency` | 2236 | 86% |
-| storage | 1470 | `capacity_gb` | 1446 | 98% |
-| storage | 1470 | `interface` | 958 | 65% |
-| storage | 1470 | `form_factor` | 1113 | 76% |
-| storage | 1470 | `pcie_gen` | 632 | 43% |
-| psu | 1611 | `wattage_w` | 934 | 58% |
-| psu | 1611 | `efficiency` | 857 | 53% |
-| psu | 1611 | `atx_version` | 800 | 50% |
-| psu | 1611 | `form_factor` | 1089 | 68% |
-| case | 1790 | `form_factor` | 876 | 49% |
-| case | 1790 | `color` | 1644 | 92% |
+| gpu | 1039 | `chipset` | 799 | 77% |
+| gpu | 1039 | `vram_gb` | 1007 | 97% |
+| gpu | 1039 | `memory_type` | 1014 | 98% |
+| gpu | 1039 | `gpu_vendor` | 1030 | 99% |
+| cpu | 1097 | `family` | 388 | 35% |
+| cpu | 1097 | `socket` | 424 | 39% |
+| cpu | 1097 | `base_clock_ghz` | 1015 | 93% |
+| cpu | 1097 | `cache_mb` | 163 | 15% |
+| cooler | 369 | `sockets` | 190 | 51% |
+| cooler | 369 | `height_mm` | 58 | 16% |
+| motherboard | 1447 | `chipset` | 1412 | 98% |
+| motherboard | 1447 | `socket` | 747 | 52% |
+| motherboard | 1447 | `form_factor` | 1382 | 96% |
+| motherboard | 1447 | `memory_type` | 1273 | 88% |
+| memory | 2618 | `memory_type` | 2549 | 97% |
+| memory | 2618 | `capacity_gb` | 2571 | 98% |
+| memory | 2618 | `modules` | 1118 | 43% |
+| memory | 2618 | `speed_mhz` | 2410 | 92% |
+| memory | 2618 | `cas_latency` | 2236 | 85% |
+| storage | 1497 | `capacity_gb` | 1458 | 97% |
+| storage | 1497 | `interface` | 984 | 66% |
+| storage | 1497 | `form_factor` | 1135 | 76% |
+| storage | 1497 | `pcie_gen` | 633 | 42% |
+| psu | 1626 | `wattage_w` | 945 | 58% |
+| psu | 1626 | `efficiency` | 865 | 53% |
+| psu | 1626 | `atx_version` | 801 | 49% |
+| psu | 1626 | `form_factor` | 1090 | 67% |
+| case | 1809 | `form_factor` | 877 | 48% |
+| case | 1809 | `color` | 1644 | 91% |
 
 ## Facet vocabulary (values a UI filter would offer)
 
-- **gpu.gpu_vendor**: NVIDIA ×742, AMD ×218, Intel ×52
-- **gpu.memory_type**: GDDR7 ×566, GDDR6 ×404, GDDR5 ×17, GDDR3 ×7, GDDR4 ×4
-- **cpu.socket**: LGA1700 ×125, AM5 ×114, AM4 ×64, LGA1851 ×55, SP5 ×13, STR5 ×13
+- **gpu.gpu_vendor**: NVIDIA ×758, AMD ×220, Intel ×52
+- **gpu.memory_type**: GDDR7 ×573, GDDR6 ×413, GDDR5 ×17, GDDR3 ×7, GDDR4 ×4
+- **cpu.socket**: LGA1700 ×135, AM5 ×116, AM4 ×67, LGA1851 ×56, SP5 ×13, STR5 ×13
 - **cooler.sockets**: LGA1700 ×172, AM4 ×171, AM5 ×168, LGA1851 ×148, LGA1200 ×142, LGA1155 ×138
-- **motherboard.memory_type**: DDR5 ×977, DDR4 ×282, DDR3 ×2
-- **motherboard.socket**: AM5 ×279, LGA1700 ×200, LGA1851 ×177, AM4 ×65, STR5 ×5, LGA4677 ×4
-- **motherboard.form_factor**: ATX ×824, mikro ATX ×271, Micro-ATX ×165, Mini-ITX ×53, Mini ITX ×31, E-ATX ×14
-- **memory.memory_type**: DDR5 ×1641, DDR4 ×764, DDR3 ×119, DDR2 ×1
-- **memory.speed_mhz**: 6000 ×540, 3200 ×428, 5600 ×400, 6400 ×212, 5200 ×142, 4800 ×102
-- **storage.interface**: SATA ×264, NVMe ×214, SATA III ×197, PCI Express 4.0 ×149, PCI Express 5.0 ×63, PCI Express 3.0 ×35
-- **storage.form_factor**: M.2 2280 ×470, 2.5" ×245, M.2 ×203, 3.5" ×172, U.2 ×13, M.2 2242 ×5
-- **psu.efficiency**: 80 PLUS Gold ×153, Gold ×120, 90% ×90, Platinum ×87, 80 PLUS Bronze ×63, 80 PLUS Platinum ×62
+- **motherboard.memory_type**: DDR5 ×980, DDR4 ×292, DDR3 ×2
+- **motherboard.socket**: AM5 ×280, LGA1700 ×204, LGA1851 ×177, AM4 ×65, STR5 ×5, LGA1200 ×4
+- **motherboard.form_factor**: ATX ×825, mikro ATX ×271, Micro-ATX ×165, Mini-ITX ×53, Mini ITX ×31, E-ATX ×14
+- **memory.memory_type**: DDR5 ×1652, DDR4 ×776, DDR3 ×120, DDR2 ×1
+- **memory.speed_mhz**: 6000 ×542, 3200 ×435, 5600 ×404, 6400 ×215, 5200 ×142, 4800 ×103
+- **storage.interface**: SATA ×269, NVMe ×235, SATA III ×197, PCI Express 4.0 ×149, PCI Express 5.0 ×63, PCI Express 3.0 ×35
+- **storage.form_factor**: M.2 2280 ×470, 2.5" ×245, M.2 ×205, 3.5" ×172, m.2 ×20, U.2 ×13
+- **psu.efficiency**: 80 PLUS Gold ×153, Gold ×123, 90% ×90, Platinum ×87, 80 PLUS Bronze ×63, 80 PLUS Platinum ×62
 - **case.tower_size**: Midi Tower ×307, Mini Tower ×59, Tower ×53, Micro Tower ×34, Full Tower ×30, Small Form Factor (SFF) ×11
 
 ## Values parsed from product pages (data sheet)
@@ -120,7 +127,7 @@ Each such field is recorded in the component's `spec_sources` as `parsed_product
 
 ## Rows excluded for contradicting their category
 
-366 scraped rows do not belong to the shop category they were found in. They are listed in `excluded_category_mismatch.json` with a reason: `accessory` (the product type in the name is a cooler, fan, cable, ...), `unverifiable` (no category-defining value and no sign of the category in the name) or `form_factor` (a parsed value that cannot belong to the category).
+369 scraped rows do not belong to the shop category they were found in. They are listed in `excluded_category_mismatch.json` with a reason: `accessory` (the product type in the name is a cooler, fan, cable, ...), `unverifiable` (no category-defining value and no sign of the category in the name) or `form_factor` (a parsed value that cannot belong to the category).
 
 ### `accessory` — 180
 
@@ -135,8 +142,11 @@ Each such field is recorded in the component's `spec_sources` as `parsed_product
 - **cpu** — `Intel Wireless-N 7260 Plus Bluetooth Sisäinen WLAN / Bluetooth 300 Mbit/s`
 - **gpu** — `NZXT AB-RH175-B1 tietokonekotelon osa Universaali Grafiikkakortin pidike`
 
-### `unverifiable` — 186
+### `unverifiable` — 189
 
+- **cooler** — `Fan Processor Digital Alliance Kaze 240`
+- **cooler** — `Fan Processor LGA Intel`
+- **cooler** — `Fan Processor MSI MAG CoreLiquid A13 240`
 - **cooler** — `DUTZO Kōri LGA1700 Bracket`
 - **cooler** — `Montech Light Flow ARGB 360 Black`
 - **cooler** — `Sudokoo SK700`
@@ -144,13 +154,10 @@ Each such field is recorded in the component's `spec_sources` as `parsed_product
 - **cooler** — `Thermal Grizzly AM5 Short Backplate Black - CPU Kiinnityskannattimet`
 - **cooler** — `Thermal Grizzly CPU Contact Frame Intel 1700 LT - Modaus`
 - **cooler** — `Thermal Grizzly CPU Contact Frame Intel 1851 - Modaus`
-- **cooler** — `Thermal Grizzly CPU Contact Frame for Intel 13th gen Raptor Lake & 14th gen Rapt`
-- **cooler** — `Thermal Grizzly - CPU contact sealing frame`
-- **cooler** — `Thermal Grizzly Digital Caliper`
 
 ## Rows moved to the category their name states
 
-24 scraped rows name a product type of another category we carry (a power supply on a storage page) and nothing in the name points to the page's category. They are parsed as the named category.
+27 scraped rows name a product type of another category we carry (a power supply on a storage page) and nothing in the name points to the page's category. They are parsed as the named category.
 
 - gpu → **case** — `NZXT H9 Flow RGB Midi Tower musta`
 - gpu → **case** — `NZXT H9 Flow Midi Tower musta`
@@ -183,7 +190,7 @@ Each such field is recorded in the component's `spec_sources` as `parsed_product
 
 ## Sanity check
 
-- Component listings with a price: 11317
-- Median price: 251.19 €
-- Min 5.47 € / max 160080.74 €
+- Component listings with a price: 11465
+- Median price: 258.27 €
+- Min 5.47 € / max 16499000.00 €
 

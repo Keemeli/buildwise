@@ -8,6 +8,7 @@ from typing import Any, Dict, List, Optional, Tuple
 
 from scraper.config import CATEGORIES
 from scraper.common.specifications import parse_modular
+from scraper.markets import market_for
 
 # What we expect to be able to say about each category. Used by the report to show
 # gaps per field rather than hiding them in an average.
@@ -360,6 +361,7 @@ class ComponentNameParser:
     def parse(self, item: Dict[str, Any]) -> Dict[str, Any]:
         category = item["category"]
         raw_name = item["raw_name"]
+        market = market_for(item["shop"], item.get("currency"))
         parser = self.parsers.get(category)
         brand, remainder = extract_brand(raw_name)
         model = strip_noise(remainder, category) if parser else remainder
@@ -379,6 +381,8 @@ class ComponentNameParser:
             "category_confidence": "suspect" if suspect else "ok",
             "listing": {
                 "shop": item["shop"],
+                "market": item.get("market") or market.code,
+                "currency": item.get("currency") or market.currency,
                 "url": item["url"],
                 "external_id": item["external_id"],
                 **({"retailer_sku": item["retailer_sku"]} if item.get("retailer_sku") is not None else {}),

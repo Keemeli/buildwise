@@ -360,7 +360,7 @@ class IdentityWorkflowTests(unittest.TestCase):
             html.write_text('saved category')
             items = [RawProduct(name, 100, f'https://shop/{index}', identity=identity) for index, name in enumerate([
                 'MSI RTX 5070 12GB GDDR7', 'MSI GeForce RTX 5070 12GB GDDR7'])]
-            RawDataWriter(root).write(shop='Sample', category='gpu', source_type='category',
+            RawDataWriter(root).write(shop='Jimms', category='gpu', source_type='category',
                 source_url='https://shop/gpu', raw_path=html, page=1, items=items)
             with contextlib.redirect_stdout(io.StringIO()):
                 self.assertEqual(main(['normalise', '--raw-dir', str(root / 'raw'), '--out', str(root / 'out')]), 0)

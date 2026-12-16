@@ -1,5 +1,6 @@
 import benchmarks from "@/data/benchmarks.json";
 import { cheapestOffer } from "@/lib/catalog-shared";
+import { DEFAULT_MARKET, cheapestListingForMarket } from "@/lib/markets";
 import { recommendBuild } from "@/lib/recommend";
 import { t } from "@/strings";
 
@@ -15,9 +16,11 @@ export function resolutionLabel(id) {
   return RESOLUTIONS.find((r) => r.id === id)?.label ?? id;
 }
 
-// A catalogue component (lib/catalog.js) as a row of a build: its cheapest offer.
-function partRow(component) {
-  const offer = cheapestOffer(component);
+// A catalogue component (lib/catalog.js) as a row of a build: its cheapest offer in the
+// market the build is for. Falls back to the global cheapest for an owned part, whose price
+// is 0 anyway, so a part the user already has still gets a label.
+function partRow(component, market = DEFAULT_MARKET) {
+  const offer = cheapestListingForMarket(component, market) ?? cheapestOffer(component);
   return {
     id: component.id, // catalogue id: lets "Edit in builder" carry the part over
     category: component.category,
@@ -34,8 +37,8 @@ function partRow(component) {
 }
 
 // A part the user already has: shown in the build at 0 €, not bought from a shop.
-function ownedRow(component) {
-  return { ...partRow(component), kept: false, owned: true, priceCents: 0 };
+function ownedRow(component, market = DEFAULT_MARKET) {
+  return { ...partRow(component, market), kept: false, owned: true, priceCents: 0 };
 }
 
 // The recommended build for a budget and a game (lib/recommend.js), as result-page rows.
@@ -44,13 +47,14 @@ function ownedRow(component) {
 // keep: catalogue components the user has chosen to buy (e.g. the graphics card they want).
 //   They stay in the build and are paid from the budget; the engine fills the other slots.
 // own: owned parts whose model is known. In the build at 0 €.
-export async function getBuild({ components, budget, game, exclude = [], keep = [], own = [] }) {
+// market: the market the build is for ("fi" by default); prices and availability come from it.
+export async function getBuild({ components, budget, game, exclude = [], keep = [], own = [], market = DEFAULT_MARKET }) {
   const budgetCents = budget * 100;
-  const result = recommendBuild({ components, benchmarks, budgetCents, game, exclude, keep, own });
+  const result = recommendBuild({ components, benchmarks, budgetCents, game, exclude, keep, own, market });
   if (result.status !== "ok") return { ...result, parts: [], budgetCents, game, exclude };
 
   const parts = result.picks.map(({ component, role }) =>
-    role === "owned" ? ownedRow(component) : { ...partRow(component), kept: role === "kept" },
+    role === "owned" ? ownedRow(component, market) : { ...partRow(component, market), kept: role === "kept" },
   );
   return { ...result, parts, budgetCents, game, exclude };
 }

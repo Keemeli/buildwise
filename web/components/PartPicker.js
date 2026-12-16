@@ -2,6 +2,8 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { cheapestOffer } from "@/lib/catalog-shared";
+import { filterByMarket } from "@/lib/market-filter";
+import { cheapestListingForMarket } from "@/lib/markets";
 import { useCategory } from "@/lib/useCategory";
 import { issuesForCandidate, issueKey } from "@/lib/compat";
 import InfoTip from "@/components/InfoTip";
@@ -147,7 +149,17 @@ const PAGE = 60;
 // owned: the slot is already marked as the user's own part.
 // onSelect(component, { asOwned }) — asOwned when "I already have one" is on.
 // onOwnedWithoutModel() — "I have one but don't know the model".
-export default function PartPicker({ slot, build, owned = false, onSelect, onOwnedWithoutModel, onClose }) {
+export default function PartPicker({
+  slot,
+  build,
+  owned = false,
+  onSelect,
+  onOwnedWithoutModel,
+  onClose,
+  // The country the build is for. Parts that market cannot buy are not offered at all,
+  // so a Jakarta build can never be built out of a Helsinki-only listing.
+  region = "fi",
+}) {
   const t = useT();
   const [query, setQuery] = useState("");
   // { [facetId]: optionKey[] } — ticked filter options
@@ -201,16 +213,18 @@ export default function PartPicker({ slot, build, owned = false, onSelect, onOwn
   const facets = facetsFor(slot.category);
   const { parts: categoryParts, loading, error: loadError } = useCategory(slot.category);
 
-  // Every part in this category, with its cheapest offer and the errors it would cause.
+  // Every part this market can buy, with its cheapest offer in that market and the errors
+  // it would cause. Parts sold only elsewhere are left out; a market with no listings yet
+  // (today: everything but Finland) gets an honest empty list instead of foreign prices.
   const all = useMemo(
     () =>
-      (categoryParts ?? []).map((c) => ({
+      filterByMarket(categoryParts ?? [], region).map((c) => ({
         component: c,
         key: searchKey(c.name),
-        offer: cheapestOffer(c),
+        offer: cheapestListingForMarket(c, region) ?? cheapestOffer(c),
         issues: issuesForCandidate(build, c),
       })),
-    [categoryParts, build],
+    [categoryParts, build, region],
   );
 
   const view = useMemo(() => {
@@ -293,7 +307,7 @@ export default function PartPicker({ slot, build, owned = false, onSelect, onOwn
   let emptyText = t.picker.noFilterMatches;
   if (loading) emptyText = t.picker.loading;
   else if (loadError) emptyText = t.picker.loadError;
-  else if (all.length === 0) emptyText = t.picker.emptyCategory;
+  else if (all.length === 0) emptyText = (categoryParts ?? []).length > 0 ? t.picker.emptyMarket : t.picker.emptyCategory;
   else if (priceInverted) emptyText = t.picker.priceInverted;
   else if (query.trim() && !anySelected) emptyText = t.picker.noMatches(query);
 

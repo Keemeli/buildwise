@@ -1,0 +1,250 @@
+{
+  "schema_version": 2,
+  "shop": "ELS.ID",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://els.id/?rest_route=/wc/store/products&per_page=100&page=1&category=569,567",
+  "fetched_at": "2026-12-16T00:48:00+00:00",
+  "raw_html": "raw/html/els/2026-12-16/4b3887fc025ae39b018cf60786928a13ee45c9418c0c346ea386bfe57eda633a.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "SSD m.2 NVMe ZhiTai TiPlus 9100 1TB 2280 Gen5 x4",
+      "price_cents": 289900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-zhitai-tiplus-9100-1tb-2280-gen5-x4/",
+      "external_id": "73637",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-SSD-ZHI-ZTSS3CB08D6EMC",
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe Acer FA200 2TB 2280 Gen4",
+      "price_cents": 429900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-acer-fa200-2tb-2280-gen4/",
+      "external_id": "73626",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-SSD-ACER-FA200-2000",
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe Apacer Panther AS2280Q4L PCIe Gen4 2280 – 256GB",
+      "price_cents": 87500000,
+      "url": "https://els.id/product/ssd-m-2-nvme-apacer-panther-as2280q4l-pcie-gen4-2280-256gb/",
+      "external_id": "73285",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-SSD-APA-AP256GAS2280Q4L",
+      "identity": null
+    },
+    {
+      "name": "SSD M.2 NVMe Samsung PM9C1B 2280 PCIe Gen4 512GB",
+      "price_cents": 199900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-samsung-pm9c1b-2280-pcie-gen4-512gb/",
+      "external_id": "72763",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-SSD-SAM-PM9C1B-512",
+      "identity": null
+    },
+    {
+      "name": "SSD+ m.2 Visipro 1TB 2280",
+      "price_cents": 179900000,
+      "url": "https://els.id/product/ssd-m-2-visipro-1tb-2280/",
+      "external_id": "72682",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-SSD-VSP-1000-SDVPM22311000TMSB5HK",
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe Team T-Force Z44A5 2280 PCIe Gen4 Z4 Series 1TB",
+      "price_cents": 279900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-team-t-force-z44a5-2280-pcie-gen4-z4-series-1tb/",
+      "external_id": "72345",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-SSD-TEAM-TM8FPP001T0C129",
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe AGi AI298 2280 Gen3",
+      "price_cents": 209900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-agi-ai298-2280-gen3/",
+      "external_id": "72282",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe Zhitai E7 PCIe 4.0 2280 Gen4 500GB",
+      "price_cents": 159900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-zhitai-e7-pcie-4-0-2280-gen4-500gb/",
+      "external_id": "71654",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-SSD-ZHI-ZYSS2EB05D2AMC",
+      "identity": null
+    },
+    {
+      "name": "SSD 2.5″ DH SATA III 128GB",
+      "price_cents": 35000000,
+      "url": "https://els.id/product/ssd-2-5-dh-sata-iii-128gb/",
+      "external_id": "71381",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-SSD-DH-E15-128-SATA",
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe Samsung 990 Gen4 1TB",
+      "price_cents": 359900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-samsung-990-gen4-1tb/",
+      "external_id": "71280",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-SSD-SAM-EVO-990-1000",
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe T-Force GE Pro Airflow PCIe Gen5 2280",
+      "price_cents": 549900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-t-force-ge-pro-airflow-pcie-gen5-2280-2tb/",
+      "external_id": "69870",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SSD+ m.2 NVMe Visipro Gen3 2280 256GB",
+      "price_cents": 77500000,
+      "url": "https://els.id/product/ssd-m-2-nvme-visipro-gen3-2280-256gb/",
+      "external_id": "69181",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-SSD-VSP-SDVPNV2610256TMHV8HK",
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe WD Black SN770M 2230 Gen4 2TB",
+      "price_cents": 499900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-wd-black-sn770m-2230-gen4-2tb/",
+      "external_id": "68420",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-SSD-WD-PC-SN770M-2000",
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe Samsung PRO 9100 2280 Gen5",
+      "price_cents": 449900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-samsung-pro-9100-2280-gen5-2tb/",
+      "external_id": "63287",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SSD M.2 NVMe Oscoo ON900 PCIe 2280 Gen3",
+      "price_cents": 389900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-512gb-oscoo-on900-2280-gen3/",
+      "external_id": "60794",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe Team GA Pro W/ Sticker 2280 Gen5",
+      "price_cents": 299900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-team-ga-pro-w-sticker-2280-gen5/",
+      "external_id": "60786",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe Team NV5000 Gen4 2280",
+      "price_cents": 269900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-1tb-team-nv5000-gen4-2280/",
+      "external_id": "60523",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe Adata Legend 860 PCIe Gen4 2280",
+      "price_cents": 169900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-adata-legend-860-pcie-gen4-2280/",
+      "external_id": "59384",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SSD 2,5″ ENPC SATA III",
+      "price_cents": 35000000,
+      "url": "https://els.id/product/ssd-25-128gb-enpc-sata-iii/",
+      "external_id": "58933",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SSD 2,5′ 512GB Apacer Panther AS350 SATA III",
+      "price_cents": 109900000,
+      "url": "https://els.id/product/ssd-25-512gb-apacer-panther-as350-sata-iii/",
+      "external_id": "55017",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-SSD-APA-AP512GAS350-1",
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe Samsung Evo Plus 990 2280 Gen 4",
+      "price_cents": 359900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-samsung-evo-plus-990-2280-gen-4/",
+      "external_id": "51190",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe Samsung PRO 990 2280 Gen 4",
+      "price_cents": 429900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-samsung-pro-990-2280-gen-4/",
+      "external_id": "45138",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe Digital Alliance 2280",
+      "price_cents": 135000000,
+      "url": "https://els.id/product/ssd-m-2-nvme-256gb-digital-alliance-2280/",
+      "external_id": "44724",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SSD m.2 NVMe Kingston NV3 2280 PCIe Gen4",
+      "price_cents": 179900000,
+      "url": "https://els.id/product/ssd-m-2-nvme-kingston-nv3-2280-pcie-gen-4/",
+      "external_id": "42345",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SSD 2.5″ Team Group Vulcan Z SATA III",
+      "price_cents": 199900000,
+      "url": "https://els.id/product/ssd-2-5-team-group-vulcan-z-sata-iii/",
+      "external_id": "37823",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "SSD 2.5″ Adata SU650 SATA III",
+      "price_cents": 65000000,
+      "url": "https://els.id/product/ssd-2-5-adata-1tb-su650-ultimate-sata-iii/",
+      "external_id": "37816",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": null,
+  "run_id": "2533a1ad81df4fbabe89b2f77a1ed804",
+  "item_count": 26
+}

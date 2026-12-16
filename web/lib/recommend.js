@@ -28,9 +28,15 @@
 // Parts the user chose in the builder stay in the build: `keep` are bought (in the budget),
 // `own` are already theirs (0 €). A category in `exclude` without a known model is left out.
 //
+// A build is for one market at a time (`market`, a lowercase code, default "fi"). Every
+// candidate must have at least one listing in that market, and every price is that market's
+// cheapest listing — never the global cheapest, which is a Finnish price once the catalogue
+// carries more than one market. A kept part the market cannot buy yields an honest noBuild.
+//
 // Pure: everything comes in as arguments, so it can be tested on any catalogue.
 
-import { SLOTS, cheapestOffer, chipsetKey } from "./catalog-shared";
+import { SLOTS, chipsetKey } from "./catalog-shared";
+import { DEFAULT_MARKET, cheapestListingForMarket, listingPriceCents, listingsForMarket, normalizeMarket } from "./markets";
 import { cpuTier, isX3d } from "./cpu-tiers";
 import { checkCompatibility, powerBasis } from "./compat";
 import { DEFAULT_RAM_GB, estimateFps } from "./fps-model";
@@ -58,9 +64,6 @@ const UNKNOWN_GPU_LENGTH_MM = 360;
 const PSU_HEADROOM = 1.3; // same 30 % margin as compat.js warns below
 const GOLD = 3;
 
-const price = (c) => cheapestOffer(c).priceCents;
-const byPrice = (a, b) => price(a) - price(b);
-const cheapestOf = (list) => list.reduce((best, c) => (best && price(best) <= price(c) ? best : c), null);
 const known = (v) => v !== null && v !== undefined && v !== "";
 
 // "DDR5", "DDR5-SDRAM", ["DDR4", "DDR5"] -> ["DDR5"] / ["DDR4", "DDR5"]
@@ -96,10 +99,10 @@ function gpuFps(gpu, game, benchmarks) {
 
 // Each game's minimum budget: the price of its minimum build, in cents (null when none
 // reaches the fps floor). Shown on the budget form, which offers it when the budget is short.
-export function minimumBudgets({ components, benchmarks, games }) {
+export function minimumBudgets({ components, benchmarks, games, market = DEFAULT_MARKET }) {
   return Object.fromEntries(
     games.map((game) => {
-      const build = recommendBuild({ components, benchmarks, game, minimum: true });
+      const build = recommendBuild({ components, benchmarks, game, minimum: true, market });
       return [game, build.status === "ok" ? build.totalCents : null];
     }),
   );
@@ -144,10 +147,25 @@ const gpuName = (gpu) => gpu?.specs?.graphics_chipset || gpu?.specs?.chipset || 
  * @param {object[]} [input.keep]      catalogue parts to buy, kept in the build
  * @param {object[]} [input.own]       catalogue parts the user owns, at 0 €
  * @param {boolean}  [input.minimum]   the cheapest build over the fps floor instead (no budget needed)
+ * @param {string}   [input.market]    market code the build is for ("fi", "id", "sg", "kr", "jp"); default "fi"
  * @returns {object} { status: "ok", picks, totalCents, fps, reasons, notes, leftoverCents }
  *                   or { status: "noBuild", cheapestCents } (cheapestCents null: none at all)
  */
-export function recommendBuild({ components, benchmarks, budgetCents = Infinity, game, exclude = [], keep = [], own = [], minimum = false }) {
+export function recommendBuild({ components, benchmarks, budgetCents = Infinity, game, exclude = [], keep = [], own = [], minimum = false, market = DEFAULT_MARKET }) {
+  const marketCode = normalizeMarket(market);
+  // The cheapest listing in *this* market. Cached per call (and per market, because the
+  // function starts fresh for each call): another market can never reuse these prices.
+  const priceCache = new Map();
+  const price = (c) => {
+    if (!c) return Infinity;
+    if (priceCache.has(c)) return priceCache.get(c);
+    const cents = listingPriceCents(cheapestListingForMarket(c, marketCode)) ?? Infinity;
+    priceCache.set(c, cents);
+    return cents;
+  };
+  const byPrice = (a, b) => price(a) - price(b);
+  const cheapestOf = (list) => list.reduce((best, c) => (best && price(best) <= price(c) ? best : c), null);
+
   const pinned = {}; // category -> [{ component, role }]
   for (const c of keep) (pinned[c.category] ??= []).push({ component: c, role: "kept" });
   for (const c of own) (pinned[c.category] ??= []).push({ component: c, role: "owned" });
@@ -155,7 +173,16 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
   const skipped = new Set(exclude.filter((c) => !pinned[c]));
   const pin = (category) => pinned[category]?.[0]?.component ?? null;
 
-  const inCategory = (category) => components.filter((c) => c.category === category);
+  // A part the user asked to buy must exist in this market; otherwise the build would quote
+  // a price the market does not have. An owned part is already theirs at 0, so it needs no
+  // listing here. (Untagged listings count as the default market, see lib/markets.js.)
+  if (keep.some((c) => !listingsForMarket(c, marketCode).length)) {
+    return { status: "noBuild", cheapestCents: null };
+  }
+
+  // Every candidate list is restricted to parts this market can actually buy.
+  const inCategory = (category) =>
+    components.filter((c) => c.category === category && listingsForMarket(c, marketCode).length > 0);
   const gameNeedGb = Number(benchmarks?.games?.[game]?.ramNeedGb) || 0;
   const ramGb = Math.max(MIN_RAM_GB, gameNeedGb);
 
@@ -282,9 +309,10 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
   const platforms = new Map();
   function platformFor(cpu, totalGb = ramGb) {
     // Components have no id; the socket and the board tier decide the platform, so those are
-    // the cache key.
+    // the cache key. The market is part of it: a platform cached for one market's prices and
+    // availability must never answer for another.
     const want = requiredBoardTier(cpu ? cpuTier(cpu) : 0);
-    const key = `${cpu?.specs?.socket ?? "none"}|${want}|${totalGb}`;
+    const key = `${marketCode}|${cpu?.specs?.socket ?? "none"}|${want}|${totalGb}`;
     if (platforms.has(key)) return platforms.get(key);
     let platform = null;
     // A board for an owned CPU of unknown model cannot be matched to its socket, so that
@@ -318,7 +346,7 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
   // thousands of times on the full catalogue: memoise them or the page never finishes.
   const psuCache = new Map();
   function psuFor(need, minRank = 0) {
-    const key = `${need}|${minRank}`;
+    const key = `${marketCode}|${need}|${minRank}`;
     if (psuCache.has(key)) return psuCache.get(key);
     const found = psus.find((p) => p.specs.wattage_w >= need && efficiencyRank(p.specs.efficiency) >= minRank) ?? null;
     psuCache.set(key, found);
@@ -329,7 +357,7 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
   function caseFor(board, gpu) {
     const length = gpu ? (gpu.specs.length_mm ?? UNKNOWN_GPU_LENGTH_MM) : UNKNOWN_GPU_LENGTH_MM;
     const formFactor = board?.specs?.form_factor ?? "";
-    const key = `${formFactor}|${length}`;
+    const key = `${marketCode}|${formFactor}|${length}`;
     if (caseCache.has(key)) return caseCache.get(key);
     const found =
       cases.find(
@@ -348,8 +376,9 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
     if (args.kit || args.drive) return assembleUncached(args);
     // Components carry no id, so the offer URL is what identifies a part here. Keying on a
     // missing field made every pair share one cache entry and one failure poisoned the search.
-    const ident = (c) => (c ? cheapestOffer(c)?.url ?? c.name : "");
-    const key = `${ident(args.cpu)}|${ident(args.gpu)}|${args.totalGb ?? ramGb}|${args.psuRank ?? 0}`;
+    // The URL must be this market's cheapest listing, and the market is in the key too.
+    const ident = (c) => (c ? cheapestListingForMarket(c, marketCode)?.url ?? c.name : "");
+    const key = `${marketCode}|${ident(args.cpu)}|${ident(args.gpu)}|${args.totalGb ?? ramGb}|${args.psuRank ?? 0}`;
     if (assembleCache.has(key)) return assembleCache.get(key);
     const result = assembleUncached(args);
     assembleCache.set(key, result);

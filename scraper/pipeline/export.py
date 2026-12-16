@@ -34,7 +34,8 @@ KEY_FIELDS = ("power_w", "recommended_psu_w", "length_mm", "tdp_w", "socket",
               "wattage_w", "max_gpu_length_mm", "memory_type")
 
 # Fields the app reads from a listing (web/lib/catalog.js -> toComponent).
-LISTING_FIELDS = ("shop", "url", "external_id", "price_cents", "in_stock", "snapshot_date")
+LISTING_FIELDS = ("shop", "market", "currency", "url", "external_id", "price_cents",
+                  "in_stock", "snapshot_date")
 
 
 def load(path: Path) -> dict:
@@ -64,6 +65,25 @@ def parsed_count(payload: dict) -> int:
     if payload.get("parsed_specs") is not None:
         return int(payload["parsed_specs"])
     return sum(1 for component in payload.get("components", []) if parsed_fields(component))
+
+
+def market_counts(payload: dict) -> dict[tuple[str, str], int]:
+    """Listings per market, read from the listings themselves."""
+    counts: dict[tuple[str, str], int] = {}
+    for component in payload.get("components", []):
+        for listing in component.get("listings") or []:
+            market, currency = listing.get("market"), listing.get("currency")
+            if market and currency:
+                key = (str(market), str(currency))
+                counts[key] = counts.get(key, 0) + 1
+    return counts
+
+
+def untagged_listings(payload: dict) -> list[dict]:
+    """Listings without a market or currency — a catalogue contract violation."""
+    return [listing for component in payload.get("components", [])
+            for listing in component.get("listings") or []
+            if not listing.get("market") or not listing.get("currency")]
 
 
 def slim(component: dict, images: dict | None = None,
@@ -132,6 +152,10 @@ def summarise(payload: dict) -> str:
         f"  components: {len(components)} (generated_at {payload.get('generated_at')})",
         f"  with product-page specs: {parsed}",
     ]
+    counts = market_counts(payload)
+    if counts:
+        lines.append("  listings by market: " + ", ".join(
+            f"{market}/{currency} {count}" for (market, currency), count in sorted(counts.items())))
     for field in KEY_FIELDS:
         if field in fields:
             lines.append(f"    {field}: {fields[field]}")
@@ -157,6 +181,14 @@ class CatalogueExporter:
         print("source  data/normalised/components.json")
         print(summarise(source))
         components = source.get("components", [])
+
+        # A listing without a market cannot be shown in any country view. Publishing
+        # it anyway would hide it silently, so this is a contract error.
+        untagged = untagged_listings(source)
+        if untagged:
+            print(f"contract error: {len(untagged)} listings carry no market/currency — "
+                  f"add the shop to scraper/markets.py", file=sys.stderr)
+            return 1
         if images or product_images:
             covered = sum(1 for component in components
                           if image_for(component, images, product_images))

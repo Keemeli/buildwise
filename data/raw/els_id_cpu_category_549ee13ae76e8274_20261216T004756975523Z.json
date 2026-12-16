@@ -1,0 +1,205 @@
+{
+  "schema_version": 2,
+  "shop": "ELS.ID",
+  "category": "cpu",
+  "source_type": "category",
+  "source_url": "https://els.id/?rest_route=/wc/store/products&per_page=100&page=1&category=554,555",
+  "fetched_at": "2026-12-16T00:47:56+00:00",
+  "raw_html": "raw/html/els/2026-12-16/549ee13ae76e827431decb69d068d9fcfaf59afb7cb278761884e42eafb43a4b.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Processor Intel Core Ultra 5 250K Plus Box LGA1851",
+      "price_cents": 429900000,
+      "url": "https://els.id/product/processor-intel-core-ultra-5-250k-plus-box-lga1851/",
+      "external_id": "69163",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PROC-INT-BOX-U5-250K-PLUS",
+      "identity": null
+    },
+    {
+      "name": "Processor AMD Ryzen 7 7800X3D Tray",
+      "price_cents": 569900000,
+      "url": "https://els.id/product/processor-amd-ryzen-7-7800x3d-tray/",
+      "external_id": "68756",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PROC-AMD-R7-7800X3D-TRAY",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Pentium Gold G6400 Tray LGA 1200",
+      "price_cents": 49900000,
+      "url": "https://els.id/product/processor-intel-pentium-gold-g6400-tray-lga-1200/",
+      "external_id": "66087",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-PROC-INT-TRAY-G6400",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Core i5-10500 Tray LGA 1200",
+      "price_cents": 229900000,
+      "url": "https://els.id/product/processor-intel-core-i5-10500-tray-lga-1200/",
+      "external_id": "63493",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-PROC-INT-TRAY-I5-10500",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Core i5-10400 Tray LGA 1200",
+      "price_cents": 225000000,
+      "url": "https://els.id/product/processor-intel-core-i5-10400-tray-lga-1200/",
+      "external_id": "63013",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-PROC-INT-TRAY-I5-10400",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Core i3-10100 Tray LGA 1200 Cometlake",
+      "price_cents": 175000000,
+      "url": "https://els.id/product/processor-intel-core-i3-10100-tray-lga-1200-cometlake/",
+      "external_id": "63005",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-PROC-INT-TRAY-I3-10100",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Core i5-14400 Tray LGA 1700",
+      "price_cents": 299900000,
+      "url": "https://els.id/product/processor-intel-core-i5-14400-tray-lga-1700/",
+      "external_id": "57956",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-PROC-INT-TRAY-I5-14400",
+      "identity": null
+    },
+    {
+      "name": "Processor AMD Ryzen 5 3400G with Radeon Graphic + Wraith Cooler (Box)",
+      "price_cents": 135000000,
+      "url": "https://els.id/product/processor-amd-ryzen-5-3400g-with-radeon-graphic-wraith-cooler-box/",
+      "external_id": "54523",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PROC-AMD-R5-3400G",
+      "identity": null
+    },
+    {
+      "name": "Processor AMD Ryzen 7 8700F Tray + Wraith Cooler",
+      "price_cents": 260500000,
+      "url": "https://els.id/product/processor-amd-ryzen-7-8700f-tray-wraith-cooler/",
+      "external_id": "47634",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PROC-AMD-R7-8700F-TRAY-FAN",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Core i5-12400F Tray LGA 1700",
+      "price_cents": 229900000,
+      "url": "https://els.id/product/processor-intel-core-i5-12400f-tray-lga-1700-2/",
+      "external_id": "46284",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PROC-INT-TRAY-I5-12400F",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Core i7-12700 Tray LGA 1700",
+      "price_cents": 499900000,
+      "url": "https://els.id/product/processor-intel-core-i7-12700-tray-lga-1700/",
+      "external_id": "46104",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-PROC-INT-TRAY-I7-12700",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Core i5-12400 Tray LGA 1700",
+      "price_cents": 269900000,
+      "url": "https://els.id/product/processor-intel-core-i5-12400-tray-lga-1700/",
+      "external_id": "46100",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-PROC-INT-TRAY-I5-12400",
+      "identity": null
+    },
+    {
+      "name": "Processor AMD Ryzen 3 3200G Box Radeon Graphics + Wraith Cooler",
+      "price_cents": 107500000,
+      "url": "https://els.id/product/processor-amd-ryzen-3-3200g-box-radeon-graphics-wraith-cooler/",
+      "external_id": "44146",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PROC-AMD-R3-3200G-COOLER",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Core i3-14100 Tray",
+      "price_cents": 219900000,
+      "url": "https://els.id/product/processor-intel-core-i3-14100-tray/",
+      "external_id": "43718",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-PROC-INT-TRAY-I3-14100",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Core i3-13100 Tray",
+      "price_cents": 209900000,
+      "url": "https://els.id/product/processor-intel-core-i3-13100-tray/",
+      "external_id": "35568",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PROC-INT-BOX-I3-13100-TRAY",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Core i3-14100 LGA 1700 – Box",
+      "price_cents": 259900000,
+      "url": "https://els.id/product/processor-intel-core-i3-14100-lga-1700-box/",
+      "external_id": "34138",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PROC-INT-BOX-I3-14100",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Core i7-14700F LGA 1700 – Box",
+      "price_cents": 579900000,
+      "url": "https://els.id/product/processor-intel-core-i7-14700f-lga-1700-box/",
+      "external_id": "34076",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PROC-INT-BOX-I7-14700F",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Core i5-14400F LGA 1700 – Box",
+      "price_cents": 279900000,
+      "url": "https://els.id/product/processor-intel-core-i5-14400f-lga-1700-box/",
+      "external_id": "34071",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PROC-INT-BOX-I5-14400F",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Core i7 14700 LGA 1700 – Box",
+      "price_cents": 649900000,
+      "url": "https://els.id/product/processor-intel-core-i7-14700-lga-1700-box/",
+      "external_id": "34032",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PROC-INT-BOX-I7-14700",
+      "identity": null
+    },
+    {
+      "name": "Processor AMD Ryzen 5 5500 Non GPU + Wraith Cooler (BOX)",
+      "price_cents": 184000000,
+      "url": "https://els.id/product/processor-amd-ryzen-5-5500-non-gpu-wraith-cooler-box/",
+      "external_id": "12943",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PROC-AMD-R5-5500-COOLER",
+      "identity": null
+    },
+    {
+      "name": "Processor Intel Core i5-12400 (BOX) Alder Lake",
+      "price_cents": 299900000,
+      "url": "https://els.id/product/processor-intel-core-i5-12400-box-alder-lake/",
+      "external_id": "12952",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PROC-INT-BOX-I5-12400",
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": null,
+  "run_id": "2533a1ad81df4fbabe89b2f77a1ed804",
+  "item_count": 21
+}

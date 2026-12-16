@@ -1,0 +1,169 @@
+{
+  "schema_version": 2,
+  "shop": "ELS.ID",
+  "category": "motherboard",
+  "source_type": "category",
+  "source_url": "https://els.id/?rest_route=/wc/store/products&per_page=100&page=1&category=557,558",
+  "fetched_at": "2026-12-16T00:47:57+00:00",
+  "raw_html": "raw/html/els/2026-12-16/1abb3caaef744a60b67001d6c40deb5e169146cdeefd417aa4cd4d26f8a7bac3.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Motherboard MSI B760M Gaming Plus WiFi DDR4 LGA 1700 Support Start Gen12 Above",
+      "price_cents": 305000000,
+      "url": "https://els.id/product/motherboard-msi-b760m-gaming-plus-wifi-ddr4-lga-1700-support-start-gen12-above/",
+      "external_id": "72656",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-MSI-INT-B760M-P-WI-D4",
+      "identity": null
+    },
+    {
+      "name": "Motherboard MSI Pro H610M-S WiFi DDR4 II LGA 1700",
+      "price_cents": 145000000,
+      "url": "https://els.id/product/motherboard-msi-pro-h610m-s-wifi-ddr4-ii-lga-1700/",
+      "external_id": "72160",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-MSI-INT-PRO-H610M-S-WI-D4-II",
+      "identity": null
+    },
+    {
+      "name": "Motherboard MSI PRO B840M-B DDR5 Supports AMD Ryzen™ 9000/ 8000/ 7000 (Socket AM5)",
+      "price_cents": 178500000,
+      "url": "https://els.id/product/motherboard-msi-pro-b840m-b-ddr5-supports-amd-ryzen-9000-8000-7000-socket-am5/",
+      "external_id": "71872",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-MSI-AMD-PRO-B840M-B",
+      "identity": null
+    },
+    {
+      "name": "Motherboard Gigabyte H410M-K (Rev. 2.0) LGA 1200 Support Intel Gen 10",
+      "price_cents": 115000000,
+      "url": "https://els.id/product/motherboard-gigabyte-h410m-k-rev-2-0-lga-1200-support-intel-gen-10/",
+      "external_id": "71373",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-GIGA-INT-GA-H410M-K-2.0",
+      "identity": null
+    },
+    {
+      "name": "Motherboard MSI PRO B550M-P WiFi6E",
+      "price_cents": 186000000,
+      "url": "https://els.id/product/motherboard-msi-pro-b550m-p-wifi6e/",
+      "external_id": "69505",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-MSI-AMD-PRO-B550M-P-W",
+      "identity": null
+    },
+    {
+      "name": "Motherboard MSI PRO H610M-S DDR4 II",
+      "price_cents": 122000000,
+      "url": "https://els.id/product/motherboard-msi-pro-h610m-s-ddr4-ii/",
+      "external_id": "69436",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-MSI-INT-PRO-H610M-S-D4-II",
+      "identity": null
+    },
+    {
+      "name": "Motherboard Asus Prime H610M-D DDR5 micro-ATX LGA 1700",
+      "price_cents": 105000000,
+      "url": "https://els.id/product/motherboard-asus-prime-h610m-d-ddr5-micro-atx-lga-1700/",
+      "external_id": "68876",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-ASUS-INT-P-H610M-D",
+      "identity": null
+    },
+    {
+      "name": "Motherboard ASRock H610M-HDV/M.2+D5",
+      "price_cents": 100000000,
+      "url": "https://els.id/product/motherboard-asrock-h610m-hdv-m-2d5/",
+      "external_id": "68839",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-ASROCK-INT-H610M-HDV/M.2+D5",
+      "identity": null
+    },
+    {
+      "name": "Motherboard ASRock H610M-H2/M.2 Supports 14th, 13th & 12th Gen Intel",
+      "price_cents": 114000000,
+      "url": "https://els.id/product/motherboard-asrock-h610m-h2-m-2-supports-14th-13th-12th-gen-intel/",
+      "external_id": "68585",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-ASROCK-INT-H610M-H2/M.2-D4",
+      "identity": null
+    },
+    {
+      "name": "Motherboard ASRock H510M-HDV/M.2 Support Intel Gen10 & Gen11",
+      "price_cents": 114000000,
+      "url": "https://els.id/product/motherboard-asrock-h510m-hdv-m-2-support-intel-gen10-gen11/",
+      "external_id": "66457",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-ASROCK-INT-H510M-HDV/M2",
+      "identity": null
+    },
+    {
+      "name": "Motherboard ECS H510H6-M2 DDR4 LGA-1200 Support Intel Gen 10 & Gen 11",
+      "price_cents": 101500000,
+      "url": "https://els.id/product/motherboard-ecs-h510h6-m2-ddr4-lga-1200-support-intel-gen-10-gen-11/",
+      "external_id": "62621",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-ECS-INT-H510H6-M2",
+      "identity": null
+    },
+    {
+      "name": "Motherboard MSI PRO H610M-S DDR4 WiFi LGA 1700 Intel Gen12",
+      "price_cents": 143000000,
+      "url": "https://els.id/product/motherboard-msi-pro-h610m-s-ddr4-wifi-lga-1700-intel-gen12/",
+      "external_id": "62551",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-MSI-INT-PRO-H610M-S-WI",
+      "identity": null
+    },
+    {
+      "name": "Motherboard MSI B650M Gaming WiFi DDR5 AM5 (Support AMD 7000/8000/9000 Series)",
+      "price_cents": 254000000,
+      "url": "https://els.id/product/motherboard-msi-b650m-gaming-wifi-ddr5-am5-support-amd-7000-8000-9000-series/",
+      "external_id": "50205",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-MSI-AMD-B650M-GAM-WI",
+      "identity": null
+    },
+    {
+      "name": "Motherboard MSI A520M-A Pro DDR4",
+      "price_cents": 102000000,
+      "url": "https://els.id/product/motherboard-msi-a520m-pro-amd-socekt-am4/",
+      "external_id": "44423",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-MSI-AMD-A520M-A-PRO",
+      "identity": null
+    },
+    {
+      "name": "MSI MAG B550M A Pro Motherboard",
+      "price_cents": 130000000,
+      "url": "https://els.id/product/msi-mag-b550m-a-pro-motherboard/",
+      "external_id": "37093",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-MSI-AMD-B550M-A-PRO",
+      "identity": null
+    },
+    {
+      "name": "MSI B450M-A Pro Max II DDR4",
+      "price_cents": 112000000,
+      "url": "https://els.id/product/msi-b450m-a-pro-max-ii-ddr4/",
+      "external_id": "27315",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-MSI-AMD-B450M-A-PRO-M-II",
+      "identity": null
+    },
+    {
+      "name": "Motherboard MSI PRO B760M-E DDR4",
+      "price_cents": 184000000,
+      "url": "https://els.id/product/motherboard-msi-pro-b760m-e-ddr4/",
+      "external_id": "14463",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MB-MSI-INT-PRO-B760M-E",
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": null,
+  "run_id": "2533a1ad81df4fbabe89b2f77a1ed804",
+  "item_count": 17
+}

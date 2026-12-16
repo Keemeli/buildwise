@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "shop": "ELS.ID",
+  "category": "storage",
+  "source_type": "category",
+  "source_url": "https://els.id/?rest_route=/wc/store/products&per_page=100&page=1&category=569,567",
+  "fetched_at": "2026-12-16T00:48:00+00:00",
+  "raw_html": "raw/html/els/2026-12-16/4b3887fc025ae39b018cf60786928a13ee45c9418c0c346ea386bfe57eda633a.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "SSD m.2 NVMe MSI Spatium M371 2280",
+      "price_cents": null,
+      "url": "https://els.id/product/ssd-m-2-nvme-1tb-msi-spatium-m371-2280-gen-3/",
+      "external_id": "28530",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": null,
+  "run_id": "2533a1ad81df4fbabe89b2f77a1ed804",
+  "item_count": 1
+}

@@ -97,6 +97,16 @@ export const strings = {
       case: "Kotelo",
     },
 
+    // Country the build is priced in: the shops, currency and tax of that market.
+    countries: {
+      label: "Maa",
+      fi: "Suomi",
+      id: "Indonesia",
+      sg: "Singapore",
+      kr: "Etelä-Korea",
+      jp: "Japani",
+    },
+
     builder: {
       title: "Kokoonpanosi",
       clearAll: "Tyhjennä",
@@ -140,6 +150,8 @@ export const strings = {
       shops: (n: number) => `${n} kauppaa`,
       noMatches: (query: string) => `Haulla ”${query}” ei löytynyt osia.`,
       emptyCategory: "Tämän kategorian osia ei ole vielä haettu kaupoista.",
+      // The category has parts, but none of them is sold in the chosen country.
+      emptyMarket: "Tämän maan kaupoissa ei ole vielä yhtään tämän kategorian osaa.",
       // Spec filters (issue #25)
       facets: {
         socket: "Kanta",
@@ -459,6 +471,15 @@ export const strings = {
       case: "Case",
     },
 
+    countries: {
+      label: "Country",
+      fi: "Finland",
+      id: "Indonesia",
+      sg: "Singapore",
+      kr: "South Korea",
+      jp: "Japan",
+    },
+
     builder: {
       title: "Your build",
       clearAll: "Clear all",
@@ -502,6 +523,8 @@ export const strings = {
       shops: (n: number) => `${n} shops`,
       noMatches: (query: string) => `No parts match “${query}”.`,
       emptyCategory: "Parts in this category have not been scraped yet.",
+      // The category has parts, but none of them is sold in the chosen country.
+      emptyMarket: "No parts in this category are sold in this country yet.",
       // Spec filters (issue #25)
       facets: {
         socket: "Socket",
