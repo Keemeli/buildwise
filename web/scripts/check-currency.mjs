@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * Checks for `lib/currency.js` — the seam where Indonesian rupiah meets the euro.
+ * Checks for `lib/currency.js` — the seam where rupiah, Singapore dollars, won and yen
+ * meet the euro.
  *
  * The failure mode here is not a crash, it is money that looks plausible:
  *   - `Number("9939000.00")` is fine, but `Number("")` is 0 and `Number("abc")` is NaN,
@@ -23,7 +24,7 @@ import { dirname, join } from "node:path";
 
 const webRoot = join(dirname(fileURLToPath(import.meta.url)), "..");
 const currencySource = readFileSync(join(webRoot, "lib", "currency.js"), "utf8");
-const { parseRupiah, toEur, formatPrice, vatRate, vatBreakdown } = await import(
+const { parseRupiah, parsePrice, toEur, formatPrice, vatRate, vatBreakdown } = await import(
   `data:text/javascript;charset=utf-8,${encodeURIComponent(currencySource)}`
 );
 
@@ -168,6 +169,127 @@ check("VAT refuses to guess the basis or the country", () => {
   assert(net.gross === 111000 && net.vat === 11000,
     `100000 net at 11% should be 111000 gross / 11000 vat, got ${net.gross} / ${net.vat}`);
   return "missing basis, wrong type, null amount and unknown country all refused";
+});
+
+// ---------------------------------------------------------------------------
+// Singapore, Korea, Japan. Fixed rates, chosen round: 1 EUR = 1.47 SGD = 1,449 KRW
+// = 160 JPY, expressed as EUR cents per one stored minor unit (see toEur).
+const RATE_SGD = 0.68;
+const RATE_KRW = 0.069;
+const RATE_JPY = 0.625;
+
+check("parsePrice reads Singapore, Korean and Japanese shop formats", () => {
+  assert(parsePrice("S$1,399.00", "SGD") === 139900,
+    `"S$1,399.00" parsed as ${parsePrice("S$1,399.00", "SGD")}, expected 139900`);
+  assert(parsePrice("1399", "SGD") === 139900, "whole SGD must be cents, not dollars");
+  assert(parsePrice("SGD 1399.00", "sgd") === 139900, "a code prefix and lowercase currency must work");
+
+  // KRW/JPY are stored as whole units: a thousands separator is grouping, never decimals.
+  assert(parsePrice("1,299,000원", "KRW") === 1299000,
+    `"1,299,000원" parsed as ${parsePrice("1,299,000원", "KRW")}, expected 1299000`);
+  assert(parsePrice("₩1,299,000", "KRW") === 1299000, "a won sign must not change the amount");
+  assert(parsePrice(1299000, "KRW") === 1299000, "a JS number is whole won, not cents");
+
+  assert(parsePrice("19,980円", "JPY") === 19980,
+    `"19,980円" parsed as ${parsePrice("19,980円", "JPY")}, expected 19980`);
+  assert(parsePrice("¥19,980", "JPY") === 19980, "the half-width yen sign must parse");
+  assert(parsePrice("￥19,980", "JPY") === 19980, "the full-width yen sign must parse");
+  assert(parsePrice("JPY 19980", "JPY") === 19980, "a code prefix must parse");
+  assert(parsePrice("0", "SGD") === 0 && parsePrice("0", "JPY") === 0,
+    "zero must stay zero in every currency, not become null");
+  return 'S$1,399.00 → 139900; 1,299,000원 → 1299000; 19,980円 → 19980';
+});
+
+check("malformed prices for the new currencies are null, never NaN", () => {
+  const bad = [
+    ["S$1,399.0O", "SGD"], ["S$", "SGD"], ["1.399,00", "SGD"], ["1,39,900", "SGD"],
+    ["1,299,000.50", "KRW"], ["1,29,000", "KRW"], ["원", "KRW"], ["-₩1,000", "KRW"],
+    ["19,980.5", "JPY"], ["¥", "JPY"], ["abc", "JPY"], [null, "SGD"], [undefined, "JPY"],
+    [NaN, "KRW"], [Infinity, "SGD"], [-5, "JPY"], [{}, "KRW"], [[], "SGD"],
+    ["1,399.00", "USD"], ["1,399.00", null],
+  ];
+  for (const [value, currency] of bad) {
+    const parsed = parsePrice(value, currency);
+    assert(parsed === null,
+      `parsePrice(${JSON.stringify(value)}, ${JSON.stringify(currency)}) = ${parsed}, expected null`);
+    assert(!Number.isNaN(parsed), `${JSON.stringify(value)} produced NaN`);
+  }
+  // Whole-unit currencies refuse a decimal point instead of inventing a subunit.
+  assert(parsePrice("19,980.50", "JPY") === null, "JPY must not accept a fractional yen");
+  return `${bad.length} invalid inputs all null`;
+});
+
+check("known SGD, KRW and JPY prices convert at fixed rates and format correctly", () => {
+  const sgdEur = toEur(parsePrice("S$1,399.00", "SGD"), RATE_SGD);
+  assert(sgdEur === 95132, `S$1,399.00 at ${RATE_SGD} = ${sgdEur} EUR cents, expected 95132`);
+  assert(group(formatPrice(sgdEur, "EUR", "fi-FI")) === "951,32 €",
+    `converted SGD showed as "${formatPrice(sgdEur, "EUR", "fi-FI")}"`);
+
+  const krwEur = toEur(parsePrice("1,299,000원", "KRW"), RATE_KRW);
+  assert(krwEur === 89631, `₩1,299,000 at ${RATE_KRW} = ${krwEur} EUR cents, expected 89631`);
+  assert(group(formatPrice(krwEur, "EUR", "fi-FI")) === "896,31 €",
+    `converted KRW showed as "${formatPrice(krwEur, "EUR", "fi-FI")}"`);
+
+  const jpyEur = toEur(parsePrice("¥19,980", "JPY"), RATE_JPY);
+  assert(jpyEur === 12488, `¥19,980 at ${RATE_JPY} = ${jpyEur} EUR cents, expected 12488`);
+  assert(group(formatPrice(jpyEur, "EUR", "fi-FI")) === "124,88 €",
+    `converted JPY showed as "${formatPrice(jpyEur, "EUR", "fi-FI")}"`);
+  return `S$1,399 → ${sgdEur} · ₩1,299,000 → ${krwEur} · ¥19,980 → ${jpyEur} EUR cents`;
+});
+
+check("local formatting uses each locale's separators and symbol placement", () => {
+  const sgd = group(formatPrice(139900, "SGD", "en-SG"));
+  assert(sgd === "$1,399.00", `SGD formatted as "${sgd}", expected "$1,399.00"`);
+
+  const krw = group(formatPrice(1299000, "KRW", "ko-KR"));
+  assert(krw === "₩1,299,000", `KRW formatted as "${krw}", expected "₩1,299,000"`);
+  assert(!krw.includes("."), `KRW must not show subunit decimals, got "${krw}"`);
+
+  // ja-JP renders the full-width yen sign; grouping is still Western.
+  const jpy = group(formatPrice(19980, "JPY", "ja-JP"));
+  assert(jpy === "￥19,980", `JPY formatted as "${jpy}", expected "￥19,980"`);
+  const jpyBig = group(formatPrice(1234567, "JPY", "ja-JP"));
+  assert(jpyBig === "￥1,234,567", `large JPY formatted as "${jpyBig}"`);
+
+  const sgdBig = group(formatPrice(123456789, "SGD", "en-SG"));
+  assert(sgdBig === "$1,234,567.89", `large SGD formatted as "${sgdBig}"`);
+  return `SGD "${sgd}", KRW "${krw}", JPY "${jpy}"`;
+});
+
+check("9 % GST and 10 % VAT/consumption tax round-trip exactly", () => {
+  assert(vatRate("SG") === 0.09 && vatRate("sg") === 0.09, "the SG GST rate must be 9%");
+  assert(vatRate("JP") === 0.1, "the JP consumption tax rate must be 10%");
+  assert(vatRate("KR") === 0.1, "the KR VAT rate must be 10%");
+  assert(vatRate("FI") === null, "FI still has no rule in this table");
+
+  for (const [country, rate, currency] of [["SG", 0.09, "SGD"], ["JP", 0.1, "JPY"], ["KR", 0.1, "KRW"]]) {
+    const included = vatBreakdown(100000, { country, includesVat: true });
+    assert(included !== null, `${country}: a gross breakdown returned null`);
+    assert(included.currency === currency, `${country}: breakdown labelled ${included.currency}, expected ${currency}`);
+    assert(included.gross === 100000, `${country}: gross changed to ${included.gross} — tax must not be added`);
+    assert(included.net + included.vat === included.gross, `${country}: net + vat ≠ gross`);
+
+    const added = vatBreakdown(100000, { country, includesVat: false });
+    const expectedGross = rate === 0.09 ? 109000 : 110000;
+    const expectedVat = rate === 0.09 ? 9000 : 10000;
+    assert(added.gross === expectedGross && added.vat === expectedVat,
+      `${country}: 100000 net at ${rate} gave ${added.gross} / ${added.vat}, expected ${expectedGross} / ${expectedVat}`);
+
+    for (const amount of [100000, 139900, 19980, 1]) {
+      const a = vatBreakdown(amount, { country, includesVat: true });
+      const b = vatBreakdown(a.net, { country, includesVat: false });
+      assert(Math.abs(b.gross - amount) <= 1,
+        `${country}: ${amount} → net ${a.net} → gross ${b.gross} drifted more than one minor unit`);
+    }
+  }
+
+  // The basis is still mandatory for the new markets.
+  for (const country of ["SG", "JP", "KR"]) {
+    assert(vatBreakdown(100000, { country }) === null, `${country}: a missing basis must be null`);
+    assert(vatBreakdown(100000, { country, includesVat: "true" }) === null,
+      `${country}: a string is not a boolean basis`);
+  }
+  return "SG 9 %, JP 10 %, KR 10 % all round-trip; missing basis refused";
 });
 
 // ---------------------------------------------------------------------------
