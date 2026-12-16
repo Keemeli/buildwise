@@ -1,6 +1,6 @@
 # Normalisation report — 2026-12-16
 
-Scanned 12716 raw products from `data/raw/`, produced **11502 unique components** (837 duplicate rows merged).
+Scanned 12716 raw products from `data/raw/`, produced **11325 unique components** (838 duplicate rows merged).
 
 Missing values are reported, not filled. A `null` spec means the shop's product name does not contain that information.
 
@@ -8,16 +8,16 @@ Missing values are reported, not filled. A `null` spec means the shop's product 
 
 Every listing declares the market it was observed in and the currency its price is quoted in, so the app can show one country at a time from this single catalogue.
 
-- `fi/EUR`: 11390 listings
-- `id/IDR`: 150 listings
+- `fi/EUR`: 11215 listings
+- `id/IDR`: 148 listings
 
 ## Product identity grouping
 
 Cross-retailer groups require every pair to match validated identifiers. Titles alone do not merge listings. See `identity_matches.json` for source evidence, contradictions and ambiguous groups.
 
-- conflict: 114 components
-- review: 1149 components
-- unresolved: 10201 components
+- conflict: 126 components
+- review: 964 components
+- unresolved: 10197 components
 - verified: 38 components
 - Conflicting product-page fields retained as null: 6; values and source URLs remain in each component’s `spec_conflicts`.
 
@@ -29,16 +29,16 @@ Cross-retailer groups require every pair to match validated identifiers. Titles 
 
 | Category | Components | Field | Parsed | Coverage |
 |---|---|---|---|---|
-| gpu | 1039 | `chipset` | 799 | 77% |
-| gpu | 1039 | `vram_gb` | 1007 | 97% |
-| gpu | 1039 | `memory_type` | 1014 | 98% |
-| gpu | 1039 | `gpu_vendor` | 1030 | 99% |
+| gpu | 1038 | `chipset` | 799 | 77% |
+| gpu | 1038 | `vram_gb` | 1007 | 97% |
+| gpu | 1038 | `memory_type` | 1014 | 98% |
+| gpu | 1038 | `gpu_vendor` | 1029 | 99% |
 | cpu | 1097 | `family` | 388 | 35% |
 | cpu | 1097 | `socket` | 424 | 39% |
 | cpu | 1097 | `base_clock_ghz` | 1015 | 93% |
 | cpu | 1097 | `cache_mb` | 163 | 15% |
-| cooler | 369 | `sockets` | 190 | 51% |
-| cooler | 369 | `height_mm` | 58 | 16% |
+| cooler | 379 | `sockets` | 196 | 52% |
+| cooler | 379 | `height_mm` | 58 | 15% |
 | motherboard | 1447 | `chipset` | 1412 | 98% |
 | motherboard | 1447 | `socket` | 747 | 52% |
 | motherboard | 1447 | `form_factor` | 1382 | 96% |
@@ -52,19 +52,19 @@ Cross-retailer groups require every pair to match validated identifiers. Titles 
 | storage | 1497 | `interface` | 984 | 66% |
 | storage | 1497 | `form_factor` | 1135 | 76% |
 | storage | 1497 | `pcie_gen` | 633 | 42% |
-| psu | 1626 | `wattage_w` | 945 | 58% |
-| psu | 1626 | `efficiency` | 865 | 53% |
-| psu | 1626 | `atx_version` | 801 | 49% |
-| psu | 1626 | `form_factor` | 1090 | 67% |
+| psu | 1440 | `wattage_w` | 941 | 65% |
+| psu | 1440 | `efficiency` | 864 | 60% |
+| psu | 1440 | `atx_version` | 801 | 56% |
+| psu | 1440 | `form_factor` | 1090 | 76% |
 | case | 1809 | `form_factor` | 877 | 48% |
 | case | 1809 | `color` | 1644 | 91% |
 
 ## Facet vocabulary (values a UI filter would offer)
 
-- **gpu.gpu_vendor**: NVIDIA ×758, AMD ×220, Intel ×52
+- **gpu.gpu_vendor**: NVIDIA ×757, AMD ×220, Intel ×52
 - **gpu.memory_type**: GDDR7 ×573, GDDR6 ×413, GDDR5 ×17, GDDR3 ×7, GDDR4 ×4
 - **cpu.socket**: LGA1700 ×135, AM5 ×116, AM4 ×67, LGA1851 ×56, SP5 ×13, STR5 ×13
-- **cooler.sockets**: LGA1700 ×172, AM4 ×171, AM5 ×168, LGA1851 ×148, LGA1200 ×142, LGA1155 ×138
+- **cooler.sockets**: LGA1700 ×178, AM4 ×178, AM5 ×175, LGA1851 ×154, LGA1200 ×149, LGA1155 ×145
 - **motherboard.memory_type**: DDR5 ×980, DDR4 ×292, DDR3 ×2
 - **motherboard.socket**: AM5 ×280, LGA1700 ×204, LGA1851 ×177, AM4 ×65, STR5 ×5, LGA1200 ×4
 - **motherboard.form_factor**: ATX ×825, mikro ATX ×271, Micro-ATX ×165, Mini-ITX ×53, Mini ITX ×31, E-ATX ×14
@@ -72,13 +72,13 @@ Cross-retailer groups require every pair to match validated identifiers. Titles 
 - **memory.speed_mhz**: 6000 ×542, 3200 ×435, 5600 ×404, 6400 ×215, 5200 ×142, 4800 ×103
 - **storage.interface**: SATA ×269, NVMe ×235, SATA III ×197, PCI Express 4.0 ×149, PCI Express 5.0 ×63, PCI Express 3.0 ×35
 - **storage.form_factor**: M.2 2280 ×470, 2.5" ×245, M.2 ×205, 3.5" ×172, m.2 ×20, U.2 ×13
-- **psu.efficiency**: 80 PLUS Gold ×153, Gold ×123, 90% ×90, Platinum ×87, 80 PLUS Bronze ×63, 80 PLUS Platinum ×62
+- **psu.efficiency**: 80 PLUS Gold ×152, Gold ×123, 90% ×90, Platinum ×87, 80 PLUS Bronze ×63, 80 PLUS Platinum ×62
 - **case.tower_size**: Midi Tower ×307, Mini Tower ×59, Tower ×53, Micro Tower ×34, Full Tower ×30, Small Form Factor (SFF) ×11
 
 ## Values parsed from product pages (data sheet)
 
-- Components matched to a product page: **3771**
-- Fields filled in from the data sheet: 23399 (2121 gaps in the name-based specs closed)
+- Components matched to a product page: **3776**
+- Fields filled in from the data sheet: 23399 (2125 gaps in the name-based specs closed)
 - Guessed values replaced by parsed ones: 414
 - CPU sockets now parsed instead of inferred: 100
 - Storage capacities left unknown because the name and the data sheet disagree: 1
@@ -100,10 +100,6 @@ Each such field is recorded in the component's `spec_sources` as `parsed_product
 - **memory** — `QNAP RAM-32GDR4ECT0-RD-2133 -muisti.` — missing: memory_type, capacity_gb, modules, speed_mhz, cas_latency
 - **memory** — `QNAP RAM-2GDR3LA0-SO-1866 -muisti.` — missing: memory_type, capacity_gb, modules, speed_mhz, cas_latency
 - **psu** — `be quiet! TFX Power 3 Virtalähde - 300 Watt - 80 mm - 80 Plus Kulta sertifioitu` — missing: wattage_w, efficiency, atx_version, form_factor
-- **psu** — `Zebra PowerPrecision Virtalähde - 80 Plus` — missing: wattage_w, efficiency, atx_version, form_factor
-- **psu** — `Zebra PowerPrecision Plus -voima-akku Virtalähde - 80 Plus` — missing: wattage_w, efficiency, atx_version, form_factor
-- **psu** — `Zebra LAJITELTU AKKU ZQ51 ZQ52:lle Virtalähde - 80 Plus` — missing: wattage_w, efficiency, atx_version, form_factor
-- **psu** — `Zebra 36XX PERHEEN VARAVIRTALÄHDE Virtalähde - 80 Plus` — missing: wattage_w, efficiency, atx_version, form_factor
 - **psu** — `Zalman GigaMax III ZM850-GV3 Virtalähde - 850 Watt - 120 mm - 80 Plus Pronssi se` — missing: wattage_w, efficiency, atx_version, form_factor
 - **psu** — `Xilence Performance C+ Series XP750R6.2 Virtalähde - 750 Watt - 120 mm - 80 Plus` — missing: wattage_w, efficiency, atx_version, form_factor
 - **psu** — `Xilence Performance C+ Series XP650R6.2 Virtalähde - 650 Watt - 120 mm - 80 Plus` — missing: wattage_w, efficiency, atx_version, form_factor
@@ -111,6 +107,10 @@ Each such field is recorded in the component's `spec_sources` as `parsed_product
 - **psu** — `Xilence Performance C Series XP500 Virtalähde - 500 Watt - 0 - Ilman tuuletinta ` — missing: wattage_w, efficiency, atx_version, form_factor
 - **psu** — `Xilence Performance C Series XP400 Virtalähde - 400 Watt - 0 - Ilman tuuletinta ` — missing: wattage_w, efficiency, atx_version, form_factor
 - **storage** — `WD BLACK SN8100 SED ATA` — missing: capacity_gb, interface, form_factor, pcie_gen
+- **gpu** — `VGA Digital Alliance GT730 4GB DDR3` — missing: chipset, vram_gb, memory_type, gpu_vendor
+- **psu** — `Ubiquiti Power Module Virtalähde - 1200 Watt - 80 Plus` — missing: wattage_w, efficiency, atx_version, form_factor
+- **psu** — `Ubiquiti - power supply - 550 Watt Virtalähde - 550 Watt - 80 Plus` — missing: wattage_w, efficiency, atx_version, form_factor
+- **memory** — `Transcend JetRAM hukommelse - 2 GB - DIMM 240-pin` — missing: memory_type, modules, speed_mhz, cas_latency
 
 ## Rows excluded as non-components
 
@@ -127,9 +127,9 @@ Each such field is recorded in the component's `spec_sources` as `parsed_product
 
 ## Rows excluded for contradicting their category
 
-369 scraped rows do not belong to the shop category they were found in. They are listed in `excluded_category_mismatch.json` with a reason: `accessory` (the product type in the name is a cooler, fan, cable, ...), `unverifiable` (no category-defining value and no sign of the category in the name) or `form_factor` (a parsed value that cannot belong to the category).
+545 scraped rows do not belong to the shop category they were found in. They are listed in `excluded_category_mismatch.json` with a reason: `accessory` (the product type in the name is a cooler, fan, cable, ...), `unverifiable` (no category-defining value and no sign of the category in the name) or `form_factor` (a parsed value that cannot belong to the category).
 
-### `accessory` — 180
+### `accessory` — 374
 
 - **case** — `Cooler Master Hyper 612 APEX Suoritin Ilmanjäähdytin 12 cm musta 1 kpl`
 - **case** — `HAVN HVN-FS-H1230-01-TRI Tietokoneen jäähdytysjärjestelmä Tietokonekotelo Tuulet`
@@ -142,7 +142,7 @@ Each such field is recorded in the component's `spec_sources` as `parsed_product
 - **cpu** — `Intel Wireless-N 7260 Plus Bluetooth Sisäinen WLAN / Bluetooth 300 Mbit/s`
 - **gpu** — `NZXT AB-RH175-B1 tietokonekotelon osa Universaali Grafiikkakortin pidike`
 
-### `unverifiable` — 189
+### `unverifiable` — 171
 
 - **cooler** — `Fan Processor Digital Alliance Kaze 240`
 - **cooler** — `Fan Processor LGA Intel`
@@ -190,7 +190,7 @@ Each such field is recorded in the component's `spec_sources` as `parsed_product
 
 ## Sanity check
 
-- Component listings with a price: 11465
-- Median price: 258.27 €
-- Min 5.47 € / max 16499000.00 €
+- Component listings with a price: 11288
+- Median price: 260.90 €
+- Min 6.90 € / max 16499000.00 €
 

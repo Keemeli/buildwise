@@ -46,11 +46,27 @@ ACCESSORY_TERMS = (
     r"tallennusaseman kotelo", r"ssd-kotelo", r"\bez-adapter\b",
     r"\b5[.,]25\"? ?bay\b",               # 2x 2.5SATA HDD/SSD RAID 1 in 1x 5.25 bay
     r"\benhancement kit\b",               # CORSAIR VENGEANCE Enhancement Kit
-    r"\bchromax\b", r"\bNA-SAVP?\d",      # Noctua NA-SAV2 chromax.green (anti-vibration pads)
+    r"\bNA-SAVP?\d",                     # Noctua NA-SAV2 chromax.green (anti-vibration pads); the colour name alone is a cooler
     r"\bLGA ?\d+ Kit\b",                  # Cryorig LGA 1700 Kit Type A (cooler mount)
     r"\bTab M\d+\b",                      # Lenovo Tab M10 Plus (a tablet on a memory page)
     r"^Display \d",                       # Display 14.0 FHD IPS AG (a laptop panel)
     r"\bkailh\b",                         # Gamiac TKL90G ... Kailh Blue (a keyboard)
+    # Mains hardware that a shop filed under a component page: a power strip sold as a PSU,
+    # a surge protector, a USB charger. Observed on Proshop's power-supply listing.
+    r"socket-outlet", r"\bpistorasia\b", r"\bwall outlet\b",
+    r"ylivirtasuojaus", r"\bsurge (protector|strip)?\b", r"\bpower strip\b", r"\bjatkojohto\b",
+    r"\busb ?charger\b", r"\bverkkolaturi\b", r"\bakkulaturi\b",
+    # Industrial and network power supplies are not ATX units for a PC.
+    r"\bdin[- ]?rail\b", r"\bpower adapter\b", r"\bstep-shape\b", r"\bdesktop phone\b",
+    r"\bip phone\b", r"\bpoly (edge|com|studio)\b",
+    r"\b5-way socket\b", r"\bminiature circuit\b", r"\bcircuit breaker\b",
+    # A CPU's integrated heat spreader is not a cooler and not a processor you can buy alone.
+    r"jäähdytyslevy", r"\bheat spreader\b",
+    # Add-on kits and thermal interface material, sold next to coolers.
+    r"\bretention kit\b", r"\bmounting kit\b", r"asennussarja",
+    r"lämpölevy", r"\bthermal pads?\b",
+    # Software: a game code or a bundle is not a graphics card.
+    r"\bgame bundle\b", r"\bpelikoodi\b", r"\bdigital (code|key)\b", r"\bdlc\b",
 )
 # Coolers are accessories on every page except the cooler category: there they are the
 # component the page exists to sell. Kept separate so a cooler category can keep them.
@@ -113,6 +129,19 @@ DEFINING_FIELDS = {
 }
 
 
+
+# A desktop power supply is never a 15 W wall adapter or a DIN-rail module, and every ATX/SFX
+# unit sold for a PC states at least a couple of hundred watts. Shopify and Proshop both file
+# adapters, strips and breakers under the power-supply listing; the wattage is what separates
+# them from a real unit when the name carries no other clue.
+PSU_MIN_WATTS = 200
+PSU_ATX_MARKER = re.compile(r"\b(atx|sfx|tfx|flex)\b", re.I)
+
+
+def _max_watts(name: str) -> Optional[float]:
+    values = [float(m) for m in re.findall(r"(\d{2,4})\s?(?:w|watt)\b", name, re.I)]
+    return max(values) if values else None
+
 def classify(category: str, raw_name: str) -> Tuple[str, Optional[str]]:
     """("keep", None), ("move", new_category) or ("exclude", "accessory")."""
     if ACCESSORY_PATTERN.search(raw_name):
@@ -121,6 +150,17 @@ def classify(category: str, raw_name: str) -> Tuple[str, Optional[str]]:
         # (a fan, a mount kit, thermal paste).
         if not (category == "cooler" and COOLER_PATTERN.search(raw_name)
                 and not NON_COOLER_ACCESSORY_PATTERN.search(raw_name)):
+            return "exclude", "accessory"
+    # Only judge a power-supply row as a PSU if it is not obviously something else: a case,
+    # a graphics card or a cooler filed under the PSU page should be moved, not deleted.
+    names_other_category = any(pattern.search(raw_name)
+                               for target, pattern in CATEGORY_TYPE_PATTERNS.items() if target != "psu")
+    if category == "psu" and not names_other_category:
+        watts = _max_watts(raw_name)
+        atx = bool(PSU_ATX_MARKER.search(raw_name))
+        # A real unit states its wattage (or names its ATX/SFX form factor); an adapter, a PoE
+        # injector or a circuit breaker names neither. 112 of 1 517 Finnish rows fall out here.
+        if not ((watts is not None and watts >= PSU_MIN_WATTS) or atx):
             return "exclude", "accessory"
     own = OWN_CATEGORY_SIGNAL.get(category)
     if own is None or own.search(raw_name):
