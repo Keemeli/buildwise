@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "check:contract": "node scripts/check-data-contract.mjs"
+    "check:contract": "node scripts/check-data-contract.mjs",
+    "check:currency": "node scripts/check-currency.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

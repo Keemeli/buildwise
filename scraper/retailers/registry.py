@@ -30,8 +30,13 @@ def default_registry() -> RetailerRegistry:
         from scraper.retailers.jimms import JimmsAdapter
         return JimmsAdapter()
 
+    def nanokomputer():
+        from scraper.retailers.nanokomputer import NanokomputerAdapter
+        return NanokomputerAdapter()
+
     def proshop():
         from scraper.retailers.proshop import ProshopAdapter
         return ProshopAdapter()
 
-    return RetailerRegistry({'datatronic': datatronic, 'jimms': jimms, 'proshop': proshop})
+    return RetailerRegistry({'datatronic': datatronic, 'jimms': jimms,
+                             'nanokomputer': nanokomputer, 'proshop': proshop})
