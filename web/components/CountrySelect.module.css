@@ -16,7 +16,9 @@
 .select {
   background: var(--well);
   color: var(--text);
-  border: 1px solid var(--border);
+  /* The well is nearly the same shade as the header (1.1:1), so the boundary is the border:
+     a muted/token mix instead of --border, which was only 1.4:1 and disappeared. */
+  border: 1px solid color-mix(in srgb, var(--muted) 70%, var(--border));
   border-radius: 999px;
   padding: 4px 10px;
   font-family: inherit;
@@ -38,4 +40,12 @@
 .select:disabled {
   color: var(--muted);
   cursor: not-allowed;
+}
+
+/* Touch: the pill is a 44 px target even though it stays compact on a mouse. */
+@media (pointer: coarse) {
+  .select {
+    min-height: 44px;
+    padding: 10px 14px;
+  }
 }

@@ -1,0 +1,1242 @@
+[
+ {
+  "id": "a-plague-tale-requiem",
+  "name": "A Plague Tale: Requiem",
+  "year": 2022,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "a-way-out",
+  "name": "A Way Out",
+  "year": 2018,
+  "genre": "indie",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "age-of-empires-iv",
+  "name": "Age of Empires IV",
+  "year": 2021,
+  "genre": "strategy",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "aliens-fireteam-elite",
+  "name": "Aliens: Fireteam Elite",
+  "year": 2021,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "anno-1800",
+  "name": "Anno 1800",
+  "year": 2019,
+  "genre": "strategy",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "apex-legends",
+  "name": "Apex Legends",
+  "year": 2019,
+  "genre": "battle-royale",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "arma-3",
+  "name": "Arma 3",
+  "year": 2013,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "assassins-creed-mirage",
+  "name": "Assassin's Creed Mirage",
+  "year": 2023,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "assassins-creed-valhalla",
+  "name": "Assassin's Creed Valhalla",
+  "year": 2020,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "atomic-heart",
+  "name": "Atomic Heart",
+  "year": 2023,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "baldurs-gate-3",
+  "name": "Baldur's Gate 3",
+  "year": 2023,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "batman-arkham-knight",
+  "name": "Batman: Arkham Knight",
+  "year": 2015,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "battlefield-2042",
+  "name": "Battlefield 2042",
+  "year": 2021,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "battlefield-v",
+  "name": "Battlefield V",
+  "year": 2018,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "black-myth-wukong",
+  "name": "Black Myth: Wukong",
+  "year": 2024,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "borderlands-3",
+  "name": "Borderlands 3",
+  "year": 2019,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "call-of-duty-black-ops-6",
+  "name": "Call of Duty: Black Ops 6",
+  "year": 2024,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "call-of-duty-modern-warfare-iii",
+  "name": "Call of Duty: Modern Warfare III",
+  "year": 2023,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "call-of-duty-warzone",
+  "name": "Call of Duty: Warzone",
+  "year": 2020,
+  "genre": "battle-royale",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "cities-skylines-ii",
+  "name": "Cities: Skylines II",
+  "year": 2023,
+  "genre": "simulation",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "company-of-heroes-3",
+  "name": "Company of Heroes 3",
+  "year": 2023,
+  "genre": "strategy",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "control",
+  "name": "Control",
+  "year": 2019,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "cs2",
+  "name": "Counter-Strike 2",
+  "year": 2023,
+  "genre": "esports",
+  "benchmark": {
+   "kind": "measured",
+   "game": "cs2"
+  }
+ },
+ {
+  "id": "cyberpunk2077",
+  "name": "Cyberpunk 2077",
+  "year": 2020,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "measured",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "dark-souls-iii",
+  "name": "Dark Souls III",
+  "year": 2016,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "days-gone",
+  "name": "Days Gone",
+  "year": 2021,
+  "genre": "survival",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "dead-by-daylight",
+  "name": "Dead by Daylight",
+  "year": 2016,
+  "genre": "horror",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "death-stranding",
+  "name": "Death Stranding",
+  "year": 2020,
+  "genre": "survival",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "deep-rock-galactic",
+  "name": "Deep Rock Galactic",
+  "year": 2020,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "destiny-2",
+  "name": "Destiny 2",
+  "year": 2017,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "devil-may-cry-5",
+  "name": "Devil May Cry 5",
+  "year": 2019,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "diablo-iv",
+  "name": "Diablo IV",
+  "year": 2023,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "doom-eternal",
+  "name": "Doom Eternal",
+  "year": 2020,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "dota-2",
+  "name": "Dota 2",
+  "year": 2013,
+  "genre": "moba",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "valorant"
+  }
+ },
+ {
+  "id": "dragon-age-the-veilguard",
+  "name": "Dragon Age: The Veilguard",
+  "year": 2024,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "dragons-dogma-2",
+  "name": "Dragon's Dogma 2",
+  "year": 2024,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "dying-light-2-stay-human",
+  "name": "Dying Light 2 Stay Human",
+  "year": 2022,
+  "genre": "survival",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "ea-sports-fc-25",
+  "name": "EA Sports FC 25",
+  "year": 2024,
+  "genre": "sports",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "elden-ring",
+  "name": "Elden Ring",
+  "year": 2022,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "escape-from-tarkov",
+  "name": "Escape from Tarkov",
+  "year": 2017,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "euro-truck-simulator-2",
+  "name": "Euro Truck Simulator 2",
+  "year": 2012,
+  "genre": "simulation",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "factorio",
+  "name": "Factorio",
+  "year": 2020,
+  "genre": "simulation",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "fallout-4",
+  "name": "Fallout 4",
+  "year": 2015,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "far-cry-6",
+  "name": "Far Cry 6",
+  "year": 2021,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "final-fantasy-xiv",
+  "name": "Final Fantasy XIV",
+  "year": 2013,
+  "genre": "mmo",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "final-fantasy-xvi",
+  "name": "Final Fantasy XVI",
+  "year": 2024,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "fortnite",
+  "name": "Fortnite",
+  "year": 2017,
+  "genre": "battle-royale",
+  "benchmark": {
+   "kind": "measured",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "forza-horizon-5",
+  "name": "Forza Horizon 5",
+  "year": 2021,
+  "genre": "racing",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "frostpunk-2",
+  "name": "Frostpunk 2",
+  "year": 2024,
+  "genre": "strategy",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "ghost-of-tsushima",
+  "name": "Ghost of Tsushima",
+  "year": 2024,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "god-of-war",
+  "name": "God of War",
+  "year": 2022,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "god-of-war-ragnarok",
+  "name": "God of War Ragnarök",
+  "year": 2024,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "grand-theft-auto-v",
+  "name": "Grand Theft Auto V",
+  "year": 2015,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "ground-branch",
+  "name": "Ground Branch",
+  "year": 2021,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cs2"
+  }
+ },
+ {
+  "id": "gtfo",
+  "name": "GTFO",
+  "year": 2021,
+  "genre": "horror",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "hades-ii",
+  "name": "Hades II",
+  "year": 2024,
+  "genre": "indie",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "half-life-alyx",
+  "name": "Half-Life: Alyx",
+  "year": 2020,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "halo-infinite",
+  "name": "Halo Infinite",
+  "year": 2021,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "helldivers-2",
+  "name": "Helldivers 2",
+  "year": 2024,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "hi-fi-rush",
+  "name": "Hi-Fi Rush",
+  "year": 2023,
+  "genre": "indie",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "hogwarts-legacy",
+  "name": "Hogwarts Legacy",
+  "year": 2023,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "horizon-forbidden-west",
+  "name": "Horizon Forbidden West",
+  "year": 2024,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "hunt-showdown-1896",
+  "name": "Hunt: Showdown 1896",
+  "year": 2024,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "indiana-jones-and-the-great-circle",
+  "name": "Indiana Jones and the Great Circle",
+  "year": 2024,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "it-takes-two",
+  "name": "It Takes Two",
+  "year": 2021,
+  "genre": "indie",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "jedi-survivor",
+  "name": "Jedi: Survivor",
+  "year": 2023,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "just-cause-4",
+  "name": "Just Cause 4",
+  "year": 2018,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "kingdom-come-deliverance-ii",
+  "name": "Kingdom Come: Deliverance II",
+  "year": 2025,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "league-of-legends",
+  "name": "League of Legends",
+  "year": 2009,
+  "genre": "moba",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "valorant"
+  }
+ },
+ {
+  "id": "left-4-dead-2",
+  "name": "Left 4 Dead 2",
+  "year": 2009,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cs2"
+  }
+ },
+ {
+  "id": "lethal-company",
+  "name": "Lethal Company",
+  "year": 2023,
+  "genre": "horror",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "lies-of-p",
+  "name": "Lies of P",
+  "year": 2023,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "marvel-rivals",
+  "name": "Marvel Rivals",
+  "year": 2024,
+  "genre": "esports",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "microsoft-flight-simulator-2024",
+  "name": "Microsoft Flight Simulator 2024",
+  "year": 2024,
+  "genre": "simulation",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "minecraft",
+  "name": "Minecraft",
+  "year": 2011,
+  "genre": "sandbox",
+  "benchmark": {
+   "kind": "measured",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "monster-hunter-wilds",
+  "name": "Monster Hunter Wilds",
+  "year": 2025,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "mount-blade-ii-bannerlord",
+  "name": "Mount & Blade II: Bannerlord",
+  "year": 2022,
+  "genre": "strategy",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "naraka-bladepoint",
+  "name": "Naraka: Bladepoint",
+  "year": 2021,
+  "genre": "battle-royale",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "nier-automata",
+  "name": "Nier: Automata",
+  "year": 2017,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "no-mans-sky",
+  "name": "No Man's Sky",
+  "year": 2016,
+  "genre": "survival",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "overwatch-2",
+  "name": "Overwatch 2",
+  "year": 2022,
+  "genre": "esports",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "palworld",
+  "name": "Palworld",
+  "year": 2024,
+  "genre": "survival",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "path-of-exile-2",
+  "name": "Path of Exile 2",
+  "year": 2024,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "phasmophobia",
+  "name": "Phasmophobia",
+  "year": 2020,
+  "genre": "horror",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "portal-2",
+  "name": "Portal 2",
+  "year": 2011,
+  "genre": "indie",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "pubg-battlegrounds",
+  "name": "PUBG: Battlegrounds",
+  "year": 2017,
+  "genre": "battle-royale",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "rainbow-six-siege",
+  "name": "Rainbow Six Siege",
+  "year": 2015,
+  "genre": "esports",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cs2"
+  }
+ },
+ {
+  "id": "ready-or-not",
+  "name": "Ready or Not",
+  "year": 2023,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "red-dead-redemption-2",
+  "name": "Red Dead Redemption 2",
+  "year": 2019,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "remnant-ii",
+  "name": "Remnant II",
+  "year": 2023,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "resident-evil-4",
+  "name": "Resident Evil 4",
+  "year": 2023,
+  "genre": "horror",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "resident-evil-village",
+  "name": "Resident Evil Village",
+  "year": 2021,
+  "genre": "horror",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "rocket-league",
+  "name": "Rocket League",
+  "year": 2015,
+  "genre": "sports",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cs2"
+  }
+ },
+ {
+  "id": "rust",
+  "name": "Rust",
+  "year": 2018,
+  "genre": "survival",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "satisfactory",
+  "name": "Satisfactory",
+  "year": 2024,
+  "genre": "simulation",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "sea-of-thieves",
+  "name": "Sea of Thieves",
+  "year": 2020,
+  "genre": "survival",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "sekiro-shadows-die-twice",
+  "name": "Sekiro: Shadows Die Twice",
+  "year": 2019,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "sons-of-the-forest",
+  "name": "Sons of the Forest",
+  "year": 2024,
+  "genre": "survival",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "spider-man-remastered",
+  "name": "Spider-Man Remastered",
+  "year": 2022,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "spider-man-miles-morales",
+  "name": "Spider-Man: Miles Morales",
+  "year": 2022,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "star-wars-jedi-fallen-order",
+  "name": "Star Wars Jedi: Fallen Order",
+  "year": 2019,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "stardew-valley",
+  "name": "Stardew Valley",
+  "year": 2016,
+  "genre": "indie",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "starfield",
+  "name": "Starfield",
+  "year": 2023,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "stellaris",
+  "name": "Stellaris",
+  "year": 2016,
+  "genre": "strategy",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "terraria",
+  "name": "Terraria",
+  "year": 2011,
+  "genre": "sandbox",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "the-callisto-protocol",
+  "name": "The Callisto Protocol",
+  "year": 2022,
+  "genre": "horror",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "the-elder-scrolls-v-skyrim",
+  "name": "The Elder Scrolls V: Skyrim",
+  "year": 2011,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "the-finals",
+  "name": "The Finals",
+  "year": 2023,
+  "genre": "esports",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "the-last-of-us-part-i",
+  "name": "The Last of Us Part I",
+  "year": 2023,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "the-last-of-us-part-ii-remastered",
+  "name": "The Last of Us Part II Remastered",
+  "year": 2024,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "the-sims-4",
+  "name": "The Sims 4",
+  "year": 2014,
+  "genre": "simulation",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "the-witcher-3-wild-hunt",
+  "name": "The Witcher 3: Wild Hunt",
+  "year": 2015,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "throne-and-liberty",
+  "name": "Throne and Liberty",
+  "year": 2024,
+  "genre": "mmo",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "tom-clancys-the-division-2",
+  "name": "Tom Clancy's The Division 2",
+  "year": 2019,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "total-war-warhammer-iii",
+  "name": "Total War: Warhammer III",
+  "year": 2022,
+  "genre": "strategy",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "v-rising",
+  "name": "V Rising",
+  "year": 2024,
+  "genre": "survival",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "valheim",
+  "name": "Valheim",
+  "year": 2021,
+  "genre": "survival",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ },
+ {
+  "id": "valorant",
+  "name": "Valorant",
+  "year": 2020,
+  "genre": "esports",
+  "benchmark": {
+   "kind": "measured",
+   "game": "valorant"
+  }
+ },
+ {
+  "id": "warframe",
+  "name": "Warframe",
+  "year": 2013,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "warhammer-40-000-space-marine-2",
+  "name": "Warhammer 40,000: Space Marine 2",
+  "year": 2024,
+  "genre": "fps",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "world-of-tanks",
+  "name": "World of Tanks",
+  "year": 2010,
+  "genre": "strategy",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "world-of-warcraft",
+  "name": "World of Warcraft",
+  "year": 2004,
+  "genre": "mmo",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "fortnite"
+  }
+ },
+ {
+  "id": "x4-foundations",
+  "name": "X4: Foundations",
+  "year": 2018,
+  "genre": "simulation",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "cyberpunk2077"
+  }
+ },
+ {
+  "id": "zelda-tears-of-the-kingdom-emu",
+  "name": "Zelda: Tears of the Kingdom (emu)",
+  "year": 2023,
+  "genre": "rpg",
+  "benchmark": {
+   "kind": "proxy",
+   "game": "minecraft"
+  }
+ }
+]

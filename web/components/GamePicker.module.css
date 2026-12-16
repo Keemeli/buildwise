@@ -1,0 +1,238 @@
+/* Searchable game picker. Self-contained so it can ship without editing globals.css;
+   every colour is a theme token. The theme declares --text/--muted today, so the
+   --foreground/--muted-foreground names from the design brief fall back to them. */
+
+.wrap {
+  position: relative;
+  flex: 1 1 0;
+  width: 100%;
+  min-width: 0;
+}
+
+.trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 10px;
+  background: var(--card);
+  color: var(--foreground, var(--text));
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 0.95rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.trigger:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.trigger:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.trigger:disabled {
+  color: var(--muted-foreground, var(--muted));
+  cursor: not-allowed;
+}
+
+.triggerLabel {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.chevron {
+  flex: none;
+  color: var(--muted-foreground, var(--muted));
+  font-size: 0.7rem;
+  line-height: 1;
+}
+
+/* Overlays the content below instead of pushing it: the FPS card is ~360 px wide.
+   The absolute box is the server-render/no-JS fallback; once open, the component
+   measures the trigger and switches to fixed viewport coordinates so the panel
+   can never cross an edge. */
+.panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  width: min(22rem, calc(100vw - 16px));
+  max-width: calc(100vw - 16px);
+  max-height: min(26rem, calc(100dvh - 6rem));
+  overflow: hidden;
+  background: var(--card);
+  color: var(--foreground, var(--text));
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 16px 40px color-mix(in srgb, var(--border) 60%, transparent);
+}
+
+.search {
+  flex: none;
+  width: 100%;
+  min-width: 0;
+  padding: 12px 12px;
+  background: transparent;
+  color: inherit;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  font: inherit;
+  font-size: 0.95rem;
+}
+
+.search::placeholder {
+  color: var(--muted-foreground, var(--muted));
+}
+
+.search:focus,
+.search:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.listbox {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 4px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.group + .group {
+  margin-top: 2px;
+  border-top: 1px solid var(--border);
+  padding-top: 2px;
+}
+
+.groupHeader {
+  position: sticky;
+  top: -4px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 8px 4px;
+  background: var(--card);
+  color: var(--muted-foreground, var(--muted));
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.groupCount {
+  font-variant-numeric: tabular-nums;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.optionActive {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+
+.optionName {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 0.92rem;
+}
+
+.badge {
+  flex: none;
+  padding: 0 6px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted-foreground, var(--muted));
+  font-size: 0.68rem;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.year {
+  flex: none;
+  color: var(--muted-foreground, var(--muted));
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.showMore {
+  justify-content: center;
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.empty {
+  padding: 16px 10px;
+  color: var(--muted-foreground, var(--muted));
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Announced by screen readers, never drawn. */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Phones: full-width panel, finger-sized rows. */
+@media (max-width: 480px) {
+  .option {
+    min-height: 44px;
+    padding: 8px 10px;
+  }
+
+  .search {
+    padding: 14px 12px;
+    font-size: 1rem;
+  }
+
+  .trigger {
+    font-size: 0.9rem;
+  }
+}
+
+/* Touch laptops and tablets get the same 44 px rows. */
+@media (pointer: coarse) {
+  .option {
+    min-height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .option,
+  .trigger {
+    transition: none;
+  }
+}

@@ -60,6 +60,7 @@ export const strings = {
 
     languageName: "Suomi",
     switchLanguage: "Kieli",
+    a11y: { skipToContent: "Siirry sisältöön" },
     nav: { builder: "Kokoaja" },
     landing: {
       title: "Pelikone budjettiisi suomalaisilla hinnoilla",
@@ -351,6 +352,9 @@ export const strings = {
         `Tällä budjetilla ei saa kokoonpanoa, joka yltää ${p.fps} fps:ään 1080p:llä. Halvin sellainen maksaa ${p.amount}.`,
       noBuildAtAll: (p: Params) =>
         `Valikoimasta ei löytynyt kokoonpanoa, joka yltäisi ${p.fps} fps:ään 1080p:llä valituilla osilla.`,
+      noMarketCatalogue: (p: Params) =>
+        `${p.country}: tälle maalle ei ole vielä vahvistettuja osia eikä hintoja, joten emme voi laskea kokoonpanoa emmekä antaa FPS-arviota.`,
+      showFinland: "Siirry Suomen hintoihin",
       noBuildWithKept: (p: Params) =>
         `Valitsemasi osat eivät mahdu tähän budjettiin: halvin kokonainen kokoonpano niiden kanssa maksaa ${p.amount}.`,
       showMinimum: (amount: string) => `Näytä halvin kokoonpano (${amount})`,
@@ -358,11 +362,11 @@ export const strings = {
         boardForCpu: (p: Params) =>
           `Emolevy (${p.board}) valittiin prosessorin mukaan: halvin kantaan sopiva olisi ollut alemman sarjan piirisarja, jonka väylä ja virransyöttö rajoittaisivat tätä prosessoria.`,
         cpuFirst: (p: Params) =>
-          `${p.game} on prosessoripainotteinen peli, joten prosessori (${p.cpu}) valittiin ennen näytönohjainta. Näytönohjaimen arvio on ${p.fps} fps 1440p:llä (tavoite ${p.target}).`,
+          `${p.game} on prosessoripainotteinen peli, joten prosessori (${p.cpu}) valittiin ennen näytönohjainta. Näytönohjaimen arvio on ${p.fps} fps 1440p:llä, jolla kokoonpano valitaan (tavoite ${p.target}).`,
         fasterOverBudgetSameCpu: (p: Params) =>
-          `Samantasoisella prosessorilla ${p.card} olisi ollut ${p.pct} % nopeampi 1440p:llä, mutta se olisi ylittänyt budjetin ${p.over}:lla.`,
+          `Samantasoisella prosessorilla ${p.card} olisi ollut ${p.pct} % nopeampi 1440p:llä, jolla kokoonpano valitaan, mutta se olisi ylittänyt budjetin ${p.over}:lla.`,
         fasterOverBudget: (p: Params) =>
-          `${p.card} olisi ollut ${p.pct} % nopeampi 1440p:llä, mutta se olisi ylittänyt budjetin ${p.over}:lla.`,
+          `${p.card} olisi ollut ${p.pct} % nopeampi 1440p:llä, jolla kokoonpano valitaan, mutta se olisi ylittänyt budjetin ${p.over}:lla.`,
         closeButCheaper: (p: Params) =>
           `${p.card} olisi ollut vain ${p.pct} % nopeampi mutta ${p.more} kalliimpi, joten valittiin edullisempi.`,
         fastestAvailable: (p: Params) => `${p.card} on nopein näytönohjain, jonka valikoimasta saa tähän kokoonpanoon.`,
@@ -376,11 +380,18 @@ export const strings = {
         leftover: (p: Params) =>
           `Budjetista jää käyttämättä ${p.leftover}: sillä ei saa nopeampaa näytönohjainta eikä muita parannuksia.`,
       },
-      upgradeNames: { cpu: "nopeampi prosessori", memory: "32 Gt muistia", psu: "Gold-tason virtalähde", latency: "pienemmän latenssin muisti", storage: "lisää tallennustilaa" },
+      upgradeNames: { cpu: "nopeampi prosessori", memory: "32 Gt muistia", psu: "Gold-tason virtalähde", latency: "pienemmän latenssin muistiin", storage: "lisää tallennustilaa" },
     },
 
     fps: {
       estimate: "Arvio",
+      gameSearch: "Peli",
+      gameSearchPlaceholder: "Hae peliä…",
+      noGames: "Ei osumia.",
+      groupMeasured: "Mitattu",
+      groupEstimated: "Arvio",
+      proxyNote: (p: Params) =>
+        `Tälle pelille ei ole omia mittauksia: arvio perustuu ${p.game}-mittauksiin.`,
       noEstimate: "Tälle näytönohjaimelle ei ole vielä arviota.",
       settings: { low: "Matala", medium: "Keskitaso", high: "Korkea", ultra: "Ultra" },
       average: "Keskiarvo",
@@ -389,8 +400,8 @@ export const strings = {
       lowFrameTime: "Kuvan aika (1 % low)",
       tableSettings: "Asetus",
       frameTimeNote:
-        "Kuvan ajat on laskettu kuvataajuudesta (1000 ÷ fps), ei mitattu erikseen. Lähteet eivät julkista 0,1 % lowta, joten sitä ei näytetä.",
-      noLow: "Tälle yhdistelmälle ei ole 1 % lowta lähteessä, joten sitä ei näytetä.",
+        "Kuvan ajat on laskettu kuvataajuudesta (1000 ÷ fps), ei mitattu erikseen. Lähteet eivät julkista 0,1 %:n low -lukua, joten sitä ei näytetä.",
+      noLow: "Tälle yhdistelmälle ei ole 1 %:n low -lukua lähteessä, joten sitä ei näytetä.",
       cpuBound: "Prosessori rajoittaa tässä: nopeampi näytönohjain ei nosta lukua.",
       standIn: (card: string) =>
         `Tälle näytönohjaimelle ei ole omaa lähdettä, joten arvio perustuu ${card}:n tuloksiin (lähes sama suorituskyky).`,
@@ -435,6 +446,7 @@ export const strings = {
 
     languageName: "English",
     switchLanguage: "Language",
+    a11y: { skipToContent: "Skip to content" },
     nav: { builder: "Builder" },
     landing: {
       title: "A gaming PC for your budget, at Finnish prices",
@@ -722,6 +734,9 @@ export const strings = {
         `No build reaches ${p.fps} fps at 1080p on this budget. The cheapest one that does costs ${p.amount}.`,
       noBuildAtAll: (p: Params) =>
         `No build in the catalogue reaches ${p.fps} fps at 1080p with the parts you chose.`,
+      noMarketCatalogue: (p: Params) =>
+        `${p.country}: this country has no verified parts or prices yet, so we can't put a build together or give an FPS estimate.`,
+      showFinland: "Switch to Finnish prices",
       noBuildWithKept: (p: Params) =>
         `The parts you chose do not fit this budget: the cheapest complete build with them costs ${p.amount}.`,
       showMinimum: (amount: string) => `Show the cheapest build (${amount})`,
@@ -752,6 +767,13 @@ export const strings = {
 
     fps: {
       estimate: "Estimate",
+      gameSearch: "Game",
+      gameSearchPlaceholder: "Search for a game…",
+      noGames: "No matches.",
+      groupMeasured: "Measured",
+      groupEstimated: "Estimated",
+      proxyNote: (p: Params) =>
+        `This game has no measurements of its own: the estimate uses the ${p.game} figures.`,
       noEstimate: "No estimate for this graphics card yet.",
       settings: { low: "Low", medium: "Medium", high: "High", ultra: "Ultra" },
       average: "Average",

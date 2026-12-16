@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { usePathname } from "next/navigation";
 import { useT } from "@/lib/locale";
 import { regionShops } from "@/lib/regions";
 
@@ -16,6 +17,9 @@ const serverMarket = () => null;
 // `shops`: the default market's shop line, used when the URL names no market.
 export default function SiteFooter({ shops, updatedIso }) {
   const t = useT();
+  // The layout persists across client-side navigation; re-render on every route change so
+  // the market is read again (the store has no events of its own to subscribe to).
+  usePathname();
   const market = useSyncExternalStore(subscribe, readMarket, serverMarket);
   const line = market ? regionShops(market) : shops;
   const updated = new Date(updatedIso).toLocaleDateString(t.locale, { timeZone: "UTC" });

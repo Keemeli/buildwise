@@ -37,6 +37,40 @@ const isFiniteNumber = (value) => typeof value === "number" && Number.isFinite(v
 // this table, so adding a currency cannot silently pick up the wrong scale.
 const MINOR_SCALE = Object.freeze({ EUR: 100, IDR: 100, SGD: 100, KRW: 1, JPY: 1 });
 
+/**
+ * How many minor units make one major unit in `currency` (100 for EUR/IDR/SGD, 1 for
+ * KRW/JPY), or null for a currency this module does not know. The scale is never guessed:
+ * `getBuild` needs it to read a budget typed in the market's own major units, and
+ * `BudgetForm` needs it to turn a minimum (stored in minor units) back into a slider value.
+ */
+export function minorScale(currency) {
+  if (typeof currency !== "string") return null;
+  return MINOR_SCALE[currency.toUpperCase()] ?? null;
+}
+
+/**
+ * An amount in major units of `currency` → integer minor units, or null when either is
+ * invalid. 1200 EUR → 120000; 2000000 JPY → 2000000. A budget URL is written in the
+ * market's own major units, so this is the only correct way to compare it with catalogue
+ * prices (which are stored in minor units).
+ */
+export function toMinorUnits(amount, currency) {
+  const scale = minorScale(currency);
+  if (scale === null || !isFiniteNumber(amount) || amount < 0) return null;
+  const units = Math.round(amount * scale);
+  return Number.isSafeInteger(units) ? units : null;
+}
+
+/**
+ * Integer minor units → major units of `currency` (the inverse of `toMinorUnits`), or
+ * null when the input is invalid. 120000 EUR → 1200; 2000000 JPY → 2000000.
+ */
+export function fromMinorUnits(minorUnits, currency) {
+  const scale = minorScale(currency);
+  if (scale === null || !isFiniteNumber(minorUnits)) return null;
+  return minorUnits / scale;
+}
+
 // Currencies that are displayed with a fixed number of decimals. IDR is pinned to zero:
 // Node's ICU renders `Rp 9.939.000,00`, but no Indonesian shop prices in sen, and a
 // comparison table that shows ",00" on every rupiah row reads like a data error. KRW and

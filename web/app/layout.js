@@ -22,6 +22,10 @@ export default function RootLayout({ children }) {
   return (
     <html lang={DEFAULT_LOCALE} className={`${inter.variable} ${unbounded.variable}`}>
       <body>
+        {/* First Tab stop: jumps past the header to the page content. */}
+        <a className="skip-link" href="#main">
+          {t.a11y.skipToContent}
+        </a>
         <header className="site-header">
           <Link href="/" className="logo">
             {/* A CPU seen from above: the mark next to the wordmark */}
@@ -44,7 +48,7 @@ export default function RootLayout({ children }) {
             <LanguageSwitch />
           </nav>
         </header>
-        <main className="container">
+        <main id="main" className="container" tabIndex={-1}>
           <CatalogMetaProvider updatedIso={CATALOG_META.generatedAt}>{children}</CatalogMetaProvider>
         </main>
         {/* Default market's shop line; SiteFooter follows ?market= in the browser. */}

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { formatEuros, formatMoney, resolutionLabel } from "@/lib/api";
 import { useT } from "@/lib/locale";
+import { DEFAULT_REGION, isValidRegion, normalizeRegionCode } from "@/lib/regions";
 import PartsTable from "@/components/PartsTable";
 import FpsChart from "@/components/FpsChart";
 import { partNames } from "@/lib/part-names";
@@ -15,10 +16,14 @@ import { benchmarkSource, gpuIndexFor, optionsFor, tableForGame } from "@/lib/be
 // Texts of the budget-search result page. The data is fetched on the server
 // (app/suggestion/page.js); this part only renders it in the chosen language.
 
-export function BackLink() {
+export function BackLink({ market = DEFAULT_REGION }) {
   const t = useT();
+  // Back to the search form, still in the country the build was priced in: dropping
+  // ?market= here sends a Jakarta build back to a Finnish front page.
+  const code = isValidRegion(market) ? normalizeRegionCode(market) : DEFAULT_REGION;
+  const href = code === DEFAULT_REGION ? "/" : `/?market=${code}`;
   return (
-    <Link href="/" className="back">
+    <Link href={href} className="back">
       {t.result.changeSearch}
     </Link>
   );
@@ -32,7 +37,20 @@ export function LoadingCard() {
 // `kept`: categories of the parts the user chose to keep (from the builder); in the budget.
 // `game`: the game's id, carried to the builder by "Edit in builder".
 // `minimumHref`: when the budget is too small, the same search at the cheapest working budget.
-export default function BuildResultView({ build, game, gameName, exclude, kept = [], minimumHref = null , market = "fi" }) {
+// `catalogueAvailable`: false for a market with no verified parts (no build exists at any
+//   budget), which must not be reported as a budget problem.
+// `finlandHref`: the same search priced in Finland, offered when the market has no catalogue.
+export default function BuildResultView({
+  build,
+  game,
+  gameName,
+  exclude,
+  kept = [],
+  minimumHref = null,
+  market = "fi",
+  catalogueAvailable = true,
+  finlandHref = null,
+}) {
   const t = useT();
 
   // The engine returns reasons and notes as { code, params }; params ending in "Cents" are
@@ -48,6 +66,25 @@ export default function BuildResultView({ build, game, gameName, exclude, kept =
   };
 
   if (build.status === "noBuild") {
+    // No catalogue for this country is not a budget problem: saying "no build reaches
+    // 60 fps with the chosen parts" would claim a search that never happened.
+    if (!catalogueAvailable) {
+      return (
+        <>
+          <h1>
+            {gameName} · {formatMoney(build.budgetCents, market, t.locale)}
+          </h1>
+          <div className="card">
+            <p>{t.result.noMarketCatalogue({ country: t.countries[market] ?? market })}</p>
+            {finlandHref && (
+              <Link href={finlandHref} className="button">
+                {t.result.showFinland}
+              </Link>
+            )}
+          </div>
+        </>
+      );
+    }
     return (
       <>
         <h1>
@@ -142,7 +179,7 @@ export default function BuildResultView({ build, game, gameName, exclude, kept =
       <section className="card">
         <div className="card-header">
           <h2>{t.result.components}</h2>
-          <Link href={`/builder?b=${encodeResultBuild({ parts: build.parts, exclude, game })}`} className="button button-secondary small-button">
+          <Link href={`/builder?b=${encodeResultBuild({ parts: build.parts, exclude, game })}&market=${market}`} className="button button-secondary small-button">
             {t.result.editInBuilder}
           </Link>
         </div>
