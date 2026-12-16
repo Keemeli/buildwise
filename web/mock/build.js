@@ -1,15 +1,14 @@
+import games from "../data/games.json";
+
 // MOCK DATA. This is the shape the Express API should return.
 // Notes are mock text: the real API should return codes that strings.ts translates.
 // Agree on the field names with whoever builds the API, and update this as needed.
 // Prices are in cents (same as the database): 19900 = €199.00.
 
-export const GAMES = [
-  { id: "cs2", name: "Counter-Strike 2" },
-  { id: "fortnite", name: "Fortnite" },
-  { id: "valorant", name: "Valorant" },
-  { id: "cyberpunk2077", name: "Cyberpunk 2077" },
-  { id: "minecraft", name: "Minecraft" },
-];
+
+
+// Every game the catalogue knows, with its benchmark mapping; the builder renders these.
+export const GAMES = games.map((g) => ({ id: g.id, name: g.name, year: g.year, benchmark: g.benchmark }));
 
 export const mockBuild = {
   budgetCents: 120000,

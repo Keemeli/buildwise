@@ -2,9 +2,11 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import CountrySelect from "@/components/CountrySelect";
+import GamePicker from "@/components/GamePicker";
 import { decodeBuild, encodeBuild, restoreBuild } from "@/lib/build-link";
 import { SLOTS, cheapestOffer, chipsetKey } from "@/lib/catalog-shared";
 import { isValidRegion, normalizeRegionCode } from "@/lib/regions";
+import { cheapestListingForMarket, listingsForMarket } from "@/lib/markets";
 import benchmarks from "@/data/benchmarks.json";
 import { DEFAULT_RAM_GB, estimateFps } from "@/lib/fps-model";
 import { benchmarkSource, gpuIndexFor, optionsFor, tableForGame } from "@/lib/benchmarks";
@@ -41,7 +43,9 @@ export default function BuilderPage() {
   // The market the build is priced in: which shops, which currency, which tax.
   // A build is always for exactly one country — parts are not comparable across borders.
   const [region, setRegion] = useState("fi");
-  const [game, setGame] = useState(GAMES[0].id);
+  // Default to the reference esports title, not whatever sorts first: the catalogue is
+  // alphabetical and starts with a heavy AAA game.
+  const [game, setGame] = useState(GAMES.some((g) => g.id === "cs2") ? "cs2" : GAMES[0].id);
   const [resolution, setResolution] = useState("1080p");
   const [preset, setPreset] = useState("ultra");
   // { case: true, ... } — slots the user already owns. Not counted in the price or the budget.
@@ -75,7 +79,11 @@ export default function BuilderPage() {
       })
       .then((restored) => {
         if (!live || !restored) return;
-        setSelected(restored.selected);
+        // A share link can carry parts the linked market cannot buy. Drop them now, so the
+        // first render never shows a Finnish price relabelled as another country's.
+        const restoredMarket = isValidRegion(market) ? normalizeRegionCode(market) : "fi";
+        const available = (part) => part && listingsForMarket(part, restoredMarket).length > 0;
+        setSelected(Object.fromEntries(Object.entries(restored.selected).filter(([, part]) => available(part))));
         setOwned(restored.owned);
         setStorageRows(restored.storageRows);
         if (GAMES.some((g) => g.id === restored.game)) setGame(restored.game);
@@ -92,7 +100,7 @@ export default function BuilderPage() {
   // Copies a link that opens this build. Some browsers refuse clipboard access: then the
   // link is shown in a field to copy by hand.
   async function shareBuild() {
-    const url = `${window.location.origin}/builder?b=${encodeBuild({ selected, owned, storageRows, game })}`;
+    const url = `${window.location.origin}/builder?market=${region}&b=${encodeBuild({ selected, owned, storageRows, game })}`;
     try {
       await navigator.clipboard.writeText(url);
       setShareState("copied");
@@ -101,6 +109,29 @@ export default function BuilderPage() {
     } catch {
       setShareState(url);
     }
+  }
+
+  // Switching country keeps only the parts the new market can actually buy. The kept part
+  // objects carry every market's listings, so the price shown afterwards is the new
+  // market's own quote — never the old price relabelled. A part with no listing there is
+  // dropped instead of being priced in a currency its shops never asked for.
+  function changeRegion(next) {
+    const code = normalizeRegionCode(next);
+    if (!isValidRegion(code) || code === region) return;
+    setSelected((prev) =>
+      Object.fromEntries(
+        Object.entries(prev).filter(
+          ([key, part]) => part && (owned[key] || listingsForMarket(part, code).length > 0),
+        ),
+      ),
+    );
+    setOpenSlot(null);
+    setRegion(code);
+    // The country is part of the page's address, so a reload or a shared URL prices the
+    // same build in the same market. replaceState keeps the switch out of the back stack.
+    const url = new URL(window.location.href);
+    url.searchParams.set("market", code);
+    window.history.replaceState(window.history.state, "", `${url.pathname}${url.search}${url.hash}`);
   }
 
   // { cpu: componentObject | null, ... }
@@ -123,7 +154,10 @@ export default function BuilderPage() {
     ...SLOTS.map((s) => [s.category, build[s.category]]),
     ...extraDrives.map((d) => [d.key, d.part]),
   ].filter(([key, part]) => part && !owned[key]);
-  const totalCents = paid.reduce((sum, [, part]) => sum + cheapestOffer(part).priceCents, 0);
+  const totalCents = paid.reduce(
+    (sum, [, part]) => sum + (cheapestListingForMarket(part, region)?.priceCents ?? 0),
+    0,
+  );
   const filledSlots = SLOTS.filter((s) => build[s.category] || owned[s.category]).length;
   const { watts, basis: powerBasisKind } = powerBasis(build);
   const issues = checkCompatibility(build, { ownedUnknown });
@@ -243,7 +277,9 @@ export default function BuilderPage() {
   // `onRemove` overrides plain removal (drives move up when one is removed).
   function renderSlot({ category, key, part = build[category], label, onRemove }) {
     const slot = { category, key };
-    const offer = part && cheapestOffer(part);
+    // The offer this market would buy. A part kept through a country switch is re-quoted
+    // from the new market's listing, never from the old market's price.
+    const offer = part ? cheapestListingForMarket(part, region) ?? (owned[key] ? cheapestOffer(part) : null) : null;
     // Compatibility errors name categories; only the first drive is checked.
     const slotErrors = key === category ? errors.filter((e) => e.parts.includes(category)) : [];
     const isOwned = Boolean(owned[key]);
@@ -276,7 +312,7 @@ export default function BuilderPage() {
         {part ? (
           <>
             <div className="slot-part">
-              <a href={offer.url} target="_blank" rel="noopener noreferrer" className="part-name">
+              <a href={offer?.url} target="_blank" rel="noopener noreferrer" className="part-name">
                 {part.name}
               </a>
               <div className="part-specs">{specSummary(part, t)}</div>
@@ -286,8 +322,8 @@ export default function BuilderPage() {
                 ownedBadge
               ) : (
                 <>
-                  <div className="price">{formatMoney(offer.priceCents, region, t.locale)}</div>
-                  <div className="muted small">{offer.shop}</div>
+                  <div className="price">{offer ? formatMoney(offer.priceCents, region, t.locale) : "–"}</div>
+                  <div className="muted small">{offer?.shop}</div>
                 </>
               )}
             </div>
@@ -338,7 +374,7 @@ export default function BuilderPage() {
         <div className="builder-title-actions">
           <CountrySelect
             value={region}
-            onChange={setRegion}
+            onChange={changeRegion}
             labels={t.countries}
             label={t.countries.label}
           />
@@ -413,7 +449,11 @@ export default function BuilderPage() {
             />
           </summary>
           {/* Chosen (not owned) parts are kept: the search builds around them and they count in the budget */}
+          {/* Keyed by market: a new country means a new currency, so the amount resets to
+              that market's own default instead of keeping a foreign number. */}
           <BudgetForm
+            key={region}
+            market={region}
             owned={ownedCategories}
             kept={[
               ...SLOTS.map((s) => build[s.category]).filter((part) => part && !owned[part.category]),
@@ -490,21 +530,27 @@ export default function BuilderPage() {
         <div className="card">
           <h2>{t.builder.fpsTitle}</h2>
           <div className="fps-controls">
-            <select value={game} onChange={(e) => setGame(e.target.value)}>
-              {GAMES.map((g) => (
-                <option key={g.id} value={g.id}>
-                  {g.name}
-                </option>
-              ))}
-            </select>
-            <select value={resolution} onChange={(e) => setResolution(e.target.value)}>
+            <GamePicker
+              games={GAMES}
+              value={game}
+              onChange={setGame}
+              id="fps-game"
+              labels={{
+                placeholder: t.fps.gameSearch,
+                searchPlaceholder: t.fps.gameSearchPlaceholder,
+                noResults: t.fps.noGames,
+                groupMeasured: t.fps.groupMeasured,
+                groupEstimated: t.fps.groupEstimated,
+              }}
+            />
+            <select aria-label="Resoluutio" value={resolution} onChange={(e) => setResolution(e.target.value)}>
               {gameOptions.resolutions.map((r) => (
                 <option key={r} value={r}>
                   {r}
                 </option>
               ))}
             </select>
-            <select value={preset} onChange={(e) => setPreset(e.target.value)}>
+            <select aria-label="Laatu" value={preset} onChange={(e) => setPreset(e.target.value)}>
               {gameOptions.presets.map((p) => (
                 <option key={p} value={p}>
                   {t.fps.settings[p] ?? p}

@@ -36,6 +36,7 @@
 // Pure: everything comes in as arguments, so it can be tested on any catalogue.
 
 import { SLOTS, chipsetKey } from "./catalog-shared";
+import { benchmarkSourceFor, resolveBenchmarkGame } from "./games.js";
 import { DEFAULT_MARKET, cheapestListingForMarket, listingPriceCents, listingsForMarket, normalizeMarket } from "./markets";
 import { cpuTier, isX3d } from "./cpu-tiers";
 import { checkCompatibility, powerBasis } from "./compat";
@@ -183,7 +184,11 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
   // Every candidate list is restricted to parts this market can actually buy.
   const inCategory = (category) =>
     components.filter((c) => c.category === category && listingsForMarket(c, marketCode).length > 0);
-  const gameNeedGb = Number(benchmarks?.games?.[game]?.ramNeedGb) || 0;
+  // The fps tables exist for five measured games. Any other game resolves to the measured
+  // game whose load profile matches it, and the result says so rather than presenting a
+  // proxy number as if it had been measured for this title.
+  const benchmarkGame = resolveBenchmarkGame(game);
+  const gameNeedGb = Number(benchmarks?.games?.[benchmarkGame]?.ramNeedGb) || 0;
   const ramGb = Math.max(MIN_RAM_GB, gameNeedGb);
 
   // ---- 1. Graphics cards by model, 60 fps or more at 1080p. Each model keeps its versions
@@ -191,7 +196,7 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
   // for it, and the next version is tried instead of dropping the whole model.
   let gpuModels; // [{ versions: [gpu], fps }]
   if (pin("gpu") || skipped.has("gpu")) {
-    gpuModels = [{ versions: [pin("gpu")], fps: gpuFps(pin("gpu"), game, benchmarks) }];
+    gpuModels = [{ versions: [pin("gpu")], fps: gpuFps(pin("gpu"), benchmarkGame, benchmarks) }];
   } else {
     const models = new Map();
     for (const gpu of inCategory("gpu")) {
@@ -203,7 +208,7 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
       models.get(model).push(gpu);
     }
     gpuModels = [...models.values()]
-      .map((versions) => ({ versions: versions.sort(byPrice), fps: gpuFps(versions[0], game, benchmarks) }))
+      .map((versions) => ({ versions: versions.sort(byPrice), fps: gpuFps(versions[0], benchmarkGame, benchmarks) }))
       .filter((m) => m.fps?.[FILTER_RES]?.avg >= MIN_FPS && m.fps?.[WINNER_RES]?.avg)
       // The full catalogue holds hundreds of near-identical models. A model whose cheapest
       // version cannot fit the budget can never win, so the pool is bounded by the budget.
@@ -489,13 +494,13 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
   // The minimum build: the cheapest one over the fps floor, nothing spent on top of it.
   if (minimum) {
     const cheapest = cheapestBuild(affordable);
-    return { status: "ok", minimum: true, picks: cheapest.picks, totalCents: cheapest.totalCents, fps: cheapest.fps, reasons: [], notes: baseNotes(cheapest) };
+    return { status: "ok", minimum: true, picks: cheapest.picks, totalCents: cheapest.totalCents, fps: cheapest.fps, reasons: [], notes: baseNotes(cheapest), benchmarkSource: benchmarkSourceFor(game) };
   }
 
   // ---- 4. Processor-heavy game: only builds with the best CPU that still leaves money for a
   // card reaching the fps target. When no build reaches it, the graphics card goes first.
   let pool = builds;
-  const targetFps = CPU_FIRST_FPS[game];
+  const targetFps = CPU_FIRST_FPS[benchmarkGame];
   let cpuFirst = false;
   if (targetFps && !pin("cpu") && !skipped.has("cpu")) {
     const goodCards = gpuModels.filter((m) => m.fps?.[WINNER_RES]?.avg >= targetFps).slice(0, 20);
@@ -520,7 +525,7 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
 
   const reasons = [];
   if (cpuFirst && !pin("gpu")) {
-    reasons.push({ code: "cpuFirst", params: { game: benchmarks?.games?.[game]?.name ?? game, cpu: cpuName(winner.cpu), card: gpuName(winner.gpu), fps: fpsOf(winner), target: targetFps } });
+    reasons.push({ code: "cpuFirst", params: { game: benchmarks?.games?.[benchmarkGame]?.name ?? benchmarkGame, cpu: cpuName(winner.cpu), card: gpuName(winner.gpu), fps: fpsOf(winner), target: targetFps } });
   }
   const pct = (a, b) => Math.round((fpsOf(a) / fpsOf(b) - 1) * 100);
   if (fastest !== winner && fpsOf(winner) > 0) {
@@ -597,5 +602,5 @@ export function recommendBuild({ components, benchmarks, budgetCents = Infinity,
   const leftoverCents = budgetCents - winner.totalCents;
   if (leftoverCents >= budgetCents * CLOSE_ENOUGH) notes.push({ code: "leftover", params: { leftoverCents } });
 
-  return { status: "ok", picks: winner.picks, totalCents: winner.totalCents, fps: winner.fps, reasons, notes, leftoverCents };
+  return { status: "ok", picks: winner.picks, totalCents: winner.totalCents, fps: winner.fps, reasons, notes, leftoverCents, benchmarkSource: benchmarkSourceFor(game) };
 }

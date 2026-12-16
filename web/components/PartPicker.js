@@ -171,6 +171,12 @@ export default function PartPicker({
   // The open filter dropdown: "price", a facet id, or null. One at a time.
   const [openMenu, setOpenMenu] = useState(null);
   const barRef = useRef(null);
+  // The dialog itself, the backdrop around it, and whatever had focus when it opened.
+  // The opener is read in a state initialiser: it runs at mount, before autoFocus moves
+  // focus into the search field, so Escape/✕ can put the user back on "+ Valitse …".
+  const dialogRef = useRef(null);
+  const backdropRef = useRef(null);
+  const [opener] = useState(() => (typeof document === "undefined" ? null : document.activeElement));
   // Price range in euros, as typed. The fields sit in the "Price" dropdown.
   const [priceMin, setPriceMin] = useState("");
   const [priceMax, setPriceMax] = useState("");
@@ -194,6 +200,52 @@ export default function PartPicker({
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [onClose, openMenu]);
+
+  // A modal dialog: everything outside it is inert (not tabbable, not clickable), focus
+  // starts in the search field, and closing puts focus back on the button that opened it.
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    const backdrop = backdropRef.current;
+    if (!dialog || !backdrop) return undefined;
+    const marked = [];
+    for (let node = backdrop; node && node !== document.body; node = node.parentElement) {
+      const parent = node.parentElement;
+      if (!parent) break;
+      for (const sibling of parent.children) {
+        if (sibling !== node && !sibling.hasAttribute("inert")) {
+          sibling.setAttribute("inert", "");
+          marked.push(sibling);
+        }
+      }
+    }
+    dialog.querySelector("input.search")?.focus();
+    return () => {
+      for (const el of marked) el.removeAttribute("inert");
+      if (opener && opener.isConnected) opener.focus();
+    };
+  }, [opener]);
+
+  // Tab and Shift+Tab wrap inside the dialog instead of walking into the page behind it.
+  function trapTab(e) {
+    if (e.key !== "Tab" || !dialogRef.current) return;
+    const focusable = [...dialogRef.current.querySelectorAll(
+      'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])',
+    )].filter((el) => el.getClientRects().length > 0);
+    if (focusable.length === 0) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    const active = document.activeElement;
+    if (!dialogRef.current.contains(active)) {
+      e.preventDefault();
+      first.focus();
+    } else if (e.shiftKey && active === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && active === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  }
 
   // A click outside the filter bar closes the open dropdown. Clicks inside it are the
   // dropdown's own (ticking several options keeps it open) or another filter's button.
@@ -312,8 +364,16 @@ export default function PartPicker({
   else if (query.trim() && !anySelected) emptyText = t.picker.noMatches(query);
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div className="modal" role="dialog" aria-label={t.picker.title(t.categories[slot.category])} onClick={(e) => e.stopPropagation()}>
+    <div className="modal-backdrop" ref={backdropRef} onClick={onClose}>
+      <div
+        className="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-label={t.picker.title(t.categories[slot.category])}
+        ref={dialogRef}
+        onKeyDown={trapTab}
+        onClick={(e) => e.stopPropagation()}
+      >
         <div className="modal-header">
           <h2 className="modal-title">
             <span className="slot-icon filled-icon">
@@ -499,6 +559,7 @@ export default function PartPicker({
               </div>
               <button
                 className={`button small-button${haveIt ? " secondary" : ""}`}
+                aria-label={`${haveIt ? t.picker.addOwned : t.picker.add} ${partLabel(component)}`}
                 onClick={() => onSelect(component, { asOwned: haveIt })}
               >
                 {haveIt ? t.picker.addOwned : t.picker.add}

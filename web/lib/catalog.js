@@ -11,6 +11,7 @@
 import "server-only";
 import raw from "@/data/components.json";
 import { SLOTS, chipsetKey, cheapestOffer } from "./catalog-shared";
+import { DEFAULT_MARKET, listingsForMarket } from "./markets";
 import { boardSize } from "./facets";
 
 export { SLOTS, chipsetKey, cheapestOffer };
@@ -107,9 +108,36 @@ export const COMPONENTS = uniqueIds(
   raw.components.map(toComponent).filter((c) => c.offers.length > 0 && fitsDesktop(c)),
 );
 
-// Shops the prices come from, for display: "Datatronic · Jimms".
+// Shops in the whole catalogue, for display: "Datatronic · ELS.ID · Jimms". The landing
+// page must not use this (it is Finnish-only); it uses regionShops("fi") instead.
 export const SHOPS = [...new Set(COMPONENTS.flatMap((c) => c.offers.map((o) => o.shop)))].sort().join(" · ");
 
 export function componentsIn(category) {
   return COMPONENTS.filter((c) => c.category === category);
+}
+
+// Parts the catalogue can price in `market` (lib/markets.js decides which listings count).
+// The landing page counts these, not every listing: "11 178 parts" must mean the Finnish
+// catalogue it is actually quoting prices from, not every market the scraper has touched.
+export function marketParts(market = DEFAULT_MARKET) {
+  return COMPONENTS.filter((c) => listingsForMarket(c, market).length > 0);
+}
+
+export function marketPartCount(market = DEFAULT_MARKET) {
+  return marketParts(market).length;
+}
+
+// The categories a recommendation needs; without any one of them no build exists.
+const REQUIRED_CATEGORIES = ["cpu", "gpu", "motherboard", "memory", "storage", "psu", "case"];
+
+// Whether `market` has a catalogue the engine can actually build from: every required
+// category has a priced part, and at least one part carries specs. Indonesia, for example,
+// has 148 priced listings but no specs at all, and Singapore/Korea/Japan have no listings
+// yet — all three must say "no verified parts", not "your budget is too small".
+export function marketHasCatalogue(market = DEFAULT_MARKET) {
+  const parts = marketParts(market);
+  if (parts.length === 0) return false;
+  const categories = new Set(parts.map((c) => c.category));
+  if (REQUIRED_CATEGORIES.some((category) => !categories.has(category))) return false;
+  return parts.some((c) => c.specs && Object.keys(c.specs).length > 0);
 }

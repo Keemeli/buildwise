@@ -56,6 +56,32 @@ a:hover {
   text-decoration: underline;
 }
 
+/* Skip to content: the first Tab stop, off-screen until it is focused. */
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  padding: 10px 16px;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  font-weight: 600;
+  transform: translateY(-200%);
+}
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: none;
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  text-decoration: none;
+}
+/* The skip target is focused by the link; it is not an interactive control of its own. */
+main:focus {
+  outline: none;
+}
+
 .site-header {
   /* Side padding grows on wide screens so the logo and nav line up with the content. */
   padding: 16px max(16px, calc((100% - var(--page-width)) / 2 + 16px));
@@ -318,15 +344,24 @@ summary:focus:not(:focus-visible) {
   gap: 0 24px;
   align-items: start;
 }
-/* The title spans both columns, so the part list and the sidebar start on the same line. */
+/* The title spans both columns, so the part list and the sidebar start on the same line.
+   It may wrap: at 375 the country picker cannot sit beside the heading without pushing
+   the page wider than the screen. */
 .builder-title {
   grid-column: 1 / -1;
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
+  gap: 4px 16px;
+  min-width: 0;
 }
 .builder-title h1 {
   margin: 0 0 18px;
+  min-width: 0;
+}
+.builder-title-actions {
+  min-width: 0;
 }
 .builder-main .budget-card {
   margin-top: 20px;
@@ -503,17 +538,22 @@ summary:focus:not(:focus-visible) {
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: 14px;
-  width: 100%;
-  max-width: 760px;
+  /* Never wider than the viewport it is shown in, whatever the content's min-content width. */
+  width: min(100%, 760px);
+  max-width: 100%;
+  min-width: 0;
   max-height: 88vh;
   display: flex;
   flex-direction: column;
   padding: 20px;
+  overflow: hidden;
 }
 .modal-header {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
+  gap: 12px;
+  flex: 0 0 auto;
 }
 .modal-header h2 {
   margin: 0;
@@ -566,6 +606,9 @@ summary:focus:not(:focus-visible) {
   margin: 0;
   padding: 0;
   overflow-y: auto;
+  /* The only scrolling part of the dialog: the header and filters stay put. */
+  flex: 1 1 auto;
+  min-height: 0;
 }
 .picker-more {
   display: flex;
@@ -663,10 +706,16 @@ summary:focus:not(:focus-visible) {
 /* Tablet and phone */
 @media (max-width: 900px) {
   .builder {
-    grid-template-columns: 1fr;
+    /* minmax(0,1fr), not 1fr: a wide child (a slot row, the table) must not be able to
+       force the track wider than the screen. */
+    grid-template-columns: minmax(0, 1fr);
   }
   .builder-side {
     position: static;
+  }
+  .builder-main,
+  .builder-side {
+    min-width: 0;
   }
 }
 @media (max-width: 600px) {
@@ -977,7 +1026,18 @@ summary:focus:not(:focus-visible) {
     position: static;
   }
   .filter-menu {
+    left: 0;
     right: 0;
+    width: auto;
+    min-width: 0;
+    max-width: 100%;
+  }
+  .filter-menu.price-fields {
+    flex-wrap: wrap;
+  }
+  .price-fields input {
+    flex: 1 1 6rem;
+    width: auto;
     min-width: 0;
   }
 }
@@ -1032,8 +1092,21 @@ button.owned-badge:hover {
 /* Language switch in the header */
 .site-header {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
+  gap: 8px 12px;
+}
+/* The wordmark and the nav share one row only while both fit; no overlap when they do not. */
+.logo {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+.site-nav {
+  flex: 0 1 auto;
+  min-width: 0;
+  flex-wrap: wrap;
+  margin-left: auto;
 }
 .language-switch-wrap {
   display: inline-flex;
@@ -1605,6 +1678,78 @@ h1 {
 
 .fps-table tr.current {
   background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+/* ---------- Narrow screens: dialogs, tables ---------- */
+@media (max-width: 600px) {
+  /* Room for the notch and the home bar; the sheet never touches a screen edge. */
+  .modal-backdrop {
+    padding: max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right))
+      max(8px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+    align-items: flex-start;
+  }
+  .modal {
+    max-height: calc(100dvh - max(8px, env(safe-area-inset-top)) - max(8px, env(safe-area-inset-bottom)));
+    padding: 16px;
+    border-radius: 12px;
+  }
+  .modal-title {
+    min-width: 0;
+  }
+  /* The close button stays inside the sheet, however long the title is. */
+  .modal-header .icon-button {
+    flex: 0 0 auto;
+  }
+  /* The parts table scrolls inside its card instead of widening the page. */
+  .parts-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+  }
+  .parts {
+    min-width: 24rem;
+  }
+}
+
+/* ---------- Coarse pointers: 44 px targets, desktop density unchanged ---------- */
+@media (pointer: coarse) {
+  .language-switch button,
+  .icon-button,
+  .chip {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .language-switch button {
+    padding: 10px 14px;
+  }
+  .icon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .chip {
+    padding: 10px 14px;
+  }
+  .filter-option {
+    min-height: 44px;
+  }
+  .site-nav .nav-link,
+  .link-button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  .button,
+  .small-button,
+  .add-part,
+  .info-tip-button {
+    min-height: 44px;
+  }
+  .info-tip-button {
+    min-width: 44px;
+  }
 }
 
 .fps-table tr.current td:first-child {

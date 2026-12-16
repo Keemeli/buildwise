@@ -1,7 +1,7 @@
 import benchmarks from "@/data/benchmarks.json";
 import { cheapestOffer } from "@/lib/catalog-shared";
 import { DEFAULT_MARKET, cheapestListingForMarket } from "@/lib/markets";
-import { formatPrice } from "@/lib/currency";
+import { formatPrice, toMinorUnits } from "@/lib/currency";
 import { regionOf } from "@/lib/regions";
 import { recommendBuild } from "@/lib/recommend";
 import { t } from "@/strings";
@@ -51,7 +51,11 @@ function ownedRow(component, market = DEFAULT_MARKET) {
 // own: owned parts whose model is known. In the build at 0 €.
 // market: the market the build is for ("fi" by default); prices and availability come from it.
 export async function getBuild({ components, budget, game, exclude = [], keep = [], own = [], market = DEFAULT_MARKET }) {
-  const budgetCents = budget * 100;
+  // `budget` is written in the market's own major units (1200 EUR, 20 000 000 IDR,
+  // 2 000 000 JPY). Prices are minor units, so the conversion has to follow the currency's
+  // scale — multiplying by 100 would turn a ¥2 000 000 budget into ¥200 000 000.
+  const { currency } = regionOf(market);
+  const budgetCents = toMinorUnits(budget, currency) ?? 0;
   const result = recommendBuild({ components, benchmarks, budgetCents, game, exclude, keep, own, market });
   if (result.status !== "ok") return { ...result, parts: [], budgetCents, game, exclude };
 
