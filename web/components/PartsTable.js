@@ -1,6 +1,6 @@
 "use client";
 
-import { formatEuros } from "@/lib/api";
+import { formatMoney } from "@/lib/api";
 import { exactName, partLabel } from "@/lib/labels";
 import ShopBadge from "@/components/ShopBadge";
 import { useT } from "@/lib/locale";
@@ -14,7 +14,7 @@ function slotLabel(parts, i, t) {
   return t.builder.driveN(parts.slice(0, i + 1).filter((p) => p.category === category).length);
 }
 
-export default function PartsTable({ parts }) {
+export default function PartsTable({ parts , market = "fi" }) {
   const t = useT();
   return (
     <table className="parts">
@@ -52,7 +52,7 @@ export default function PartsTable({ parts }) {
             </td>
             {/* An owned part is not bought, so no shop */}
             <td className={part.owned ? "muted" : undefined}>{part.owned ? "–" : <ShopBadge shop={part.shop} />}</td>
-            <td className="right">{formatEuros(part.priceCents, t.locale)}</td>
+            <td className="right">{formatMoney(part.priceCents, market, t.locale)}</td>
           </tr>
         ))}
       </tbody>

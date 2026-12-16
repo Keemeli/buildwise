@@ -1,6 +1,8 @@
 import benchmarks from "@/data/benchmarks.json";
 import { cheapestOffer } from "@/lib/catalog-shared";
 import { DEFAULT_MARKET, cheapestListingForMarket } from "@/lib/markets";
+import { formatPrice } from "@/lib/currency";
+import { regionOf } from "@/lib/regions";
 import { recommendBuild } from "@/lib/recommend";
 import { t } from "@/strings";
 
@@ -60,6 +62,15 @@ export async function getBuild({ components, budget, game, exclude = [], keep = 
 }
 
 // `locale` decides the number format (1 234,50 € vs €1,234.50); pass `t.locale` from useT().
+// A price in the market's own currency: euros in Finland, rupiah in Indonesia, dollars in
+// Singapore, won in Korea, yen in Japan. Prices in the catalogue are already in the market's
+// minor units, so this formats rather than converts — showing a Jakarta price in euros
+// would quote a number no Indonesian shop ever asked for.
+export function formatMoney(minorUnits, market = DEFAULT_MARKET, locale = t.locale) {
+  const { currency } = regionOf(market);
+  return formatPrice(minorUnits, currency, locale) ?? formatEuros(minorUnits, locale);
+}
+
 export function formatEuros(cents, locale = t.locale) {
   return (cents / 100).toLocaleString(locale, { style: "currency", currency: "EUR" });
 }
