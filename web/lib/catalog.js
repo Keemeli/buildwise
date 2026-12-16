@@ -72,6 +72,11 @@ function toComponent(c) {
         priceCents: l.price_cents,
         inStock: l.in_stock ?? null,
         url: l.url,
+        // Which market this listing was scraped for, and the currency its price is in.
+        // The engine filters on `market` (lib/markets.js); a listing without a tag is a
+        // legacy Finnish one.
+        market: l.market ?? null,
+        currency: l.currency ?? null,
       })),
   };
 }

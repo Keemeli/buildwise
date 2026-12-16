@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "shop": "ELS.ID",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://els.id/?rest_route=/wc/store/products&per_page=100&page=1&category=955,1119",
+  "fetched_at": "2026-12-16T00:47:59+00:00",
+  "raw_html": "raw/html/els/2026-12-16/31b5d17e333300b406389bcee7f393374be094317956da53389f15a4ab533922.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Longdimm Adata XPG Spectrix D35G RGB DDR4 3200MHz KIT",
+      "price_cents": null,
+      "url": "https://els.id/product/longdimm-adata-xpg-spectrix-d35g-rgb-ddr4-3200mhz-16gb-2x8gb-kit/",
+      "external_id": "43069",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": null,
+  "run_id": "2533a1ad81df4fbabe89b2f77a1ed804",
+  "item_count": 1
+}

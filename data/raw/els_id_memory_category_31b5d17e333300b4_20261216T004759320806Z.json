@@ -1,0 +1,223 @@
+{
+  "schema_version": 2,
+  "shop": "ELS.ID",
+  "category": "memory",
+  "source_type": "category",
+  "source_url": "https://els.id/?rest_route=/wc/store/products&per_page=100&page=1&category=955,1119",
+  "fetched_at": "2026-12-16T00:47:59+00:00",
+  "raw_html": "raw/html/els/2026-12-16/31b5d17e333300b406389bcee7f393374be094317956da53389f15a4ab533922.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Longdimm ENPC DDR5 5600MHz 16GB Memory Desktop",
+      "price_cents": 359900000,
+      "url": "https://els.id/product/longdimm-enpc-ddr5-5600mhz-16gb-memory-desktop/",
+      "external_id": "72295",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-MEM-RAM-ENPC-DDR5-16-5600",
+      "identity": null
+    },
+    {
+      "name": "Longdimm Midasforce DDR4 2666MHz Memory Komputer",
+      "price_cents": 40000000,
+      "url": "https://els.id/product/longdimm-midasforce-ddr4-2666mhz-memory-komputer/",
+      "external_id": "71854",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Longdimm Team TForce Xtreem White DDR5 7600MHz KIT 48GB [2x24GB]",
+      "price_cents": 1099900000,
+      "url": "https://els.id/product/longdimm-team-tforce-xtreem-white-ddr5-7600mhz-kit-48gb-2x24gb/",
+      "external_id": "71805",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-MEM-RAM-TE-TF-7600-48-K-W",
+      "identity": null
+    },
+    {
+      "name": "Longdimm Team T-Create Expert DDR5 6400MHz 32GB KIT [2x16GB]",
+      "price_cents": 819900000,
+      "url": "https://els.id/product/longdimm-team-t-create-expert-ddr5-6400mhz-32gb-kit-2x16gb/",
+      "external_id": "71757",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Longdimm V-Gen DDR5 5600MHz 16GB Memory Komputer",
+      "price_cents": 399900000,
+      "url": "https://els.id/product/longdimm-v-gen-ddr5-5600mhz-16gb-memory-komputer/",
+      "external_id": "71693",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MEM-RAM-VGEN-DDR5-16-5600-R",
+      "identity": null
+    },
+    {
+      "name": "Longdimm TeamGroup T-Force Delta RGB White DDR4 3600MHz 16GB [2x8GB]",
+      "price_cents": 239900000,
+      "url": "https://els.id/product/longdimm-teamgroup-t-force-delta-rgb-white-ddr4-3600mhz-16gb-2x8gb/",
+      "external_id": "69838",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-MEM-RAM-TE-TF-3600-16-K-W",
+      "identity": null
+    },
+    {
+      "name": "Longdimm PNY XLR8 Gaming DDR5 RGB 6400MHz DDR5 32GB [2x16GB] KIT Desktop Memory",
+      "price_cents": 799900000,
+      "url": "https://els.id/product/longdimm-pny-xlr8-gaming-ddr5-rgb-6400mhz-ddr5-32gb-2x16gb-kit-desktop-memory/",
+      "external_id": "69289",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MEM-RAM-PNY-32-6400-RGB-K",
+      "identity": null
+    },
+    {
+      "name": "Longdimm AGI DDR5 4800MHz 16GB Memory Desktop",
+      "price_cents": 349900000,
+      "url": "https://els.id/product/longdimm-agi-ddr5-4800mhz-16gb-memory-desktop/",
+      "external_id": "67739",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-MEM-RAM-AGI-AGI480016UD238",
+      "identity": null
+    },
+    {
+      "name": "Longdimm Adata XPG Lancer Blade DDR5 5600Hz 16GB",
+      "price_cents": 419900000,
+      "url": "https://els.id/product/longdimm-adata-xpg-lancer-blade-ddr5-5600hz-16gb/",
+      "external_id": "65854",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Longdimm AGi DDR4 3200MHz with Heatsink Memory PC",
+      "price_cents": 199900000,
+      "url": "https://els.id/product/longdimm-ddr4-agi-3200mhz-with-heatsink-memory-pc/",
+      "external_id": "62686",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Longdimm VenomRx DDR4 2666MHz Memory Desktop",
+      "price_cents": 169900000,
+      "url": "https://els.id/product/longdimm-venomrx-ddr4-2666mhz-4gb-memory-komputer/",
+      "external_id": "59369",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Longdimm Team T-Force Delta RGB DDR5 6400MHz KIT",
+      "price_cents": 849900000,
+      "url": "https://els.id/product/team-t-force-delta-rgb-ddr5-32gb-2x16gb-6400mhz-longdimm/",
+      "external_id": "54228",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Longdimm Midasforce DDR4 3200MHz",
+      "price_cents": 179900000,
+      "url": "https://els.id/product/longdimm-midasforce-ddr4-3200mhz/",
+      "external_id": "54111",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Longdimm Memory PC VenomRX DDR3 8GB 1600MHz",
+      "price_cents": 30000000,
+      "url": "https://els.id/product/longdimm-memory-pc-venomrx-ddr3-8gb-1600mhz/",
+      "external_id": "54045",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-MEM-RAM-VEN-DDR3-8-1600",
+      "identity": null
+    },
+    {
+      "name": "Longdimm Apacer DDR4 3200MHz Memory PC",
+      "price_cents": 209900000,
+      "url": "https://els.id/product/longdimm-apacer-ddr4-8gb-3200mhz/",
+      "external_id": "49603",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Longdimm Team T-Force Delta RGB White DDR5 6000MHz KIT",
+      "price_cents": 399900000,
+      "url": "https://els.id/product/ram-pc-longdimm-ddr5-6000mhz-team-t-force-delta-kit-white-rgb/",
+      "external_id": "46223",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Longdimm Adata DDR5 5600MHz Memory Desktop",
+      "price_cents": 219900000,
+      "url": "https://els.id/product/ram-pc-adata-ddr5-16gb-5600mhz/",
+      "external_id": "44830",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "RAM PC Longdimm DDR5 6000MHz Team T-Force Delta KIT Black RGB",
+      "price_cents": 399900000,
+      "url": "https://els.id/product/ram-team-t-force-delta-rgb-ddr5-6000mhz-32gb-2x16gb/",
+      "external_id": "41281",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "RAM Longdimm DDR4 3200MHz Team Elite",
+      "price_cents": 209900000,
+      "url": "https://els.id/product/ram-longdimm-ddr4-16gb-3200mhz-team-elite/",
+      "external_id": "38412",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Longdimm TeamGroup T-Force Delta RGB Black DDR4 3600MHz KIT",
+      "price_cents": 239900000,
+      "url": "https://els.id/product/ram-pc-team-tforce-delta-rgb-ddr4-32gb-3600mhz-black-2x16gb-kit/",
+      "external_id": "34132",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Longdimm Team T-Force Delta RGB DDR4 3600MHz White KIT",
+      "price_cents": 749900000,
+      "url": "https://els.id/product/ram-pc-team-tforce-delta-white-rgb-ddr4-16gb-3600mhz/",
+      "external_id": "34120",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Memory Longdimm Digital Alliance DDR4 3200MHz",
+      "price_cents": 99900000,
+      "url": "https://els.id/product/memory-longdimm-digital-alliance-16gb-ddr4-3200mhz/",
+      "external_id": "33397",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "RAM Longdimm EnPC DDR4 8GB 3200MHz",
+      "price_cents": 89900000,
+      "url": "https://els.id/product/ram-longdimm-enpc-ddr4-8gb-3200mhz/",
+      "external_id": "30007",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-MEM-RAM-ENPC-DDR4-8-3200",
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": null,
+  "run_id": "2533a1ad81df4fbabe89b2f77a1ed804",
+  "item_count": 23
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": 2,
+  "shop": "ELS.ID",
+  "category": "psu",
+  "source_type": "category",
+  "source_url": "https://els.id/?rest_route=/wc/store/products&per_page=100&page=1&category=560",
+  "fetched_at": "2026-12-16T00:48:02+00:00",
+  "raw_html": "raw/html/els/2026-12-16/6e081d7ba73444b73ed9739614769c3b6890d79c64eb8d457df2ce775342f921.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Power Supply FSP VIC BD 650W 80+ Bronze",
+      "price_cents": 70000000,
+      "url": "https://els.id/product/power-supply-fsp-vic-bd-650w-80-bronze/",
+      "external_id": "71827",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PS-FSP-VIC-BD-650",
+      "identity": null
+    },
+    {
+      "name": "Power Supply Cooler Master MWE V3 850W 80+ Gold Non Modular",
+      "price_cents": 105000000,
+      "url": "https://els.id/product/power-supply-cooler-master-mwe-v3-850w-80-gold/",
+      "external_id": "69671",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PS-CM-MWE-850-V3",
+      "identity": null
+    },
+    {
+      "name": "Power Supply Cooler Master MWE V3 550W 80+ Bronze",
+      "price_cents": 74000000,
+      "url": "https://els.id/product/power-supply-cooler-master-mwe-v3-550w-80-bronze/",
+      "external_id": "69664",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PS-CM-MWE-550-V3",
+      "identity": null
+    },
+    {
+      "name": "Power Supply Infinity Striker Power 420 Watts",
+      "price_cents": 27000000,
+      "url": "https://els.id/product/power-supply-infinity-striker-power-420-watts/",
+      "external_id": "66503",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PS-INFINITY-420",
+      "identity": null
+    },
+    {
+      "name": "Power Supply 650W MSI MAG A650BN PCIE5 III 80 Plus Bronze ATX 3.1",
+      "price_cents": 95000000,
+      "url": "https://els.id/product/power-supply-650w-msi-mag-a650bn-pcie5-iii-80-plus-bronze-atx-3-1/",
+      "external_id": "65710",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PS-MSI-650-MAG-A650BN-PCIE5-III",
+      "identity": null
+    },
+    {
+      "name": "Power Supply Cooler Master MWE V3 650W 80+ Gold Non Modular",
+      "price_cents": 91000000,
+      "url": "https://els.id/product/power-supply-coller-master-mwe-v3-650w-80-plus-gold/",
+      "external_id": "64557",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PS-CM-MWE-650-V3",
+      "identity": null
+    },
+    {
+      "name": "Power Supply 500W Red Wolf 80 Plus",
+      "price_cents": 29500000,
+      "url": "https://els.id/product/power-supply-500w-red-wolf-80-plus/",
+      "external_id": "64440",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PS-RW-500",
+      "identity": null
+    },
+    {
+      "name": "Power Supply 850W MSI MAG A850GL PCIE5 80 Plus – Gold",
+      "price_cents": 181500000,
+      "url": "https://els.id/product/power-supply-850w-msi-mag-a850gl-pcie5-80-plus-gold/",
+      "external_id": "46445",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PS-MSI-850-MPG-A850GL-P-B",
+      "identity": null
+    },
+    {
+      "name": "Power Supply Digital Alliance Oasis Flat Cable",
+      "price_cents": 35000000,
+      "url": "https://els.id/product/power-supply-digital-alliance-oasis-flat-cable/",
+      "external_id": "45837",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Power Supply 500W MSI MAG A500N-H",
+      "price_cents": 50500000,
+      "url": "https://els.id/product/power-supply-500w-msi-mag-a500n-h/",
+      "external_id": "44186",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PS-MSI-500-MAG-A500N-H",
+      "identity": null
+    },
+    {
+      "name": "Power Supply 650W MSI MAG A650BN 80 Plus Bronze",
+      "price_cents": 84000000,
+      "url": "https://els.id/product/power-supply-650w-msi-mag-a650bn-80-plus-bronze/",
+      "external_id": "12417",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PS-MSI-650-MAG-A650BN",
+      "identity": null
+    },
+    {
+      "name": "Power Supply 550W MSI MAG A550BN 80 Plus Bronze",
+      "price_cents": 71500000,
+      "url": "https://els.id/product/power-supply-550w-msi-mag-a550bn-80-plus-bronze/",
+      "external_id": "12416",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-PS-MSI-550-MAG-A550BN",
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": null,
+  "run_id": "2533a1ad81df4fbabe89b2f77a1ed804",
+  "item_count": 12
+}

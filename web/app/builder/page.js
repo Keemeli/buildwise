@@ -1,8 +1,10 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import CountrySelect from "@/components/CountrySelect";
 import { decodeBuild, encodeBuild, restoreBuild } from "@/lib/build-link";
 import { SLOTS, cheapestOffer, chipsetKey } from "@/lib/catalog-shared";
+import { isValidRegion, normalizeRegionCode } from "@/lib/regions";
 import benchmarks from "@/data/benchmarks.json";
 import { DEFAULT_RAM_GB, estimateFps } from "@/lib/fps-model";
 import { benchmarkSource, gpuIndexFor, optionsFor, tableForGame } from "@/lib/benchmarks";
@@ -36,6 +38,9 @@ export default function BuilderPage() {
   // How many drive rows are shown (1–4). Extra rows start empty.
   const [storageRows, setStorageRows] = useState(1);
   const [openSlot, setOpenSlot] = useState(null);
+  // The market the build is priced in: which shops, which currency, which tax.
+  // A build is always for exactly one country — parts are not comparable across borders.
+  const [region, setRegion] = useState("fi");
   const [game, setGame] = useState(GAMES[0].id);
   const [resolution, setResolution] = useState("1080p");
   const [preset, setPreset] = useState("ultra");
@@ -48,29 +53,35 @@ export default function BuilderPage() {
   const [shareState, setShareState] = useState(null);
   const copiedTimer = useRef(null);
 
-  // A share link opens its build. Read in an effect (not during render) so the server
-  // render and the first browser render are the same.
+  // ?market= and a share link (?b=) are read in an effect (not during render) so the
+  // server render and the first browser render are the same.
   useEffect(() => {
-    const code = new URLSearchParams(window.location.search).get("b");
-    if (!code) return;
-    const decoded = decodeBuild(code);
+    const params = new URLSearchParams(window.location.search);
+    // ?market= picks the country before anything is fetched; an unknown code is ignored
+    // rather than carried into the pickers, where it would only be corrected later.
+    const market = params.get("market");
+    const code = params.get("b");
+    const decoded = code ? decodeBuild(code) : null;
     let live = true;
     // Deferred, so the state updates happen after this effect, not inside it
     Promise.resolve()
       .then(() => {
+        if (!live) return undefined;
+        if (isValidRegion(market)) setRegion(normalizeRegionCode(market));
+        if (!code) return undefined;
         if (!decoded) throw new Error("broken link");
-        if (live) setLinkState({ kind: "opening" });
+        setLinkState({ kind: "opening" });
         return restoreBuild(decoded);
       })
       .then((restored) => {
-        if (!live) return;
+        if (!live || !restored) return;
         setSelected(restored.selected);
         setOwned(restored.owned);
         setStorageRows(restored.storageRows);
         if (GAMES.some((g) => g.id === restored.game)) setGame(restored.game);
         setLinkState({ kind: "opened", missing: restored.missing });
       })
-      .catch(() => live && setLinkState({ kind: "broken" }));
+      .catch(() => live && code && setLinkState({ kind: "broken" }));
     return () => {
       live = false;
     };
@@ -324,16 +335,22 @@ export default function BuilderPage() {
       {/* Title spans both columns, so the slots and the sidebar start on the same line */}
       <div className="builder-title">
         <h1>{t.builder.title}</h1>
-        {filledSlots > 0 && (
-          <div className="builder-title-actions">
+        <div className="builder-title-actions">
+          <CountrySelect
+            value={region}
+            onChange={setRegion}
+            labels={t.countries}
+            label={t.countries.label}
+          />
+          {filledSlots > 0 && (<>
             <button type="button" className="button secondary small-button" onClick={shareBuild}>
               {shareState === "copied" ? t.share.copied : t.share.button}
             </button>
             <button className="link-button" onClick={clearAll}>
               {t.builder.clearAll}
             </button>
-          </div>
-        )}
+          </>)}
+        </div>
       </div>
 
       {/* Clipboard refused: the link to copy by hand */}
@@ -534,6 +551,7 @@ export default function BuilderPage() {
           slot={openSlot}
           build={build}
           owned={Boolean(owned[openSlot.key])}
+          region={region}
           onSelect={pickPart}
           onOwnedWithoutModel={() => markOwnedWithoutModel(openSlot.key)}
           onClose={() => setOpenSlot(null)}

@@ -1,0 +1,187 @@
+{
+  "schema_version": 2,
+  "shop": "ELS.ID",
+  "category": "gpu",
+  "source_type": "category",
+  "source_url": "https://els.id/?rest_route=/wc/store/products&per_page=100&page=1&category=556",
+  "fetched_at": "2026-12-16T00:47:49+00:00",
+  "raw_html": "raw/html/els/2026-12-16/6a150c3ba69c7f4c7b7d4908c44e70a81548d905b8dc7a55d814f5fc6bb16063.html",
+  "origin": "cache",
+  "items": [
+    {
+      "name": "VGA GeForce Zotac Gaming RTX 3050 Twin Edge OC 6GB GDDR6",
+      "price_cents": 459900000,
+      "url": "https://els.id/product/vga-geforce-zotac-gaming-rtx-3050-twin-edge-oc-6gb-gddr6/",
+      "external_id": "73517",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-VGA-ZOTAC-RTX3050-T-E-O-6-D6",
+      "identity": null
+    },
+    {
+      "name": "VGA GeForce Palit RTX 3050 StormX 6GB GDDR6",
+      "price_cents": 459900000,
+      "url": "https://els.id/product/vga-geforce-palit-rtx-3050-stromx-6gb-gddr6/",
+      "external_id": "73390",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-VGA-PALIT-RTX3050-6G",
+      "identity": null
+    },
+    {
+      "name": "VGA GeForce Colorful RTX5050 Gaming Duo 8GB-V GDDR6 128bit",
+      "price_cents": 749900000,
+      "url": "https://els.id/product/vga-geforce-colorful-rtx5050-gaming-duo-8gb-v-gddr6-128bit/",
+      "external_id": "73351",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-VGA-COL-RTX5050-GAM-D-8-V",
+      "identity": null
+    },
+    {
+      "name": "VGA AMD Radeon XFX RX 7600 GDDR6 8GB Speedster Series Dual Fan",
+      "price_cents": 629900000,
+      "url": "https://els.id/product/vga-amd-radeon-xfx-rx-7600-gddr6-8gb-dual-fan/",
+      "external_id": "72210",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-VGA-XFX-RX-7600-8",
+      "identity": null
+    },
+    {
+      "name": "VGA OCPC GTX 1660 Super XE 6GB GDDR6 Dual Fan",
+      "price_cents": 349900000,
+      "url": "https://els.id/product/vga-ocpc-gtx-1660-super-xe-6gb-gddr6-dual-fan/",
+      "external_id": "72190",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-VGA-OCPC-OCVN166DG6XE",
+      "identity": null
+    },
+    {
+      "name": "VGA GeForce Gigabyte RTX™ 5060 WINDFORCE MAX OC 8G GDDR7",
+      "price_cents": 929900000,
+      "url": "https://els.id/product/vga-geforce-gigabyte-rtx-5060-windforce-max-oc-8g-gddr7/",
+      "external_id": "71835",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-VGA-GIGA-GV-N5060WF2MAX-OC-8GD",
+      "identity": null
+    },
+    {
+      "name": "VGA GeForce Asus Dual RTX™ 3050 OC Edition 6GB GDDR6",
+      "price_cents": 499900000,
+      "url": "https://els.id/product/vga-geforce-asus-dual-rtx-3050-oc-edition-6gb-gddr6/",
+      "external_id": "71704",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-VGA-ASUS-RTX3050-O6G",
+      "identity": null
+    },
+    {
+      "name": "VGA Radeon Red Wolf RX 580 8GB DDR5",
+      "price_cents": 199900000,
+      "url": "https://els.id/product/vga-radeon-red-wolf-rx-580-8gb-ddr5/",
+      "external_id": "71271",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-VGA-RW-RX-580-8-WHT",
+      "identity": null
+    },
+    {
+      "name": "VGA Palit GeForce RTX™ 5060 Ti Infinity 3 16GB GDDR7",
+      "price_cents": 1525000000,
+      "url": "https://els.id/product/vga-palit-geforce-rtx-5060-ti-infinity-3-16gb-gddr7/",
+      "external_id": "70354",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-VGA-PALIT-RTX5060TI-INF-16G",
+      "identity": null
+    },
+    {
+      "name": "VGA GeForce Gigabyte RTX™ 3050 WINDFORCE OC V2 6G GDDR6",
+      "price_cents": 499900000,
+      "url": "https://els.id/product/vga-geforce-gigabyte-rtx-3050-windforce-oc-v2-6g-gddr6/",
+      "external_id": "70256",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-VGA-GIGA-GV-N3050WF2OCV2-6GD",
+      "identity": null
+    },
+    {
+      "name": "VGA MSI GeForce RTX™ 5050 8G Gaming OC GDDR6",
+      "price_cents": 799900000,
+      "url": "https://els.id/product/vga-msi-geforce-rtx-5050-8g-gaming-oc-gddr6/",
+      "external_id": "70044",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-VGA-MSI-RTX5050-8-GAM-OC",
+      "identity": null
+    },
+    {
+      "name": "VGA GeForce Palit RTX™ 5070 Infinity 3 12GB GDDR7",
+      "price_cents": 1649900000,
+      "url": "https://els.id/product/vga-geforce-palit-rtx-5070-infinity-3-12gb-gddr7/",
+      "external_id": "68943",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-VGA-PALIT-RTX5070-INF-3-12G",
+      "identity": null
+    },
+    {
+      "name": "VGA Gaming GTX 750 Ti OCPC 4GB DDR5",
+      "price_cents": 119900000,
+      "url": "https://els.id/product/vga-gaming-gtx-750-ti-ocpc-4gb-ddr5/",
+      "external_id": "67169",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-VGA-OCPC-OCVN750TIG4D5",
+      "identity": null
+    },
+    {
+      "name": "VGA GeForce RTX™ 5060 Ti Gigabyte EAGLE OC ICE 16GB GDDR7",
+      "price_cents": 1549900000,
+      "url": "https://els.id/product/vga-geforce-rtx-5060-ti-gigabyte-eagle-oc-ice-16gb-gddr7/",
+      "external_id": "66491",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-VGA-GIGA-GV-N506TEAGLEOC-ICE-16G",
+      "identity": null
+    },
+    {
+      "name": "VGA GeForce RTX™ 5060 Ti 8GB GDDR7 MSI SHADOW 2X OC PLUS",
+      "price_cents": 999900000,
+      "url": "https://els.id/product/vga-geforce-rtx-5060-ti-8gb-gddr7-msi-shadow-2x-oc-plus/",
+      "external_id": "66408",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-VGA-MSI-RTX5060TI-S-2X-O-P-08",
+      "identity": null
+    },
+    {
+      "name": "VGA GeForce RTX™ 5060 Palit Infinity 2 OC 8GB GDDR7",
+      "price_cents": 889900000,
+      "url": "https://els.id/product/vga-geforce-rtx-5060-palit-infinity-2-oc-8gb-gddr7/",
+      "external_id": "63191",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-VGA-PALIT-RTX5060-INF-2OC-6G",
+      "identity": null
+    },
+    {
+      "name": "VGA GeForce OCPC XE RTX 3050 8GB GDDR6",
+      "price_cents": 499900000,
+      "url": "https://els.id/product/vga-geforce-ocpc-xe-rtx-3050-8gb-gddr6/",
+      "external_id": "63183",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-VGA-OCPC-RTX3050-8G-XE",
+      "identity": null
+    },
+    {
+      "name": "VGA GeForce MSI RTX 5060 Ventus 2X OC 8GB GDDR7",
+      "price_cents": 929900000,
+      "url": "https://els.id/product/vga-geforce-msi-rtx-5060-ventus-2x-oc-8gb-gddr7/",
+      "external_id": "51805",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-VGA-MSI-RTX5060-8-V-2X-OC",
+      "identity": null
+    },
+    {
+      "name": "VGA Digital Alliance GT730 4GB DDR3",
+      "price_cents": 74500000,
+      "url": "https://els.id/product/vga-digital-alliance-gt730-4gb-ddr3/",
+      "external_id": "13660",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-VGA-DA-GT730-4GB",
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": null,
+  "run_id": "2533a1ad81df4fbabe89b2f77a1ed804",
+  "item_count": 19
+}

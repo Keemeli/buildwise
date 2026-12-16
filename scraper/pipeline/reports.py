@@ -27,6 +27,32 @@ class NormalisationReportWriter:
                      "product name does not contain that information.")
         lines.append("")
 
+        # One catalogue serves every market, so a listing without a market cannot be
+        # filtered into any country view. That is a contract error, not a detail to drop.
+        market_counts: Dict[tuple[str, str], int] = defaultdict(int)
+        untagged = 0
+        for component in components:
+            for listing in component.get("listings", []):
+                market, currency = listing.get("market"), listing.get("currency")
+                if not market or not currency:
+                    untagged += 1
+                else:
+                    market_counts[(str(market), str(currency))] += 1
+        lines.append("## Market tagging")
+        lines.append("")
+        lines.append("Every listing declares the market it was observed in and the currency its "
+                     "price is quoted in, so the app can show one country at a time from this "
+                     "single catalogue.")
+        lines.append("")
+        for (market, currency), count in sorted(market_counts.items()):
+            lines.append(f"- `{market}/{currency}`: {count} listings")
+        if untagged:
+            lines.append("")
+            lines.append(f"**Contract error:** {untagged} listings carry no `market`/`currency`. "
+                         "Add the shop to `scraper/markets.py`; they must not be published "
+                         "into a country view by omission.")
+        lines.append("")
+
         statuses = defaultdict(int)
         for component in components:
             statuses[component.get('identity_match', {}).get('status', 'unresolved')] += 1

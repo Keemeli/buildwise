@@ -1,0 +1,115 @@
+{
+  "schema_version": 2,
+  "shop": "ELS.ID",
+  "category": "cooler",
+  "source_type": "category",
+  "source_url": "https://els.id/?rest_route=/wc/store/products&per_page=100&page=1&category=559",
+  "fetched_at": "2026-12-16T00:48:04+00:00",
+  "raw_html": "raw/html/els/2026-12-16/bcd3c7f5eb628ae3468bdfd648f24ee39a8b57dfbbe2c5e7e93cbd48b41c86f9.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "CPU Cooler Thermalright Frozen Magic 360 White ARGB",
+      "price_cents": 85000000,
+      "url": "https://els.id/product/cpu-cooler-thermalright-frozen-magic-360-white-argb/",
+      "external_id": "72963",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-Z-FAN-PROC-THER-FM-360-W",
+      "identity": null
+    },
+    {
+      "name": "Cooler Master Liquid Core Nex 240 ARGB Fan Black",
+      "price_cents": 75000000,
+      "url": "https://els.id/product/cooler-master-liquid-core-nex-240-argb-fan-black/",
+      "external_id": "72955",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-Z-FAN-PROC-CM-LIQ-NEX-240-BLK",
+      "identity": null
+    },
+    {
+      "name": "CPU Cooler Paradox Hypersonic 290 RGB (Intel/AMD) Air Cooler",
+      "price_cents": 10000000,
+      "url": "https://els.id/product/cpu-cooler-paradox-hypersonic-290-rgb-intel-amd-air-cooler/",
+      "external_id": "71746",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-NP-Z-FAN-PROC-PAR-HS-CL-290-RGB",
+      "identity": null
+    },
+    {
+      "name": "Air Cooler MSI Pro CoreFrozr AR15 ARGB",
+      "price_cents": 24000000,
+      "url": "https://els.id/product/air-cooler-msi-pro-corefrozr-ar15-argb/",
+      "external_id": "70058",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-Z-FAN-PROC-MSI-AR15",
+      "identity": null
+    },
+    {
+      "name": "Liquid CPU Cooler Enermax AQUAFUSION ADV Series 360mm",
+      "price_cents": 79900000,
+      "url": "https://els.id/product/liquid-cpu-cooler-enermax-aquafusion-adv-series-360mm/",
+      "external_id": "69942",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-Z-FAN-PROC-ENERMAX-AQUA-ADV-360",
+      "identity": null
+    },
+    {
+      "name": "CPU Air Cooler Adata Maestro Plus 42SA with Digital Display Fan ARGB",
+      "price_cents": 45000000,
+      "url": "https://els.id/product/cpu-air-cooler-adata-maestro-plus-42sa-with-digital-display-fan-argb/",
+      "external_id": "65805",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-Z-FAN-PROC-ADATA-M-P-42SA",
+      "identity": null
+    },
+    {
+      "name": "MSI MAG Corefrozr AA13 for LGA 1700/LG 1851 [Air Cooler]",
+      "price_cents": 22500000,
+      "url": "https://els.id/product/msi-mag-corefrozr-aa13-for-lga-1700-lg-1851-air-cooler/",
+      "external_id": "55848",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Digital Alliance Kaze 4D Digital Air Cooler Fan RGB",
+      "price_cents": 29000000,
+      "url": "https://els.id/product/digital-alliance-kaze-4d-digital-air-cooler-fan-rgb/",
+      "external_id": "47992",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fan Processor Digital Alliance Kaze 240",
+      "price_cents": 55000000,
+      "url": "https://els.id/product/fan-processor-digital-alliance-kaze-240/",
+      "external_id": "45789",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fan Processor MSI MAG CoreLiquid A13 240",
+      "price_cents": 89900000,
+      "url": "https://els.id/product/fan-processor-msi-mag-coreliquid-a13-240/",
+      "external_id": "44731",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Fan Processor LGA Intel",
+      "price_cents": 3000000,
+      "url": "https://els.id/product/fan-processor-lga-intel/",
+      "external_id": "12598",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-Z-FAN-PROC-LGA",
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": null,
+  "run_id": "2533a1ad81df4fbabe89b2f77a1ed804",
+  "item_count": 11
+}

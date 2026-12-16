@@ -1,0 +1,214 @@
+{
+  "schema_version": 2,
+  "shop": "ELS.ID",
+  "category": "case",
+  "source_type": "category",
+  "source_url": "https://els.id/?rest_route=/wc/store/products&per_page=100&page=1&category=565",
+  "fetched_at": "2026-12-16T00:48:02+00:00",
+  "raw_html": "raw/html/els/2026-12-16/d84718c5eb43ac7d92adfbffa0544f2bc629c2a582aa940ac149a7dacbc14f6b.html",
+  "origin": "network",
+  "items": [
+    {
+      "name": "Case Casing Gamemax Airmax Meco Cammero 200 PSU 500W M-ATX/ITX",
+      "price_cents": 25000000,
+      "url": "https://els.id/product/case-casing-gamemax-airmax-meco-cammero-200-psu-500w-m-atx-itx/",
+      "external_id": "72894",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-GAME-MECO-CAM-200",
+      "identity": null
+    },
+    {
+      "name": "Case Casing MSI PRO PANO M120R Panoramic Case Fan ARGB",
+      "price_cents": 76000000,
+      "url": "https://els.id/product/case-casing-msi-pro-pano-m120r-panoramic-case-fan-argb/",
+      "external_id": "72115",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-MSI-MAG-PANO-M120R",
+      "identity": null
+    },
+    {
+      "name": "Case Casing MSI PRO FORGE M051A",
+      "price_cents": 48000000,
+      "url": "https://els.id/product/case-casing-msi-pro-forge-m051a/",
+      "external_id": "71523",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-MSI-PRO-FORGE-M051A",
+      "identity": null
+    },
+    {
+      "name": "Case Casing Ocypus MATX Delta C40 Digital micro-ATX Wood Front Panel",
+      "price_cents": 80000000,
+      "url": "https://els.id/product/case-casing-ocypus-matx-delta-c40-digital-micro-atx-wood-front-panel/",
+      "external_id": "71353",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Case Casing Gaming Paradox Starburn m-ATX 3x Fan RGB",
+      "price_cents": 30500000,
+      "url": "https://els.id/product/case-casing-gaming-paradox-starburn-m-atx-3x-fan-rgb/",
+      "external_id": "71258",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-PAR-STB-BLK",
+      "identity": null
+    },
+    {
+      "name": "Case Casing Gaming Paradox Moonslash m-ATX",
+      "price_cents": 36000000,
+      "url": "https://els.id/product/case-casing-gaming-paradox-moonslash-m-atx/",
+      "external_id": "71253",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-PAR-MSH-BLK",
+      "identity": null
+    },
+    {
+      "name": "Case Casing Cooler Master MasterFrame 500 Mesh (NON ARGB)",
+      "price_cents": 159900000,
+      "url": "https://els.id/product/case-casing-cooler-master-masterframe-500-mesh-non-argb/",
+      "external_id": "71246",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-CM-MF-500-MESH",
+      "identity": null
+    },
+    {
+      "name": "Case Casing VenomRX ATX Aegon 4x Fans RGB",
+      "price_cents": 54500000,
+      "url": "https://els.id/product/case-casing-venomrx-atx-aegon-4x-fans-rgb/",
+      "external_id": "70802",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-VENOM-RX-AEGON-WHT",
+      "identity": null
+    },
+    {
+      "name": "Case Casing Computer Enlight EN-201 + PSU 300W USB 3.0 Black",
+      "price_cents": 40000000,
+      "url": "https://els.id/product/case-casing-computer-enlight-en-201-psu-300w-usb-3-0-black/",
+      "external_id": "70213",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-ENLIGHT-EN201-300W-BLK",
+      "identity": null
+    },
+    {
+      "name": "Casing PC Infinity Noir MATX 3x Fan RGB",
+      "price_cents": 30500000,
+      "url": "https://els.id/product/casing-pc-infinity-noir-matx-3x-fan-rgb/",
+      "external_id": "66543",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "PC Casing Adata XPG ATX Valor Air Compact Mid-Tower 4x 120mm Fans",
+      "price_cents": 60000000,
+      "url": "https://els.id/product/pc-casing-adata-xpg-atx-valor-air-compact-mid-tower-4x-120mm-fans/",
+      "external_id": "65832",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Casing PC Paradox Gaming V331T Glass V2 ATX (Free 3 Fan ARGB)",
+      "price_cents": 65000000,
+      "url": "https://els.id/product/casing-pc-paradox-gaming-v331t-glass-v2-atx-free-3-fan-argb/",
+      "external_id": "65421",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-PAR-GL-V2-V331T-BLK",
+      "identity": null
+    },
+    {
+      "name": "Casing PC Enlight EN-301 include PSU 300Watt",
+      "price_cents": 42000000,
+      "url": "https://els.id/product/casing-pc-enlight-en-301-black-ps-300watt/",
+      "external_id": "64295",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Casing PC VenomRX Astral MAX Panoramic Case ATX ARGB Sync Led Bar",
+      "price_cents": 67500000,
+      "url": "https://els.id/product/casing-pc-venomrx-astral-max-panoramic-case-atx-argb-sync-led-bar/",
+      "external_id": "62128",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Casing PC MSI PAG Pano M110A",
+      "price_cents": 58500000,
+      "url": "https://els.id/product/casing-pc-msi-pag-pano-m110a/",
+      "external_id": "62103",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-MSI-PAG-PANO-M110A",
+      "identity": null
+    },
+    {
+      "name": "Casing PC VenomRX Urivar M-ATX PS 300Watt",
+      "price_cents": 30500000,
+      "url": "https://els.id/product/casing-pc-venomrx-urivar-m-atx-ps-300watt/",
+      "external_id": "54624",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-VENOM-RX-URIVAR",
+      "identity": null
+    },
+    {
+      "name": "Casing PC MSI Mag Forge 130A Airflow",
+      "price_cents": 65500000,
+      "url": "https://els.id/product/casing-pc-msi-mag-forge-130a-airflow/",
+      "external_id": "53800",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-MSI-MAG-FORGE-130A-AIR",
+      "identity": null
+    },
+    {
+      "name": "Casing PC MSI MAG Forge M100R",
+      "price_cents": 71500000,
+      "url": "https://els.id/product/casing-pc-msi-mag-forge-m100r/",
+      "external_id": "52858",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    },
+    {
+      "name": "Casing PC Gamen GCS200 USB 3.0",
+      "price_cents": 16000000,
+      "url": "https://els.id/product/casing-pc-gamen-gcs200-usb-3-0/",
+      "external_id": "49024",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-GAMEN-GCS200-BLK",
+      "identity": null
+    },
+    {
+      "name": "Casing Enlight EN-220 + PSU 300Watt",
+      "price_cents": 40000000,
+      "url": "https://els.id/product/casing-enlight-en-220-psu-300watt/",
+      "external_id": "43755",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-ENLIGHT-EN220-300W-BLK",
+      "identity": null
+    },
+    {
+      "name": "Casing PC Simbadda Sim-V 3162 PSU 380W",
+      "price_cents": 46000000,
+      "url": "https://els.id/product/casing-pc-simbadda-sim-v-3162-psu-380w/",
+      "external_id": "40044",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": "PC-CAS-SIMV-380-3162",
+      "identity": null
+    },
+    {
+      "name": "Casing PC Transparant Gaming Gamen GCS100",
+      "price_cents": 43000000,
+      "url": "https://els.id/product/casing-pc-gamen-gcs100/",
+      "external_id": "35966",
+      "extraction": "woocommerce:store_api.prices.price:IDR",
+      "retailer_sku": null,
+      "identity": null
+    }
+  ],
+  "page": 1,
+  "site_total_products": null,
+  "run_id": "2533a1ad81df4fbabe89b2f77a1ed804",
+  "item_count": 22
+}

@@ -16,6 +16,7 @@ from scraper.pipeline.reports import NormalisationReportWriter
 from scraper.pipeline.listing_prices import ListingPriceSelector
 from scraper.pipeline.specification_values import SpecificationValueResolver
 from scraper.pipeline.identity_matching import ProductIdentityMatcher, VerifiedProductGrouper
+from scraper.markets import market_for
 
 
 def iter_raw_items(raw_dir: Path, only_category: Optional[str]) -> List[Dict[str, Any]]:
@@ -23,6 +24,8 @@ def iter_raw_items(raw_dir: Path, only_category: Optional[str]) -> List[Dict[str
 
     File name convention is <shop>_<category>_p<n>_<date>.json, so any future
     scraper (Proshop, Jimms) is picked up without changing this function.
+    Every item is stamped with the market it belongs to and its currency, so one
+    catalogue can serve all five countries.
     """
     items: List[Dict[str, Any]] = []
     for path in sorted(raw_dir.glob("*.json")):
@@ -32,7 +35,11 @@ def iter_raw_items(raw_dir: Path, only_category: Optional[str]) -> List[Dict[str
         category = payload.get("category")
         if not category or (only_category and category != only_category):
             continue
+        shop = payload.get("shop")
         for item in payload.get("items", []):
+            # The adapter's own currency declaration (when the observation carries
+            # one) wins over the shop table; an unknown shop raises here.
+            market = market_for(shop, item.get("currency") or payload.get("currency"))
             items.append({
                 "category": category,
                 "raw_name": clean(item.get("name") or ""),
@@ -41,7 +48,9 @@ def iter_raw_items(raw_dir: Path, only_category: Optional[str]) -> List[Dict[str
                 "external_id": item.get("external_id"),
                 "retailer_sku": item.get("retailer_sku"),
                 "identity": item.get("identity"),
-                "shop": payload.get("shop", "Datatronic"),
+                "shop": shop,
+                "market": market.code,
+                "currency": market.currency,
                 "fetched_at": payload.get("fetched_at") or "",
                 "snapshot_date": (payload.get("fetched_at") or "")[:10] or "",
                 "source_file": path.name,
@@ -331,6 +340,18 @@ class ComponentNormaliser:
                 kept.append(component)
         components = kept
 
+        listing_markets: Dict[tuple[str, str], int] = defaultdict(int)
+        untagged = 0
+        for component in components:
+            for listing in component.get("listings") or []:
+                if listing.get("market") and listing.get("currency"):
+                    listing_markets[(listing["market"], listing["currency"])] += 1
+                else:
+                    untagged += 1
+        if untagged:
+            print(f"contract error: {untagged} listings carry no market/currency — "
+                  f"add the shop to scraper/markets.py", file=sys.stderr)
+
         self.out_dir.mkdir(parents=True, exist_ok=True)
         payload = {
             "generated_at": datetime.now(timezone.utc).isoformat(timespec="microseconds"),
@@ -377,6 +398,10 @@ class ComponentNormaliser:
                                     if c["category"] == category and len(c["missing_specs"]) == len(EXPECTED_FIELDS[category]))
                 print(f"  {category:12} {by_category[category]:>3} components "
                       f"({without_specs} suspect: nothing parsed)")
+        if listing_markets:
+            print("  listings by market: " + ", ".join(
+                f"{market}/{currency} {count}"
+                for (market, currency), count in sorted(listing_markets.items())))
         return 0
 
 

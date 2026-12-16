@@ -1081,6 +1081,24 @@
       "reason": "accessory"
     },
     {
+      "raw_name": "Fan Processor Digital Alliance Kaze 240",
+      "category": "cooler",
+      "shop": "ELS.ID",
+      "reason": "unverifiable"
+    },
+    {
+      "raw_name": "Fan Processor LGA Intel",
+      "category": "cooler",
+      "shop": "ELS.ID",
+      "reason": "unverifiable"
+    },
+    {
+      "raw_name": "Fan Processor MSI MAG CoreLiquid A13 240",
+      "category": "cooler",
+      "shop": "ELS.ID",
+      "reason": "unverifiable"
+    },
+    {
       "raw_name": "DUTZO Kōri LGA1700 Bracket",
       "category": "cooler",
       "shop": "Proshop",
@@ -2329,6 +2347,24 @@
       "shop": "Datatronic",
       "from": "storage",
       "to": "motherboard"
+    },
+    {
+      "raw_name": "Casing PC Enlight EN-301 include PSU 300Watt",
+      "shop": "ELS.ID",
+      "from": "case",
+      "to": "psu"
+    },
+    {
+      "raw_name": "Casing Enlight EN-220 + PSU 300Watt",
+      "shop": "ELS.ID",
+      "from": "case",
+      "to": "psu"
+    },
+    {
+      "raw_name": "Casing PC Simbadda Sim-V 3162 PSU 380W",
+      "shop": "ELS.ID",
+      "from": "case",
+      "to": "psu"
     },
     {
       "raw_name": "Kolink (Outlet) Observatory HF Mesh ARGB + 650w Regulator Bronze -virtalähde, musta",
