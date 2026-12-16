@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "check:contract": "node scripts/check-data-contract.mjs",
-    "check:currency": "node scripts/check-currency.mjs"
+    "check:currency": "node scripts/check-currency.mjs",
+    "check:regions": "node scripts/check-regions.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

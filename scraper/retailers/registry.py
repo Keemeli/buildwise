@@ -34,9 +34,27 @@ def default_registry() -> RetailerRegistry:
         from scraper.retailers.nanokomputer import NanokomputerAdapter
         return NanokomputerAdapter()
 
+    def compuzone():
+        from scraper.retailers.compuzone import CompuzoneAdapter
+        return CompuzoneAdapter()
+
+    def dospara():
+        from scraper.retailers.dospara import DosparaAdapter
+        return DosparaAdapter()
+
+    def els():
+        from scraper.retailers.els import ElsAdapter
+        return ElsAdapter()
+
+    def pcthemes():
+        from scraper.retailers.pcthemes import PCThemesAdapter
+        return PCThemesAdapter()
+
     def proshop():
         from scraper.retailers.proshop import ProshopAdapter
         return ProshopAdapter()
 
-    return RetailerRegistry({'datatronic': datatronic, 'jimms': jimms,
-                             'nanokomputer': nanokomputer, 'proshop': proshop})
+    return RetailerRegistry({'compuzone': compuzone, 'datatronic': datatronic,
+                             'dospara': dospara, 'els': els, 'jimms': jimms,
+                             'nanokomputer': nanokomputer, 'pcthemes': pcthemes,
+                             'proshop': proshop})

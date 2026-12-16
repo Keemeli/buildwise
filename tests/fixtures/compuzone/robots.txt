@@ -1,0 +1,4 @@
+User-agent: *
+Allow:/
+
+Sitemap:	https://www.compuzone.co.kr/sitemap_cpz/cpz_map.xml

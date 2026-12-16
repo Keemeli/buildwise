@@ -1,0 +1,210 @@
+{
+  "gpu": [
+    {
+      "external_id": "773366",
+      "name": "ASUS GT 730 2GB DDR5 Low Profile Graphics Card",
+      "price_cents": 15582,
+      "url": "https://www.pcthemes.com.sg/video-card-graphics-card/asus-gt-710-2gb-ddr3-4-x-hdmi"
+    },
+    {
+      "external_id": "775537",
+      "name": "GIGABYTE AORUS GeForce RTX™ 5090 MASTER 32GB Graphic Card",
+      "price_cents": 1229900,
+      "url": "https://www.pcthemes.com.sg/video-card-graphics-card/gigabyte-aorus-geforce-rtx-5090-master-32gb-graphic-card"
+    },
+    {
+      "external_id": "775459",
+      "name": "GIGABYTE AORUS GeForce RTX™ 5090 MASTER ICE 32GB Graphic Card",
+      "price_cents": 1229900,
+      "url": "https://www.pcthemes.com.sg/video-card-graphics-card/gigabyte-aorus-geforce-rtx-5090-master-ice-32gb-graphic-card"
+    },
+    {
+      "external_id": "775536",
+      "name": "GIGABYTE AORUS GeForce RTX™ 5090 STEALTH ICE 32GB Graphic Card",
+      "price_cents": 1229900,
+      "url": "https://www.pcthemes.com.sg/video-card-graphics-card/gigabyte-aorus-geforce-rtx-5090-stealth-ice-32gb-graphic-card"
+    }
+  ],
+  "cpu": [
+    {
+      "external_id": "680849",
+      "name": "AMD Ryzen 5 5500 [ 6 Cores | 12 Threads | Max. Boost Clock Up to 4.2GHz ] AM4 Processor Box",
+      "price_cents": 14900,
+      "url": "https://www.pcthemes.com.sg/Processor/amd-ryzen-5-5500-6-cores-12-threads-am4-processor"
+    },
+    {
+      "external_id": "680848",
+      "name": "AMD Ryzen 5 5600 [ 6 Cores | 12 Threads | Max. Boost Clock Up to 4.4GHz ] AM4 Processor - Tray",
+      "price_cents": 18145,
+      "url": "https://www.pcthemes.com.sg/Processor/amd-ryzen-5-5600-6-cores-12-threads-am4-processor"
+    },
+    {
+      "external_id": "661265",
+      "name": "AMD Ryzen 5 5600GT [ 6 Cores | 12 Threads | Max. Boost Clock Up to 4.4GHz ] with Radeon™ Graphics AM4 Processor - Tray",
+      "price_cents": 19800,
+      "url": "https://www.pcthemes.com.sg/Processor/amd-ryzen-5-5600g-with-radeon-graphics-processor"
+    },
+    {
+      "external_id": "660884",
+      "name": "AMD Ryzen 5 5600X [ 6 Cores | 12 Threads | Max. Boost Clock Up to 4.6GHz ] AM4 Processor",
+      "price_cents": 23560,
+      "url": "https://www.pcthemes.com.sg/Processor/amd-ryzen-5-5600x-6-cores-12-threads-unlocked-desktop-processor-with-wraith-stealth-cooler"
+    }
+  ],
+  "motherboard": [
+    {
+      "external_id": "775913",
+      "name": "MSI B550 GAMING WIFI 6E AM4 MOTHERBOARD",
+      "price_cents": 25900,
+      "url": "https://www.pcthemes.com.sg/motherboard/msi-b550-gaming-wifi-6e-am4-motherboard"
+    },
+    {
+      "external_id": "661046",
+      "name": "MSI B550M Pro-VDH Wi-Fi Motherboard",
+      "price_cents": 16900,
+      "url": "https://www.pcthemes.com.sg/motherboard/msi-b550m-pro-vdh-wi-fi-am4-motherboard"
+    },
+    {
+      "external_id": "775915",
+      "name": "MSI B850 GAMING PLUS WI-FI AM5 MOTHERBOARD",
+      "price_cents": 39900,
+      "url": "https://www.pcthemes.com.sg/motherboard/msi-b850-gaming-plus-wi-fi-am5-motherboard"
+    },
+    {
+      "external_id": "775916",
+      "name": "MSI B860 GAMING PLUS WI-FI LGA1851 MOTHERBOARD",
+      "price_cents": 37900,
+      "url": "https://www.pcthemes.com.sg/motherboard/msi-b860-gaming-plus-wi-fi-lga1851-motherboard"
+    }
+  ],
+  "memory": [
+    {
+      "external_id": "777201",
+      "name": "Kingston 64GB 6400MT/s DDR5 CL32 DIMM (Kit of 2) FURY Beast RGB - White",
+      "price_cents": null,
+      "url": "https://www.pcthemes.com.sg/memory-ram/kingston-64gb-6400mt-s-ddr5-cl32-dimm-kit-of-2-fury-beast-rgb-white"
+    },
+    {
+      "external_id": "773426",
+      "name": "CORSAIR Vengeance RGB Pro SL 3200MHz 32GB Kit CL16 Desktop Memory [Intel & Ryzen] - [Black]",
+      "price_cents": 49800,
+      "url": "https://www.pcthemes.com.sg/memory-ram/corsair-vengeance-pro-sl-3200mhz-32gb-cl16-memory-intel-and-ryzen"
+    },
+    {
+      "external_id": "775959",
+      "name": "ADATA 5600 CL46 16GB DDR5 Notebook Memory",
+      "price_cents": 38122,
+      "url": "https://www.pcthemes.com.sg/memory-ram/adata-5600-cl46-16gb-ddr5-notebook-memory"
+    },
+    {
+      "external_id": "775971",
+      "name": "ADATA 5600 CL46 16GB DRR5 Desktop Memory",
+      "price_cents": 30282,
+      "url": "https://www.pcthemes.com.sg/memory-ram/adata-5600-cl46-16gb-drr5-desktop-memory"
+    }
+  ],
+  "storage": [
+    {
+      "external_id": "773107",
+      "name": "SAMSUNG 990 Pro 1TB NVMe M.2 Gen.4 Solid State Drive",
+      "price_cents": 41500,
+      "url": "https://www.pcthemes.com.sg/M2-Solid-State-Drives-SSD/samsung-990-pro-1tb-nvme-m-2-gen-4-solid-state-drive"
+    },
+    {
+      "external_id": "775199",
+      "name": "SAMSUNG 990 Pro 2TB NVMe M.2 Gen.4 Solid State Drive",
+      "price_cents": 82800,
+      "url": "https://www.pcthemes.com.sg/M2-Solid-State-Drives-SSD/samsung-990-pro-2tb-nvme-m-2-gen-4-solid-state-drive"
+    },
+    {
+      "external_id": "775200",
+      "name": "SAMSUNG 990 Pro 4TB NVMe M.2 Gen.4 Solid State Drive",
+      "price_cents": 142500,
+      "url": "https://www.pcthemes.com.sg/M2-Solid-State-Drives-SSD/samsung-990-pro-4tb-nvme-m-2-gen-4-solid-state-drive"
+    },
+    {
+      "external_id": "775312",
+      "name": "ADATA LEGEND 860 1TB PCIe Gen4 NVMe M.2 2280 Solid State Drive - R6000/W4000",
+      "price_cents": 24402,
+      "url": "https://www.pcthemes.com.sg/M2-Solid-State-Drives-SSD/legend-860-1tb-pcie-gen4-nvme-m-2-2280-solid-state-drive-r6000-w4000"
+    }
+  ],
+  "psu": [
+    {
+      "external_id": "773025",
+      "name": "CORSAIR Corsair HX1000i ATX 3.0 & PCIe 5.0 80+ Platinum Fully Modular Power Supply",
+      "price_cents": 37752,
+      "url": "https://www.pcthemes.com.sg/power-supply/corsair-corsair-hx1000i-fully-modular-ultra-low-noise-atx-psu-atx-3-0-and-pcie-5-0-compliant-80-platinum-power-supply"
+    },
+    {
+      "external_id": "773026",
+      "name": "CORSAIR HX1200i ATX 3.0 & PCIe 5.0 80+ Platinum Fully Modular Power Supply",
+      "price_cents": 40128,
+      "url": "https://www.pcthemes.com.sg/power-supply/corsair-hx1200i-fully-modular-ultra-low-noise-atx-3-0-and-pcie-5-0-80-platinum-power-supply"
+    },
+    {
+      "external_id": "773027",
+      "name": "CORSAIR HX1500i ATX 3.0 & PCIe 5.0 80+ Platinum Fully Modular Power Supply",
+      "price_cents": 56900,
+      "url": "https://www.pcthemes.com.sg/power-supply/corsair-hx-1500i-80-platinum-power-supply"
+    },
+    {
+      "external_id": "773058",
+      "name": "GIGABYTE UD 850GM 80+ Gold Power Supply",
+      "price_cents": 13700,
+      "url": "https://www.pcthemes.com.sg/power-supply/gigabyte-ud-750gm-80-gold-power-supply"
+    }
+  ],
+  "case": [
+    {
+      "external_id": "774339",
+      "name": "Tecware VXM Mesh Micro Tempered Glass Casing - [White]",
+      "price_cents": 6100,
+      "url": "https://www.pcthemes.com.sg/case/tecware-vxm-mesh-micro-tempered-glass-casing-white"
+    },
+    {
+      "external_id": "775725",
+      "name": "ASUS A21 A-RGB With T.G Casing - Black",
+      "price_cents": 9702,
+      "url": "https://www.pcthemes.com.sg/case/asus-a21-a-rgb-with-t-g-casing-black"
+    },
+    {
+      "external_id": "775726",
+      "name": "ASUS A21 A-RGB With T.G Casing - White",
+      "price_cents": 9702,
+      "url": "https://www.pcthemes.com.sg/case/asus-a21-a-rgb-with-t-g-casing-white"
+    },
+    {
+      "external_id": "775727",
+      "name": "ASUS A31 A-RGB With T.G Casing - Black",
+      "price_cents": 9702,
+      "url": "https://www.pcthemes.com.sg/case/asus-a31-a-rgb-with-t-g-casing-black"
+    }
+  ],
+  "cooler": [
+    {
+      "external_id": "773335",
+      "name": "SCYTHE Mugen S Cooler (1Y)",
+      "price_cents": 5200,
+      "url": "https://www.pcthemes.com.sg/cpu-cooler/812623021733-scythe-mugen-s-cooler-1y"
+    },
+    {
+      "external_id": "774625",
+      "name": "Thermalright Assassin X 90 SE ARGB Air Cooler - [Black]",
+      "price_cents": 3500,
+      "url": "https://www.pcthemes.com.sg/cpu-cooler/thermalright-assassin-x-90-se-argb-air-cooler-black"
+    },
+    {
+      "external_id": "774627",
+      "name": "Thermalright Peerless Assassin 120 Air Cooler",
+      "price_cents": 6900,
+      "url": "https://www.pcthemes.com.sg/cpu-cooler/thermalright-peerless-assassin-120-air-cooler"
+    },
+    {
+      "external_id": "774628",
+      "name": "Thermalright Peerless Assassin 120 Air Cooler - [Black]",
+      "price_cents": 7900,
+      "url": "https://www.pcthemes.com.sg/cpu-cooler/thermalright-peerless-assassin-120-air-cooler-black"
+    }
+  ]
+}
