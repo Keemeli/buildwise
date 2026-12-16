@@ -10,7 +10,7 @@ import { DEFAULT_RAM_GB, estimateFps } from "@/lib/fps-model";
 import { benchmarkSource, gpuIndexFor, optionsFor, tableForGame } from "@/lib/benchmarks";
 import { GAMES } from "@/mock/build";
 import { checkCompatibility, checkCoverage, powerBasis, issueKey } from "@/lib/compat";
-import { formatEuros } from "@/lib/api";
+import { formatMoney } from "@/lib/api";
 import PartPicker, { specSummary } from "@/components/PartPicker";
 import FpsChart from "@/components/FpsChart";
 import FpsTable from "@/components/FpsTable";
@@ -286,7 +286,7 @@ export default function BuilderPage() {
                 ownedBadge
               ) : (
                 <>
-                  <div className="price">{formatEuros(offer.priceCents, t.locale)}</div>
+                  <div className="price">{formatMoney(offer.priceCents, region, t.locale)}</div>
                   <div className="muted small">{offer.shop}</div>
                 </>
               )}
@@ -465,7 +465,7 @@ export default function BuilderPage() {
         <div className="card">
           <div className="summary-row">
             <span className="muted">{t.builder.total}</span>
-            <span className="stat-value">{formatEuros(totalCents, t.locale)}</span>
+            <span className="stat-value">{formatMoney(totalCents, region, t.locale)}</span>
           </div>
           <div className="summary-row">
             <span className="muted">{t.builder.powerDraw}</span>

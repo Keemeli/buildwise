@@ -51,6 +51,7 @@ async function BuildResult({ searchParams }) {
   return (
     <BuildResultView
       build={build}
+      market={market}
       game={game}
       gameName={gameName}
       exclude={exclude}

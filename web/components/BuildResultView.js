@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { formatEuros, resolutionLabel } from "@/lib/api";
+import { formatEuros, formatMoney, resolutionLabel } from "@/lib/api";
 import { useT } from "@/lib/locale";
 import PartsTable from "@/components/PartsTable";
 import FpsChart from "@/components/FpsChart";
@@ -32,7 +32,7 @@ export function LoadingCard() {
 // `kept`: categories of the parts the user chose to keep (from the builder); in the budget.
 // `game`: the game's id, carried to the builder by "Edit in builder".
 // `minimumHref`: when the budget is too small, the same search at the cheapest working budget.
-export default function BuildResultView({ build, game, gameName, exclude, kept = [], minimumHref = null }) {
+export default function BuildResultView({ build, game, gameName, exclude, kept = [], minimumHref = null , market = "fi" }) {
   const t = useT();
 
   // The engine returns reasons and notes as { code, params }; params ending in "Cents" are
@@ -40,7 +40,7 @@ export default function BuildResultView({ build, game, gameName, exclude, kept =
   const text = (group, { code, params }) => {
     const shown = Object.fromEntries(
       Object.entries(params).map(([key, value]) =>
-        key.endsWith("Cents") ? [key.slice(0, -5), formatEuros(value, t.locale)] : [key, value],
+        key.endsWith("Cents") ? [key.slice(0, -5), formatMoney(value, market, t.locale)] : [key, value],
       ),
     );
     if (code === "upgrades") shown.upgrades = params.upgrades.map((u) => t.result.upgradeNames[u]).join(", ");
@@ -51,19 +51,19 @@ export default function BuildResultView({ build, game, gameName, exclude, kept =
     return (
       <>
         <h1>
-          {gameName} · {formatEuros(build.budgetCents, t.locale)}
+          {gameName} · {formatMoney(build.budgetCents, market, t.locale)}
         </h1>
         <div className="card">
           <p>
             {build.cheapestCents === null
               ? t.result.noBuildAtAll({ fps: MIN_FPS })
               : kept.length > 0
-                ? t.result.noBuildWithKept({ amount: formatEuros(build.cheapestCents, t.locale) })
-                : t.result.noBuild({ fps: MIN_FPS, amount: formatEuros(build.cheapestCents, t.locale) })}
+                ? t.result.noBuildWithKept({ amount: formatMoney(build.cheapestCents, market, t.locale) })
+                : t.result.noBuild({ fps: MIN_FPS, amount: formatMoney(build.cheapestCents, market, t.locale) })}
           </p>
           {minimumHref && (
             <Link href={minimumHref} className="button">
-              {t.result.showMinimum(formatEuros(Math.ceil(build.cheapestCents / 100) * 100, t.locale))}
+              {t.result.showMinimum(formatMoney(Math.ceil(build.cheapestCents / 100) * 100, market, t.locale))}
             </Link>
           )}
         </div>
@@ -102,7 +102,7 @@ export default function BuildResultView({ build, game, gameName, exclude, kept =
   return (
     <>
       <h1>
-        {gameName} · {formatEuros(build.budgetCents, t.locale)}
+        {gameName} · {formatMoney(build.budgetCents, market, t.locale)}
       </h1>
       {kept.length > 0 && <p className="muted">{t.result.keptParts(partNames(kept, t))}</p>}
       {exclude.length > 0 && (
@@ -112,11 +112,11 @@ export default function BuildResultView({ build, game, gameName, exclude, kept =
       <div className="summary">
         <div className="card stat">
           <span className="stat-label">{t.result.totalPrice}</span>
-          <span className="stat-value">{formatEuros(build.totalCents, t.locale)}</span>
+          <span className="stat-value">{formatMoney(build.totalCents, market, t.locale)}</span>
         </div>
         <div className="card stat">
           <span className="stat-label">{t.result.leftInBudget}</span>
-          <span className="stat-value">{formatEuros(leftover, t.locale)}</span>
+          <span className="stat-value">{formatMoney(leftover, market, t.locale)}</span>
         </div>
         <div className="card stat">
           <span className="stat-label">{t.result.fpsAt(resolutionLabel(headline?.res ?? "1080p"))}</span>
@@ -147,7 +147,7 @@ export default function BuildResultView({ build, game, gameName, exclude, kept =
           </Link>
         </div>
         <p className="muted small">{t.result.editInBuilderHint}</p>
-        <PartsTable parts={build.parts} />
+        <PartsTable parts={build.parts} market={market} />
       </section>
 
       <section className="card">

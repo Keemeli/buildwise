@@ -8,7 +8,7 @@ import { useCategory } from "@/lib/useCategory";
 import { issuesForCandidate, issueKey } from "@/lib/compat";
 import InfoTip from "@/components/InfoTip";
 import { UNKNOWN, OTHER, optionKeys, facetsFor, facetOptions, applyFacets } from "@/lib/facets";
-import { formatEuros } from "@/lib/api";
+import { formatMoney } from "@/lib/api";
 import { matchesQuery, queryTokens, searchKey } from "@/lib/search";
 import PartIcon from "./PartIcon";
 import ProductImage from "./ProductImage";
@@ -491,7 +491,7 @@ export default function PartPicker({
                 ))}
               </div>
               <div className="picker-price">
-                <div className="price">{formatEuros(offer.priceCents, t.locale)}</div>
+                <div className="price">{formatMoney(offer.priceCents, region, t.locale)}</div>
                 <div className="muted small picker-shop">
                   <ShopBadge shop={offer.shop} size={16} />
                   {component.offers.length > 1 && ` · ${t.picker.shops(component.offers.length)}`}
