@@ -68,6 +68,15 @@ class CategoryGuardTests(unittest.TestCase):
             ('memory', 'Montech HP140 ARGB PWM Tietokonekotelo Tuuletin 14 cm Valkoinen 3 kpl'),
             ('case', 'SAMA Gears A40L Suoritin Ilmanjäähdytin 12 cm Valkoinen 1 kpl'),
             ('storage', 'Icy Dock ToughArmor MB834MK-B V2 SSD-kotelo musta'),
+            # Proshop files mains hardware under the power-supply listing, and bundles under
+            # the graphics cards. Observed live on 2026-12-16.
+            ('psu', 'Deltaco GT-990 socket-outlet'),
+            ('psu', 'Brennenstuhl ylivirtasuojaus Premium-Line 6-way'),
+            ('psu', 'Pro Micro USB charger 1 A'),
+            ('gpu', 'NVIDIA Game Bundle - DOOM: The Dark Ages Premium Edition - Näytönohjaimet'),
+            ('cpu', 'Dell Intel Xeon Silver 4410Y Suorittimen jäähdytyslevy'),
+            ('cooler', 'Thermalright Heilos Lämpölevy 40x40 mm'),
+            ('cooler', 'Corsair LGA1700 Retention Kit'),
         ]:
             with self.subTest(name=name):
                 self.assertEqual(classify(category, name), ('exclude', 'accessory'))
@@ -91,6 +100,9 @@ class CategoryGuardTests(unittest.TestCase):
             ('case', 'HYTE X50 MID TOWER CASE CHERRY'),
             ('case', 'NZXT H6 RGB+ Compact Dual-chamber ATX Case White With RGB Fans and Controller'),
             ('psu', 'MSI Netzteil MAG A1000PLS PCI5 1000Watt'),
+            ('psu', 'be quiet! Pure Power 12 M 550 W 80+ Gold'),
+            # A colour name is not an accessory: the chromax edition is the cooler itself.
+            ('cooler', 'Noctua NH-D15 chromax.black'),
             ('storage', 'Kingston Technology A400 2.5" 240 GB Serial ATA III TLC'),
             ('cpu', 'AMD EPYC 4124P suoritin 3,8 GHz 16 MB L3 Lokero'),
             ('memory', 'XPG SPECTRIX D35G DDR4 3200 MHz 16 GB'),

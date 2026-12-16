@@ -397,7 +397,43 @@
       "reason": "accessory"
     },
     {
+      "raw_name": "200 Watts Small Form Factor",
+      "category": "psu",
+      "shop": "Datatronic",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "SAMA G850 virtalähdeyksikkö",
+      "category": "psu",
+      "shop": "Datatronic",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "MSI MEG Ai1300P PCIE5",
+      "category": "psu",
+      "shop": "Datatronic",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "200 Watts Small Form Factor",
+      "category": "psu",
+      "shop": "Datatronic",
+      "reason": "accessory"
+    },
+    {
       "raw_name": "Lenovo AC-Adapter ADL45WCG 20V 2.25A",
+      "category": "psu",
+      "shop": "Datatronic",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "200 Watts Small Form Factor",
+      "category": "psu",
+      "shop": "Datatronic",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "FSP PPA16F0202 virtalähdeyksikkö",
       "category": "psu",
       "shop": "Datatronic",
       "reason": "accessory"
@@ -493,39 +529,15 @@
       "reason": "accessory"
     },
     {
-      "raw_name": "Noctua NH-D15 chromax.black -prosessorijäähdytin",
-      "category": "cooler",
-      "shop": "Jimms",
+      "raw_name": "Power Supply Infinity Striker Power 420 Watts",
+      "category": "psu",
+      "shop": "ELS.ID",
       "reason": "accessory"
     },
     {
-      "raw_name": "Noctua NH-D15 G2 chromax.black -prosessorijäähdytin",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
-      "raw_name": "Noctua NH-U12A chromax.black -prosessorijäähdytin",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
-      "raw_name": "Noctua NH-D15 chromax.black -prosessorijäähdytin",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
-      "raw_name": "Noctua NH-D15 G2 chromax.black -prosessorijäähdytin",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
-      "raw_name": "Noctua NH-U12A chromax.black -prosessorijäähdytin",
-      "category": "cooler",
-      "shop": "Jimms",
+      "raw_name": "Power Supply Digital Alliance Oasis Flat Cable",
+      "category": "psu",
+      "shop": "ELS.ID",
       "reason": "accessory"
     },
     {
@@ -535,25 +547,7 @@
       "reason": "accessory"
     },
     {
-      "raw_name": "Noctua NH-L9i chromax.black -prosessorijäähdytin",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
       "raw_name": "Akasa Venom Pico, tornijäähdytin, 92mm tuuletin, Intel/AMD",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
-      "raw_name": "Noctua NH-L9i-17xx chromax.black -prosessorijäähdytin",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
-      "raw_name": "Noctua NH-D9L chromax.black -prosessorijäähdytin",
       "category": "cooler",
       "shop": "Jimms",
       "reason": "accessory"
@@ -566,36 +560,6 @@
     },
     {
       "raw_name": "Akasa Prosessorijäähdytin, 63,2mm, 90mm tuuletin, Intel, push-pin, musta",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
-      "raw_name": "Noctua NH-L9x65 chromax.black -prosessorijäähdytin",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
-      "raw_name": "Noctua NH-D15S chromax.black -prosessorijäähdytin",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
-      "raw_name": "Noctua NH-U12S chromax.black -prosessorijäähdytin",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
-      "raw_name": "Noctua NH-L9a-AM5 chromax.black -prosessorijäähdytin",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
-      "raw_name": "Noctua (Outlet) NH-D15 G2 chromax.black -prosessorijäähdytin",
       "category": "cooler",
       "shop": "Jimms",
       "reason": "accessory"
@@ -626,24 +590,6 @@
     },
     {
       "raw_name": "Akasa Alucia H4 Plus, tornijäähdytin, 120mm tuuletin, Intel/AMD, musta",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
-      "raw_name": "Noctua NH-D12L chromax.black -prosessorijäähdytin",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
-      "raw_name": "Noctua NH-U9S chromax.black -prosessorijäähdytin",
-      "category": "cooler",
-      "shop": "Jimms",
-      "reason": "accessory"
-    },
-    {
-      "raw_name": "Noctua NH-L9a-AM4 chromax.black -prosessorijäähdytin",
       "category": "cooler",
       "shop": "Jimms",
       "reason": "accessory"
@@ -715,6 +661,12 @@
       "reason": "accessory"
     },
     {
+      "raw_name": "DeLock Virtalähdetesteri, LCD-näyttö",
+      "category": "psu",
+      "shop": "Jimms",
+      "reason": "accessory"
+    },
+    {
       "raw_name": "Inter-Tech Geh C-3 Saphir, jossa on 120mm RRB-tuuletin. - Kotelot - Miditower - Musta",
       "category": "case",
       "shop": "Proshop",
@@ -739,12 +691,6 @@
       "reason": "accessory"
     },
     {
-      "raw_name": "Noctua NH-D9L chromax.black - CPU-ilmajäähdytin - Max 23 dBA",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "accessory"
-    },
-    {
       "raw_name": "Thermal Grizzly Kryonaut Extreme 2 grammaa - Lämpötahna",
       "category": "cooler",
       "shop": "Proshop",
@@ -752,6 +698,12 @@
     },
     {
       "raw_name": "Arctic MX-4 - 4g spatulalla. - Lämpötahna",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Noctua NT-CP1 AM5/4 - Lämpölevy",
       "category": "cooler",
       "shop": "Proshop",
       "reason": "accessory"
@@ -775,6 +727,18 @@
       "reason": "accessory"
     },
     {
+      "raw_name": "Thermal Grizzly Miinus Pad 8 - 100×100×1mm - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Thermal Grizzly KryoSheet thermal pad - 38 x 38 mm - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
       "raw_name": "Thermal Grizzly Putty Advance 30 g - Lämpötahna",
       "category": "cooler",
       "shop": "Proshop",
@@ -793,6 +757,18 @@
       "reason": "accessory"
     },
     {
+      "raw_name": "Thermal Grizzly KryoSheet thermal pad - 33 x 33 mm - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Thermal Grizzly Minus Pad 8 - 30×30×1 mm - 2 pcs - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
       "raw_name": "Thermal Grizzly Kryonaut - 5,5 g - Lämpötahna",
       "category": "cooler",
       "shop": "Proshop",
@@ -805,7 +781,25 @@
       "reason": "accessory"
     },
     {
+      "raw_name": "Thermal Grizzly Miinus Pad 8 - 120×20×0,5mm - 2 kpl - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Arctic TP-3 - thermal pad - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
       "raw_name": "Thermal Grizzly Aeronautti - 3,9 g - Lämpötahna",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Thermal Grizzly Miinus Pad 8 - 120×20×1,5mm - Lämpölevy",
       "category": "cooler",
       "shop": "Proshop",
       "reason": "accessory"
@@ -817,19 +811,25 @@
       "reason": "accessory"
     },
     {
-      "raw_name": "Noctua NH-D15 chromax.musta - CPU-ilmajäähdytin - Max 24 dBA",
+      "raw_name": "Thermal Grizzly KryoSheet 68 x 51 mm - Lämpölevy",
       "category": "cooler",
       "shop": "Proshop",
       "reason": "accessory"
     },
     {
-      "raw_name": "Noctua NH-D12L chromax.black - CPU-ilmajäähdytin - Max 23 dBA",
+      "raw_name": "Thermal Grizzly KryoSheet - thermal pad - Lämpölevy",
       "category": "cooler",
       "shop": "Proshop",
       "reason": "accessory"
     },
     {
-      "raw_name": "Noctua NA-HC4 chromax.valkoinen - Modaus",
+      "raw_name": "Thermal Grizzly Miinus Pad 8 - 30×30×1mm - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Arctic TP-3 - thermal pad - Lämpölevy",
       "category": "cooler",
       "shop": "Proshop",
       "reason": "accessory"
@@ -841,7 +841,25 @@
       "reason": "accessory"
     },
     {
+      "raw_name": "Thermal Grizzly Minus Pad Advance - 100x100x2.0 mm 2pcs - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
       "raw_name": "Thermal Grizzly Conductonaut Extreme (Liquid Metal) - 5g - Lämpötahna",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Thermalright Heilos 40x60x0.25mm V2 - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Thermalright Heilos 40x50x0.25mm V2 - Lämpölevy",
       "category": "cooler",
       "shop": "Proshop",
       "reason": "accessory"
@@ -878,6 +896,12 @@
     },
     {
       "raw_name": "Thermal Grizzly Aeronaut - thermal paste (10ml - 26g) - Lämpötahna",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Thermal Grizzly Miinus Pad 8 - 30×30×1,5mm - Lämpölevy",
       "category": "cooler",
       "shop": "Proshop",
       "reason": "accessory"
@@ -925,6 +949,18 @@
       "reason": "accessory"
     },
     {
+      "raw_name": "Thermal Grizzly PhaseSheet PTM Pro - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Thermal Grizzly Miinus Pad 8 - 100×100×2mm - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
       "raw_name": "Noctua NT-H2 Korkean suorituskyvyn lämpötahna - 3,5 g - Lämpötahna",
       "category": "cooler",
       "shop": "Proshop",
@@ -973,6 +1009,18 @@
       "reason": "accessory"
     },
     {
+      "raw_name": "Thermal Grizzly PhaseSheet PTM Pro - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Thermal Grizzly Miinus Pad 8 - 100×100×2mm - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
       "raw_name": "Noctua NT-H2 Korkean suorituskyvyn lämpötahna - 3,5 g - Lämpötahna",
       "category": "cooler",
       "shop": "Proshop",
@@ -991,7 +1039,7 @@
       "reason": "accessory"
     },
     {
-      "raw_name": "Noctua NH-D15 G2 chromax.black - CPU-ilmajäähdytin",
+      "raw_name": "Arctic TP-3 - thermal pad - Lämpölevy",
       "category": "cooler",
       "shop": "Proshop",
       "reason": "accessory"
@@ -1003,7 +1051,43 @@
       "reason": "accessory"
     },
     {
+      "raw_name": "Thermal Grizzly Minus Pad Advance - 120x20x2.0 mm - 4 pcs - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Thermal Grizzly Miinus Pad 8 - 120×20×2mm - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Corsair LGA1700 retention kit for H Sarja - CPU Vesijäähdytys – lisätarvikkeet",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Arctic TP-3 - thermal pad - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Arctic TP-3 - thermal pad - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
       "raw_name": "Thermal Grizzly Minus Pad Advance - 100x100x1.5 mm 2 pieces - Lämpötahna",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Thermal Grizzly Miinus Pad 8 - 120×20×1mm - 2 kpl - Lämpölevy",
       "category": "cooler",
       "shop": "Proshop",
       "reason": "accessory"
@@ -1045,6 +1129,18 @@
       "reason": "accessory"
     },
     {
+      "raw_name": "Thermal Grizzly Minus Pad Advance - 120x20x1.0 mm - 4 pcs - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Thermal Grizzly Minus Pad Advance - 120x20x3.0 mm - 4pcs - Lämpölevy",
+      "category": "cooler",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
       "raw_name": "Noctua chromax.black NM-AM5/4-MP83 - processor cooler mounting kit - CPU Kiinnityskannattimet",
       "category": "cooler",
       "shop": "Proshop",
@@ -1063,6 +1159,12 @@
       "reason": "accessory"
     },
     {
+      "raw_name": "NVIDIA Game Bundle - DOOM: The Dark Ages Premium Edition - Näytönohjaimet",
+      "category": "gpu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
       "raw_name": "Corsair Dominator Titanium DDR5 Light Enhancement Kit - Musta RGB",
       "category": "memory",
       "shop": "Proshop",
@@ -1077,6 +1179,1068 @@
     {
       "raw_name": "Corsair Dominator Titanium DDR5 Light Enhancement Kit - Valkoinen RGB",
       "category": "memory",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Teho Distribution Module Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Zebra PowerPrecision Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "ASUS - power adapter - 65 Watt Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Socket - barcode reader battery - Li-Ion - 1000 mAh Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Teho Distribution Module Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Power Distribution Module Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Teho DISTRIBUTION MODULE 3 Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC Teho Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Poly - power supply - 5V/3A Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC Teho Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "LevelOne POW-2441 - Virtalähde - 120 Watt Virtalähde - 120 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Eaton 93PX20KIPM - 93PX - 20kVA/20kW Virtalähde - 20000 watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "FIXED Super Fast GaN 100W USB-C Laptop Charger 3m - Black Virtalähde - 100 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "PLANET MEAN WELL MDR-60-24 Virtalähde - 60 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Atomos AtomX Fast Battery Charger & Power Supply Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell Charge Base - handheld charging stand + power adapter - 5 bay non-booted Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Poly - power supply - with power cord and CAT-5 Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Goal Zero Yeti Roll Cart Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Barracuda Networks Barracuda - power supply Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Sinox MagSafe™ USB C 65W Virtalähde replacement Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "ConnecTech MagSafe™ USB C 45W Virtalähde replacement Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Global Technology Systems GTS HMC9000-Li(24) Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Hama 00223614 power supply unit Virtalähde - 12 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell Akku-pakkaus - käsikäyttöinen akku - Li-Ion - 4020 mAh - 15,5 Wh Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "LevelOne POW-4821 - Virtalähde - 75 Watt Virtalähde - 75 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Datalogic RBP-9001 - viivakoodinlukijan akku Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Brother PA-BT-001-A Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell Kädessä pidettävä akku viivakoodinlukijalle Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Brother Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell - charging dock - with battery charger Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC Galaxy VS -akkukatkaisijasarja 100-200 kW 400 V Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "LevelOne POW-4822 - power supply - 75 Watt Virtalähde - 75 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "LevelOne POW-4811 - Virtalähde - 40 Watt Virtalähde - 39 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Eaton ATS 30 Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "StarTech.com USB Galvanic Isolator 6KV Electrical Isolated USB 2.0/1.1 - surge isolator - TAA Compliant Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Teltonika - power supply - 15 Watt Virtalähde - 15 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Shelly Pro 3CB Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "LevelOne GE PoE-Injektor Adapter POI-2012 15.4W Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Shelly Pro 4CB Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Shelly Pro 3CB Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Datalogic - charging dock Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "DIGITUS Professional Virtalähde - 95 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Logitech Camera PWR ADAPTER EMEA Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Brother PA-BT-500 - tulostimen akku Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Zebra 36XX PERHEEN VARAVIRTALÄHDE Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "ABB S751/3-E63 - automatic circuit breaker Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Shelly Pro 2CB Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Shelly Pro 2CB Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Socket - barcode scanner charging dock Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "CoreParts Akku - käsikäyttöinen akku - Li-Ion - 6800 mAh - 25 Wh Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "MikroTik - Virtalähde - hot-plug - 150 Watt Virtalähde - 150 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "LevelOne ESP-2400 - PoE-suojauslaite virtasähköiskuja vastaan Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Shelly Pro 2CB Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell - charging cup - universal with insert Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Socket Charging Mount Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Extreme Networks Zebra PowerPrecision - handheld battery - Li-Ion - 3800 mAh Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Lenovo AC-sovitin PA-1450-55LU 20V2.25A COO Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Poly - power adapter - universal. with straight plug Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "HP E 96W älykäs varastosähköakku Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Teho Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Hewlett Packard Enterprise HPE Networking Comware 5150 Virtalähde - 70 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Poly Edge Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Poly - power adapter for CCX 500/505/600/700 - with power cord Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Datalogic - handheld battery - 4850 mAh Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell - barcode reader battery - replacement - Li-Ion - 4775 mAh - 18.47 Wh Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Datalogic RBP-PM96 - viivakoodinlukijan akku Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Teho Distribution Module Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Ubiquiti EdgePoint Virtalähde - 150 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Poly - power supply Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell CT37-BTEC - handheld battery - DRH - Li-Ion - 5550 mAh - 21.37 Wh Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Ubiquiti SunMAX Solarswitch SM-SW-40 - 24V 7A MPPT-lataussäädin - 4-port 24V PoE 10/100Mbps switch Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "TRENDnet TEG-102S - Version v1.0R - PoE splitter - with USB-C power - TAA Compliant Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Poly - power supply Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell Booted Charge Base - handheld charging stand + power adapter Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Socket - barcode reader battery - Li-Ion - 1000 mAh Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Zebra LAJITELTU AKKU ZQ51 ZQ52:lle Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "LevelOne POS-5000 - PoE splitter - 60 watt Virtalähde - 60 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "ABB S201-K16 - automatic circuit breaker Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "ABB Miniature S201-B32 Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Shelly Pro 4CB Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Teho Distribution Module Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Thermaltake ToughPower PF1 Virtalähde - 1550 wattia - 90 mm - 80 Plus Titaani sertifioitu",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Teho Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Power Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Triton Listwa zasilajaca RAB-PD-X08-A1 (2m kolor Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Global Technology Systems GTS Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell - käsikäyttöinen akku - Li-Ion Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Newland - handheld battery - Li-pol - 3700 mAh Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Darkflash EMT850 Computer Power Supply Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "MicroConnect - PoE splitter Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Lenovo AC-sovitin 65W 20V 3.25A Virtalähde - 65 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Jackery SolarSaga - solar panel - mini - 40 watt Virtalähde - 40 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "MikroTik - power adapter - 24V - 36 watt Virtalähde - 36 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "DIGITUS - power supply - 5 V step-shape DIN-Rail ultra-slim class II - 12 watt Virtalähde - 12 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Teho Distribution Module Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "HP E X361 Virtalähde - 150 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Poly - power supply - with power cord and CAT-5 Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Datalogic - charging dock - single slot Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Barco - power supply - 180 Watt Virtalähde - 180 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Eaton Plsm-c20/3n-mw - pienoisvirtakytkin MCB Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell - handheld charging stand + power adapter - booted Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Dell Battery RAID controller 9-Cell Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Power Distribution Module Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "PLANET MEAN WELL NDR-120-48 Virtalähde - 120 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell BAT-EDA50 - handheld battery - 3.8V ROW - Li-Ion - 4000 mAh - 15.2 Wh Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "SOPHOS XRP2000 - power supply - redundant Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Extreme Networks - Virtalähde - 40 Watt Virtalähde - 40 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "HP E Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Brother tulostimen akun latausteline Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Teho Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "HP Poly Focus Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Panasonic - tablet battery - 40 Wh Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "TRENDnet TI-SG104 - PoE-jakaja - 95 wattia Virtalähde - 95 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Microsoft Surface Slim Pen Charger - charging cradle Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "HP E MSL3040 Upgrade Virtalähde Kit Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "CyberPower Tracer III P0420SUD0-FR surge protector Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Teho Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell - handheld charging cradle Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Brother PA-BT-001-B Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Eaton UPS Battery Switchgear (UBS) - automatic circuit breaker Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Shelly Pro 1CB Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "PLANET Splitter IPOE-162S 56V DC 2X RJ45 Virtalähde - 25 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "SilverStone SST-GM1000-2UG V2 - U2 Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "HP ADPTR 120W S-3P PFC Slim 4.5mm Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Shelly Pro 1CB Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Nordic Quality Power 5-way socket grounded (D) 5m Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Lenovo ThinkPad Slim 135W AC -sovitin (DK) Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "DIGITUS - power supply - 24 V step-shape ultra-slim class II - 15 watt Virtalähde - 15 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Teho Distribution Module Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Shelly Pro 2CB Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "ASUS - power adapter - 180 Watt Virtalähde - 180 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Eaton Tripp Lite Series In-Line PoE Surge Protector - 1 Gbps IEC Compliant TAA Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Nedis Power Inverter Modified Sine Wave | Input voltage: 12 V DC Virtalähde - 150 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "AZZA PSAZ 650B Virtalähde - 120 mm - 80 Plus Pronssi sertifioitu",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "TRENDnet TI-M6024 Virtalähde - 60 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Dell AC-sovitin 65W Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "BlueWalker PowerWalker automaattinen siirtokytkin Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "LevelOne POW-2431 - power supply - 75 Watt Virtalähde - 75 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC - circuit breaker adapter Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Hewlett Packard Enterprise HPE Aruba - power supply Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell - charging cup - replacement Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "DIGITUS Step Power Supply 24V DC 1.5A 36W Virtalähde - 36 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Lenovo Smart Laptop Power Bank - power bank - Li-Ion - 20000 mAh - 73 Wh Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Deltaco GT-990 socket-outlet Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "DIGITUS - power supply - 12 V step-shape DIN-Rail slim class II - 24 watt Virtalähde - 24 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Brother 4 Slot Docking Cradle Charger - printer charging cradle Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Barracuda Networks Barracuda - power supply Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "HP Poly - power supply Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Pro Micro USB charger 1 A Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "TP-Link virtalähde Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell CT4X-BTSC - handheld battery - Li-Ion - 4775 mAh - 18.5 Wh Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Brother PA-BT-002 Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Zebra PowerPrecision Plus -voima-akku Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Eaton ATS 16 Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Hama Power Supply Unit for Cars 12V 1000mA Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Socket Mobile - barcode reader battery - Li-Ion - 700 mAh - 2.59 Wh Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell - handheld charging cradle - non-booted Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Shelly Pro 4CB Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "DIGITUS - PoE splitter - Gigabit Ethernet industrial - 60 Watt Virtalähde - 60 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell Charge Base - handheld charging stand + power adapter Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Brennenstuhl ylivirtasuojaus Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "DIGITUS - power supply - 12 V step-shape DIN-Rail ultra-slim class II - 15 watt Virtalähde - 15 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Darkflash PMT1250 PSU Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "HP latausasema Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Antec CX Series CX700 RGB Elite Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "TRENDnet - power supply - 150 Watt - TAA Compliant Virtalähde - 150 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "QNAP DELTA Virtalähde - 100 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "MikroTik 48V Virtalähde with 12V 7A output (for CCR r2 ve Virtalähde - 85 Watt - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC Power Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Samsung AC-sovitin Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Socket Mobile - bar code scanner charging stand Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Darkflash PMT1050 PSU Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "Honeywell - handheld charging stand + power adapter - booted Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Teho Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Power Distribution Module Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC Teho Distribution Module - automatic circuit breaker Virtalähde - 80 Plus",
+      "category": "psu",
+      "shop": "Proshop",
+      "reason": "accessory"
+    },
+    {
+      "raw_name": "APC IT Teho Distribution Module Virtalähde - 80 Plus",
+      "category": "psu",
       "shop": "Proshop",
       "reason": "accessory"
     },
@@ -1183,79 +2347,7 @@
       "reason": "unverifiable"
     },
     {
-      "raw_name": "Thermal Grizzly KryoSheet 68 x 51 mm - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly KryoSheet thermal pad - 33 x 33 mm - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly KryoSheet thermal pad - 38 x 38 mm - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly KryoSheet - thermal pad - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
       "raw_name": "Thermal Grizzly Kryonaut Extreme - 6g",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly Miinus Pad 8 - 100×100×1mm - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly Miinus Pad 8 - 100×100×2mm - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly Miinus Pad 8 - 120×20×0,5mm - 2 kpl - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly Miinus Pad 8 - 120×20×1,5mm - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly Miinus Pad 8 - 120×20×1mm - 2 kpl - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly Miinus Pad 8 - 120×20×2mm - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly Miinus Pad 8 - 30×30×1,5mm - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly Miinus Pad 8 - 30×30×1mm - Lämpölevy",
       "category": "cooler",
       "shop": "Proshop",
       "reason": "unverifiable"
@@ -1267,37 +2359,7 @@
       "reason": "unverifiable"
     },
     {
-      "raw_name": "Thermal Grizzly Minus Pad 8 - 30×30×1 mm - 2 pcs - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
       "raw_name": "Thermal Grizzly Minus Pad Advance - 100x100x1.0 mm",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly Minus Pad Advance - 100x100x2.0 mm 2pcs - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly Minus Pad Advance - 120x20x1.0 mm - 4 pcs - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly Minus Pad Advance - 120x20x2.0 mm - 4 pcs - Lämpölevy",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly Minus Pad Advance - 120x20x3.0 mm - 4pcs - Lämpölevy",
       "category": "cooler",
       "shop": "Proshop",
       "reason": "unverifiable"
@@ -1310,12 +2372,6 @@
     },
     {
       "raw_name": "Thermal Grizzly PhaseSheet PTM - 50 x 40",
-      "category": "cooler",
-      "shop": "Proshop",
-      "reason": "unverifiable"
-    },
-    {
-      "raw_name": "Thermal Grizzly PhaseSheet PTM Pro - Lämpölevy",
       "category": "cooler",
       "shop": "Proshop",
       "reason": "unverifiable"
